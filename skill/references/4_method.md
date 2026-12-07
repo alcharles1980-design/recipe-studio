@@ -13,9 +13,13 @@ Goal: a home cook can follow the five steps without guessing, and the three tips
 - Name ingredients as they appear in the list (shortened is fine: "the cream", "the purée").
 - Same action, same words on every card ("Pour into 6 lightly oiled 120 ml (½ cup) moulds. Chill for 6 hours or overnight.";
   every 80–85 °C step ends "Do not boil.").
-- **Every hot sauce cools for a stated time before it meets the panna cotta** ("cool 15 minutes").
+- **Every hot sauce cools for a stated time before it meets the panna cotta**, and the sauce step **ends** with that
+  cooling, after the last thing goes in ("...whisk in the matcha; cool 10 minutes.", not "cool 5 minutes, whisk in the
+  matcha."). validate.py warns when the cooling comes before the last addition.
 - **Every cooling has a time** ("cool 5 minutes", "cool 15 minutes"); **every warm ingredient has a heating cue**
-  ("heat the cream until steaming"); **every flavouring is fully used** ("vanilla pod and scraped seeds").
+  ("heat the cream until steaming"); **every flavouring is fully used** ("vanilla bean and scraped seeds").
+- **Every liquid that goes into hot caramel is hot** and the step says so ("slowly whisk in the espresso and cream,
+  both steaming"). A list line "Espresso, hot" is not enough when the espresso was brewed earlier for the base.
 - **Garnish made from the sauce or caramel**: say when to take it out ("before adding the cream, spoon a little
   caramel onto baking paper").
 - No filler ("carefully", "simply"), no brand names, UK spelling.

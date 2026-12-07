@@ -18,6 +18,9 @@ RULES = {  # per dish: dishes/<dish>.md explains each range
     'panna cotta': {'gelatin_pct': (1.0, 1.45), 'sugar_pct': (4.0, 11.5), 'portion_g': (110, 130),
                     'bloom_water_x': 5},
 }
+# UK / US / cook's synonyms: one card must use one name (round 3)
+SYNONYMS = [('vanilla bean', 'vanilla pod'), ('heavy cream', 'double cream'), ('icing sugar', 'powdered sugar'),
+            ('cornflour', 'cornstarch'), ('caster sugar', 'superfine sugar'), ('coriander', 'cilantro')]
 ENZYME_FRUITS = ['pineapple', 'kiwi', 'mango', 'papaya', 'fig', 'guava', 'ginger']
 SAFE_WORDS = ['tinned', 'canned', 'cooked', 'simmer', 'boil', 'heat the purée', 'heated']
 STOP = {'heavy', 'whole', 'fresh', 'dark', 'white', 'cold', 'warm', 'hot', 'full', 'fat', 'full-fat', 'culinary',
@@ -144,9 +147,28 @@ def check(path):
             if '80–85' in st and 'boil' not in low:
                 say('WARN', w, f"heats to 80–85 °C without 'Do not boil.': '{st[:50]}...'")
         last = method[-1].lower() if method else ''
-        if re.search(r'amber|simmer|steaming|warm the', last) and 'cool' not in last \
-                and not any('cool' in t.lower() or 'warm' in t.lower() for t in notes):
-            say('WARN', w, 'hot sauce with no cooling time before it meets the panna cotta')
+        if re.search(r'amber|simmer|steaming|warm the', last):
+            # round 3: the cooling must come AFTER the last thing added, not part-way through
+            adds = list(re.finditer(r'whisk in|stir in|\badd\b|pour|simmer|warm the|sieve', last))
+            tail = last[adds[-1].end():] if adds else last
+            if 'cool' not in tail:
+                say('WARN', w, 'hot sauce with no cooling time before it meets the panna cotta '
+                    '(the last step must end with "cool N minutes")')
+        # rules added after the third independent review (7 Dec 2026)
+        for st in method:
+            low = st.lower()
+            m = re.search(r'amber[^.]*?(whisk in|stir in|\badd\b)', low)
+            if m and not re.search(r'steaming|\bhot\b|heated|warmed', low[m.end():]):
+                say('WARN', w, f"liquid into hot caramel with no heating cue (say 'steaming'): '{st[:50]}...'")
+        listed = ' '.join(x[0].lower() for x in base + sauce)
+        for a, b in SYNONYMS:
+            for x, y in ((a, b), (b, a)):
+                if x in listed and y in ' '.join(method + notes).lower():
+                    say('WARN', w, f"two names for one ingredient: list says '{x}', text says '{y}'")
+        for m in re.finditer(r'sieve the (\w+)', ' '.join(method + notes).lower()):
+            items = [x[0].lower() for x in base + sauce if m.group(1) in x[0].lower()]
+            if items and not any('sieved' in i for i in items):
+                say('WARN', w, f"a step or tip sieves the {m.group(1)}, but its list line does not say ', sieved'")
         if not any(x[1] == 'to finish' for x in sauce) and not any('top' in t.lower() for t in notes):
             say('WARN', w, 'no garnish: no "to finish" line and no tip says what goes on top')
         base2 = [(x[0], x[1]) for x in base]

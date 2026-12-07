@@ -19,7 +19,7 @@ Albert works from an Android phone, often by voice. Keep messages short, show co
 | Photo pipeline (HF GPU jobs) | **Done** for one dish | `jobs/studio_job.py`, `jobs/launch.py`, `jobs/spec_pannacotta.py` |
 | Slide templates (cover, card, closing) | **Done, theme A chosen** | `render.py` |
 | Recipe content | Panna cotta written, checked: 0 FAIL (7 Dec: mango made tinned, matcha °F added, chocolate set_note) | `content/pannacotta.json`, `dishes/pannacotta.md` |
-| First post | **Rendered; review 1 FAIL (24 findings, all fixed); review 2 running** | `slides/pannacotta/`, `reviews/` |
+| First post | **Rendered; review 1 FAIL (24 findings), review 2 FAIL (15), review 3 FAIL (1 MAJOR + 11 MINOR); all text fixed, photo retakes v6 running, review 4 next** | `slides/pannacotta/`, `reviews/` |
 | Caption, hashtags, alt text | **Next** | to build: `content/<dish>.json` fields + a caption writer |
 | Skill (dish -> post) | **v0.2: sections 0-8 + reference files** | `skill/SKILL.md`, `skill/references/1-6`, `dishes/` |
 | Content checker | **Done** (ratios, formats, °F, US measures, lists vs method, enzyme fruits) | `tools/validate.py` |

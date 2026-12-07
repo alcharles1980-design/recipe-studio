@@ -58,6 +58,16 @@ For every card, write the photo plan from the recipe, never the other way round:
 - Non-vanilla flavours: edit from a CLEAN base (vanilla master with specks and garnish removed), never straight from
   the vanilla master (`spec_pannacotta.py --chain-clean`).
 - Garnish quantity in the photo must fit the listed amount per serving (a few pieces, not a heap).
+- Round 3 (7 Dec 2026): chopped pistachios came out like candy blocks: add "natural roasted kernels, matte,
+  unglazed ... thin papery purple-brown skin". Desiccated coconut came out like rice and zest like chives: "fine, dry,
+  golden-brown shreds, as fine as grated parmesan ... a few wisps of very fine dark-green lime zest". Matcha crust ran
+  down the sides: "on the flat top surface only, with the sides left smooth and clean". Size garnish against the
+  top: "each bean only about one fifth of the width of the top".
+- When the photo shows something the card can't make, change one or the other: the dark chocolate card now says
+  "Choc shards" and "snap a thin bar into small triangles" to match its photo.
+- The clean base had 3 tiny specks that carried into every flavour made from it. Look at the base at 2x before any
+  edit run, and retouch specks first (OpenCV inpaint; `results/00_clean_r.png` is the retouched base, on Hugging Face
+  as `recipe/pannacotta_v6_00_clean_r.png`).
 
 ## 5.6 Quality check - every image, pass or redo
 - [ ] Same form and size as the master; dome smooth and intact.

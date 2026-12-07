@@ -70,4 +70,6 @@ Goal: every number on a card is right, realistic for a home kitchen, and in one 
 ## 3.8 Checks (`python tools/validate.py content/<dish>.json`)
 It computes for every card: base total, portion weight, gelatin %, sugar %, bloom water, and flags anything outside
 the dish's ranges, any quantity in the wrong format, any °C without its °F, any missing or changed US measure, and
-any gram figure in a step or tip without its US measure.
+any gram figure in a step or tip without its US measure. Since review round 3 it also warns on: a sauce step whose
+cooling comes before its last addition; a liquid whisked into caramel with no heating cue; two names for one
+ingredient on a card (SYNONYMS); a sieve tip whose list line lacks ", sieved".

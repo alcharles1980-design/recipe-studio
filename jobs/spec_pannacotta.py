@@ -16,18 +16,22 @@ FLAVOURS = [  # v3 (7 Dec 2026): photo plans written from the recipes after the 
      'four or five small, short, flaky dark chocolate shavings with soft irregular edges, as made by pulling a vegetable peeler along a bar, and a pinch of flaky sea salt.'),
     ('03_pistachio', 'a pistachio panna cotta in a soft, muted, natural pistachio green with a perfectly smooth, even colour',
      'pale green pistachio cream sauce',
-     'a small scatter of roughly chopped pistachio nuts, about a teaspoon: irregular green and pale-yellow shards with a little purple-brown skin.'),
+     # v6 (review 3): v4 came out like candy pieces; ask for matte, natural, unglazed kernels
+     'a small scatter of roughly chopped natural roasted pistachio kernels, about a teaspoon: matte, unglazed, irregular pieces with dull green and pale-yellow centres and thin papery purple-brown skin on some edges.'),
     ('04_espresso', 'an espresso panna cotta in a soft cafe-au-lait coffee colour with a perfectly smooth, even colour',
      'glossy dark espresso caramel sauce',
-     'exactly four small, oval, glossy chocolate-coated coffee beans, each the size of a coffee bean, and a light dusting of cocoa powder.'),
+     # v6 (review 3): beans came out a third of the top's width; give their size against the top
+     'exactly four small chocolate-coated coffee beans grouped together just off centre, each bean only about one fifth of the width of the top, and a light dusting of cocoa powder.'),
     ('05_coconut', 'a coconut panna cotta, pure snow white, satin-smooth with a perfectly even colour',
      'glossy pale golden coconut caramel sauce',
-     'a small, neat sprinkle of golden toasted desiccated coconut on the centre of the top and a little finely grated bright green lime zest.'),
+     # v6 (review 3): v5 read as rice and chives; ask for fine dry shreds and fine dark zest threads
+     'a small, neat pinch of fine, dry, golden-brown toasted desiccated coconut shreds, as fine as grated parmesan, on the centre of the top, and a few wisps of very fine dark-green lime zest.'),
     ('06_mango', 'a mango panna cotta in a soft pastel mango yellow with a perfectly smooth, even colour',
      'glossy bright orange mango coulis', 'three small neat cubes of fresh mango and one tiny mint leaf.'),
     ('07_matcha', 'a matcha panna cotta in a soft natural matcha green with a perfectly smooth, even colour',
      'glossy deep green matcha sauce',
-     'a fine, even, sifted dusting of matcha powder on the top surface only, and one plain, smooth, thin, irregular snapped shard of white chocolate.'),
+     # v6 (review 3): v4 had a coarse crust down the sides and a thick curl; keep the sides clean, the shard flat
+     'a fine, even, sifted veil of matcha powder on the flat top surface only, with the sides left smooth and clean, and one flat, thin, angular snapped shard of plain white chocolate.'),
     ('08_raspberry', 'a raspberry panna cotta in a soft natural raspberry pink with a perfectly smooth, even, uniform colour',
      'glossy ruby-red raspberry coulis', 'two fresh raspberries and one tiny mint leaf.'),
     ('09_passionfruit', 'a passion fruit panna cotta, ivory white, satin-smooth with a perfectly even colour',
@@ -58,6 +62,13 @@ if '--chain-clean' in sys.argv:        # python spec_pannacotta.py OUT.json --ch
     items += [dict(it, name=f"{it['name']}_s{sd}", seed=sd, **{'from': '00_clean_s0'})
               for it in spec['edits']['items'] if not only or it['name'][:2] in only for sd in seeds]
     spec = {'edits': {'from': spec['edits']['from'], 'keep': KEEP, 'items': items}}
+elif '--from-image' in sys.argv:        # v6: edit from an uploaded, retouched clean base (jobs/launch.py extras)
+    name = sys.argv[sys.argv.index('--from-image') + 1]
+    only = sys.argv[sys.argv.index('--only') + 1].split(',') if '--only' in sys.argv else None
+    seeds = [int(x) for x in sys.argv[sys.argv.index('--seeds') + 1].split(',')] if '--seeds' in sys.argv else [0]
+    spec = {'edits': {'from': name, 'keep': KEEP,
+                      'items': [dict(it, name=f"{it['name']}_s{sd}", seed=sd) for it in spec['edits']['items']
+                                if not only or it['name'][:2] in only for sd in seeds]}}
 elif '--edits-only' in sys.argv:          # re-edit from an approved master, several seeds per flavour
     seeds = [int(x) for x in sys.argv[sys.argv.index('--seeds') + 1].split(',')] if '--seeds' in sys.argv else [0]
     spec = {'edits': {'from': spec['edits']['from'], 'keep': KEEP,

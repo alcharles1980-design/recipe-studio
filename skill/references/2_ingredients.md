@@ -30,7 +30,12 @@ and with the photo: everything used is listed, everything listed is used, and wh
 - Every ingredient appears in the method (or, for a garnish, in the photo and the tips).
 - Every ingredient the method mentions is in a list (including water for blooming).
 - The garnish in the photo = the garnish line(s); the sauce colour in the photo = the sauce listed.
-- The same ingredient has the same name on every card ("Heavy cream (35%)" everywhere, not "cream" on one card).
+- The same ingredient has the same name on every card ("Heavy cream (35%)" everywhere, not "cream" on one card),
+  and the method uses the list's word ("vanilla bean", never "vanilla pod" beside it; validate.py's SYNONYMS table).
+- The same preparation is written the same way on every card: if a tip says to sieve the purée, the line says
+  `..., sieved` (validate.py warns).
+- **Anything on top in the photo or the tips is counted in a list**: a dusting kept back from the sauce's matcha is
+  in that line's amount ("Matcha (culinary grade) 5 g" with "keep a pinch back to sift on top").
 - `tools/validate.py` flags list items the method never mentions.
 
 ## 2.5 Food-science traps (must be handled in the recipe, not left to luck)
