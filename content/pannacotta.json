@@ -1,0 +1,671 @@
+{
+ "dish": "Panna Cotta",
+ "series": "10 Panna Cotta Variations",
+ "serves": "Serves 6",
+ "photos": "assets/pannacotta",
+ "cover": {
+  "photo": "cover.jpg",
+  "number": "10",
+  "title": "Panna Cotta",
+  "script": "Variations",
+  "subtitle": [
+   "From classic vanilla to matcha and mango,",
+   "with simple step-by-step recipes."
+  ]
+ },
+ "recipes": [
+  {
+   "n": "01",
+   "photo": "01_vanilla.jpg",
+   "title": [
+    "Vanilla Bean &",
+    "Salted Caramel"
+   ],
+   "short": "Vanilla & Caramel",
+   "tagline": "Silky vanilla bean cream in a pool of salted caramel.",
+   "base": [
+    [
+     "Heavy cream (35%)",
+     "400 g"
+    ],
+    [
+     "Whole milk",
+     "200 g"
+    ],
+    [
+     "Sugar",
+     "70 g"
+    ],
+    [
+     "Vanilla bean, split",
+     "1"
+    ],
+    [
+     "Gelatin (200 bloom)",
+     "9 g"
+    ],
+    [
+     "Cold water",
+     "45 g"
+    ]
+   ],
+   "sauce": [
+    [
+     "Sugar",
+     "100 g"
+    ],
+    [
+     "Cream, warm",
+     "90 g"
+    ],
+    [
+     "Butter",
+     "20 g"
+    ],
+    [
+     "Flaky sea salt",
+     "2 g"
+    ]
+   ],
+   "method": [
+    "Bloom the gelatin in the cold water for 10 minutes.",
+    "Heat the cream, milk, sugar and vanilla to 80–85 °C (176–185 °F). Do not boil.",
+    "Off the heat, stir in the gelatin until dissolved. Strain.",
+    "Pour into 6 lightly oiled dome moulds. Chill for 6 hours or overnight.",
+    "For the sauce, cook the sugar to amber, then whisk in the cream, butter and salt."
+   ],
+   "notes": [
+    "To unmould, dip each mould in hot water for 3 seconds, then turn out.",
+    "Pour a little caramel thinly onto baking paper; once set, snap into shards.",
+    "Using gelatin sheets? 9 g is about 4½ gold-strength sheets."
+   ]
+  },
+  {
+   "n": "02",
+   "photo": "02_chocolate.jpg",
+   "title": [
+    "Dark Chocolate",
+    "Panna Cotta"
+   ],
+   "short": "Dark Chocolate",
+   "tagline": "Deep, dark and silky, with a pinch of sea salt.",
+   "base": [
+    [
+     "Heavy cream (35%)",
+     "400 g"
+    ],
+    [
+     "Whole milk",
+     "250 g"
+    ],
+    [
+     "Sugar",
+     "50 g"
+    ],
+    [
+     "Dark chocolate (70%)",
+     "100 g"
+    ],
+    [
+     "Gelatin (200 bloom)",
+     "7 g"
+    ],
+    [
+     "Cold water",
+     "35 g"
+    ]
+   ],
+   "sauce": [
+    [
+     "Dark chocolate (70%)",
+     "60 g"
+    ],
+    [
+     "Heavy cream",
+     "100 g"
+    ],
+    [
+     "Chocolate curls, sea salt",
+     "to finish"
+    ]
+   ],
+   "method": [
+    "Bloom the gelatin in the cold water for 10 minutes.",
+    "Heat the cream, milk and sugar to 80–85 °C (176–185 °F). Do not boil.",
+    "Off the heat, add the chocolate and gelatin; stir until smooth. Strain.",
+    "Pour into 6 lightly oiled dome moulds. Chill for 6 hours or overnight.",
+    "For the sauce, pour the hot cream over the chocolate and stir until glossy."
+   ],
+   "notes": [
+    "Chocolate helps it set, so this one needs less gelatin.",
+    "For curls, run a peeler along a room-temperature bar of chocolate.",
+    "Serve the sauce just warm, not hot, so the dome keeps its shape."
+   ]
+  },
+  {
+   "n": "03",
+   "photo": "03_pistachio.jpg",
+   "title": [
+    "Pistachio",
+    "Panna Cotta"
+   ],
+   "short": "Pistachio",
+   "tagline": "Nutty, mellow and pure pistachio.",
+   "base": [
+    [
+     "Heavy cream (35%)",
+     "400 g"
+    ],
+    [
+     "Whole milk",
+     "200 g"
+    ],
+    [
+     "Sugar",
+     "70 g"
+    ],
+    [
+     "Pistachio paste (100%)",
+     "70 g"
+    ],
+    [
+     "Gelatin (200 bloom)",
+     "9 g"
+    ],
+    [
+     "Cold water",
+     "45 g"
+    ]
+   ],
+   "sauce": [
+    [
+     "Pistachio paste",
+     "40 g"
+    ],
+    [
+     "Whole milk, warm",
+     "90 g"
+    ],
+    [
+     "Sugar",
+     "10 g"
+    ],
+    [
+     "Pistachios, chopped",
+     "15 g"
+    ]
+   ],
+   "method": [
+    "Bloom the gelatin in the cold water for 10 minutes.",
+    "Heat the cream, milk and sugar to 80–85 °C (176–185 °F). Do not boil.",
+    "Off the heat, whisk in the pistachio paste and gelatin until smooth. Strain.",
+    "Pour into 6 lightly oiled dome moulds. Chill for 6 hours or overnight.",
+    "For the sauce, whisk the paste, warm milk and sugar until smooth; cool."
+   ],
+   "notes": [
+    "Use pure, unsweetened pistachio paste for the best flavour.",
+    "No food colouring needed: the soft green comes from the nuts.",
+    "Chop the garnish by hand for irregular, crunchy pieces."
+   ]
+  },
+  {
+   "n": "04",
+   "photo": "04_espresso.jpg",
+   "title": [
+    "Espresso",
+    "Panna Cotta"
+   ],
+   "short": "Espresso",
+   "tagline": "Coffee and cream, with an espresso caramel.",
+   "base": [
+    [
+     "Heavy cream (35%)",
+     "400 g"
+    ],
+    [
+     "Whole milk",
+     "160 g"
+    ],
+    [
+     "Sugar",
+     "75 g"
+    ],
+    [
+     "Espresso, hot",
+     "60 g"
+    ],
+    [
+     "Gelatin (200 bloom)",
+     "9 g"
+    ],
+    [
+     "Cold water",
+     "45 g"
+    ]
+   ],
+   "sauce": [
+    [
+     "Sugar",
+     "80 g"
+    ],
+    [
+     "Espresso, hot",
+     "60 g"
+    ],
+    [
+     "Heavy cream",
+     "30 g"
+    ],
+    [
+     "Chocolate coffee beans",
+     "18"
+    ]
+   ],
+   "method": [
+    "Bloom the gelatin in the cold water for 10 minutes.",
+    "Heat the cream, milk and sugar to 80–85 °C (176–185 °F). Do not boil.",
+    "Off the heat, add the espresso and gelatin; stir until dissolved. Strain.",
+    "Pour into 6 lightly oiled dome moulds. Chill for 6 hours or overnight.",
+    "For the sauce, cook the sugar to amber, then slowly whisk in the espresso and cream."
+   ],
+   "notes": [
+    "Brew it strong: 60 g is about two shots of espresso.",
+    "The caramel spits when the espresso goes in, so pour slowly.",
+    "Finish with a light dusting of cocoa through a fine sieve."
+   ]
+  },
+  {
+   "n": "05",
+   "photo": "05_coconut.jpg",
+   "title": [
+    "Coconut & Lime",
+    "Panna Cotta"
+   ],
+   "short": "Coconut & Lime",
+   "tagline": "Tropical coconut with toasted chips and lime.",
+   "base": [
+    [
+     "Coconut milk (full-fat)",
+     "400 g"
+    ],
+    [
+     "Heavy cream (35%)",
+     "200 g"
+    ],
+    [
+     "Sugar",
+     "70 g"
+    ],
+    [
+     "Lime zest",
+     "1 lime"
+    ],
+    [
+     "Gelatin (200 bloom)",
+     "9 g"
+    ],
+    [
+     "Cold water",
+     "45 g"
+    ]
+   ],
+   "sauce": [
+    [
+     "Sugar",
+     "80 g"
+    ],
+    [
+     "Coconut milk",
+     "100 g"
+    ],
+    [
+     "Coconut chips, toasted",
+     "10 g"
+    ],
+    [
+     "Lime zest",
+     "to finish"
+    ]
+   ],
+   "method": [
+    "Bloom the gelatin in the cold water for 10 minutes.",
+    "Heat the coconut milk, cream, sugar and zest to 80–85 °C (176–185 °F).",
+    "Off the heat, stir in the gelatin until dissolved. Strain out the zest.",
+    "Pour into 6 lightly oiled dome moulds. Chill for 6 hours or overnight.",
+    "For the sauce, cook the sugar to amber, whisk in the coconut milk, simmer 1 minute."
+   ],
+   "notes": [
+    "Shake the tin well: full-fat coconut milk gives the creamiest set.",
+    "Toast the coconut chips in a dry pan for 2 minutes until golden.",
+    "Zest only the green skin, not the bitter white pith."
+   ]
+  },
+  {
+   "n": "06",
+   "photo": "06_mango.jpg",
+   "title": [
+    "Mango",
+    "Panna Cotta"
+   ],
+   "short": "Mango",
+   "tagline": "Bright, sunny mango in a silky cream.",
+   "base": [
+    [
+     "Heavy cream (35%)",
+     "350 g"
+    ],
+    [
+     "Whole milk",
+     "100 g"
+    ],
+    [
+     "Sugar",
+     "60 g"
+    ],
+    [
+     "Mango purée",
+     "200 g"
+    ],
+    [
+     "Gelatin (200 bloom)",
+     "10 g"
+    ],
+    [
+     "Cold water",
+     "50 g"
+    ]
+   ],
+   "sauce": [
+    [
+     "Mango purée",
+     "150 g"
+    ],
+    [
+     "Sugar",
+     "15 g"
+    ],
+    [
+     "Lime juice",
+     "10 g"
+    ],
+    [
+     "Fresh mango, mint",
+     "to finish"
+    ]
+   ],
+   "method": [
+    "Bloom the gelatin in the cold water for 10 minutes.",
+    "Heat the cream, milk and sugar to 80–85 °C (176–185 °F). Do not boil.",
+    "Off the heat, stir in the gelatin, then whisk in the mango purée. Strain.",
+    "Pour into 6 lightly oiled dome moulds. Chill for 6 hours or overnight.",
+    "For the coulis, blend the mango purée, sugar and lime juice until smooth."
+   ],
+   "notes": [
+    "Use very ripe mango, such as Alphonso or Ataulfo, or good tinned purée.",
+    "Adding the purée off the heat keeps its flavour fresh and bright.",
+    "Dice the mango just before serving so the cubes stay neat."
+   ]
+  },
+  {
+   "n": "07",
+   "photo": "07_matcha.jpg",
+   "title": [
+    "Matcha",
+    "Panna Cotta"
+   ],
+   "short": "Matcha",
+   "tagline": "Earthy green tea, softened with cream.",
+   "base": [
+    [
+     "Heavy cream (35%)",
+     "400 g"
+    ],
+    [
+     "Whole milk",
+     "200 g"
+    ],
+    [
+     "Sugar",
+     "75 g"
+    ],
+    [
+     "Matcha (culinary grade)",
+     "8 g"
+    ],
+    [
+     "Gelatin (200 bloom)",
+     "9 g"
+    ],
+    [
+     "Cold water",
+     "45 g"
+    ]
+   ],
+   "sauce": [
+    [
+     "Sugar",
+     "50 g"
+    ],
+    [
+     "Water",
+     "80 g"
+    ],
+    [
+     "Matcha",
+     "4 g"
+    ],
+    [
+     "White chocolate shards",
+     "20 g"
+    ]
+   ],
+   "method": [
+    "Bloom the gelatin in the cold water for 10 minutes.",
+    "Mix the matcha into the sugar, then heat with the cream and milk to 80–85 °C, whisking.",
+    "Off the heat, stir in the gelatin until dissolved. Strain.",
+    "Pour into 6 lightly oiled dome moulds. Chill for 6 hours or overnight.",
+    "For the sauce, simmer sugar and water 1 minute, cool a little, whisk in the matcha."
+   ],
+   "notes": [
+    "Mixing the matcha with the sugar first stops lumps forming.",
+    "Keep matcha under 85 °C (185 °F); hotter turns it bitter and dull.",
+    "Spread melted white chocolate thinly on baking paper, then snap."
+   ]
+  },
+  {
+   "n": "08",
+   "photo": "08_raspberry.jpg",
+   "title": [
+    "Raspberry",
+    "Panna Cotta"
+   ],
+   "short": "Raspberry",
+   "tagline": "Fresh raspberry with a ruby coulis.",
+   "base": [
+    [
+     "Heavy cream (35%)",
+     "400 g"
+    ],
+    [
+     "Whole milk",
+     "150 g"
+    ],
+    [
+     "Sugar",
+     "70 g"
+    ],
+    [
+     "Raspberry purée, sieved",
+     "150 g"
+    ],
+    [
+     "Gelatin (200 bloom)",
+     "10 g"
+    ],
+    [
+     "Cold water",
+     "50 g"
+    ]
+   ],
+   "sauce": [
+    [
+     "Raspberries",
+     "150 g"
+    ],
+    [
+     "Sugar",
+     "30 g"
+    ],
+    [
+     "Lemon juice",
+     "10 g"
+    ],
+    [
+     "Fresh raspberries, mint",
+     "to finish"
+    ]
+   ],
+   "method": [
+    "Bloom the gelatin in the cold water for 10 minutes.",
+    "Heat the cream, milk and sugar to 80–85 °C (176–185 °F). Do not boil.",
+    "Off the heat, stir in the gelatin; cool 5 minutes, then whisk in the purée. Strain.",
+    "Pour into 6 lightly oiled dome moulds. Chill for 6 hours or overnight.",
+    "For the coulis, simmer the berries, sugar and lemon 3 minutes; sieve and cool."
+   ],
+   "notes": [
+    "Frozen raspberries work well for both the purée and the coulis.",
+    "Cooling the cream before the fruit goes in stops it splitting.",
+    "Sieve out every seed for a smooth, glossy coulis."
+   ]
+  },
+  {
+   "n": "09",
+   "photo": "09_passionfruit.jpg",
+   "title": [
+    "Passion Fruit &",
+    "White Chocolate"
+   ],
+   "short": "Passion Fruit",
+   "tagline": "Tangy passion fruit over a white chocolate cream.",
+   "base": [
+    [
+     "Heavy cream (35%)",
+     "400 g"
+    ],
+    [
+     "Whole milk",
+     "200 g"
+    ],
+    [
+     "Sugar",
+     "40 g"
+    ],
+    [
+     "White chocolate",
+     "60 g"
+    ],
+    [
+     "Gelatin (200 bloom)",
+     "8 g"
+    ],
+    [
+     "Cold water",
+     "40 g"
+    ]
+   ],
+   "sauce": [
+    [
+     "Passion fruit pulp",
+     "120 g"
+    ],
+    [
+     "Sugar",
+     "30 g"
+    ]
+   ],
+   "method": [
+    "Bloom the gelatin in the cold water for 10 minutes.",
+    "Heat the cream, milk and sugar to 80–85 °C (176–185 °F). Do not boil.",
+    "Off the heat, add the white chocolate and gelatin; stir until smooth. Strain.",
+    "Pour into 6 lightly oiled dome moulds. Chill for 6 hours or overnight.",
+    "For the sauce, warm the pulp and sugar until the sugar dissolves. Keep the seeds."
+   ],
+   "notes": [
+    "Wrinkled passion fruit are the ripest; you need about 5 for the sauce.",
+    "White chocolate adds sweetness, so this base uses less sugar.",
+    "Spoon a little pulp and seeds on top just before serving."
+   ]
+  },
+  {
+   "n": "10",
+   "photo": "10_blueberry.jpg",
+   "title": [
+    "Wild Blueberry",
+    "Panna Cotta"
+   ],
+   "short": "Wild Blueberry",
+   "tagline": "Soft lilac cream with a blueberry compote.",
+   "base": [
+    [
+     "Heavy cream (35%)",
+     "400 g"
+    ],
+    [
+     "Whole milk",
+     "150 g"
+    ],
+    [
+     "Sugar",
+     "70 g"
+    ],
+    [
+     "Blueberry purée, sieved",
+     "150 g"
+    ],
+    [
+     "Gelatin (200 bloom)",
+     "10 g"
+    ],
+    [
+     "Cold water",
+     "50 g"
+    ]
+   ],
+   "sauce": [
+    [
+     "Blueberries",
+     "150 g"
+    ],
+    [
+     "Sugar",
+     "30 g"
+    ],
+    [
+     "Lemon juice",
+     "10 g"
+    ],
+    [
+     "Fresh blueberries, mint",
+     "to finish"
+    ]
+   ],
+   "method": [
+    "Bloom the gelatin in the cold water for 10 minutes.",
+    "Heat the cream, milk and sugar to 80–85 °C (176–185 °F). Do not boil.",
+    "Off the heat, stir in the gelatin; cool 5 minutes, then whisk in the purée. Strain.",
+    "Pour into 6 lightly oiled dome moulds. Chill for 6 hours or overnight.",
+    "For the compote, simmer the berries, sugar and lemon 5 minutes, until some burst."
+   ],
+   "notes": [
+    "Wild blueberries give the deepest colour; frozen are fine.",
+    "The lemon juice keeps the lilac colour bright.",
+    "Serve the compote cool, with a few fresh berries on top."
+   ]
+  }
+ ],
+ "closing": {
+  "heading": "Which one will you make first?",
+  "save": "Save this post for later",
+  "follow": "for more easy recipes, made simple."
+ }
+}

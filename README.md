@@ -51,6 +51,23 @@ python sheet.py OUT.jpg COLS W H FILES...                 # contact sheet for re
 - `jobs/spec_pannacotta.py` - the first dish: ten panna cotta flavours.
 - `jobs/gen_test*.py` - the look tests that led to the house style (kept for reference).
 
+## Slides (the carousel)
+
+`python render.py content/pannacotta.json` writes `slides/pannacotta/`: `01_cover.png`, `02`-`11` recipe cards,
+`12_closing.png` (1080 x 1440, 3:4 - Instagram's native portrait shape and the exact profile-grid tile) and
+`contact_sheet.jpg`. It prints a warning for any text that had to shrink or still overflows.
+
+- Brand: **Easy Recipes Made Simple**, **@easy_recipes_simple** (Albert, 7 Dec 2026); settings in `BRAND` in `render.py`.
+- Fonts: Playfair Display (titles, numbers) and EB Garamond (text), both SIL Open Font Licence, in `fonts/`.
+- Card: series kicker, italic number, two-line title, tagline, photo band, Ingredients (base + sauce & garnish, with
+  servings) beside a 5-step Method, a Chef's Notes panel, the handle.
+- Cover: brand kicker, big number, dish in capitals, "Variations", subtitle, the cover photo fading up from the bottom.
+- Closing: "Which one will you make first?", a 5 x 2 grid of all ten, save / share / follow.
+- The slide background is sampled from the photos' backdrop, so the photo blends in.
+- Content file (`content/<dish>.json`): cover text, ten recipes (title, short name, tagline, base, sauce, method,
+  notes, photo), closing text. Grams, with °C and °F; UK spelling.
+- Slide PNGs are not in git (size); they are on Hugging Face `Greattests/qrl-exp0070-job`, `recipe/posts/<dish>/`.
+
 ## Prompt lessons so far
 
 - Saying "not crossed" still gave crossed vanilla pods: leave out what you don't want rather than negating it.

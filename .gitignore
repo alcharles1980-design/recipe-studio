@@ -2,3 +2,4 @@ results/
 cards/
 __pycache__/
 *.tar.gz
+slides/**/*.png
