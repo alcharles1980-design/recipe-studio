@@ -1,0 +1,70 @@
+# Handover: start here
+
+This repo is the working memory of the project. A new session (any AI) should be able to read this file, then
+`DECISIONS.md`, then `skill/SKILL.md`, and carry on without asking Albert to repeat anything.
+
+## 1. What this is
+
+**Easy Recipes Made Simple** (Instagram **@easy_recipes_simple**) is Albert's new recipe account. Each post is a
+carousel of recipe cards for one dish in many variations ("10 Panna Cotta Variations"). The goal is a skill where Albert
+says a dish and gets everything needed to post: photos, slides, recipes, caption, hashtags, alt text.
+
+Albert works from an Android phone, often by voice. Keep messages short, show contact sheets, put the standout first.
+
+## 2. Status (7 Dec 2026)
+
+| Part | State | Where |
+|---|---|---|
+| Photo house style | **Done, locked** | `jobs/house_style.py`, `DECISIONS.md` |
+| Photo pipeline (HF GPU jobs) | **Done** for one dish | `jobs/studio_job.py`, `jobs/launch.py`, `jobs/spec_pannacotta.py` |
+| Slide templates (cover, card, closing) | **Done, theme A chosen** | `render.py` |
+| Recipe content | Written by hand for panna cotta | `content/pannacotta.json` |
+| First post | **Rendered, not yet posted** | `slides/pannacotta/` (PNGs on Hugging Face), `docs/review/` |
+| Caption, hashtags, alt text | **Next** | to build: `content/<dish>.json` fields + a caption writer |
+| Skill (dish -> post) | Draft v0.1 | `skill/SKILL.md` |
+| Generic spec builder (any dish) | To build | today `jobs/spec_pannacotta.py` is panna-cotta specific |
+
+## 3. Next steps, in order
+
+1. **Caption, hashtags, alt text** for the panna cotta post (format in `docs/CHECKLIST.md` section 5-6). Add them to
+   the content file and write `slides/<dish>/caption.txt` and `alt_text.txt` from `render.py` or a small `post.py`.
+2. **Generic dish pipeline**: one content file per dish that also holds the photo plan (base dessert, sauce, garnish
+   per flavour), so `jobs/spec_from_content.py` can build the GPU spec for any dish. Panna cotta becomes the first file.
+3. **Recipe writer rules** in `skill/SKILL.md`: base recipe + flavour swaps, checked ratios, distinct flavours.
+4. **Finish the skill** (`skill/SKILL.md`) and re-propose it to Albert as an account skill after each big change.
+5. Later: more dishes (tiramisu, cheesecake, mousse, crème brûlée...), a posting calendar, Reels.
+
+## 4. Resume in a fresh workspace
+
+```bash
+# 1. this repo (private)
+git clone https://github.com/alcharles1980-design/recipe-studio && cd recipe-studio
+pip install --break-system-packages -r requirements.txt
+# 2. headless Chrome for the slides: /usr/bin/google-chrome is used if present; otherwise `playwright install chromium`
+#    and change executable_path in render.py
+# 3. Hugging Face token (GPU jobs + storage). Never paste it into chat. Use the lab's key handoff:
+#    clone alcharles1980-design/quant-research-lab, then follow its docs/RESOURCES.md:
+#    Supabase connector SQL `select ops.key_handoff_mint('read');` then `python tools/resources.py restore --code CODE`
+#    (needs ~/.config/aqa/public.env first - AQA's public anon key via the Supabase connector get_publishable_keys).
+python render.py content/pannacotta.json          # re-render the post (needs assets/pannacotta/*.jpg - in git)
+```
+
+- Full-size photo PNGs and every job's outputs: Hugging Face dataset `Greattests/qrl-exp0070-job`, folder `recipe/`
+  (`python jobs/launch.py fetch TAG results`). Rendered slides: `recipe/posts/<dish>/`. Code backup: `recipe/code/`.
+- GPU: Hugging Face Jobs, `a100-large` ($2.50/h). Runs up to $1 may go ahead; above that ask Albert first.
+
+## 5. Costs so far
+
+About $1.70 of GPU time on 7 Dec 2026: five look tests (~$1.00), panna cotta set v1 + v2 (~$0.45), covers v3
+(~$0.08). A full 10-flavour set costs about $0.20 (4-5 minutes on an A100).
+
+## 6. Files
+
+- `README.md` - pipeline, commands, prompt lessons.
+- `DECISIONS.md` - every choice Albert made, dated. **Never change a decided thing without asking him.**
+- `CLAUDE.md` - standing rules for every session.
+- `docs/CHECKLIST.md` - the per-post checklist (what every post must have).
+- `docs/INSTAGRAM_RULES.md` - platform rules checked on 7 Dec 2026 (sizes, hashtags, AI label), with sources.
+- `docs/REFERENCE_FORMAT.md` - the reference post's format, in words (what we copied, what we improved).
+- `docs/review/` - the contact sheets Albert chose from, in order.
+- `skill/SKILL.md` - the skill draft; keep it in step with the code.

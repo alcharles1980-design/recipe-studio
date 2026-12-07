@@ -200,7 +200,7 @@ def card(c, r, photo, bg):
 <div class="box" style="position:absolute;left:556px;top:858px;width:464px;height:356px">
   <div class="h">Method</div>{steps}
 </div>
-<div class="notes box" style="top:1228px;height:136px"><div class="lab">Chef’s<br>Notes</div><div class="bar"></div><ul>{notes}</ul></div>
+<div class="notes box" style="top:1228px;height:136px"><div class="lab">{esc(c.get("tips_label", "Quick Tips")).replace(" ", "<br>", 1)}</div><div class="bar"></div><ul>{notes}</ul></div>
 <div class="abs foot" style="top:1392px">{esc(BRAND['handle'])}</div>"""
 
 

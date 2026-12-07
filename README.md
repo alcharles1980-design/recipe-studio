@@ -60,7 +60,7 @@ python sheet.py OUT.jpg COLS W H FILES...                 # contact sheet for re
 - Brand: **Easy Recipes Made Simple**, **@easy_recipes_simple** (Albert, 7 Dec 2026); settings in `BRAND` in `render.py`.
 - Fonts: Playfair Display (titles, numbers) and EB Garamond (text), both SIL Open Font Licence, in `fonts/`.
 - Card: series kicker, italic number, two-line title, tagline, photo band, Ingredients (base + sauce & garnish, with
-  servings) beside a 5-step Method, a Chef's Notes panel, the handle.
+  servings) beside a 5-step Method, a Quick Tips panel (three tips), the handle.
 - Cover: brand kicker, big number, dish in capitals, "Variations", subtitle, the cover photo fading up from the bottom.
 - Closing: "Which one will you make first?", a 5 x 2 grid of all ten, save / share / follow.
 - The slide background is sampled from the photos' backdrop, so the photo blends in.
@@ -76,10 +76,10 @@ python sheet.py OUT.jpg COLS W H FILES...                 # contact sheet for re
 - "A spoonful of ..." adds a spoon; say "a small dollop ... on top".
 - Each flavour edit must remove the vanilla specks ("no specks") or they stay in the new colour.
 
-## Status (7 Dec 2026)
+## Status (7 Dec 2026) - see HANDOVER.md for the full picture
 
 - Photos: done for panna cotta. Approved set in `assets/pannacotta/` (card photos 01-10 from set v2; cover = covers v3
   seed 23, chosen by Albert). Full-size PNGs: Hugging Face `Greattests/qrl-exp0070-job`, `recipe/outputs_pannacotta_v2_*`
   and `recipe/outputs_pannacotta_cover_v3_A.tar.gz` (`python jobs/launch.py fetch TAG results`).
-- Next: slide layouts (cover, ten cards, closing slide) with the brand name and handle, then the
-  recipe writer, caption and alt text, then the skill that runs it all from a dish name.
+- Slides: done (theme A, Quick Tips, cover badges); first post rendered in `slides/pannacotta/`.
+- Next: caption, hashtags, alt text; generic spec builder for any dish; finish `skill/SKILL.md`.

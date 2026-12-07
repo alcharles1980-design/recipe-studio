@@ -1,0 +1,31 @@
+# Decisions (Albert's choices, newest last)
+
+Each line is something Albert decided. Change one only when he asks; add new ones at the bottom with the date.
+Review images for each step are in `docs/review/`.
+
+| # | Date (ET) | Decision | Notes |
+|---|---|---|---|
+| D1 | 7 Dec 2026 00:54 | New Instagram account sharing recipes as carousel recipe cards, own branding; a skill turns "this dish" into a full post | From a reference post (10 panna cotta variations) he liked; see docs/REFERENCE_FORMAT.md |
+| D2 | 7 Dec 2026 00:59 | Images first; use his Hugging Face account for generation ("a complete solution") | Z-Image-Turbo + Qwen-Image-Edit-2511 (+ Lightning LoRA), all Apache 2.0 |
+| D3 | 7 Dec 2026 01:19 | Cream look | Kitchen setting tried next (hyper-real, Michelin plating but home-realistic) |
+| D4 | 7 Dec 2026 01:33 | **Follow the reference post's angle and format**: seamless cream background, high three-quarter view, plate filling the width, dessert in a sauce pool, garnish on top. Own plating style. | Replaced the kitchen setting (review 3 vs 4) |
+| D5 | 7 Dec 2026 01:39 | **Plating: smooth dome on a plate with a thin gold rim** | Over the flower mould + ribbed rim and the fluted ring + scalloped plate |
+| D6 | 7 Dec 2026 02:00 | **Covers: no spoon, no bite taken** | |
+| D7 | 7 Dec 2026 02:00 | Save the work to a GitHub repo | `alcharles1980-design/recipe-studio` (private), created by Albert |
+| D8 | 7 Dec 2026 02:06 | **Panna cotta cover = covers v3, seed 23** | `assets/pannacotta/cover.jpg` |
+| D9 | 7 Dec 2026 02:08 | **Brand name "Easy Recipes Made Simple", handle Easy_Recipes_Simple** | Shown as @easy_recipes_simple (Instagram shows handles in lower case) |
+| D10 | 7 Dec 2026 02:18 | Loves the layout. Cover must say **Recipe Cards**, show an **Easy / home recipe** icon, **how much time**, and **swipe for the full recipe cards** | Built: pill label, three gold-icon badges (Easy, time, number of cards), swipe cue |
+| D11 | 7 Dec 2026 02:25 | **Fonts: theme A, Classic (Playfair Display + EB Garamond)** | B Bodoni+Jost, C Cormorant+Pinyon, D DM Serif+Manrope kept in render.py as options |
+| D12 | 7 Dec 2026 02:25 | **Save everything in the repo so another AI can pick up and keep updating the skill** | HANDOVER.md, this file, skill/SKILL.md |
+| D13 | 7 Dec 2026 02:27 | **Rename the "Chef's Notes" panel to "Quick Tips"** | Albert said "Quick Tip"; plural used because each card has three tips. Label set by `tips_label` in the content file (default "Quick Tips") |
+
+## Defaults chosen by Claude, not yet confirmed by Albert
+
+These were picked to get going; confirm or change when he says so.
+
+- Slide size 1080 x 1440 (3:4): Instagram's native portrait and the exact profile-grid tile.
+- UK spelling (flavour, moulds); grams only; temperatures in °C with °F.
+- 10 variations per post, all different, each with its own garnish; 12 slides (cover, 10 cards, closing).
+- Every recipe card includes its sauce and garnish quantities (the reference post left them out).
+- Closing slide: "Which one will you make first?", grid of all ten, save / share / follow.
+- Instagram AI label switched on for every post (required for photorealistic AI images from 2 Dec 2026).

@@ -1,6 +1,8 @@
 # Recipe Studio: rules for every session
 
-Albert's recipe Instagram account. Read `README.md` first (house style, pipeline, commands, prompt lessons).
+Albert's recipe Instagram account **Easy Recipes Made Simple (@easy_recipes_simple)**. Read in this order:
+`HANDOVER.md` (status, next steps, how to resume), `DECISIONS.md` (everything Albert chose - do not change without
+asking), `skill/SKILL.md` (the dish -> post process), `README.md` (pipeline, commands, prompt lessons).
 
 - **House photo style is fixed** (Albert, 7 Dec 2026): reference-post format (seamless ivory-cream background, high
   three-quarter view, plate filling the width, dessert in a pool of sauce, small garnish on top) with our plating: smooth
@@ -15,4 +17,7 @@ Albert's recipe Instagram account. Read `README.md` first (house style, pipeline
 - Models must be licensed for commercial use (today: Z-Image-Turbo, Qwen-Image-Edit-2511, Lightning LoRA; all Apache 2.0).
 - Every post goes out with Instagram's AI label on (photorealistic AI images, rule from 2 Dec 2026).
 - Albert reads on his phone: report standout results first, short lines, contact sheets for review.
+- Slides: theme A (Playfair Display + EB Garamond), 1080 x 1440; tips panel = "Quick Tips"; cover shows Recipe
+  Cards, Easy / time / cards badges and a swipe cue.
+- Keep `HANDOVER.md` status, `DECISIONS.md` and `skill/SKILL.md` up to date at the end of every working session.
 - Commits end with the `Co-Authored-By` and `Claude-Session` lines; push after every change.
