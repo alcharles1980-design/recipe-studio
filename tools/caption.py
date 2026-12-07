@@ -19,6 +19,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'tools'))
+from validate import ALCOHOL  # noqa: E402  (one alcohol list for the cards and the caption)
 CAPTION_MAX = 2200          # Instagram caption limit
 HOOK_MAX = 125              # shown before "more" in the feed
 ALT_MAX = 100               # the app's limit is unpublished (API: 1,000); 100 is the most conservative figure quoted
@@ -39,8 +41,13 @@ ALLERGEN_RULES = [
     ('egg', ['eggs']), ('flour', ['gluten']), ('biscuit', ['gluten']), ('ladyfinger', ['gluten', 'eggs']),
     ('savoiardi', ['gluten', 'eggs']), ('sesame', ['sesame']), ('tahini', ['sesame']), ('soy', ['soy']),
 ]
-CAFFEINE = ['espresso', 'coffee', 'matcha']
+CAFFEINE = ['espresso', 'coffee', 'matcha', 'cocoa', 'dark chocolate', 'milk chocolate', 'choc ']   # not white chocolate
+                                                                                    # (no cocoa solids) - review r7 #1
 NUTS = {'pistachio', 'almond', 'hazelnut', 'walnut', 'pecan', 'cashew', 'macadamia'}
+# a dairy word after one of these is a plant product (coconut milk, almond milk, peanut butter) - review r7 note
+PLANT = ['coconut', 'almond', 'oat', 'soy', 'rice', 'peanut', 'cashew', 'pistachio', 'hazelnut', 'walnut', 'macadamia']
+DAIRY_ALWAYS = ['heavy cream', 'double cream', 'single cream', 'whole milk', 'cream cheese', 'mascarpone',
+                'white chocolate', 'milk chocolate', 'butter,', 'unsalted butter', 'salted butter']
 
 
 def load(path):
@@ -55,11 +62,18 @@ def allergens(content):
     for r in content['recipes']:
         for name, *_ in r['base'] + r['sauce']:
             low = name.lower() + ' '
-            hit = next((tags for key, tags in ALLERGEN_RULES if key in low), [])
-            if any(c in low for c in CAFFEINE):
-                hit = hit + ['caffeine']
+            hit = []                              # every rule that matches counts (peanut butter = peanuts, not milk)
+            for key, tags in ALLERGEN_RULES:
+                if key in low:
+                    hit += [t for t in tags if t not in hit]
+            if 'milk' in hit and any(p in low for p in PLANT) and not any(d in low for d in DAIRY_ALWAYS):
+                hit.remove('milk')
+            if any(c in low for c in CAFFEINE) and 'white chocolate' not in low:
+                hit.append('caffeine')
+            if any(a in low for a in ALCOHOL):
+                hit.append('alcohol')
             if 'gelatin' in low:
-                hit = hit + ['gelatin']
+                hit.append('gelatin')
             for t in hit:
                 out.setdefault(t, [])
                 if r['short'] not in out[t]:
@@ -76,8 +90,9 @@ def allergen_line(content):
     parts = []
     if 'milk' in a:
         parts.append(f"milk ({which('milk')})")
-    for k in sorted(set(a) & NUTS):
-        parts.append(f"{k} ({which(k)})")
+    nuts = sorted(set(a) & NUTS)
+    if nuts:
+        parts.append('tree nuts - ' + ', '.join(f"{k} ({which(k)})" for k in nuts))
     for k in ('peanuts', 'eggs', 'gluten', 'sesame'):
         if k in a:
             parts.append(f"{k} ({which(k)})")
@@ -87,6 +102,8 @@ def allergen_line(content):
     if 'gelatin' in a:
         line += ' Contains gelatin, so not vegetarian.' if len(a['gelatin']) == n else \
             f" Gelatin in {which('gelatin')} (not vegetarian)."
+    if 'alcohol' in a:
+        line += f" Alcohol: {which('alcohol')}."
     if 'caffeine' in a:
         line += f" Caffeine: {which('caffeine')}."
     return line + ' Check the labels of branded ingredients.'
@@ -131,6 +148,9 @@ def check(cap, content):
             fails.append(f'E102 hashtag {t!r}: lower-case letters and digits only')
     if len(set(cap['hashtags'])) != len(cap['hashtags']):
         fails.append('E102 a hashtag is repeated')
+    slug = '#' + re.sub(r'[^a-z0-9]', '', dish)
+    if not any(t.startswith(slug) and t != slug for t in cap['hashtags']):
+        warns.append(f'E102 no dish + recipe-kind hashtag (e.g. {slug}recipe) - two generic tags waste one of the five')
     names = slides(content)
     alt = cap.get('alt_text', {})
     for s in names:
@@ -145,6 +165,11 @@ def check(cap, content):
     for k in alt:
         if k not in names:
             fails.append(f'E103 alt text for a slide that does not exist: {k}')
+    meta = content.get('cover', {}).get('meta', [])
+    times = [m['main'] for m in meta if re.search(r'\d', m.get('main', '')) and 'recipe' not in m.get('main', '').lower()]
+    cover_alt = alt.get(names[0], '') if names else ''
+    if times and not all(t.lower() in cover_alt.lower() for t in times):
+        warns.append(f"E103 cover alt text leaves out the cover's time ({', '.join(times)}) - no other text gives it")
     cards = names[1:1 + len(content['recipes'])]
     for s, r in zip(cards, content['recipes']):
         a = alt.get(s, '').lower()
@@ -171,13 +196,25 @@ def posting_md(cap, content):
     return '\n'.join([
         f"# Posting checklist: {content['series']}", '',
         'Post from the Instagram app: the official API cannot publish a 12-slide 3:4 carousel (max 10 items, 4:5).', '',
-        f"1. New post -> select the {len(names)} slides in order ({names[0]} ... {names[-1]}); keep them 3:4 (no crop).",
-        '2. Caption: paste caption.txt exactly (it already holds the 5 hashtags and the allergen line).',
-        '3. Advanced settings -> Accessibility -> Write alt text: paste each slide\'s line from alt_text.txt.',
-        '4. **AI label: ON** ("Add AI label" / AI info) - required for photorealistic AI images (E101).',
+        f"0. Save the {len(names)} slide PNGs to the phone's gallery (from the chat's file cards or Hugging Face "
+        "recipe/posts/<dish>/). Saved files can list in reverse order - go by the number at the start of each name.",
+        f"1. Tap + -> Post -> the select-multiple icon, then tap the slides in order, {names[0]} first and {names[-1]} "
+        "last (the number on each thumbnail is its place). Before Next, check the preview is 3:4, not cropped "
+        "(tap the expand icon if it shows 4:5 or square): a 4:5 crop cuts the header line and the @ handle.",
+        '2. Caption: paste the whole of caption.txt (it already holds the 5 hashtags and the allergen line).',
+        '3. Advanced settings -> Accessibility -> Write alt text: for each slide paste the text line under its file '
+        'name in alt_text.txt (not the file name).',
+        '4. **AI label: ON.** On the last screen before Share (or under Advanced settings, depending on the app '
+        'version) turn on the AI label ("Add AI label" / "Label as made with AI"). Check it is on before you tap '
+        'Share - required for photorealistic AI images (E101).',
         '5. Optional: location; music only from Meta\'s Sound Collection (business accounts), kept quiet.',
-        '6. Share. Then reply to early comments and pin a comment with "Which one first?" if you like.',
+        '6. Share. Then reply to early comments.',
         '7. Record the post link and date in HANDOVER.md; insights after 48 hours (saves, shares, reach).', ''])
+
+
+def alt_text_file(cap, content):
+    """alt_text.txt: the slide's file name on its own line, then the text to paste (E103)."""
+    return '\n'.join(f'{s}\n{cap["alt_text"][s]}\n' for s in slides(content))
 
 
 def main(argv):
@@ -197,7 +234,7 @@ def main(argv):
     if argv[0] == 'export' and not fails:
         d = ROOT / 'slides' / content['dish'].lower().replace(' ', '')
         (d / 'caption.txt').write_text(text + '\n')
-        (d / 'alt_text.txt').write_text('\n'.join(f'{s}: {cap["alt_text"][s]}' for s in slides(content)) + '\n')
+        (d / 'alt_text.txt').write_text(alt_text_file(cap, content))
         (d / 'POSTING.md').write_text(posting_md(cap, content))
         print(f'wrote {d.relative_to(ROOT)}/caption.txt, alt_text.txt, POSTING.md')
     return 1 if fails else 0

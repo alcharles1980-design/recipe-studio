@@ -34,7 +34,8 @@ Every post must pass all of these before Albert gets it. Items marked (auto) are
 - [ ] First line: dish name as people search it ("10 Panna Cotta Variations" + one emoji).
 - [ ] One-line hook; the flavour list exactly as on the slides; 3-4 technique points; "Save this for later";
       a question ("Which one would you make first?").
-- [ ] Up to 5 hashtags (Instagram's hard limit since Dec 2025): dish, dish + recipe, dessert, home baking, brand tag.
+- [ ] Up to 5 hashtags (Instagram's hard limit since Dec 2025): dish, dish + recipe kind, dessert kind, method, cuisine
+      (same scheme as skill/references/8_caption.md; no brand tag - it has no search value).
 
 ## 6. Accessibility and posting
 - [ ] Alt text for every slide (what the photo shows + the dish name).

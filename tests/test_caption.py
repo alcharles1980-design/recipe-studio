@@ -41,6 +41,8 @@ CATCHES = [
     ('E107', 'no question', lambda c: c.__setitem__('question', 'Tell me in the comments.'), 'question'),
 ]
 WARNS = [
+    ('E102', 'no dish + recipe-kind hashtag', lambda c: c.__setitem__('hashtags', ['#pannacotta', '#dessertrecipes', '#easydesserts', '#nobakedessert', '#italiandessert']), 'recipe-kind'),
+    ('E103', 'cover alt text without the time', lambda c: c['alt_text'].__setitem__('01_cover.png', 'Cover: 10 Panna Cotta Variations recipe cards, a vanilla panna cotta in caramel.'), "cover's time"),
     ('E103', 'card alt text not saying recipe card', lambda c: c['alt_text'].__setitem__('07_mango.png', 'Mango panna cotta in mango sauce, topped with mango cubes and mint.'), 'recipe card'),
 ]
 
@@ -60,9 +62,9 @@ def test_caption_warns(eid, fault, change, expect):
 def test_allergen_line_is_built_from_the_cards():
     """E100: milk on every card, pistachio on one, soy where there is chocolate, gelatin -> not vegetarian, caffeine."""
     line = caption.allergen_line(CONTENT)
-    assert 'milk (every recipe)' in line and 'pistachio (Pistachio)' in line
+    assert 'milk (every recipe)' in line and 'tree nuts - pistachio (Pistachio)' in line
     assert 'soy in most chocolate (Dark Chocolate, Espresso, Matcha, Passion Fruit)' in line
-    assert 'not vegetarian' in line and 'Caffeine: Espresso, Matcha' in line
+    assert 'not vegetarian' in line and 'Caffeine: Dark Chocolate, Espresso, Matcha.' in line
     assert caption.allergen_line(CONTENT) in caption.caption_text(CAP, CONTENT)
 
 
@@ -85,3 +87,33 @@ def test_flavour_list_matches_the_cards():
 def test_posting_checklist_has_the_ai_label():
     """E101: every posting checklist tells the poster to switch the AI label on."""
     assert 'AI label: ON' in caption.posting_md(CAP, CONTENT)
+
+
+def card_with(*names):
+    return {'recipes': [{'short': 'X', 'base': [[n, '1 g', ''] for n in names], 'sauce': []}]}
+
+
+def test_allergens_count_every_match_and_plant_milks():
+    """E100 (review r7): dark chocolate has caffeine, white chocolate none; peanut butter is peanuts, not milk;
+    almond and coconut milk are not dairy; Marsala is alcohol."""
+    a = caption.allergens(card_with('Dark chocolate (70%)'))
+    assert 'caffeine' in a and 'soy' in a
+    assert 'caffeine' not in caption.allergens(card_with('White chocolate, chopped'))
+    assert caption.allergens(card_with('Peanut butter')) == {'peanuts': ['X']}
+    assert caption.allergens(card_with('Almond milk')) == {'almond': ['X']}
+    assert caption.allergens(card_with('Coconut milk (full-fat)')) == {}
+    assert 'alcohol' in caption.allergens(card_with('Marsala wine'))
+    assert 'milk' in caption.allergens(card_with('Heavy cream (35%)'))
+
+
+def test_posting_steps_say_how():
+    """E109 (review r7): saving the files to the phone, the order, the 3:4 check, where the AI label is."""
+    md = caption.posting_md(CAP, CONTENT)
+    for must in ("phone's gallery", 'in order', 'check the preview is 3:4', 'not the file name', 'before you tap'):
+        assert must in md, must
+
+
+def test_alt_text_file_puts_the_file_name_on_its_own_line():
+    """E103 (review r7): only the text gets pasted, never the file name."""
+    lines = caption.alt_text_file(CAP, CONTENT).splitlines()
+    assert lines[0] == '01_cover.png' and lines[1] == CAP['alt_text']['01_cover.png']

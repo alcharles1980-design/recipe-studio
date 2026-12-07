@@ -10,13 +10,13 @@ the same checks, so a post cannot pass with a broken caption. Errors to avoid: c
 | `hook` (first line) | written | names the dish as people search it ("10 Panna Cotta Variations"); under 125 characters (only about 125 show before "more"); one emoji at most |
 | `intro` | written | one line: what the cards give (UK + US measures, serves) |
 | flavour list | **generated** from the cards' `short` names, in order | never typed (E105) |
-| `tips` | written | 3-4 save-worthy points that match the cards word for word in substance (temperatures, times, tinned fruit) |
+| `tips` | written | 3-4 save-worthy points written from the cards' own steps and tips, keeping their alternatives and hedges (E108) |
 | `save` | written | asks to save AND to send/share - saves and sends are among Instagram's strongest ranking signals (E107) |
 | `question` | written | one question ("Which one would you make first?") |
-| allergen line | **generated** from every list line (UK FSA 14 allergens + gelatin + caffeine) | never typed (E100); "not vegetarian" when gelatin is in |
+| allergen line | **generated** from every list line (UK FSA 14 allergens + gelatin + caffeine, incl. dark chocolate and cocoa; alcohol) | never typed (E100); every matching rule counts; plant milks are not dairy; "not vegetarian" when gelatin is in |
 | `ai_note` | written | "Photos are AI-generated." (the AI label toggle is still required, E101) |
 | `hashtags` | written | at most 5 in the whole caption, lower case, specific: dish, dessert kind, method, cuisine (E102) |
-| `alt_text` | written, one per slide file | up to 100 characters; dish + flavour + sauce + garnish as the photo shows it; cards end "Recipe card." (E103) |
+| `alt_text` | written, one per slide file | up to 100 characters; dish + flavour + sauce + garnish as the photo shows it; cards end "Recipe card."; the cover's includes its time badge (E103) |
 
 ## 8.2 Limits and the facts behind them (docs/INSTAGRAM_RULES.md has sources)
 - Caption: 2,200 characters (E104). About 125 characters show before "more".
