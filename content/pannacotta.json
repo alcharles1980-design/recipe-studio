@@ -8,10 +8,26 @@
   "number": "10",
   "title": "Panna Cotta",
   "script": "Variations",
-  "subtitle": [
-   "From classic vanilla to matcha and mango,",
-   "with simple step-by-step recipes."
-  ]
+  "subtitle": "From classic vanilla to matcha and mango.",
+  "label": "Recipe Cards",
+  "meta": [
+   {
+    "icon": "hat",
+    "main": "Easy",
+    "sub": "Home recipes"
+   },
+   {
+    "icon": "clock",
+    "main": "25 min",
+    "sub": "+ 6 h to set"
+   },
+   {
+    "icon": "cards",
+    "main": "10 Recipes",
+    "sub": "Full recipe cards"
+   }
+  ],
+  "swipe": "Swipe for the full recipe cards"
  },
  "recipes": [
   {
@@ -666,6 +682,7 @@
  "closing": {
   "heading": "Which one will you make first?",
   "save": "Save this post for later",
-  "follow": "for more easy recipes, made simple."
+  "follow": "for more easy recipes, made simple.",
+  "share": "Share it with someone who loves dessert."
  }
 }
