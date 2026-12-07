@@ -63,6 +63,9 @@ For every card, write the photo plan from the recipe, never the other way round:
   golden-brown shreds, as fine as grated parmesan ... a few wisps of very fine dark-green lime zest". Matcha crust ran
   down the sides: "on the flat top surface only, with the sides left smooth and clean". Size garnish against the
   top: "each bean only about one fifth of the width of the top".
+- Lime zest as a garnish never worked (chives, then a dill sprig): leave it off the photo and the "to finish" line.
+  Chocolate-coated beans came right with "smooth all over with a glossy dark chocolate shell"; the matcha shard
+  with "one small, thin, flat ... piece lying flat on the top" (v7).
 - When the photo shows something the card can't make, change one or the other: the dark chocolate card now says
   "Choc shards" and "snap a thin bar into small triangles" to match its photo.
 - The clean base had 3 tiny specks that carried into every flavour made from it. Look at the base at 2x before any

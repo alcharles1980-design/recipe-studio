@@ -1,0 +1,58 @@
+{
+ "edits": {
+  "from": "00_clean_r",
+  "keep": "Keep everything else exactly the same: the same smooth dome shape and size, the same gold-rimmed plate, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.",
+  "items": [
+   {
+    "name": "05_coconut_a_s0",
+    "seed": 0,
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes a coconut panna cotta, pure snow white, satin-smooth with a perfectly even colour. The sauce pool becomes glossy pale golden coconut caramel sauce, the same size and shape. Replace everything on top with a small, neat pinch of fine, dry, golden-brown toasted desiccated coconut shreds, as fine as grated parmesan, on the centre of the top."
+   },
+   {
+    "name": "05_coconut_a_s1",
+    "seed": 1,
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes a coconut panna cotta, pure snow white, satin-smooth with a perfectly even colour. The sauce pool becomes glossy pale golden coconut caramel sauce, the same size and shape. Replace everything on top with a small, neat pinch of fine, dry, golden-brown toasted desiccated coconut shreds, as fine as grated parmesan, on the centre of the top."
+   },
+   {
+    "name": "05_coconut_b_s0",
+    "seed": 0,
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes a coconut panna cotta, pure snow white, satin-smooth with a perfectly even colour. The sauce pool becomes glossy pale golden coconut caramel sauce, the same size and shape. Replace everything on top with a small, neat pinch of fine, dry, golden-brown toasted desiccated coconut shreds, as fine as grated parmesan, on the centre of the top, with a few tiny pale-green flecks of finely grated lime zest scattered over the coconut."
+   },
+   {
+    "name": "05_coconut_b_s1",
+    "seed": 1,
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes a coconut panna cotta, pure snow white, satin-smooth with a perfectly even colour. The sauce pool becomes glossy pale golden coconut caramel sauce, the same size and shape. Replace everything on top with a small, neat pinch of fine, dry, golden-brown toasted desiccated coconut shreds, as fine as grated parmesan, on the centre of the top, with a few tiny pale-green flecks of finely grated lime zest scattered over the coconut."
+   },
+   {
+    "name": "07_matcha_s0",
+    "seed": 0,
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes a matcha panna cotta in a soft natural matcha green with a perfectly smooth, even colour. The sauce pool becomes glossy deep green matcha sauce, the same size and shape. Replace everything on top with a very light, thin, sifted dusting of matcha powder on the flat top surface only, the sides smooth and clean, and one small, thin, flat, irregular snapped piece of plain white chocolate lying flat on the top."
+   },
+   {
+    "name": "07_matcha_s1",
+    "seed": 1,
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes a matcha panna cotta in a soft natural matcha green with a perfectly smooth, even colour. The sauce pool becomes glossy deep green matcha sauce, the same size and shape. Replace everything on top with a very light, thin, sifted dusting of matcha powder on the flat top surface only, the sides smooth and clean, and one small, thin, flat, irregular snapped piece of plain white chocolate lying flat on the top."
+   },
+   {
+    "name": "07_matcha_s2",
+    "seed": 2,
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes a matcha panna cotta in a soft natural matcha green with a perfectly smooth, even colour. The sauce pool becomes glossy deep green matcha sauce, the same size and shape. Replace everything on top with a very light, thin, sifted dusting of matcha powder on the flat top surface only, the sides smooth and clean, and one small, thin, flat, irregular snapped piece of plain white chocolate lying flat on the top."
+   },
+   {
+    "name": "04_espresso_s0",
+    "seed": 0,
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes an espresso panna cotta in a soft cafe-au-lait coffee colour with a perfectly smooth, even colour. The sauce pool becomes glossy dark espresso caramel sauce, the same size and shape. Replace everything on top with four small chocolate-coated coffee beans, each smooth all over with a glossy dark chocolate shell, slightly oval, grouped just off centre, each only about one fifth of the width of the top, and a light dusting of cocoa powder."
+   },
+   {
+    "name": "04_espresso_s1",
+    "seed": 1,
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes an espresso panna cotta in a soft cafe-au-lait coffee colour with a perfectly smooth, even colour. The sauce pool becomes glossy dark espresso caramel sauce, the same size and shape. Replace everything on top with four small chocolate-coated coffee beans, each smooth all over with a glossy dark chocolate shell, slightly oval, grouped just off centre, each only about one fifth of the width of the top, and a light dusting of cocoa powder."
+   },
+   {
+    "name": "04_espresso_s2",
+    "seed": 2,
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes an espresso panna cotta in a soft cafe-au-lait coffee colour with a perfectly smooth, even colour. The sauce pool becomes glossy dark espresso caramel sauce, the same size and shape. Replace everything on top with four small chocolate-coated coffee beans, each smooth all over with a glossy dark chocolate shell, slightly oval, grouped just off centre, each only about one fifth of the width of the top, and a light dusting of cocoa powder."
+   }
+  ]
+ }
+}

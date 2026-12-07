@@ -41,9 +41,9 @@ Base total about 715-780 g -> 120-130 g per portion (six 120 ml moulds; checked 
 |---|---|---|---|---|---|
 | 01 | Vanilla bean & salted caramel | + vanilla bean | salted caramel | caramel shard, sea salt | ivory with seed flecks, amber pool |
 | 02 | Dark chocolate | milk 180, sugar 50, + 100 g 70% chocolate (chopped), gelatin 7 | chocolate sauce | snapped dark chocolate shards, sea salt | satin cocoa-brown, dark pool |
-| 03 | Pistachio | milk 170, + 70 g pistachio paste | pistachio cream | chopped pistachios | muted natural green |
+| 03 | Pistachio | milk 170, + 70 g pistachio paste | pistachio cream | halved pistachios | muted natural green |
 | 04 | Espresso | milk 160, sugar 75, + 60 g espresso | espresso caramel | 4 chocolate-coated coffee beans each, cocoa dust | café-au-lait, near-black pool |
-| 05 | Coconut & lime | coconut milk 400 + cream 200, lime zest | coconut caramel | toasted desiccated coconut, lime zest | snow white, pale gold pool |
+| 05 | Coconut & lime | coconut milk 400 + cream 200, lime zest | coconut caramel | toasted desiccated coconut (lime only in the cream) | snow white, pale gold pool |
 | 06 | Mango | cream 350, milk 100, sugar 60, + 200 g TINNED mango purée (raw mango stops the set), gelatin 10 | mango coulis | mango cubes, mint | pastel yellow, orange pool |
 | 07 | Matcha | sugar 75, + 8 g matcha | matcha sauce (5 g matcha, a pinch kept back to dust the top) | matcha dust, one thin white chocolate shard | soft matcha green, deep green pool |
 | 08 | Raspberry | milk 100, + 150 g sieved purée (after 5 min cooling), gelatin 10 | raspberry coulis | raspberries, mint | soft pink, ruby pool |
