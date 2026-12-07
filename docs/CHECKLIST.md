@@ -8,7 +8,7 @@ Every post must pass all of these before Albert gets it. Items marked (auto) are
 - [ ] Each flavour's look: dessert colour, sauce colour, garnish, distinct from the others on the closing grid.
 
 ## 2. Recipes (content/<dish>.json)
-- [ ] Base ratio checked (for panna cotta: gelatin about 1.2-1.4% of the liquid so it turns out of a dome mould;
+- [ ] Base ratio checked (for panna cotta: gelatin 1.1-1.4% of the base, validator 1.0-1.45%, so it turns out of a 120 ml mould;
       less with chocolate, a little more with fruit purée).
 - [ ] Grams, servings, °C with °F, 5 method steps, a sauce & garnish list, 3 useful Quick Tips.
 - [ ] Food-science traps handled: raw pineapple / kiwi / papaya / fig / fresh ginger stop gelatin setting (cook them

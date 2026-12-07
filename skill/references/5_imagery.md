@@ -17,14 +17,15 @@ Goal: every photo looks like one shoot, matches its recipe exactly, and is safe 
 |---|---|---|---|
 | Master = card 01 flavour | 1792 x 896 (2:1) | 3 seeds | Z-Image-Turbo, 9 steps |
 | Covers (card 01 flavour, whole) | 1440 x 1152 (5:4) | 4 seeds | Z-Image-Turbo |
-| Cards 02-N | 1792 x 896 | 1 each (+ retries) | Qwen-Image-Edit-2511 + Lightning 8 steps, edited from the master |
+| Cards 02-N | 1792 x 896 | 2-3 seeds each, one batched job | Qwen-Image-Edit-2511 + Lightning 8 steps, edited from the retouched clean base |
 
 Editing from one master keeps plate, light and angle identical across the post.
 
 ## 5.3 The photo must match the recipe
 For every card, write the photo plan from the recipe, never the other way round:
 - **Dessert look**: colour the ingredients would really give (150 g raspberry purée in about 800 g cream = soft
-  pink, not magenta), texture (satin, glossy), and "no specks" unless the recipe has vanilla seeds.
+  pink, not magenta), texture (satin, glossy), and "a perfectly smooth, even, uniform colour" unless the recipe has
+  vanilla seeds (not "no specks": negations backfire, E75).
 - **Sauce**: the sauce in the list, its real colour and gloss.
 - **Garnish**: exactly the garnish line(s) of the list - same items, small count (1-3 elements).
 - Nothing in the photo that is not in the recipe; nothing in the garnish line that is missing from the photo.
@@ -43,14 +44,15 @@ For every card, write the photo plan from the recipe, never the other way round:
 - No camera or lens hardware words (they put cameras in the picture).
 - "A spoonful of ..." adds a spoon: say "a small dollop ... on top".
 - Chopped nuts: "roughly chopped ... irregular green and pale-yellow shards with a little skin" (else peas).
-- Fruit-coloured desserts keep vanilla specks unless the look says "no specks".
+- Flavours edited straight from the vanilla master keep its seed specks: edit from the retouched clean base (E79, E62).
 - Natural colours: "soft, muted, natural ... (not neon)".
 - Fruit and nut flavours made from the vanilla master keep its specks unless the look says "a perfectly smooth,
   even, uniform colour".
 - Give garnish counts in words that match the tips: "exactly three ... coffee beans".
-- Describe garnish the way the card says to make it: "small, thin, loosely curled shavings, as made with a
-  vegetable peeler" (not "curls", which gave tempered tubes and a chocolate plaque); "one thin, irregular, snapped
-  shard of plain white chocolate" (not "a shard", which gave a thick embossed block).
+- Describe garnish the way the card says to make it. Chocolate: snapped shards (flat, angular) render well; peeler
+  shavings and curls never did (tempered tubes, loops, a plaque, then big shards - catalogue E01), so the card now says
+  "Snap a thin bar ... into small triangles". White chocolate: "one small, thin, flat, irregular snapped piece ...
+  lying flat on the top" (a standing "shard" gave an embossed block, then a cheese-like wedge).
 - Coconut chips never came out right (rings, crisps, brain texture): use toasted desiccated coconut, "a small, neat
   sprinkle". Small wild berries also fail (they come out cultivated-size): call them blueberries.
 - Chocolate-coated coffee beans: "small ... smooth, glossy, dark chocolate shell, slightly oval, each about one fifth
@@ -60,7 +62,8 @@ For every card, write the photo plan from the recipe, never the other way round:
 - Garnish quantity in the photo must fit the listed amount per serving (a few pieces, not a heap).
 - Round 3 (7 Dec 2026): chopped pistachios came out like candy blocks: add "natural roasted kernels, matte,
   unglazed ... thin papery purple-brown skin". Desiccated coconut came out like rice and zest like chives: "fine, dry,
-  golden-brown shreds, as fine as grated parmesan ... a few wisps of very fine dark-green lime zest". Matcha crust ran
+  golden-brown shreds, as fine as grated parmesan" (better, still a little rice-like at 2x); the "wisps of lime zest"
+  wording gave a dill sprig, so zest is off the photo (v7). Matcha crust ran
   down the sides: "on the flat top surface only, with the sides left smooth and clean". Size garnish against the
   top: "each bean only about one fifth of the width of the top".
 - Lime zest as a garnish never worked (chives, then a dill sprig): leave it off the photo and the "to finish" line.
@@ -70,7 +73,8 @@ For every card, write the photo plan from the recipe, never the other way round:
   "Choc shards" and "snap a thin bar into small triangles" to match its photo.
 - The clean base had 3 tiny specks that carried into every flavour made from it. Look at the base at 2x before any
   edit run, and retouch specks first (OpenCV inpaint; `results/00_clean_r.png` is the retouched base, on Hugging Face
-  as `recipe/pannacotta_v6_00_clean_r.png`).
+  as `recipe/pannacotta_v6_00_clean_r.png` and `recipe/pannacotta_v7_00_clean_r.png`; its spots are in
+  `assets/pannacotta/RETOUCH.json`, re-doable with `tools/retouch.py`).
 
 ## 5.5a Garnish render list (catalogue E01) - choose from "renders well" when planning the dish
 | Renders well (tested wording in 5.5) | Avoid, or test with 3 seeds before planning around it |

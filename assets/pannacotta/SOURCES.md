@@ -15,3 +15,4 @@
 | 10_blueberry.jpg | pannacotta_v4 | edits/10_blueberry_s0.png | from clean base; 3 specks inpainted (OpenCV) |
 
 Specs (exact prompts and seeds): `jobs/pannacotta_v<N>.json`; the v6 / v7 edits start from `00_clean_r` (Hugging Face `recipe/pannacotta_v7_00_clean_r.png`).
+Retouches (exact spots, re-doable with `tools/retouch.py`): `assets/pannacotta/RETOUCH.json`.

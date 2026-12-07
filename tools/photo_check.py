@@ -1,4 +1,4 @@
-"""Speck scanner (error catalogue E42: specks carried from the base image into every flavour).
+"""Speck scanner (error catalogue E62: specks carried from the base image into every flavour).
 
 Specks were found in 4 of the 5 panna cotta reviews. They start in the base image that every flavour is edited from,
 so the hard gate is on that base; on finished photos the scan is an aid (dusted or vanilla toppings make it noisy).

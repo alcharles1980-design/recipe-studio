@@ -63,8 +63,8 @@ Gate: lists complete, consistent across cards, traps handled on the card; `error
 - Temperatures always °C with °F; any gram figure in a step or tip gets its US measure "60 g (¼ cup)".
 - Round by the table; whole grams for setting agents.
 - Yield = servings x portion (panna cotta 110-130 g); sauce 20-30 g a serving.
-- Ratios per dish (panna cotta: gelatin 1.1-1.4%, chocolate 0.8-1.0% with `set_note`; bloom water 5x; sugar
-  8-11%); gelatin powder / sheet conversions in a tip on card 01.
+- Ratios per dish (panna cotta: gelatin 1.1-1.4%, validator range 1.0-1.45%; chocolate 0.8-1.0% with `set_note`;
+  bloom water 5x; sugar 8-11%, validator range 4-11.5%); gelatin powder / sheet conversions in a tip on card 01.
 - Cover time badge: hands-on minutes + waiting time.
 Gate: `python tools/validate.py content/<dish>.json` shows 0 FAIL, and every WARN is read and accepted.
 
@@ -80,7 +80,8 @@ Gate: a beginner could follow it without guessing; safety points present; `error
 - House style is locked (`jobs/house_style.py`): cream seamless background, 35-degree view, gold-rim coupe plate,
   the dish's serving form, sauce pool, small garnish; cover = whole dessert, no spoon, no bite.
 - Shot list: master (card 01) 1792 x 896 x 3 seeds; covers 1440 x 1152 x 4 seeds; cards 02-N edited from the
-  master (Qwen-Image-Edit-2511 + Lightning, 8 steps) so the whole post matches.
+  retouched clean base (Qwen-Image-Edit-2511 + Lightning, 8 steps; one batched job, 2-3 seeds each) so the whole post
+  matches and no specks carry over (E62, E79).
 - Write each photo plan **from the recipe** (dessert colour and texture, sauce, garnish); follow the prompt lessons.
 - QA every image (form, plate, background, colour, garnish, no extra objects, no specks unless vanilla); redo with a
   new seed; send Albert the set and cover options; save the approved set to `assets/<dish>/`.
@@ -110,7 +111,7 @@ Gate: `python tools/photo_check.py base <base image>` said BASE PASS before the 
 - Photo findings: retake from the (retouched) clean base with a reworded prompt, or change the card's words to
   match a good photo (both are fine; the card and the photo must agree). Look at the clean base at 2x for specks
   before any edit run. MINOR photo polish may be accepted with Albert; say so in the report.
-- Panna cotta: round 1 found 24 issues, round 2 15, round 3 12, round 4 PASS with 10 minor; `reviews/` keeps every report as the worked example.
+- Panna cotta: round 1 found 24 issues, round 2 15, round 3 12, round 4 PASS with 10 minor, round 5 PASS with 1 minor; `reviews/` keeps every report as the worked example.
 Gate: precheck PASS + independent review PASS, both saved in the repo.
 
 ## Section 8 - Caption, hashtags, alt text (to build next)

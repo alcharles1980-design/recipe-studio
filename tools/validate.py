@@ -25,6 +25,8 @@ SYNONYMS = [('vanilla bean', 'vanilla pod'), ('heavy cream', 'double cream'), ('
 # take 20-35%; blueberry skins about 20-25%). Conservative middles; key = text inside the fruit word.
 FRUIT_YIELD = {'raspberr': 0.70, 'blackberr': 0.65, 'strawberr': 0.85, 'blueberr': 0.78, 'cherr': 0.80,
                'mango': 0.95, 'peach': 0.90}
+ALCOHOL = ['rum', 'brandy', 'cognac', 'marsala', 'liqueur', 'amaretto', 'kahlua', 'baileys', 'whisky', 'whiskey',
+           'bourbon', 'vodka', 'gin ', 'wine', 'prosecco', 'champagne', 'sherry', 'port ', 'limoncello', 'grand marnier']
 ENZYME_FRUITS = ['pineapple', 'kiwi', 'mango', 'papaya', 'fig', 'guava', 'ginger']
 SAFE_WORDS = ['tinned', 'canned', 'cooked', 'simmer', 'boil', 'heat the purée', 'heated']
 STOP = {'heavy', 'whole', 'fresh', 'dark', 'white', 'cold', 'warm', 'hot', 'full', 'fat', 'full-fat', 'culinary',
@@ -52,7 +54,7 @@ def check(path):
     c = json.loads(Path(path).read_text())
     rules = RULES.get(c.get('dish', '').lower(), {})
     if not rules:
-        say('WARN', 'dish', f"no ratio rules for '{c.get('dish')}' in RULES - add them with the dish brief")
+        say('FAIL', 'dish', f"no ratio rules for '{c.get('dish')}' in RULES - add them with the dish brief")
     for k in ('dish', 'series', 'serves', 'photos', 'cover', 'recipes', 'closing'):
         if k not in c:
             say('FAIL', 'file', f'missing field {k}')
@@ -146,7 +148,7 @@ def check(path):
             for m in re.finditer(r'\bcool\b', low):
                 if not re.search(r'minute|hour|room temperature', low[m.end():m.end() + 30]):
                     say('WARN', w, f"'cool' with no time: '{st[:50]}...'")
-            if re.search(r'\bwarm (cream|milk|coconut milk|water)', low):
+            if re.search(r'\b(?:warm|hot) (cream|milk|coconut milk|water|espresso)', low) and not re.search(r'steaming|heat|simmer', low):
                 say('WARN', w, f"'warm ...' with no heating cue - say 'steaming' or how to warm it: '{st[:50]}...'")
             if '80–85' in st and 'boil' not in low:
                 say('WARN', w, f"heats to 80–85 °C without 'Do not boil.': '{st[:50]}...'")
@@ -193,16 +195,27 @@ def check(path):
                     if gets < grams(line[1]):
                         say('WARN', w, f"{m.group(1)} g of {m.group(2)} gives about {gets:.0f} g sieved purée "
                             f"(yield {FRUIT_YIELD[fruit]:.0%}); the card needs {line[1]}")
-        # catalogue E05: the same ingredient word starts two lines of one list (r4 #9)
+        # catalogue E58: raw or lightly cooked egg (salmonella) - pasteurised eggs, or cook the egg mixture to 70 °C
+        egg_lines = [x[0] for x in base + sauce if re.search(r'\begg', x[0].lower())]
+        if egg_lines and not all('pasteuri' in n.lower() for n in egg_lines):
+            cooked = any(re.search(r'egg|yolk|custard', st.lower()) and any(int(t) >= 70 for t in re.findall(r'(\d{2,3})\s*°C', st))
+                         for st in method)
+            if not cooked:
+                say('FAIL', w, "raw egg: say 'pasteurised' in the line, or cook the egg mixture to 70 °C (158 °F) in a step")
+        # catalogue E59: alcohol - an alcohol-free swap in a tip, and a caption note (E100)
+        alc = [x[0] for x in base + sauce if any(a in x[0].lower() for a in ALCOHOL)]
+        if alc and not any(re.search(r'alcohol-free|leave (it|them) out|non-alcoholic|instead of the', t.lower()) for t in notes):
+            say('WARN', w, f"contains alcohol ({', '.join(alc)}): give an alcohol-free swap in a tip; note it in the caption")
+        # catalogue E14: the same ingredient word starts two lines of one list (r4 #9)
         for lst, nm in ((base, 'base'), (sauce, 'sauce & garnish')):
             heads = [re.sub(r'\s*\(.*?\)', '', x[0].split(',')[0]).strip().lower() for x in lst]
             for h in sorted({h for h in heads if heads.count(h) > 1}):
                 say('WARN', w, f"'{h}' starts two lines of the {nm} list - name the garnish line differently ('Fresh ...')")
-        # catalogue E06: a sieved purée the cook makes must say how much fruit to blend (r4 #8)
+        # catalogue E18: a sieved purée the cook makes must say how much fruit to blend (r4 #8)
         for x in base + sauce:
             if 'purée' in x[0].lower() and 'sieved' in x[0].lower() and not re.search(r'\bblend \d+', ' '.join(method + notes).lower()):
                 say('WARN', w, f"'{x[0]}': no step or tip says how much fruit to blend for it ('Blend N g (US) ...')")
-        # catalogue E60: a tagline repeats a content word (r4 #10)
+        # catalogue E95: a tagline repeats a content word (r4 #10)
         tw = [t for t in re.findall(r"[a-zé]+", r.get('tagline', '').lower()) if len(t) > 4]
         for t in sorted({t for t in tw if tw.count(t) > 1}):
             say('WARN', w, f"tagline repeats the word '{t}'")

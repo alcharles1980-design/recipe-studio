@@ -20,9 +20,9 @@ All prompt wording lives in `jobs/house_style.py`; every dish builds on it, so p
 ## How a set is made
 
 1. **Main photo** (flavour 01) and **cover options**: Z-Image-Turbo (Tongyi-MAI, Apache 2.0),
-   8 steps, about 7 s each on an A100.
+   9 steps, about 7 s each on an A100.
 2. **The other nine flavours**: Qwen-Image-Edit-2511 (Apache 2.0) with the Lightning 8-step LoRA
-   (lightx2v, Apache 2.0) edits the main photo, so plate, light and angle stay identical. About 14 s
+   (lightx2v, Apache 2.0) edits the retouched clean base, so plate, light and angle stay identical. About 14 s
    each at full size.
 3. A full set (3 main candidates, 4 covers, 9 edits) runs in about 4-5 minutes, roughly $0.20.
 
@@ -84,11 +84,12 @@ agent reviews with `review/INDEPENDENT_REVIEW.md` and writes `reviews/<dish>_<da
 - Mentioning camera hardware in the prompt can put cameras in the picture.
 - "Finely chopped pistachio kernels" came out as peas; describe irregular chopped shards with skins.
 - "A spoonful of ..." adds a spoon; say "a small dollop ... on top".
-- Each flavour edit must remove the vanilla specks ("no specks") or they stay in the new colour.
+- Edit every flavour from the retouched clean base, never the vanilla master, or its specks carry over (E79, E62).
+- Full and current prompt lessons: `skill/references/5_imagery.md` 5.5 and 5.5a; mistakes: `skill/references/0_errors.md`.
 
 ## Status (7 Dec 2026) - see HANDOVER.md for the full picture
 
-- Photos: done for panna cotta. Approved set in `assets/pannacotta/` (card photos 01-10 from set v2; cover = covers v3
+- Photos: done for panna cotta. Approved set in `assets/pannacotta/` (where each photo came from: `assets/pannacotta/SOURCES.md`; cover = covers v3
   seed 23, chosen by Albert). Full-size PNGs: Hugging Face `Greattests/qrl-exp0070-job`, `recipe/outputs_pannacotta_v2_*`
   and `recipe/outputs_pannacotta_cover_v3_A.tar.gz` (`python jobs/launch.py fetch TAG results`).
 - Slides: done (theme A, Quick Tips, cover badges); first post rendered in `slides/pannacotta/`.

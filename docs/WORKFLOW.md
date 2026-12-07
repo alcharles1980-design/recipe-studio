@@ -1,5 +1,12 @@
 # Runbook: dish -> finished, reviewed post
 
+**Order:** the recipe plan comes first and drives the photos (flavour table, garnish from the render list); the photos
+come next; then the cards are written from the plan and checked against the photos. If a good photo shows a garnish
+the recipe can really make, the card's words may follow the photo (LEARNINGS) - never leave them disagreeing (E56).
+**A second dish?** Answer HANDOVER open question 1 (house style for that dish) first, then copy `spec_pannacotta.py`
+to `spec_<dish>.py`, set its master name, CLEAN prompt and FLAVOURS, and add the dish's RULES to `tools/validate.py`
+(E03). `render.py`'s "Sauce & garnish" heading and the dome-shaped speck scan area assume a dessert with a sauce.
+
 Exact commands in order, with what each step costs in time and money (measured on the panna cotta post, 7 Dec 2026).
 The why behind each rule is in `skill/SKILL.md`; the mistakes to avoid are in `skill/references/0_errors.md`;
 faster ways are in `docs/LEARNINGS.md`. Paths are relative to the repo root.
@@ -44,7 +51,7 @@ python tools/errors.py checklist concept            # tick before the plan's gat
 ```bash
 cd jobs
 # write spec_<dish>.py from spec_pannacotta.py (house_style.master_prompt; FLAVOURS = the flavour table's photo plan)
-python spec_<dish>.py <dish>_v1.json                          # masters + covers (3-4 seeds each)
+python spec_<dish>.py <dish>_v1.json --masters-only           # masters + covers only (3-4 seeds each)
 python launch.py launch <dish>_v1 studio_job.py 900 a100-large <dish>_v1.json   # 15 min cap = $0.63 worst case
 python launch.py status JOB    # poll until COMPLETED (E121) - never fetch earlier
 python launch.py fetch <dish>_v1 ../results && cd ..
@@ -54,10 +61,15 @@ Albert picks the master and the cover (D8). Keep the spec JSON in `jobs/` (PROMP
 
 ## 3. Clean base (every flavour is edited from it)
 ```bash
-cd jobs && python spec_<dish>.py <dish>_v2.json --chain-clean --only XX --seeds 0     # only the clean base
-python launch.py launch <dish>_v2 studio_job.py 600 a100-large <dish>_v2.json && cd ..
-# fetch, then retouch specks (OpenCV inpaint, see 5_imagery 5.5) and save as results/00_clean_r.png
-python tools/photo_check.py base results/00_clean_r.png     # must print BASE PASS (E62)
+cd jobs && python spec_<dish>.py <dish>_v2.json --clean-only --from <MASTER>     # e.g. --from 01_vanilla_s7
+# the job edits from recipe/<tag>_<MASTER>.png, so upload the approved master with the spec:
+python launch.py launch <dish>_v2 studio_job.py 600 a100-large <dish>_v2.json ../results/<dish>_v1/masters/<MASTER>.png
+python launch.py status JOB    # until COMPLETED
+python launch.py fetch <dish>_v2 ../results && cd ..
+python tools/photo_check.py base results/<dish>_v2/edits/00_clean_s0.png      # lists any specks with their positions
+python tools/retouch.py results/<dish>_v2/edits/00_clean_s0.png results/00_clean_r.png --auto \
+    --log assets/<dish>/RETOUCH.json --as 00_clean_r.png                      # or --spot X,Y for each speck
+python tools/photo_check.py base results/00_clean_r.png     # must print BASE PASS (E62); look at it at 3-4x too
 ```
 
 ## 4. All flavour photos in one job
@@ -69,7 +81,6 @@ python - <<'PY'   # copy picks as JPEG q92
 from PIL import Image
 Image.open('results/<dish>_v3/edits/02_xxx_s1.png').convert('RGB').save('assets/<dish>/02_xxx.jpg', quality=92, optimize=True)
 PY
-python tools/photo_check.py post content/<dish>.json         # look at slides/<dish>/speck_candidates.jpg
 ```
 Record every pick in `assets/<dish>/SOURCES.md` (file | job tag | image | notes) (E70). Model load is about 3 minutes
 and each edit about 14 seconds, so put every retake and prompt variant into ONE job.
@@ -78,7 +89,9 @@ and each edit about 14 seconds, so put every retake and prompt variant into ONE 
 ```bash
 cp content/pannacotta.json content/<dish>.json    # then write every card (2_ingredients, 3_quantities, 4_method)
 python tools/us_measures.py fill content/<dish>.json         # never type US amounts (E24, E25)
-python tools/validate.py content/<dish>.json                 # 0 FAIL; read every WARN
+python tools/validate.py content/<dish>.json                 # 0 FAIL; fix every WARN or accept it with a reason
+python tools/photo_check.py post content/<dish>.json         # now that the cards name the photos: look at
+                                                             # slides/<dish>/speck_candidates.jpg (E62)
 python tools/errors.py checklist ingredients quantities method tips copy
 ```
 
@@ -116,5 +129,8 @@ HfApi().upload_folder(folder_path='slides/<dish>', path_in_repo='recipe/posts/<d
 PY
 # skill package: zip skill/SKILL.md + skill/references + dishes/<dish>.md + review/ under easy-recipes-post/
 ```
+After any big change to the process (and before a new dish): a cold-start audit with
+`review/prompts/handover_audit.md`; fix its gaps; record the resolution at the end of the audit file.
+
 Send Albert: the verdict and round history, the slides contact sheet, the cover and one card, the photo sheet, the
 skill package, and the AI-label reminder. Standout first, short lines (he reads on a phone).

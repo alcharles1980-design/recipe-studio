@@ -1,0 +1,461 @@
+[
+ {
+  "name": "00_clean_r.png (base for v6 / v7 edits)",
+  "date": "2026-12-07",
+  "source": "results/pannacotta_v4/edits/00_clean_s0.png (HF outputs_pannacotta_v4)",
+  "out": "results/00_clean_r.png (HF recipe/pannacotta_v6_00_clean_r.png and recipe/pannacotta_v7_00_clean_r.png)",
+  "spots": [
+   [
+    766,
+    413,
+    4
+   ],
+   [
+    1099,
+    447,
+    4
+   ],
+   [
+    770,
+    549,
+    4
+   ],
+   [
+    600,
+    568,
+    4
+   ],
+   [
+    688,
+    586,
+    4
+   ],
+   [
+    814,
+    635,
+    4
+   ],
+   [
+    1202,
+    451,
+    4
+   ],
+   [
+    926,
+    651,
+    4
+   ],
+   [
+    1100,
+    620,
+    4
+   ]
+  ],
+  "ellipses": [],
+  "radius": 4,
+  "verified": "tools/retouch.py with these spots reproduces it exactly (max pixel difference 0)"
+ },
+ {
+  "name": "08_raspberry.jpg",
+  "date": "2026-12-07",
+  "source": "assets/pannacotta/08_raspberry.jpg as made from HF outputs_pannacotta_v4 edits/08_raspberry_s0.png (JPEG q92)",
+  "out": "assets/pannacotta/08_raspberry.jpg",
+  "spots": [
+   [
+    765,
+    413,
+    4
+   ],
+   [
+    1098,
+    447,
+    4
+   ],
+   [
+    769,
+    549,
+    4
+   ]
+  ],
+  "ellipses": [],
+  "radius": 4
+ },
+ {
+  "name": "10_blueberry.jpg",
+  "date": "2026-12-07",
+  "source": "assets/pannacotta/10_blueberry.jpg as made from HF outputs_pannacotta_v4 edits/10_blueberry_s0.png (JPEG q92)",
+  "out": "assets/pannacotta/10_blueberry.jpg",
+  "spots": [
+   [
+    766,
+    413,
+    4
+   ],
+   [
+    1098,
+    447,
+    4
+   ],
+   [
+    770,
+    549,
+    4
+   ]
+  ],
+  "ellipses": [],
+  "radius": 4
+ },
+ {
+  "name": "02_chocolate.jpg (pass 1)",
+  "date": "2026-12-07",
+  "source": "assets/pannacotta/02_chocolate.jpg as made from HF outputs_pannacotta_v4 edits/02_chocolate_s0.png (JPEG q92)",
+  "out": "results/02_retouched.jpg",
+  "spots": [
+   [
+    766,
+    413,
+    5
+   ],
+   [
+    1098,
+    447,
+    5
+   ],
+   [
+    771,
+    549,
+    5
+   ]
+  ],
+  "ellipses": [],
+  "radius": 5
+ },
+ {
+  "name": "02_chocolate.jpg (pass 2)",
+  "date": "2026-12-07",
+  "source": "results/02_retouched.jpg",
+  "out": "assets/pannacotta/02_chocolate.jpg",
+  "spots": [
+   [
+    881,
+    360,
+    3
+   ],
+   [
+    935,
+    360,
+    3
+   ],
+   [
+    1003,
+    360,
+    3
+   ],
+   [
+    1012,
+    360,
+    3
+   ],
+   [
+    727,
+    362,
+    3
+   ],
+   [
+    843,
+    365,
+    3
+   ],
+   [
+    903,
+    365,
+    3
+   ],
+   [
+    943,
+    365,
+    3
+   ],
+   [
+    944,
+    367,
+    3
+   ],
+   [
+    733,
+    368,
+    3
+   ],
+   [
+    746,
+    368,
+    3
+   ],
+   [
+    834,
+    369,
+    3
+   ],
+   [
+    951,
+    368,
+    3
+   ],
+   [
+    953,
+    369,
+    3
+   ],
+   [
+    735,
+    371,
+    3
+   ],
+   [
+    750,
+    370,
+    3
+   ],
+   [
+    844,
+    370,
+    3
+   ],
+   [
+    1003,
+    375,
+    3
+   ],
+   [
+    976,
+    375,
+    3
+   ],
+   [
+    763,
+    376,
+    3
+   ],
+   [
+    849,
+    376,
+    3
+   ],
+   [
+    848,
+    380,
+    3
+   ],
+   [
+    773,
+    380,
+    3
+   ],
+   [
+    860,
+    383,
+    3
+   ],
+   [
+    954,
+    380,
+    3
+   ],
+   [
+    977,
+    381,
+    3
+   ],
+   [
+    779,
+    382,
+    3
+   ],
+   [
+    934,
+    384,
+    3
+   ],
+   [
+    975,
+    382,
+    3
+   ],
+   [
+    785,
+    384,
+    3
+   ],
+   [
+    787,
+    385,
+    3
+   ],
+   [
+    854,
+    385,
+    3
+   ],
+   [
+    926,
+    384,
+    3
+   ],
+   [
+    975,
+    384,
+    3
+   ],
+   [
+    902,
+    387,
+    3
+   ],
+   [
+    963,
+    387,
+    3
+   ],
+   [
+    926,
+    391,
+    3
+   ],
+   [
+    920,
+    393,
+    3
+   ],
+   [
+    790,
+    395,
+    3
+   ],
+   [
+    805,
+    399,
+    3
+   ],
+   [
+    814,
+    399,
+    3
+   ],
+   [
+    748,
+    409,
+    3
+   ],
+   [
+    739,
+    412,
+    3
+   ],
+   [
+    782,
+    414,
+    3
+   ],
+   [
+    714,
+    438,
+    3
+   ],
+   [
+    705,
+    456,
+    3
+   ],
+   [
+    707,
+    457,
+    3
+   ],
+   [
+    714,
+    456,
+    3
+   ],
+   [
+    721,
+    467,
+    3
+   ],
+   [
+    720,
+    474,
+    3
+   ],
+   [
+    651,
+    483,
+    3
+   ],
+   [
+    709,
+    479,
+    3
+   ],
+   [
+    716,
+    501,
+    3
+   ],
+   [
+    736,
+    507,
+    3
+   ],
+   [
+    721,
+    509,
+    3
+   ],
+   [
+    1105,
+    536,
+    3
+   ],
+   [
+    1161,
+    542,
+    3
+   ],
+   [
+    655,
+    546,
+    3
+   ],
+   [
+    657,
+    549,
+    3
+   ],
+   [
+    664,
+    558,
+    3
+   ]
+  ],
+  "ellipses": [],
+  "radius": 4,
+  "note": "points from a dark-dot scan (median 11, contrast > 14) of the dome sides, x 650-1170, y 360-560"
+ },
+ {
+  "name": "cover.jpg",
+  "date": "2026-12-07",
+  "source": "assets/pannacotta/cover.jpg as made from HF outputs_pannacotta_cover_v3 covers/cover_s23.png (JPEG q92)",
+  "out": "assets/pannacotta/cover.jpg",
+  "spots": [],
+  "ellipses": [
+   [
+    308,
+    890,
+    14,
+    9
+   ]
+  ],
+  "radius": 9,
+  "note": "one crumb on the tabletop"
+ }
+]

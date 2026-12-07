@@ -20,16 +20,34 @@ Albert works from an Android phone, often by voice. Keep messages short, show co
 | Photo pipeline (HF GPU jobs) | **Done** for one dish | `jobs/studio_job.py`, `jobs/launch.py`, `jobs/spec_pannacotta.py` |
 | Slide templates (cover, card, closing) | **Done, theme A chosen** | `render.py` |
 | Recipe content | Panna cotta written and reviewed: 0 FAIL, 1 accepted WARN (card 02 gelatin, set_note) | `content/pannacotta.json`, `dishes/pannacotta.md` |
-| First post | **Done: independent review PASS** (rounds 24 -> 15 -> 12 -> 10 -> 1 findings; round 5's one MINOR fixed word for word). Accepted photo polish: coconut texture at 2-4x, matcha dust texture, bean size about a quarter of the top, card 01 shard flecks | `slides/pannacotta/`, `reviews/`, HF `recipe/posts/pannacotta/` |
+| First post | **Done: independent review PASS** (rounds 24 -> 15 -> 12 -> 10 -> 1 -> 0 findings; round 6 confirmed the round-5 fix, 0 findings). Accepted photo polish: coconut texture at 2-4x, matcha dust texture, bean size about a quarter of the top, card 01 shard flecks | `slides/pannacotta/`, `reviews/`, HF `recipe/posts/pannacotta/` |
 | Caption, hashtags, alt text | **Next** | to build: `content/<dish>.json` fields + a caption writer |
 | Skill (dish -> post) | **v0.6: pre-flight + sections 0-9 + reference files 0-7** | `skill/SKILL.md`, `skill/references/`, `dishes/`, `skill/easy-recipes-post.skill` |
 | Error catalogue (D16) | **Done: 87 errors, all 62 review findings classified, 37 caught by scripts** | `skill/errors.yaml`, `skill/references/0_errors.md`, `tools/errors.py` |
 | Hand-over for any agent (D17) | **Done** | `AGENTS.md`, `docs/WORKFLOW.md`, `docs/PROMPTS.md` (generated), `docs/LEARNINGS.md`, `docs/ALBERT_REQUESTS.md`, `review/prompts/` |
 | Speck scanner | **Done** (base gate + post aid) | `tools/photo_check.py` |
-| Content checker | **Done**: ratios, formats, °F, US measures (lists and text), lists vs method, enzyme fruits, caramel and cooling safety, synonyms, sieved purées and fruit yields, garnish lines, taglines | `tools/validate.py`, 57 tests |
+| Content checker | **Done**: ratios, formats, °F, US measures (lists and text), lists vs method, enzyme fruits, caramel and cooling safety, synonyms, sieved purées and fruit yields, garnish lines, taglines | `tools/validate.py`, `tests/` (run `python -m pytest -q tests/`) |
 | UK + US measures | **Done** (D14): US column generated and checked | `tools/us_measures.py` |
-| Post gate: tests + independent review | **Done** (D15) | `tests/`, `tools/precheck.py`, `review/INDEPENDENT_REVIEW.md`, `reviews/` |
+| Post gate: tests + independent review | **Done** (D15); precheck also fails any warning not listed in the content file's `accepted_warnings` | `tests/`, `tools/precheck.py`, `review/INDEPENDENT_REVIEW.md`, `review/prompts/`, `reviews/` |
+| Hand-over audit by a fresh agent | **Done 7 Dec**: READY WITH GAPS, 22 gaps; fixed all but the ones that need Albert (open questions below) | `docs/audits/handover_audit_2026-12-07.md` |
 | Generic spec builder (any dish) | To build | today `jobs/spec_pannacotta.py` is panna-cotta specific |
+
+## 2a. Open questions for Albert (catalogue E115 - add every "ask Albert" here; his answer becomes a D-row)
+
+1. **House style for dishes that are not a dome in a sauce pool** (tiramisu, cheesecake, mousse in glasses). D4-D6
+   lock "smooth dome ... in a pool of sauce" and `jobs/house_style.py` KEEP says "the same smooth dome shape". Keep the
+   angle, background and gold-rim plate for every dish, and let each dish choose its serving form (square slice, glass)
+   and whether there is a sauce? Needed before spending on a second dish.
+2. **Panna cotta shape word**: the photos show a flat-topped pudding (dariole) shape; the cards now say "6 lightly oiled
+   120 ml (½ cup) moulds" with no shape word. OK, or should the cards name a shape?
+3. **Accepted photo polish on panna cotta** (all fine at phone size, reviewers flag them at 2-4x): coconut texture, matcha
+   dust texture, espresso beans about a quarter of the top, pale flecks on card 01's caramel shard. Accept, or retake?
+   Round 6 called the coconut borderline (crinkly, paler than "until golden") and suggested a retake (about $0.20).
+   Three coconut retakes have already failed (E01: after 2, change the garnish), so the real choice is: accept it, or
+   change card 05's garnish to one from the render list (needs a new photo and a confirmation review).
+4. **Confirmation rounds**: may a reviewer's own MINOR fix, applied word for word with tests and precheck PASS, skip the
+   extra confirmation round? (Proposed in DECISIONS defaults; until he says yes, every change after a PASS gets one.)
+5. **What next**: caption, hashtags and alt text for panna cotta first (HANDOVER plan), or start the next dish?
 
 ## 3. Next steps, in order
 
@@ -49,7 +67,9 @@ git clone https://github.com/alcharles1980-design/recipe-studio && cd recipe-stu
 pip install --break-system-packages -r requirements.txt
 # 2. headless Chrome for the slides: /usr/bin/google-chrome is used if present; otherwise `playwright install chromium`
 #    and change executable_path in render.py
-# 3. Hugging Face token (GPU jobs + storage). Never paste it into chat. Use the lab's key handoff:
+# 3. Hugging Face token (GPU jobs + storage). Never paste it into chat.
+#    Any tool or person: Albert runs `hf auth login` on the machine (or sets HF_TOKEN in its environment); the scripts
+#    read the saved login. Claude sessions: use the lab's key handoff:
 #    clone alcharles1980-design/quant-research-lab, then follow its docs/RESOURCES.md:
 #    Supabase connector SQL `select ops.key_handoff_mint('read');` then `python tools/resources.py restore --code CODE`
 #    (needs ~/.config/aqa/public.env first - AQA's public anon key via the Supabase connector get_publishable_keys).

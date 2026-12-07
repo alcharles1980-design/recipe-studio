@@ -80,19 +80,24 @@ def build():
             if kind == 'edits':
                 bases.add((tag, it.get('from') or src))
             lines += ['', f'{meta}:', '', '```', it['prompt'], '```', '']
+            if kind == 'edits':
+                keep = spec['edits'].get('keep', '')
+                lines += ['KEEP clause: same as the house style above.' if keep == getattr(hs, 'KEEP', None)
+                          else f'KEEP clause of this job:\n\n```\n{keep}\n```', '']
         if bases:
             lines += ['Edit bases used (each flavour photo is an edit of one of these):', '']
             for tag, b in sorted(bases):
                 lines.append(f'- `{b}` (job `{tag}`)' + (' - the vanilla master (v3 edits, before the clean base)'
                                                         if b.startswith('01_') else ''))
             lines.append('')
-    try:
-        import spec_pannacotta as sp
-        lines += ['### The clean-base prompt (turns the vanilla master into a plain base for every other flavour)', '',
-                  '```', sp.CLEAN, '```', '',
-                  'Then retouch it until `python tools/photo_check.py base` says BASE PASS (catalogue E62).', '']
-    except Exception as e:  # the spec module may print or need argv; keep the doc build going
-        lines += [f'(clean-base prompt: see jobs/spec_pannacotta.py CLEAN; not imported: {e})', '']
+    import importlib
+    for f in sorted((ROOT / 'jobs').glob('spec_*.py')):
+        sp = importlib.import_module(f.stem)
+        if hasattr(sp, 'CLEAN'):
+            lines += [f'### Clean-base prompt for {f.stem[5:]} (`jobs/{f.name}`: turns the master into a plain base)', '',
+                      '```', sp.CLEAN, '```', '',
+                      'Then retouch it (`tools/retouch.py`, spots logged in assets/<dish>/RETOUCH.json) until',
+                      '`python tools/photo_check.py base` says BASE PASS (catalogue E62).', '']
     lines += ['## 3. Reviewer launch prompts (`review/prompts/`)', '',
               'Give the whole brief `review/INDEPENDENT_REVIEW.md` to a fresh agent with one of these:', '']
     for p in sorted((ROOT / 'review' / 'prompts').glob('*.md')):

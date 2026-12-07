@@ -1,8 +1,9 @@
 # Recipe Studio: rules for every session
 
-Albert's recipe Instagram account **Easy Recipes Made Simple (@easy_recipes_simple)**. Start with `AGENTS.md`. Read in this order:
+Albert's recipe Instagram account **Easy Recipes Made Simple (@easy_recipes_simple)**. Start with `AGENTS.md` and follow its reading order:
 `HANDOVER.md` (status, next steps, how to resume), `DECISIONS.md` (everything Albert chose - do not change without
-asking), `skill/SKILL.md` (the dish -> post process), `README.md` (pipeline, commands, prompt lessons).
+asking), `skill/SKILL.md` (the dish -> post process), `skill/references/0_errors.md` (every known mistake),
+`docs/WORKFLOW.md` (commands), `docs/LEARNINGS.md`, `docs/PROMPTS.md`.
 
 - **House photo style is fixed** (Albert, 7 Dec 2026): reference-post format (seamless ivory-cream background, high
   three-quarter view, plate filling the width, dessert in a pool of sauce, small garnish on top) with our plating: smooth

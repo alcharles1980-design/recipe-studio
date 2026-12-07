@@ -26,16 +26,16 @@ Goal: every number on a card is right, realistic for a home kitchen, and in one 
 
 ## 3.3 Yield and portions
 - State servings on the card (`Serves 6`) and make the method pour into the same number of moulds.
-- Check the portion: base total / servings. For panna cotta aim for 110-130 g (a 120 ml dome mould).
+- Check the portion: base total / servings. For panna cotta aim for 110-130 g (a 120 ml (½ cup) mould).
 - Sauce: about 20-30 g per serving (120-180 g for 6).
 
 ## 3.4 Ratios (the dish file holds the exact rules; panna cotta shown here)
-- **Gelatin for a turned-out panna cotta**: about **1.1-1.4%** of the base weight (200 bloom). Softer, served in a
+- **Gelatin for a turned-out panna cotta**: about **1.1-1.4%** of the base weight (200 bloom; validate.py accepts 1.0-1.45%). Softer, served in a
   glass: about 0.8-1.0%. Published home recipes range from about 3/4 to 1 teaspoon of powder per cup of dairy;
   our 9 g in about 715 g (1.26%) sits at the firm end because ours are turned out of a dome.
 - Chocolate versions: about 0.8-1.0% (chocolate firms the set). Fruit-purée versions: about 1.2-1.4%.
 - **Bloom water** for powder: 5 times the gelatin weight (9 g -> 45 g).
-- **Sugar**: about 8-11% of the base; cut it when a sweet ingredient goes in (white chocolate, sweetened purée).
+- **Sugar**: about 8-11% of the base (validate.py accepts 4-11.5%, because white chocolate and sweet purées carry sugar of their own); cut it when a sweet ingredient goes in (white chocolate, sweetened purée).
 - Record any new dish's ratios, with sources, in `dishes/<dish>.md` before writing its recipes.
 
 ## 3.5 Gelatin conversions (put one in a Quick Tip on card 01)

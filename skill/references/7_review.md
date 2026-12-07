@@ -18,7 +18,7 @@ python tools/precheck.py content/<dish>.json      # this post: content rules + a
 - Start a **new agent with no shared context** (Agent tool, general-purpose - never a fork of the session that made
   the post). Give it `review/INDEPENDENT_REVIEW.md` and the dish name; it must open every slide image and read every
   line against the content file, the photos, the dish brief and the rules.
-- It writes `reviews/<dish>_<YYYY-MM-DD>.md`: verdict, counts, a findings table (BLOCKER / MAJOR / MINOR) and what it
+- It writes `reviews/<dish>_<YYYY-MM-DD>.md` (round 1) or `reviews/<dish>_<YYYY-MM-DD>_r<N>.md` (round N): verdict, counts, a findings table (BLOCKER / MAJOR / MINOR) and what it
   found correct for each section A-E.
 - Fix every BLOCKER and MAJOR (content file, photos or render), re-run 7.1, and run a fresh review again until the
   verdict is PASS. MINOR items: fix or list them for Albert.

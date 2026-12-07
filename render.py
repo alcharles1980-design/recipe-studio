@@ -208,7 +208,7 @@ def card(c, r, photo, bg):
   <span class="serves">{esc(c['serves'])}</span></div>
   <div class="units"><span></span><span>UK</span><span>US</span></div>
   <div style="margin-top:1px">{base}</div>
-  <div class="sub">Sauce &amp; garnish</div>{sauce}
+  <div class="sub">{html.escape(r.get('sauce_label', 'Sauce & garnish'))}</div>{sauce}
 </div>
 <div style="position:absolute;left:528px;top:866px;width:1px;height:340px;background:rgba(60,45,30,.22)"></div>
 <div class="box" style="position:absolute;left:556px;top:858px;width:464px;height:356px">

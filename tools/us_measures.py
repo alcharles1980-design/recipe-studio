@@ -26,6 +26,22 @@ from pathlib import Path
 TSP_PER_CUP = 48
 # keyword (lower case, first match wins) -> ('cup', grams per cup) | ('tsp', grams per tsp) | ('oz',)
 DENSITY = [
+    # specific names first: the first match wins, so "buttermilk" must come before "butter", "icing sugar" before
+    # "sugar", "cream of tartar" / "cream cheese" before "cream", "condensed milk" before "milk" (audit, 7 Dec 2026).
+    # Sources: King Arthur Baking ingredient weight chart; USDA FoodData Central for liquids.
+    ('cream of tartar', ('tsp', 3.0)),
+    ('cream cheese', ('cup', 227)),
+    ('mascarpone', ('cup', 227)),
+    ('buttermilk', ('cup', 245)),
+    ('condensed milk', ('cup', 306)),
+    ('evaporated milk', ('cup', 252)),
+    ('icing sugar', ('cup', 113)), ('powdered sugar', ('cup', 113)), ("confectioners' sugar", ('cup', 113)),
+    ('brown sugar', ('cup', 213)),
+    ('cocoa', ('cup', 84)),
+    ('cornflour', ('cup', 112)), ('cornstarch', ('cup', 112)),
+    ('plain flour', ('cup', 120)), ('all-purpose flour', ('cup', 120)),
+    ('honey', ('cup', 336)),
+    ('egg', None),
     ('gelatin', ('tsp', 2.9)),
     ('salt', ('tsp', 2.7)),
     ('matcha', ('tsp', 2.0)),
@@ -134,11 +150,15 @@ def us_measure(name, uk):
 
 def fill(path):
     p = Path(path)
+    before = json.loads(p.read_text())
     c = json.loads(p.read_text())
     for r in c['recipes']:
         for key in ('base', 'sauce'):
             r[key] = [[n, uk, us_measure(n, uk)[0]] for n, uk, *_ in r[key]]
-    p.write_text(json.dumps(c, indent=1, ensure_ascii=False))
+    if c == before:                     # never rewrite an unchanged file: its sha256 is what precheck and reviews check
+        print('unchanged', path)
+        return
+    p.write_text(json.dumps(c, indent=2, ensure_ascii=False))   # the content files' own format (catalogue E128)
     print('filled', path)
 
 

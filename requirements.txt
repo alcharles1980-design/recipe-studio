@@ -1,3 +1,7 @@
 huggingface_hub>=0.30
 pillow>=10
 playwright>=1.40
+pyyaml>=6
+opencv-python-headless>=4.8
+numpy>=1.26
+pytest>=8

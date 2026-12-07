@@ -46,6 +46,13 @@ been used on a post.
 - **Tag findings with error ids and `ingest` them**: filing what was learned takes a minute instead of a manual pass.
   (7 Dec 2026)
 
+### Hand-over
+- **A cold-start audit by a fresh agent** (`review/prompts/handover_audit.md`) found 22 gaps that no post review
+  could see: a runbook command that would fail, panna-cotta-only code, missing food-safety rules, stale advice,
+  "auto" claims no test proved. Run one after any big process change and before a new dish. (7 Dec 2026)
+- **Never run a writing command on the post while a review is running** (E128); read-only checks are fine. Do docs
+  and tool work in parallel instead. (7 Dec 2026)
+
 ## Ideas to try next (not yet proven)
 - **A vision-model pre-check of each photo** against its card (garnish identity, count, size, specks), run on Hugging
   Face before the human review, e.g. an open VLM (Qwen2.5-VL) given the garnish line and tip. Could catch E60-E68

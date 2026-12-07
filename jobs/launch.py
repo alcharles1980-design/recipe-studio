@@ -1,7 +1,10 @@
 """Launch / watch / fetch a recipe-studio GPU job on Hugging Face Jobs. The token is read from the local login and
 passed as a job secret; it is never printed.
 
-  python launch.py launch TAG SCRIPT TIMEOUT_S FLAVOR
+  python launch.py launch TAG SCRIPT TIMEOUT_S FLAVOR [SPEC.json] [IMAGE.png ...]
+        SPEC.json -> recipe/<TAG>.json; each IMAGE -> recipe/<TAG>_<file name> (e.g. the base to edit from)
+        e.g. python launch.py launch pannacotta_v7 studio_job.py 720 a100-large pannacotta_v7.json ../results/00_clean_r.png
+        Worst cost = price x timeout (a100-large $2.50 an hour: 720 s = $0.50). Up to $1 needs no approval.
   python launch.py status JOB
   python launch.py logs JOB
   python launch.py fetch TAG DEST
@@ -27,8 +30,11 @@ def launch(tag, script, timeout, flavor, *extras):
         api.upload_file(path_or_fileobj=x, path_in_repo=dest, repo_id=REPO, repo_type='dataset',
                         commit_message=f'recipe job input {tag}')
         names.append(dest)
-    setup = ('pip install -q -U huggingface_hub diffusers transformers accelerate peft sentencepiece protobuf pillow "jinja2>=3.1.6" '
-             '&& python -c "import diffusers; print(diffusers.__version__)"')
+    # diffusers pinned to the version every published photo was made with (0.43.0, logged 7 Dec 2026); the other
+    # versions are printed into the job log - copy them into jobs/GPU_VERSIONS.md when they change.
+    setup = ('pip install -q -U huggingface_hub "diffusers==0.43.0" transformers accelerate peft sentencepiece protobuf pillow '
+             '"jinja2>=3.1.6" && python -c "import diffusers, transformers, accelerate, peft, torch; print(\'versions\', '
+             'diffusers.__version__, transformers.__version__, accelerate.__version__, peft.__version__, torch.__version__)"')
     cmd = ['bash', '-c', f'{setup} && hf download "$REPO" {" ".join(names)} --repo-type dataset --local-dir /work '
                          f'&& cd /work && TAG={tag} python /work/recipe/{tag}.py']
     job = api.run_job(image=IMAGE, command=cmd, flavor=flavor, env={'REPO': REPO, 'TAG': tag},
@@ -58,5 +64,8 @@ def fetch(tag, dest):
 
 
 if __name__ == '__main__':
-    cmd, *args = sys.argv[1:]
-    {'launch': launch, 'status': status, 'logs': logs, 'fetch': fetch}[cmd](*args)
+    cmds = {'launch': launch, 'status': status, 'logs': logs, 'fetch': fetch}
+    if len(sys.argv) < 2 or sys.argv[1] not in cmds:
+        print(__doc__)
+        sys.exit(2)
+    cmds[sys.argv[1]](*sys.argv[2:])

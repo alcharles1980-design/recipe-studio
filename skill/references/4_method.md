@@ -43,6 +43,9 @@ bake with time + doneness cue, cool/chill), still 5 steps.
 - Enzyme fruits: tinned or cooked (2_ingredients.md 2.5).
 - Purée into the hot base: "cool 5 minutes, then whisk in the purée" (validate.py fails without it).
 - Turning out: dip the mould in hot water for about 3 seconds, then invert.
+- Raw egg: pasteurised eggs, or cook the egg mixture to 70 °C (158 °F) with a cue ("until it coats the back of a
+  spoon") (validate.py fails without it, E58).
+- Alcohol: an alcohol-free swap in a tip (E59).
 
 ## 4.4 Quick Tips (the panel on every card)
 - **Exactly 3 tips**, each up to about **80 characters**, each true and actionable.

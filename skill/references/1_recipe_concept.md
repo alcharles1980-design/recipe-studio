@@ -57,7 +57,7 @@ When he is not there, take the default, say which you took at the top of the rep
 ## 1.6 Names, taglines, short names
 - **Title**: two lines. Line 1 the flavour (up to about 16 characters), line 2 the dish name, or the second
   flavour when it has two ("Vanilla Bean &" / "Salted Caramel"). Title case.
-- **Short name** (closing grid): up to 18 characters ("Vanilla & Caramel", "Wild Blueberry").
+- **Short name** (closing grid): up to 18 characters ("Vanilla & Caramel", "Passion Fruit"; name only what the photo shows, E96).
 - **Tagline**: one sentence, up to about 55 characters, sensory and specific to that flavour; every tagline in the
   post different; no claims ("best ever", "healthy", "guilt-free").
 - **Series line** (card kicker): "10 Panna Cotta Variations".

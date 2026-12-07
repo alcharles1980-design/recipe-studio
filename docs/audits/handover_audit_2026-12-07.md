@@ -314,3 +314,33 @@ few of those are not even reported.
 - The ingest-and-check loop guarantees every review finding is filed somewhere.
 - PROMPTS.md is complete and exact for every published photo.
 - The speck gate catches the real specks on the real base.
+
+---
+
+## Resolution (main session, 7 Dec 2026, after the audit)
+
+| Gap | Status | What was done |
+|---|---|---|
+| 1 House style vs a new dish | OPEN - needs Albert | HANDOVER "Open questions" 1; WORKFLOW says to answer it before a second dish |
+| 2 Generic pipeline | PARTLY | Spec modes `--masters-only`, `--clean-only --from`, `--from-image`; `sauce_label` in render; WORKFLOW "second dish" note. `spec_from_content.py` stays in HANDOVER next steps |
+| 3 Raw egg / alcohol / caffeine | FIXED | E58 (FAIL) and E59 (WARN) with validate rules and tests; rules in 2_ingredients 2.5 and 4_method 4.3; caffeine and alcohol in E100 |
+| 4 WORKFLOW step 3 | FIXED | Master PNG uploaded in the launch line; `--clean-only --from`; retouch step with `tools/retouch.py` |
+| 5 Order of work | FIXED | WORKFLOW states one order; `photo_check post` moved after the content step |
+| 6 "auto" overstated | FIXED | Test cases keyed by error id; `errors.py check` requires a tagged case for every auto entry and an auto entry for every tagged case; E41 now auto+review; E03 is a FAIL; precheck fails unaccepted warnings (E93) |
+| 7 Misfiled findings | FIXED | r1#20, r2#11 -> E79; r1#6 -> E10; r4#2 -> E56 (added) |
+| 8 Weak prevent rules | FIXED | E68, E01, E13, E111 rewritten |
+| 9 Stale advice | FIXED | 5_imagery, README, 1_recipe_concept, 3_quantities, SKILL, CHECKLIST, dish brief; E114 + tools/superseded.py + test keep it out |
+| 10 Photo reproducibility | FIXED | tools/retouch.py (reproduces the clean base exactly), assets/pannacotta/RETOUCH.json with every spot; diffusers pinned to 0.43.0, versions logged, jobs/GPU_VERSIONS.md |
+| 11 Gate compliance | FIXED | Confirmation round 6 run after the raspberry change; the exception is an open question for Albert (4) |
+| 12 Open questions | FIXED | HANDOVER "Open questions for Albert"; E115 |
+| 13 Caption stage | OPEN - needs Albert | Open question 5 (caption first or next dish) |
+| 14 Key access for other tools | FIXED | HANDOVER: `hf auth login` / HF_TOKEN for any tool or person |
+| 15 Imagery coverage | OPEN (idea) | Vision-model pre-check in LEARNINGS "ideas", to be costed first |
+| 16 requirements.txt | FIXED | pyyaml, opencv-python-headless, numpy, pytest added |
+| 17 launch.py usage | FIXED | Prints usage (with the extras) when the command is missing or unknown |
+| 18 Stale ids in code | FIXED | E62, E14, E18, E95 in comments |
+| 19 US measures | FIXED | Whole-name densities (icing sugar, buttermilk, condensed and evaporated milk, cream of tartar, cream cheese, mascarpone, cocoa, flours, honey, eggs) ahead of the general ones |
+| 20 PROMPTS.md | FIXED | Each job's KEEP shown; every jobs/spec_*.py read |
+| 21 WORKFLOW step 2 | FIXED | `--masters-only` |
+| 22 Small inconsistencies | FIXED | Round history, test count, report naming, CLAUDE.md reading order, both HF paths of the retouched base |
+New while fixing: E128 (a tool rewrote the content file's format during a review; fill now writes only on a real change).

@@ -9,7 +9,7 @@ A **smooth dome** turned out onto the gold-rim coupe plate, standing in a pool o
 approved photos (D5, D8) the dome is the flat-topped pudding-mould shape; the steps name the mould by size
 (120 ml / ½ cup) so a cook can use any pudding or dariole mould of that size.
 
-## Base formula (serves 6; six 120 ml dome moulds)
+## Base formula (serves 6; six 120 ml (½ cup) moulds)
 | Ingredient | Amount | Why |
 |---|---|---|
 | Heavy cream (35%) | 400 g | richness; 2:1 cream to milk keeps it light, not fatty |
@@ -21,7 +21,7 @@ approved photos (D5, D8) the dome is the flat-topped pudding-mould shape; the st
 Base total about 715-780 g -> 120-130 g per portion (six 120 ml moulds; checked by validate.py, range 110-130 g).
 
 ## Ratio rules (checked 7 Dec 2026)
-- Gelatin 1.1-1.4% for turned-out domes; 0.8-1.0% when chocolate is in (it firms the set); fruit-purée cards
+- Gelatin 1.1-1.4% for turned-out panna cotta (validate.py accepts 1.0-1.45%); 0.8-1.0% when chocolate is in (it firms the set); fruit-purée cards
   1.2-1.4%. Published home recipes run from about 3/4 tsp to 1 tsp powdered gelatin per cup of dairy
   (thegazette.com; cookingclassy.com), the higher end when turning out.
 - Heat to 80-85 °C, do not boil: boiling weakens gelatin (arkansasonline.com, "Pure heaven and so easy to make").

@@ -119,6 +119,15 @@ def metrics_table(revs):
     return '\n'.join(lines)
 
 
+def first_pass_note(revs):
+    notes = []
+    for d in sorted({k[0] for k in revs}):
+        rounds = sorted(r for (dd, r) in revs if dd == d)
+        first = next((r for r in rounds if revs[(d, r)]['verdict'] == 'PASS'), None)
+        notes.append(f"{d}: {len(rounds)} rounds" + (f", first PASS in round {first}" if first else ', no PASS yet'))
+    return 'So far - ' + '; '.join(notes) + '.'
+
+
 def render_md(entries, revs):
     sev = severity_index(revs)
     live = [e for e in entries if not e.get('retired')]
@@ -156,7 +165,7 @@ def render_md(entries, revs):
         '',
         metrics_table(revs),
         '',
-        'Goal: the first review of a new dish passes with no BLOCKER or MAJOR. Panna cotta (the first post) needed 5 rounds.',
+        'Goal: the first review of a new dish passes with no BLOCKER or MAJOR. ' + first_pass_note(revs),
         '',
         f"## Coverage: {len(live)} errors; {caught} caught by a script or tool "
         f"({by_check['auto']} auto, {by_check['auto+review']} auto + look, {by_check['precheck']} precheck, "
@@ -185,6 +194,23 @@ def render_md(entries, revs):
     return '\n'.join(out)
 
 
+def test_cases():
+    """{error id: [(fault, expected text)]} from tests/test_checks.py CATCHES and WARNS."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location('_cases', ROOT / 'tests' / 'test_checks.py')
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    out = defaultdict(list)
+    for eid, fault, _, expect in list(mod.CATCHES) + list(mod.WARNS):
+        out[eid].append((fault, expect))
+    return out
+
+
+def test_files_with(name):
+    """Test files that contain `name` (a test function or case name)."""
+    return [p for p in (ROOT / 'tests').glob('*.py') if name in p.read_text()]
+
+
 def check(entries, revs):
     problems = []
     ids = [e.get('id') for e in entries]
@@ -195,6 +221,13 @@ def check(entries, revs):
     pre = (ROOT / 'tools' / 'precheck.py').read_text()
     tests = '\n'.join(p.read_text() for p in (ROOT / 'tests').glob('*.py'))
     sev = severity_index(revs)
+    cases = test_cases()
+    by_id = {e.get('id'): e for e in entries}
+    for eid, cs in cases.items():
+        if eid not in by_id:
+            problems.append(f'tests tag unknown error id {eid}: {[c[0] for c in cs]}')
+        elif by_id[eid]['check'] not in NEEDS_TEST:
+            problems.append(f"{eid} is proven by tests {[c[0] for c in cs]} - set its check to auto or auto+review")
     covered = defaultdict(list)
     for e in entries:
         miss = [f for f in FIELDS if not e.get(f)]
@@ -211,10 +244,16 @@ def check(entries, revs):
             elif e['rule'] not in (pre if e['check'] == 'precheck' else code):
                 problems.append(f"{e['id']}: rule text not found in tools: {e['rule']!r}")
         if e['check'] in NEEDS_TEST:
-            if not e.get('test'):
-                problems.append(f"{e['id']}: check {e['check']} needs a test")
-            elif e['test'] not in tests:
-                problems.append(f"{e['id']}: test not found in tests/: {e['test']!r}")
+            # proven = a case in tests/test_checks.py tagged with this id, or a named test in a file that cites the id
+            tagged = cases.get(e['id'], [])
+            # (each tagged case passing in pytest proves the check prints its expected text)
+            named = e.get('test')
+            named_ok = bool(named) and any(e['id'] in p.read_text() for p in test_files_with(named))
+            if named and not named_ok:
+                problems.append(f"{e['id']}: test {named!r} not found in a tests/ file that cites {e['id']}")
+            if not tagged and not named_ok:
+                problems.append(f"{e['id']}: check {e['check']} but no test proves it - add a case tagged "
+                                f"'{e['id']}' to CATCHES / WARNS in tests/test_checks.py (or a named test citing the id)")
         for s in e['seen']:
             if s == 'build':
                 continue

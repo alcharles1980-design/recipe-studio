@@ -38,3 +38,9 @@ python tools/us_measures.py fill content/<dish>.json   # add the US column (UK g
 python tools/validate.py content/<dish>.json     # FAIL lines must be fixed; WARN lines must be read
 python render.py content/<dish>.json             # then look at every slide
 ```
+
+## Optional fields (added 7 Dec 2026)
+- `"sauce_label"` on a recipe: the heading of its second list (default "Sauce & garnish"; e.g. "Topping" for a dish
+  with no sauce).
+- `"accepted_warnings"` on the post: `[{"match": "<text in the warning>", "why": "<reason>"}]`. precheck fails any
+  validate.py warning that is not listed here (E93).

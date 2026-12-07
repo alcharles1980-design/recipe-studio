@@ -56,7 +56,20 @@ CLEAN = ('Change only the dessert and its top: make the panna cotta a plain, smo
          'perfectly even colour, and remove everything on top so the top is bare and smooth. Keep the amber caramel '
          'sauce pool exactly as it is.')
 if __name__ == '__main__':
-    if '--chain-clean' in sys.argv:        # python spec_pannacotta.py OUT.json --chain-clean --only 02,03 --seeds 0,1
+    # Modes (see docs/WORKFLOW.md):
+    #   OUT.json                                   masters + covers + edits from the master (first look only)
+    #   OUT.json --masters-only                    masters + covers, no edits (step 2)
+    #   OUT.json --clean-only [--from NAME]        the clean base from the approved master (step 3); launch with the
+    #                                              master PNG as an extra so the job finds recipe/<tag>_<NAME>.png
+    #   OUT.json --from-image NAME [--only 02,03] [--seeds 0,1,2]   all flavours from the retouched base (step 4)
+    #   --chain-clean / --edits-only               older modes, kept so jobs v4 / v3 can be re-made
+    master = sys.argv[sys.argv.index('--from') + 1] if '--from' in sys.argv else spec['edits']['from']
+    if '--masters-only' in sys.argv:
+        spec = {k: spec[k] for k in ('masters', 'covers')}
+    elif '--clean-only' in sys.argv:
+        spec = {'edits': {'from': master, 'keep': KEEP,
+                          'items': [{'name': f'00_clean_s{sd}', 'prompt': CLEAN, 'seed': sd} for sd in (0, 1)]}}
+    elif '--chain-clean' in sys.argv:        # python spec_pannacotta.py OUT.json --chain-clean --only 02,03 --seeds 0,1
         only = sys.argv[sys.argv.index('--only') + 1].split(',') if '--only' in sys.argv else None
         seeds = [int(x) for x in sys.argv[sys.argv.index('--seeds') + 1].split(',')] if '--seeds' in sys.argv else [0]
         items = [{'name': f'00_clean_s{sd}', 'prompt': CLEAN, 'seed': sd} for sd in (0, 1)]
@@ -75,5 +88,6 @@ if __name__ == '__main__':
         spec = {'edits': {'from': spec['edits']['from'], 'keep': KEEP,
                           'items': [dict(it, name=f"{it['name']}_s{sd}", seed=sd) for it in spec['edits']['items'] for sd in seeds]}}
     json.dump(spec, open(sys.argv[1], 'w'), indent=1)
-    print('masters', len(spec.get('masters', [])), 'covers', len(spec.get('covers', [])), 'edits', len(spec['edits']['items']))
-    print(spec['edits']['items'][0]['prompt'] + ' ' + KEEP)
+    eds = spec.get('edits', {}).get('items', [])
+    print('masters', len(spec.get('masters', [])), 'covers', len(spec.get('covers', [])), 'edits', len(eds),
+          f"(from {spec['edits']['from']})" if eds else '')

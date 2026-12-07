@@ -26,10 +26,11 @@
   what: Some garnishes never come out right however the prompt is worded (coconut chips -> rings and brain texture;
     lime zest -> chives or a dill sprig; wild blueberries -> cultivated size; peeler shavings -> tempered tubes, loops
     or a plaque). Each one cost 1-3 retake rounds and kept the card and the photo out of step.
-  prevent: Choose garnishes from the "renders well" list in 5_imagery 5.5 (whole or halved berries, raspberries, one
-    mint leaf, mango cubes, halved pistachios, snapped chocolate shards, chocolate-coated beans "smooth all over",
-    caramel shard, flaky salt, passion fruit pulp, toasted desiccated coconut, cocoa dust). For anything new, test it
-    with 3 seeds before writing the card around it.
+  prevent: Choose garnishes from the render list in 5_imagery 5.5a (whole or halved berries, raspberries, one mint leaf,
+    mango cubes, halved pistachios, snapped chocolate shards, chocolate-coated beans "smooth all over", caramel shard,
+    flaky salt, passion fruit pulp, a light dusting of cocoa). Toasted desiccated coconut renders only "fine at phone
+    size" (rice-like at 2x, accepted twice) - pick it only if that is acceptable. For anything new, test it with 3 seeds
+    before writing the card around it.
   check: review
   seen: [pannacotta r1#4, pannacotta r1#5, pannacotta r2#1, pannacotta r2#9, pannacotta r2#12]
   ref: 5_imagery.md 5.5
@@ -40,18 +41,16 @@
   prevent: Use tinned or cooked fruit, say so in the list line ("Mango purée (tinned)") and explain it in a step or tip.
   check: auto
   rule: "with gelatin: the list must say tinned/cooked"
-  test: raw enzyme fruit
   seen: [build]
   ref: 2_ingredients.md 2.5
 - id: E03
   stage: concept
   title: No ratio rules for a new dish
-  what: Without RULES for the dish, validate.py cannot check set, sweetness or portion, so ratio errors reach review.
+  what: Without RULES for the dish, validate.py cannot check set, sweetness or portion, so ratio errors reach review. A FAIL since the audit (a warning let a dish with no rules pass).
   prevent: Write the dish brief (dishes/<dish>.md) with sourced ratio ranges and add them to RULES in tools/validate.py
     before writing any card.
   check: auto
   rule: no ratio rules for
-  test: no ratio rules for the dish
   seen: [build]
   ref: 1_recipe_concept.md
 - id: E04
@@ -74,8 +73,7 @@
     line's amount ("Matcha 5 g" + "keep a pinch of the sauce's matcha back").
   check: auto+review
   rule: "no garnish: no"
-  test: no garnish at all
-  seen: [pannacotta r1#1, pannacotta r1#3, pannacotta r1#4, pannacotta r1#19, pannacotta r3#5]
+  seen: [pannacotta r1#1, pannacotta r1#3, pannacotta r1#4, pannacotta r1#19, pannacotta r3#5, pannacotta r1#6]
   ref: 2_ingredients.md 2.4
 - id: E11
   stage: ingredients
@@ -85,7 +83,6 @@
   prevent: Keep one master name per ingredient (2_ingredients 2.7) and copy it, never retype it.
   check: auto
   rule: one ingredient, several names
-  test: two names
   seen: [pannacotta r1#16, pannacotta r2#8]
   ref: 2_ingredients.md 2.4
 - id: E12
@@ -96,7 +93,6 @@
     SYNONYMS in tools/validate.py.
   check: auto+review
   rule: two names for one ingredient
-  test: vanilla pod vs bean
   seen: [pannacotta r2#8, pannacotta r3#11]
   ref: 4_method.md 4.1
 - id: E13
@@ -105,10 +101,10 @@
   what: Chocolate stirred in whole (not "chopped") melts unevenly; one card says "purée, sieved" and another sieves in
     a tip only.
   prevent: Every ingredient that is chopped, sieved, melted, toasted or split says so after a comma in its line, the same
-    way on every card.
+    way on every card. If the name then passes 24 characters (E17), shorten the name part, never the preparation
+    ("White chocolate, chopped" fits).
   check: auto+review
   rule: "but its list line does not say ', sieved'"
-  test: sieved in tip, not in list
   seen: [pannacotta r1#17, pannacotta r2#3, pannacotta r3#12]
   ref: 2_ingredients.md 2.1
 - id: E14
@@ -118,7 +114,6 @@
   prevent: Garnish lines start "Fresh ..." (or another word) when the fruit is also an ingredient.
   check: auto
   rule: starts two lines of the
-  test: same word starts two garnish lines
   seen: [pannacotta r4#9]
   ref: 2_ingredients.md 2.1
 - id: E15
@@ -136,7 +131,6 @@
   prevent: Tick every list line against a step or tip when writing the method.
   check: auto
   rule: not mentioned in the method or tips
-  test: base item never used
   seen: [build]
   ref: 2_ingredients.md 2.4
 - id: E17
@@ -146,7 +140,6 @@
   prevent: Combine garnish lines, drop optional extras; never shrink the type.
   check: auto
   rule: (max 6)
-  test: seven base lines
   seen: [build]
   ref: 2_ingredients.md 2.3
 - id: E18
@@ -157,7 +150,6 @@
   prevent: Every purée the cook makes gets a tip "Blend N g (US) <fruit>; sieve for the purée."
   check: auto
   rule: how much fruit to blend
-  test: sieved purée with no fruit amount
   seen: [pannacotta r4#8]
   ref: 2_ingredients.md 2.4
 - id: E19
@@ -168,7 +160,6 @@
     blueberry 0.78, strawberry 0.85, cherry 0.80), rounded up.
   check: auto
   rule: g sieved purée
-  test: too little fruit for the purée
   seen: [pannacotta r5#1]
   ref: 3_quantities.md 3.4
 
@@ -180,7 +171,6 @@
   prevent: Work the gelatin from the dish brief's % of the base; when a flavour needs less, add a set_note saying why.
   check: auto
   rule: of base (range
-  test: gelatin far too low
   seen: [pannacotta r1#19]
   ref: 3_quantities.md 3.4
 - id: E21
@@ -190,7 +180,6 @@
   prevent: Fix the mould size and count first; base total = count x portion (110-130 g for 120 ml); adjust milk.
   check: auto
   rule: portion
-  test: portion too big
   seen: [pannacotta r1#15]
   ref: 3_quantities.md 3.3
 - id: E22
@@ -200,7 +189,6 @@
   prevent: Water = 5 x gelatin powder (sheets - soak and squeeze, no measured water).
   check: auto
   rule: bloom water
-  test: bloom water not 5x gelatin
   seen: [build]
   ref: 3_quantities.md 3.5
 - id: E23
@@ -210,7 +198,6 @@
   prevent: Sugar % of base from the dish brief.
   check: auto
   rule: "% of base (range"
-  test: sugar too high
   seen: [build]
   ref: 3_quantities.md 3.4
 - id: E24
@@ -220,7 +207,6 @@
   prevent: Never type US measures - run python tools/us_measures.py fill content/<dish>.json after every list edit.
   check: auto
   rule: no US measure for
-  test: missing US measure
   seen: [build]
   ref: 3_quantities.md 3.7
 - id: E25
@@ -230,7 +216,6 @@
   prevent: Same as E24 - the tool fills them; never edit the US column by hand.
   check: auto
   rule: tool gives
-  test: US measure changed by hand
   seen: [build]
   ref: 3_quantities.md 3.7
 - id: E26
@@ -240,7 +225,6 @@
   prevent: Every gram figure in text is followed by its US amount in brackets ("120 g (½ cup)").
   check: auto
   rule: grams without a US measure in text
-  test: grams in a tip without US
   seen: [build]
   ref: 3_quantities.md 3.7
 - id: E27
@@ -250,7 +234,6 @@
   prevent: Get the US amount from python tools/us_measures.py (us_measure(name, "N g")) before writing it into text.
   check: auto
   rule: US amount in text
-  test: US amount in a tip differs from the tool
   seen: [build]
   ref: 3_quantities.md 3.7
 - id: E28
@@ -260,7 +243,6 @@
   prevent: 'Always "80–85 °C (176–185 °F)".'
   check: auto
   rule: °C without °F
-  test: °C without °F
   seen: [build]
   ref: 3_quantities.md 3.1
 - id: E29
@@ -270,7 +252,6 @@
   prevent: 'UK column: "400 g", "1", "1 lime", "to finish" only.'
   check: auto
   rule: quantity format
-  test: bad quantity format
   seen: [build]
   ref: 3_quantities.md 3.1
 - id: E30
@@ -309,7 +290,6 @@
   prevent: 'Every caramel step says "slowly whisk in ..." or a tip warns it spits.'
   check: auto
   rule: hot caramel without
-  test: hot caramel, no warning
   seen: [pannacotta r1#7]
   ref: 4_method.md 4.3
 - id: E41
@@ -317,9 +297,8 @@
   title: A warm or hot ingredient with no heating cue
   what: '"Pour the hot cream" when no step heats it; cold cream or cooled espresso into caramel seizes and spits more.'
   prevent: 'Every liquid that must be hot says how ("steaming"), in the step where it is used ("both steaming").'
-  check: auto
+  check: auto+review
   rule: heating cue
-  test: cold liquid into caramel
   seen: [pannacotta r1#13, pannacotta r2#4, pannacotta r3#3]
   ref: 4_method.md 4.1
 - id: E42
@@ -329,7 +308,6 @@
   prevent: '"Off the heat, stir in the gelatin; cool 5 minutes, then whisk in the purée."'
   check: auto
   rule: purée into the hot base with no cooling
-  test: purée into hot base
   seen: [pannacotta r1#8]
   ref: 4_method.md 4.2
 - id: E43
@@ -339,7 +317,6 @@
   prevent: 'Every cooling has minutes: "cool 15 minutes".'
   check: auto
   rule: with no time
-  test: cool with no time
   seen: [pannacotta r1#14]
   ref: 4_method.md 4.1
 - id: E44
@@ -349,7 +326,6 @@
   prevent: The sauce step ENDS with "cool N minutes", after the last thing goes in.
   check: auto
   rule: hot sauce with no cooling time
-  test: cooling before the last addition
   seen: [pannacotta r2#5, pannacotta r3#2]
   ref: 4_method.md 4.1
 - id: E45
@@ -359,7 +335,6 @@
   prevent: Every 80-85 °C step ends "Do not boil." (same words on every card).
   check: auto
   rule: without 'Do not boil.'
-  test: no Do not boil
   seen: [pannacotta r1#12]
   ref: 4_method.md 4.1
 - id: E46
@@ -402,7 +377,6 @@
   prevent: Copy the standard skeleton (4_method 4.2) for steps 1-4.
   check: auto+review
   rule: (moulds/portions) to match
-  test: method never says 6
   seen: [pannacotta r1#12]
   ref: 4_method.md 4.2
 - id: E51
@@ -436,7 +410,6 @@
   prevent: One stage per step; up to about 110 characters.
   check: auto
   rule: must be 5
-  test: step too long
   seen: [build]
   ref: 4_method.md 4.1
 
@@ -448,7 +421,6 @@
   prevent: Three tips, up to about 80 characters, each unique in the post.
   check: auto
   rule: same tip on cards
-  test: same tip on two cards
   seen: [build]
   ref: 4_method.md 4.4
 - id: E56
@@ -459,7 +431,7 @@
   prevent: Choose the photo first, then write the garnish line and tip from what it shows; if the card's method is
     fixed, retake the photo instead. Never leave them disagreeing.
   check: review
-  seen: [pannacotta r1#4, pannacotta r2#1, pannacotta r3#1]
+  seen: [pannacotta r1#4, pannacotta r2#1, pannacotta r3#1, pannacotta r4#2]
   ref: 4_method.md 4.4
 - id: E57
   stage: tips
@@ -470,6 +442,26 @@
   seen: [pannacotta r4#3]
   ref: 4_method.md 4.4
 
+- id: E58
+  stage: method
+  title: Raw or lightly cooked egg
+  what: Raw egg (classic tiramisu, mousse) can carry salmonella; risky for pregnant, young, old and ill readers.
+  prevent: Use pasteurised eggs and say so in the line ("Egg yolks (large, pasteurised)"), or cook the egg mixture to
+    70 °C (158 °F) in a step (sabayon, custard). Add the caption note (E100).
+  check: auto
+  rule: "raw egg: say 'pasteurised'"
+  seen: [build]
+  ref: 4_method.md 4.3
+- id: E59
+  stage: ingredients
+  title: Alcohol with no swap or note
+  what: Rum, Marsala or liqueur in a recipe many readers make for children or avoid for faith or health reasons.
+  prevent: A tip gives an alcohol-free swap ("leave it out, or use the same weight of coffee"); the caption says it
+    contains alcohol (E100).
+  check: auto
+  rule: contains alcohol
+  seen: [build]
+  ref: 2_ingredients.md 2.5
 # -------------------------------------------------------------------------------------------------- imagery
 - id: E60
   stage: imagery
@@ -545,7 +537,10 @@
   stage: imagery
   title: Dusting runs down the sides
   what: A sifted pinch shows as a thick crust over the top and dots down the sides.
-  prevent: '"a very light, thin, sifted dusting on the flat top surface only, the sides smooth and clean".'
+  prevent: 'No wording tried has given a clean sifted dusting (v4, v6, v7: crust and dots down the sides). Plan garnishes
+    without a dusting where you can; if the card needs one, accept a light texture at phone size and say so in the
+    report, or retouch the sides. Wording that came closest: "a very light, thin, sifted dusting on the flat top surface
+    only, the sides smooth and clean".'
   check: review
   seen: [pannacotta r1#3, pannacotta r2#10, pannacotta r3#6, pannacotta r4#4]
   ref: 5_imagery.md 5.5
@@ -606,7 +601,7 @@
   what: Vanilla seed specks and the vanilla garnish carry into every other flavour.
   prevent: Make a CLEAN base first (specks and garnish removed), retouch it (E62), edit every flavour from it.
   check: process
-  seen: [build]
+  seen: [build, pannacotta r1#20, pannacotta r2#11]
   ref: 5_imagery.md 5.5
 - id: E80
   stage: prompts
@@ -658,7 +653,6 @@
   prevent: Title 2 lines, short up to 18 characters, tagline up to 56.
   check: auto
   rule: chars (aim <=
-  test: step too long
   seen: [build]
   ref: 6_content_file.md
 - id: E90
@@ -671,6 +665,35 @@
   seen: [build]
   ref: 7_review.md
 
+- id: E91
+  stage: layout
+  title: A photo file is missing
+  what: The slide renders without its photo, or the render stops.
+  prevent: Copy every pick into assets/<dish>/ and record it in SOURCES.md before writing its card's "photo" field.
+  check: auto
+  rule: photo not found
+  seen: [build]
+  ref: 6_content_file.md
+- id: E92
+  stage: layout
+  title: The cover's count differs from the cards
+  what: '"10" on the cover with 9 cards in the post.'
+  prevent: Set the cover number from the number of recipes, last.
+  check: auto
+  rule: "recipes"
+  seen: [build]
+  ref: 6_content_file.md
+- id: E93
+  stage: layout
+  title: A warning nobody read passes the gate
+  what: validate.py warnings did not stop precheck, so a real problem could pass as "only a warning".
+  prevent: Fix every warning, or add it to the content file's "accepted_warnings" with the reason; precheck fails any
+    other warning.
+  check: auto
+  rule: unaccepted warning
+  test: test_precheck_fails_an_unaccepted_warning
+  seen: [build]
+  ref: 7_review.md
 # ----------------------------------------------------------------------------------------------------- copy
 - id: E95
   stage: copy
@@ -679,7 +702,6 @@
   prevent: Write the tagline last, from the final photo and list.
   check: auto+review
   rule: tagline repeats the word
-  test: tagline repeats a word
   seen: [pannacotta r4#10]
   ref: 6_content_file.md
 - id: E96
@@ -697,7 +719,6 @@
   prevent: Each tagline names its own flavour.
   check: auto
   rule: repeated
-  test: repeated tagline
   seen: [build]
   ref: 6_content_file.md
 
@@ -705,8 +726,8 @@
 - id: E100
   stage: caption
   title: Allergens missing or wrong
-  what: Milk, nuts (pistachio), soy lecithin in chocolate, and gelatin (not vegetarian) must be stated exactly - no
-    more, no less (E66).
+  what: Milk, nuts (pistachio), soy lecithin in chocolate, egg, gluten, alcohol, caffeine, and gelatin (not vegetarian)
+    must be stated exactly - no more, no less (E66).
   prevent: Build the allergen line from the lists, card by card; "contains gelatin, not vegetarian".
   check: pending
   seen: [build]
@@ -750,7 +771,9 @@
   stage: review
   title: A fix brings an old fault back
   what: Giving the white chocolate its own line dropped the matcha dust line that round 1 had fixed.
-  prevent: After every fix, re-run validate and precheck; every review follows up every finding of the round before.
+  prevent: After every fix, diff the content file against the last reviewed version (git diff) and re-read every line
+    touched AND its neighbours on that card (a removed or merged line is the usual regression); give the diff to the
+    confirmation reviewer. validate.py alone cannot see a dropped garnish line.
   check: process
   seen: [pannacotta r3#5]
   ref: 7_review.md
@@ -772,6 +795,28 @@
   seen: [pannacotta r2#15]
   ref: 7_review.md
 
+- id: E114
+  stage: review
+  title: Superseded advice left in the instructions
+  what: A doc still recommended peeler shavings, lime zest wisps and "no specks" after reviews proved them wrong; the next
+    agent would repeat the mistake.
+  prevent: When a review proves advice wrong, rewrite it everywhere and add the old wording to SUPERSEDED in
+    tools/superseded.py, so a test fails if it comes back.
+  check: tool
+  rule: SUPERSEDED
+  test: test_no_superseded_advice_in_the_instructions
+  seen: [build]
+  ref: 7_review.md
+- id: E115
+  stage: review
+  title: A question for Albert left unanswered in a report
+  what: Reviews twice said "ask Albert" (dome vs pudding shape; accepting photo polish) and no answer was recorded, so
+    every new agent meets the same open point.
+  prevent: Every "ask Albert" or "accept with Albert" goes into HANDOVER "Open questions for Albert" the same day; his
+    answer becomes a D-row and the question is closed.
+  check: process
+  seen: [pannacotta r1#21, pannacotta r2#15]
+  ref: HANDOVER.md
 # -------------------------------------------------------------------------------------------------- process
 - id: E120
   stage: process
@@ -838,3 +883,15 @@
   check: process
   seen: [build]
   ref: render.py
+- id: E128
+  stage: process
+  title: A tool rewrites a file with no change in its data
+  what: us_measures.py fill rewrote content/pannacotta.json with different indentation while a reviewer was checking
+    its sha256 against precheck; the data was identical but the hash was not.
+  prevent: Tools write a file only when its data changed, in the file's own format; never run a writing command on the
+    post while a review of it is running (read-only checks are fine).
+  check: auto
+  rule: never rewrite an unchanged file
+  test: test_fill_leaves_an_unchanged_file_alone
+  seen: [build]
+  ref: docs/WORKFLOW.md

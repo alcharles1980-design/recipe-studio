@@ -1,4 +1,4 @@
-"""Speck scanner (error catalogue E42): finds lone dark dots on a smooth dessert, ignores a clean one."""
+"""Speck scanner (error catalogue E62): finds lone dark dots on a smooth dessert, ignores a clean one."""
 import sys
 from pathlib import Path
 
@@ -38,3 +38,13 @@ def test_a_dusted_texture_is_not_reported_as_specks():
         x, y = int(rng.integers(700, 1100)), int(rng.integers(390, 470))
         cv2.circle(img, (x, y), 1, (60, 120, 60), -1)
     assert len(specks(img)) <= 3
+
+
+def test_retouch_removes_specks_and_reports_spots():
+    """E62 / E70: the retouch tool removes the specks it is given and returns the spots it used."""
+    from retouch import retouch
+    img = smooth_base()
+    for x, y in ((766, 413), (1098, 447)):
+        cv2.circle(img, (x, y), 2, (40, 40, 40), -1)
+    out, used, _ = retouch(img, [(764, 411, 4), (1100, 449, 4)])
+    assert specks(out) == [] and len(used) == 2

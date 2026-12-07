@@ -63,6 +63,8 @@ seed 0, edited from `00_clean_s0`:
 Change only the dessert, its sauce and its garnish. The dessert becomes a dark chocolate panna cotta with a smooth, satin cocoa-brown surface and a perfectly even colour. The sauce pool becomes glossy dark chocolate sauce, the same size and shape. Replace everything on top with four or five small, short, flaky dark chocolate shavings with soft irregular edges, as made by pulling a vegetable peeler along a bar, and a pinch of flaky sea salt.
 ```
 
+KEEP clause: same as the house style above.
+
 **03_pistachio.jpg** - job `pannacotta_v6`, image `edits/03_pistachio_s0.png` - from the retouched clean base 00_clean_r
 
 seed 0, edited from `00_clean_r`:
@@ -70,6 +72,8 @@ seed 0, edited from `00_clean_r`:
 ```
 Change only the dessert, its sauce and its garnish. The dessert becomes a pistachio panna cotta in a soft, muted, natural pistachio green with a perfectly smooth, even colour. The sauce pool becomes pale green pistachio cream sauce, the same size and shape. Replace everything on top with a small scatter of roughly chopped natural roasted pistachio kernels, about a teaspoon: matte, unglazed, irregular pieces with dull green and pale-yellow centres and thin papery purple-brown skin on some edges.
 ```
+
+KEEP clause: same as the house style above.
 
 **04_espresso.jpg** - job `pannacotta_v7`, image `edits/04_espresso_s1.png` - from the retouched clean base 00_clean_r
 
@@ -79,6 +83,8 @@ seed 1, edited from `00_clean_r`:
 Change only the dessert, its sauce and its garnish. The dessert becomes an espresso panna cotta in a soft cafe-au-lait coffee colour with a perfectly smooth, even colour. The sauce pool becomes glossy dark espresso caramel sauce, the same size and shape. Replace everything on top with four small chocolate-coated coffee beans, each smooth all over with a glossy dark chocolate shell, slightly oval, grouped just off centre, each only about one fifth of the width of the top, and a light dusting of cocoa powder.
 ```
 
+KEEP clause: same as the house style above.
+
 **05_coconut.jpg** - job `pannacotta_v7`, image `edits/05_coconut_a_s1.png` - from the retouched clean base; coconut only, no zest
 
 seed 1, edited from `00_clean_r`:
@@ -86,6 +92,8 @@ seed 1, edited from `00_clean_r`:
 ```
 Change only the dessert, its sauce and its garnish. The dessert becomes a coconut panna cotta, pure snow white, satin-smooth with a perfectly even colour. The sauce pool becomes glossy pale golden coconut caramel sauce, the same size and shape. Replace everything on top with a small, neat pinch of fine, dry, golden-brown toasted desiccated coconut shreds, as fine as grated parmesan, on the centre of the top.
 ```
+
+KEEP clause: same as the house style above.
 
 **06_mango.jpg** - job `pannacotta_v3`, image `edits/06_mango_s0.png` - from the master
 
@@ -95,6 +103,8 @@ seed 0, edited from `01_vanilla_s7`:
 Change only the dessert, its sauce and its garnish. The dessert becomes a mango panna cotta in a soft pastel mango yellow with a perfectly smooth, even colour. The sauce pool becomes glossy bright orange mango coulis, the same size and shape. Replace everything on top with three small neat cubes of fresh mango and one tiny mint leaf.
 ```
 
+KEEP clause: same as the house style above.
+
 **07_matcha.jpg** - job `pannacotta_v7`, image `edits/07_matcha_s0.png` - from the retouched clean base
 
 seed 0, edited from `00_clean_r`:
@@ -102,6 +112,8 @@ seed 0, edited from `00_clean_r`:
 ```
 Change only the dessert, its sauce and its garnish. The dessert becomes a matcha panna cotta in a soft natural matcha green with a perfectly smooth, even colour. The sauce pool becomes glossy deep green matcha sauce, the same size and shape. Replace everything on top with a very light, thin, sifted dusting of matcha powder on the flat top surface only, the sides smooth and clean, and one small, thin, flat, irregular snapped piece of plain white chocolate lying flat on the top.
 ```
+
+KEEP clause: same as the house style above.
 
 **08_raspberry.jpg** - job `pannacotta_v4`, image `edits/08_raspberry_s0.png` - from clean base; 3 specks inpainted (OpenCV)
 
@@ -111,6 +123,8 @@ seed 0, edited from `00_clean_s0`:
 Change only the dessert, its sauce and its garnish. The dessert becomes a raspberry panna cotta in a soft natural raspberry pink with a perfectly smooth, even, uniform colour. The sauce pool becomes glossy ruby-red raspberry coulis, the same size and shape. Replace everything on top with two fresh raspberries and one tiny mint leaf.
 ```
 
+KEEP clause: same as the house style above.
+
 **09_passionfruit.jpg** - job `pannacotta_v3`, image `edits/09_passionfruit_s0.png` - from the master
 
 seed 0, edited from `01_vanilla_s7`:
@@ -118,6 +132,8 @@ seed 0, edited from `01_vanilla_s7`:
 ```
 Change only the dessert, its sauce and its garnish. The dessert becomes a passion fruit panna cotta, ivory white, satin-smooth with a perfectly even colour. The sauce pool becomes glossy golden-yellow passion fruit sauce dotted with black passion fruit seeds, the same size and shape. Replace everything on top with a small dollop of glossy passion fruit pulp with its black seeds sitting on top of the dome, and no spoon.
 ```
+
+KEEP clause: same as the house style above.
 
 **10_blueberry.jpg** - job `pannacotta_v4`, image `edits/10_blueberry_s0.png` - from clean base; 3 specks inpainted (OpenCV)
 
@@ -127,6 +143,8 @@ seed 0, edited from `00_clean_s0`:
 Change only the dessert, its sauce and its garnish. The dessert becomes a wild blueberry panna cotta in a soft natural lilac-purple with a perfectly smooth, even, uniform colour. The sauce pool becomes glossy deep violet blueberry compote with a few small wild blueberries, the same size and shape. Replace everything on top with a few small, pea-sized wild blueberries with a matte dusty bloom and one tiny mint leaf.
 ```
 
+KEEP clause: same as the house style above.
+
 Edit bases used (each flavour photo is an edit of one of these):
 
 - `01_vanilla_s7` (job `pannacotta_v3`) - the vanilla master (v3 edits, before the clean base)
@@ -134,13 +152,14 @@ Edit bases used (each flavour photo is an edit of one of these):
 - `00_clean_r` (job `pannacotta_v6`)
 - `00_clean_r` (job `pannacotta_v7`)
 
-### The clean-base prompt (turns the vanilla master into a plain base for every other flavour)
+### Clean-base prompt for pannacotta (`jobs/spec_pannacotta.py`: turns the master into a plain base)
 
 ```
 Change only the dessert and its top: make the panna cotta a plain, smooth, uniform ivory-white with a perfectly even colour, and remove everything on top so the top is bare and smooth. Keep the amber caramel sauce pool exactly as it is.
 ```
 
-Then retouch it until `python tools/photo_check.py base` says BASE PASS (catalogue E62).
+Then retouch it (`tools/retouch.py`, spots logged in assets/<dish>/RETOUCH.json) until
+`python tools/photo_check.py base` says BASE PASS (catalogue E62).
 
 ## 3. Reviewer launch prompts (`review/prompts/`)
 
@@ -148,6 +167,7 @@ Give the whole brief `review/INDEPENDENT_REVIEW.md` to a fresh agent with one of
 
 - `review/prompts/confirmation_review.md`: Prompt: confirmation review (after any change to a post that already passed)
 - `review/prompts/full_review.md`: Prompt: full independent review (round 1, and every re-review after a FAIL)
+- `review/prompts/handover_audit.md`: Prompt: cold-start hand-over audit (after any big change to the process, and before starting a new dish)
 
 ## 4. Instructions any agent must read
 

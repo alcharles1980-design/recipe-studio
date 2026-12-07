@@ -46,6 +46,12 @@ and with the photo: everything used is listed, everything listed is used, and wh
 - **Acidic purées can split hot cream**: let the base cool about 5 minutes before whisking them in.
 - **Chocolate and cocoa butter firm the set**; white chocolate also adds sugar.
 - **Low-fat and plant milks set softer**; adjust the setting agent or say "serve in glasses".
+- **Raw or lightly cooked egg** (tiramisu, mousse): pasteurised eggs, named in the line ("Egg yolks (large,
+  pasteurised)"), or a step that cooks the egg mixture to 70 °C (158 °F). validate.py fails otherwise (E58).
+- **Alcohol** (Marsala, rum, liqueur): a tip with an alcohol-free swap; the caption says it contains alcohol
+  (validate.py warns otherwise, E59). Caffeine (espresso, matcha) is also named in the caption (E100).
+- **New ingredient?** `tools/us_measures.py` raises on a name it does not know: add its density from King Arthur's
+  weight chart or USDA, more specific names above general ones (E32).
 
 ## 2.6 Allergens and diet (for the caption, not the card)
 - Note the main allergens of the post in the caption: milk, nuts (and which), eggs, gluten, sesame, soy.
