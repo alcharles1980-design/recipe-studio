@@ -1,0 +1,71 @@
+"""Automated pre-post check for one post (run before the independent review; both must pass before posting).
+
+  python tools/precheck.py content/pannacotta.json
+
+1. Content rules: tools/validate.py (ratios, formats, °C/°F, UK + US measures, lists vs method, enzyme fruits).
+2. Assets: every photo the content names exists; the cover photo exists.
+3. Render: re-renders all slides; FAIL on any text that still overflows; slide count = recipes + 2; 1080 x 1440 each.
+4. Writes slides/<dish>/precheck.json (verdict, findings, content hash) for the independent reviewer.
+Exit code 1 on FAIL.
+"""
+import hashlib
+import io
+import json
+import sys
+from contextlib import redirect_stdout
+from datetime import datetime, timezone
+from pathlib import Path
+
+from PIL import Image
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / 'tools'))
+
+
+def main(content_path):
+    content_path = Path(content_path)
+    c = json.loads(content_path.read_text())
+    fails, warns = [], []
+
+    import validate
+    validate.out = {'FAIL': [], 'WARN': [], 'OK': []}
+    validate.check(content_path)
+    fails += [f'content: {x}' for x in validate.out['FAIL']]
+    warns += [f'content: {x}' for x in validate.out['WARN']]
+
+    photo_dir = ROOT / c['photos']
+    for f in [c['cover']['photo']] + [r['photo'] for r in c['recipes']]:
+        if not (photo_dir / f).exists():
+            fails.append(f'assets: missing {f}')
+
+    import render
+    buf = io.StringIO()
+    with redirect_stdout(buf):
+        files = render.render(content_path)
+    log = buf.getvalue()
+    for line in log.splitlines()[1:]:
+        (fails if 'STILL OVERFLOWS' in line else warns).append(f'render: {line.strip()}')
+    want = len(c['recipes']) + 2
+    if len(files) != want:
+        fails.append(f'render: {len(files)} slides, expected {want}')
+    for f in files:
+        if Image.open(f).size != (1080, 1440):
+            fails.append(f'render: {f.name} is not 1080 x 1440')
+
+    verdict = 'FAIL' if fails else 'PASS'
+    out = {'verdict': verdict, 'content': str(content_path), 'content_sha256': hashlib.sha256(content_path.read_bytes()).hexdigest(),
+           'checked_at': datetime.now(timezone.utc).isoformat(timespec='seconds'), 'slides': [f.name for f in files],
+           'fails': fails, 'warnings': warns}
+    dest = files[0].parent / 'precheck.json'
+    dest.write_text(json.dumps(out, indent=1, ensure_ascii=False))
+    print(f'PRECHECK {verdict}: {len(fails)} fail, {len(warns)} warning -> {dest.relative_to(ROOT)}')
+    for x in fails:
+        print('  FAIL', x)
+    for x in warns:
+        print('  warn', x)
+    return 1 if fails else 0
+
+
+if __name__ == '__main__':
+    sys.exit(main(sys.argv[1]))

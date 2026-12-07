@@ -19,6 +19,7 @@ Review images for each step are in `docs/review/`.
 | D12 | 7 Dec 2026 02:25 | **Save everything in the repo so another AI can pick up and keep updating the skill** | HANDOVER.md, this file, skill/SKILL.md |
 | D13 | 7 Dec 2026 02:27 | **Rename the "Chef's Notes" panel to "Quick Tips"** | Albert said "Quick Tip"; plural used because each card has three tips. Label set by `tips_label` in the content file (default "Quick Tips") |
 | D14 | 7 Dec 2026 02:39 | **Quote both measurements, UK and US, side by side on the recipe cards** | Ingredient lists have UK (grams) and US (cups / tbsp / tsp; oz for chocolate) columns; counts and "to finish" span both; temperatures already °C with °F; grams in tips get the US measure in brackets. Conversions by `tools/us_measures.py` (USDA, King Arthur chart, Knox), checked by `tools/validate.py` |
+| D15 | 7 Dec 2026 02:44 | **Every recipe post is tested and cross-checked by an independent agent before posting, so nothing is missing**; keep the skill in the repo up to date | `tests/` + `tools/precheck.py` (automated), `review/INDEPENDENT_REVIEW.md` (fresh agent brief), reports in `reviews/`; skill Section 7 |
 
 ## Defaults chosen by Claude, not yet confirmed by Albert
 

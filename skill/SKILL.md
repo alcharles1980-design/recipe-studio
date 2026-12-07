@@ -3,7 +3,7 @@ name: easy-recipes-post
 description: Turn a dish name into a finished Easy Recipes Made Simple Instagram carousel (photos, recipe cards, slides) using Albert's recipe-studio repo.
 ---
 
-# Easy Recipes Made Simple: dish -> Instagram carousel (v0.3, 7 Dec 2026)
+# Easy Recipes Made Simple: dish -> Instagram carousel (v0.4, 7 Dec 2026)
 
 Use when Albert names a dish for his recipe account (@easy_recipes_simple) - "do tiramisu", "next post:
 cheesecake" - or asks to change the recipes, photos or slides. The source of truth is the private repo
@@ -18,6 +18,8 @@ section per part of a post; each points to its reference file with the full rule
    theme A fonts, Quick Tips, cover badges) changes only when Albert asks.
 4. **Spend.** GPU runs up to $1 go ahead; above that, state the cost and wait for his yes.
 5. **Phone-first reporting.** Standout first, short lines, contact sheets.
+6. **Nothing is posted unchecked.** Every post passes the automated tests AND an independent agent's cross-check
+   (Section 7) before it goes to Albert for publishing.
 
 ## Section 0 - Set up (once per workspace)
 Attach and clone the repo (`add_repo` alcharles1980-design / recipe-studio, push), `register_repo_root`;
@@ -81,12 +83,22 @@ Gate: Albert has approved the set and picked the cover.
   "STILL OVERFLOWS" by shortening text, not by shrinking the design; look at every slide.
 - Upload the slides to Hugging Face `recipe/posts/<dish>/`.
 
-## Section 7 - Caption, hashtags, alt text (to build next)
+## Section 7 - Test and independent review (every post, mandatory) -> `references/7_review.md`
+- `python -m pytest -q tests/` and `python tools/precheck.py content/<dish>.json` -> must end `PRECHECK PASS`.
+- Then a **fresh agent with no shared context** (Agent tool, general-purpose, not a fork) reviews the post with
+  `review/INDEPENDENT_REVIEW.md`: it opens every slide and cross-checks slides <-> content <-> photos <-> rules
+  (completeness, ingredients vs method vs photo, quantities and US conversions, food safety, house rules).
+- Report saved as `reviews/<dish>_<date>.md`. Fix every BLOCKER and MAJOR, re-run, re-review until PASS.
+- Any new kind of fault found: add a test and a validate.py rule so it is caught automatically next time.
+Gate: precheck PASS + independent review PASS, both saved in the repo.
+
+## Section 8 - Caption, hashtags, alt text (to build next)
 Rules in `docs/CHECKLIST.md` sections 5-6: searchable first line, flavour list matching the slides, technique
 points, save prompt, a question, up to 5 hashtags, allergens and "contains gelatin"; alt text for every slide.
 
-## Section 8 - Deliver and record
-- Send Albert the contact sheet, the cover and one card; all slides as files when he wants to post.
+## Section 9 - Deliver and record
+- Only after Section 7 passes: send Albert the contact sheet, the cover and one card, the review verdict, and all
+  slides as files when he wants to post.
 - Remind him: Instagram's AI label ON when posting.
 - Commit content, dish brief, assets and docs; push. New decision -> DECISIONS.md; new lesson -> the reference file
   it belongs to; status -> HANDOVER.md.

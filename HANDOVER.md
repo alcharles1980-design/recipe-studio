@@ -24,6 +24,7 @@ Albert works from an Android phone, often by voice. Keep messages short, show co
 | Skill (dish -> post) | **v0.2: sections 0-8 + reference files** | `skill/SKILL.md`, `skill/references/1-6`, `dishes/` |
 | Content checker | **Done** (ratios, formats, °F, US measures, lists vs method, enzyme fruits) | `tools/validate.py` |
 | UK + US measures | **Done** (D14): US column generated and checked | `tools/us_measures.py` |
+| Post gate: tests + independent review | **Done** (D15) | `tests/`, `tools/precheck.py`, `review/INDEPENDENT_REVIEW.md`, `reviews/` |
 | Generic spec builder (any dish) | To build | today `jobs/spec_pannacotta.py` is panna-cotta specific |
 
 ## 3. Next steps, in order
@@ -73,3 +74,6 @@ About $1.70 of GPU time on 7 Dec 2026: five look tests (~$1.00), panna cotta set
   imagery, content file); keep it in step with the code. The account copy is a .skill package built from this folder.
 - `dishes/<dish>.md` - the dish brief (base formula, ratios with sources, flavour table).
 - `tools/validate.py` - checks a content file before rendering.
+- `tools/precheck.py` - the automated pre-post check (content + assets + render) -> `slides/<dish>/precheck.json`.
+- `tests/test_checks.py` - proves the checks pass a good post and catch every known fault (`python -m pytest -q tests/`).
+- `review/INDEPENDENT_REVIEW.md` - the brief for the independent reviewer agent; its reports go in `reviews/`.

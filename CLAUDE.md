@@ -19,5 +19,8 @@ asking), `skill/SKILL.md` (the dish -> post process), `README.md` (pipeline, com
 - Albert reads on his phone: report standout results first, short lines, contact sheets for review.
 - Slides: theme A (Playfair Display + EB Garamond), 1080 x 1440; tips panel = "Quick Tips"; cover shows Recipe
   Cards, Easy / time / cards badges and a swipe cue; ingredient lists show UK (grams) and US measures side by side.
+- **Every post is tested and independently reviewed before it goes to Albert for posting** (D15):
+  `python -m pytest -q tests/`, `python tools/precheck.py content/<dish>.json` (PASS), then a fresh agent with
+  `review/INDEPENDENT_REVIEW.md` -> `reviews/<dish>_<date>.md` (PASS). Fix and repeat until both pass.
 - Keep `HANDOVER.md` status, `DECISIONS.md` and `skill/SKILL.md` up to date at the end of every working session.
 - Commits end with the `Co-Authored-By` and `Claude-Session` lines; push after every change.

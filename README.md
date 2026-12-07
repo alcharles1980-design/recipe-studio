@@ -51,6 +51,11 @@ python sheet.py OUT.jpg COLS W H FILES...                 # contact sheet for re
 - `jobs/spec_pannacotta.py` - the first dish: ten panna cotta flavours.
 - `jobs/gen_test*.py` - the look tests that led to the house style (kept for reference).
 
+## Test and review (every post)
+
+`python -m pytest -q tests/`, then `python tools/precheck.py content/<dish>.json` (must PASS), then an independent
+agent reviews with `review/INDEPENDENT_REVIEW.md` and writes `reviews/<dish>_<date>.md`. See `skill/references/7_review.md`.
+
 ## Check the content
 
 `python tools/validate.py content/pannacotta.json` - FAIL must be fixed, WARN must be read. Rules:

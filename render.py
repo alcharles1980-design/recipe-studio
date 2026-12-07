@@ -146,9 +146,9 @@ body{{position:relative;color:{b['ink']};{font('body')};-webkit-font-smoothing:a
 .h{{{font('label')};font-weight:600;font-size:{px(20, 'label')};letter-spacing:.3em;text-transform:uppercase}}
 .serves{{{font('italic')};font-size:{px(20, 'italic')};color:{b['muted']};letter-spacing:.02em}}
 .sub{{{font('label')};font-size:{px(14, 'label')};letter-spacing:.26em;text-transform:uppercase;color:{b['gold']};
-  margin:12px 0 2px}}
+  margin:9px 0 1px}}
 .row{{display:grid;grid-template-columns:1fr 60px 124px;column-gap:10px;align-items:baseline;
-  font-size:{px(20.5, 'body')};line-height:{px(27, 'body')};border-bottom:1px solid rgba(60,45,30,.13);padding:0 2px}}
+  font-size:{px(20.5, 'body')};line-height:{px(25.5, 'body')};border-bottom:1px solid rgba(60,45,30,.13);padding:0 2px}}
 .row .uk{{text-align:right;white-space:nowrap}}
 .row .us{{text-align:right;white-space:nowrap;color:{b['muted']};font-size:{px(18.5, 'body')}}}
 .row .both{{grid-column:2 / 4;text-align:right;white-space:nowrap}}
@@ -203,7 +203,7 @@ def card(c, r, photo, bg):
 <div class="abs title fit1" style="top:242px;font-size:{px(58, 'display')}">{esc(t2)}</div>
 <div class="abs tag fit1" style="top:316px;font-size:{px(27, 'italic')};padding:0 90px">{esc(r['tagline'])}</div>
 <div class="photo" style="top:358px;height:486px;background-image:url('{photo}');background-position:center 52%"></div>
-<div class="box" style="position:absolute;left:62px;top:858px;width:436px;height:356px">
+<div class="box" style="position:absolute;left:62px;top:856px;width:436px;height:360px">
   <div style="display:flex;justify-content:space-between;align-items:baseline"><span class="h">Ingredients</span>
   <span class="serves">{esc(c['serves'])}</span></div>
   <div class="units"><span></span><span>UK</span><span>US</span></div>
@@ -261,7 +261,7 @@ def closing(c, th, bg):
 <div class="abs foot" style="top:1392px">{esc(BRAND['name'])}</div>"""
 
 
-FIT_JS = """
+FIT_JS = r"""
 () => {
   const warn = [];
   document.querySelectorAll('.fit1').forEach(el => {
@@ -270,7 +270,7 @@ FIT_JS = """
     const max = el.classList.contains('abs') ? 1080 - 120 : el.parentElement.clientWidth;
     const width = () => { const r = document.createRange(); r.selectNodeContents(el); return r.getBoundingClientRect().width; };
     while (width() > max && n < 40) { fs *= 0.97; el.style.fontSize = fs + 'px'; n++; }
-    if (n) warn.push('shrunk one-line text: ' + el.textContent.trim().slice(0, 40) + ' x' + n);
+    if (n) warn.push('shrunk one-line text: ' + el.textContent.trim().replace(/\s+/g, ' ').slice(0, 40) + ' x' + n);
   });
   document.querySelectorAll('.badges').forEach(el => {
     if (el.scrollWidth > el.clientWidth + 1) warn.push('BADGES TOO WIDE');
@@ -284,8 +284,8 @@ FIT_JS = """
       });
       n++;
     }
-    if (n) warn.push('shrunk box text x' + n + ': ' + el.textContent.trim().slice(0, 30));
-    if (el.scrollHeight > el.clientHeight + 1) warn.push('STILL OVERFLOWS: ' + el.textContent.trim().slice(0, 30));
+    if (n) warn.push('shrunk box text x' + n + ': ' + el.textContent.trim().replace(/\s+/g, ' ').slice(0, 30));
+    if (el.scrollHeight > el.clientHeight + 1) warn.push('STILL OVERFLOWS: ' + el.textContent.trim().replace(/\s+/g, ' ').slice(0, 30));
   });
   return warn;
 }"""

@@ -1,0 +1,24 @@
+{
+ "verdict": "PASS",
+ "content": "content/pannacotta.json",
+ "content_sha256": "69e525c0ed906c5a415821c2d13aa85288bc29e8bab2faee7bf84e52805b47c6",
+ "checked_at": "2026-12-07T07:45:39+00:00",
+ "slides": [
+  "01_cover.png",
+  "02_vanilla.png",
+  "03_chocolate.png",
+  "04_pistachio.png",
+  "05_espresso.png",
+  "06_coconut.png",
+  "07_mango.png",
+  "08_matcha.png",
+  "09_raspberry.png",
+  "10_passionfruit.png",
+  "11_blueberry.png",
+  "12_closing.png"
+ ],
+ "fails": [],
+ "warnings": [
+  "content: card 02: gelatin 0.85% of base (range 1.0-1.45%) - set_note: dark chocolate firms the set, so less gelatin (0.8-1.0%)"
+ ]
+}
