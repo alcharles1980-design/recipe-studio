@@ -51,7 +51,12 @@ For every card, write the photo plan from the recipe, never the other way round:
 - Describe garnish the way the card says to make it: "small, thin, loosely curled shavings, as made with a
   vegetable peeler" (not "curls", which gave tempered tubes and a chocolate plaque); "one thin, irregular, snapped
   shard of plain white chocolate" (not "a shard", which gave a thick embossed block).
-- Coconut chips: "flat, thin, gently curved toasted coconut chips, golden-brown at the edges" (else rings).
+- Coconut chips never came out right (rings, crisps, brain texture): use toasted desiccated coconut, "a small, neat
+  sprinkle". Small wild berries also fail (they come out cultivated-size): call them blueberries.
+- Chocolate-coated coffee beans: "small ... smooth, glossy, dark chocolate shell, slightly oval, each about one fifth
+  of the width of the top" (else truffle-sized balls or plain roasted beans).
+- Non-vanilla flavours: edit from a CLEAN base (vanilla master with specks and garnish removed), never straight from
+  the vanilla master (`spec_pannacotta.py --chain-clean`).
 - Garnish quantity in the photo must fit the listed amount per serving (a few pieces, not a heap).
 
 ## 5.6 Quality check - every image, pass or redo

@@ -1,0 +1,33 @@
+{
+ "edits": {
+  "from": "00_clean_s0",
+  "keep": "Keep everything else exactly the same: the same smooth dome shape and size, the same gold-rimmed plate, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.",
+  "items": [
+   {
+    "name": "05_coconut_s0",
+    "seed": 0,
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes a coconut panna cotta, pure snow white, satin-smooth with a perfectly even colour. The sauce pool becomes glossy pale golden coconut caramel sauce, the same size and shape. Replace everything on top with a small, neat sprinkle of golden toasted desiccated coconut on the centre of the top and a little finely grated bright green lime zest."
+   },
+   {
+    "name": "05_coconut_s1",
+    "seed": 1,
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes a coconut panna cotta, pure snow white, satin-smooth with a perfectly even colour. The sauce pool becomes glossy pale golden coconut caramel sauce, the same size and shape. Replace everything on top with a small, neat sprinkle of golden toasted desiccated coconut on the centre of the top and a little finely grated bright green lime zest."
+   },
+   {
+    "name": "05_coconut_s2",
+    "seed": 2,
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes a coconut panna cotta, pure snow white, satin-smooth with a perfectly even colour. The sauce pool becomes glossy pale golden coconut caramel sauce, the same size and shape. Replace everything on top with a small, neat sprinkle of golden toasted desiccated coconut on the centre of the top and a little finely grated bright green lime zest."
+   },
+   {
+    "name": "04_espresso_s0",
+    "seed": 0,
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes an espresso panna cotta in a soft cafe-au-lait coffee colour with a perfectly smooth, even colour. The sauce pool becomes glossy dark espresso caramel sauce, the same size and shape. Replace everything on top with exactly four small chocolate-covered espresso beans with a smooth, glossy, dark chocolate shell, slightly oval, each about one fifth of the width of the top, and a light dusting of cocoa powder."
+   },
+   {
+    "name": "04_espresso_s1",
+    "seed": 1,
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes an espresso panna cotta in a soft cafe-au-lait coffee colour with a perfectly smooth, even colour. The sauce pool becomes glossy dark espresso caramel sauce, the same size and shape. Replace everything on top with exactly four small chocolate-covered espresso beans with a smooth, glossy, dark chocolate shell, slightly oval, each about one fifth of the width of the top, and a light dusting of cocoa powder."
+   }
+  ]
+ }
+}

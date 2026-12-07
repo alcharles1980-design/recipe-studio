@@ -22,7 +22,7 @@ FLAVOURS = [  # v3 (7 Dec 2026): photo plans written from the recipes after the 
      'exactly four small, oval, glossy chocolate-coated coffee beans, each the size of a coffee bean, and a light dusting of cocoa powder.'),
     ('05_coconut', 'a coconut panna cotta, pure snow white, satin-smooth with a perfectly even colour',
      'glossy pale golden coconut caramel sauce',
-     'three thin, flat, golden toasted coconut chips with smooth surfaces and light-brown edges, leaning on the top, and a few fine, short threads of dark-green lime zest.'),
+     'a small, neat sprinkle of golden toasted desiccated coconut on the centre of the top and a little finely grated bright green lime zest.'),
     ('06_mango', 'a mango panna cotta in a soft pastel mango yellow with a perfectly smooth, even colour',
      'glossy bright orange mango coulis', 'three small neat cubes of fresh mango and one tiny mint leaf.'),
     ('07_matcha', 'a matcha panna cotta in a soft natural matcha green with a perfectly smooth, even colour',
@@ -33,9 +33,9 @@ FLAVOURS = [  # v3 (7 Dec 2026): photo plans written from the recipes after the 
     ('09_passionfruit', 'a passion fruit panna cotta, ivory white, satin-smooth with a perfectly even colour',
      'glossy golden-yellow passion fruit sauce dotted with black passion fruit seeds',
      'a small dollop of glossy passion fruit pulp with its black seeds sitting on top of the dome, and no spoon.'),
-    ('10_blueberry', 'a wild blueberry panna cotta in a soft natural lilac-purple with a perfectly smooth, even, uniform colour',
-     'glossy deep violet blueberry compote with a few small wild blueberries',
-     'a few small, pea-sized wild blueberries with a matte dusty bloom and one tiny mint leaf.'),
+    ('10_blueberry', 'a blueberry panna cotta in a soft natural lilac-purple with a perfectly smooth, even, uniform colour',
+     'glossy deep violet blueberry compote with a few whole blueberries',
+     'a few fresh blueberries with a natural bloom and one tiny mint leaf.'),
 ]
 
 spec = {

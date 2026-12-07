@@ -12,7 +12,7 @@ Grams per US measure (checked 7 Dec 2026):
 - liquids: USDA FoodData Central household weights - heavy cream 238 g/cup, whole milk 244 g/cup, water 237 g/cup;
   canned coconut milk 241 g/cup and lemon/lime juice 14 g/tbsp (King Arthur Ingredient Weight Chart)
 - solids: King Arthur Ingredient Weight Chart - granulated sugar 198-200 g/cup, butter 113 g per 8 tbsp, pistachio
-  paste 78 g per 1/4 cup, shelled pistachios 60 g per 1/2 cup, large coconut flakes 60 g/cup, raspberries 120 g/cup,
+  paste 78 g per 1/4 cup, shelled pistachios 60 g per 1/2 cup, large coconut flakes 60 g/cup, desiccated coconut 85 g/cup, raspberries 120 g/cup,
   blueberries 140-170 g/cup, matcha 12 g per 2 tbsp, Diamond Crystal kosher salt 8 g/tbsp
 - powdered gelatin: Knox 7 g envelope = 2 1/4-2 1/2 tsp -> about 2.9 g/tsp (9 g = 1 tbsp)
 - fruit purées and passion fruit pulp: about 1.0-1.05 g/ml -> 240-250 g/cup
@@ -32,6 +32,7 @@ DENSITY = [
     ('lemon juice', ('cup', 224)), ('lime juice', ('cup', 224)),
     ('pistachio paste', ('cup', 312)),
     ('pistachio', ('cup', 120)),
+    ('desiccated coconut', ('cup', 85)),
     ('coconut chips', ('cup', 60)),
     ('coconut milk', ('cup', 241)),
     ('chocolate coffee beans', None),

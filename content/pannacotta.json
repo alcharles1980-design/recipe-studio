@@ -338,7 +338,7 @@
     "Panna Cotta"
    ],
    "short": "Coconut & Lime",
-   "tagline": "Tropical coconut with toasted chips and lime.",
+   "tagline": "Tropical coconut with toasted coconut and lime.",
    "base": [
     [
      "Coconut milk (full-fat)",
@@ -383,9 +383,9 @@
      "⅓ cup + 1 tbsp"
     ],
     [
-     "Coconut chips, toasted",
+     "Desiccated coconut",
      "10 g",
-     "2 tbsp + 2 tsp"
+     "2 tbsp"
     ],
     [
      "Lime zest",
@@ -402,7 +402,7 @@
    ],
    "notes": [
     "Shake the tin well: full-fat coconut milk gives the creamiest set.",
-    "Toast the coconut chips in a dry pan for 2 minutes until golden.",
+    "Toast the desiccated coconut in a dry pan, stirring, 1–2 minutes until golden.",
     "Zest only the green skin, not the bitter white pith."
    ]
   },
@@ -705,10 +705,10 @@
    "n": "10",
    "photo": "10_blueberry.jpg",
    "title": [
-    "Wild Blueberry",
+    "Blueberry",
     "Panna Cotta"
    ],
-   "short": "Wild Blueberry",
+   "short": "Blueberry",
    "tagline": "Soft lilac cream with a blueberry compote.",
    "base": [
     [
@@ -727,7 +727,7 @@
      "⅓ cup"
     ],
     [
-     "Wild blueberry purée",
+     "Blueberry purée",
      "150 g",
      "½ cup + 2 tbsp"
     ],
@@ -744,7 +744,7 @@
    ],
    "sauce": [
     [
-     "Wild blueberries",
+     "Blueberries",
      "150 g",
      "1 cup"
     ],
@@ -759,7 +759,7 @@
      "2 tsp"
     ],
     [
-     "Wild blueberries, mint",
+     "Blueberries, mint",
      "to finish",
      "to finish"
     ]
@@ -772,7 +772,7 @@
     "For the compote, simmer the berries, sugar and lemon 5 minutes, until some burst; cool 20 minutes."
    ],
    "notes": [
-    "Wild blueberries give the deepest colour; frozen are fine.",
+    "Wild blueberries give the deepest colour, but any blueberries work.",
     "Sieve the purée well so the lilac cream stays perfectly smooth.",
     "Serve the compote cool, with a few berries on top."
    ]

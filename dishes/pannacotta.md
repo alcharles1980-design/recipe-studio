@@ -43,9 +43,9 @@ Base total about 715-780 g -> 120-130 g per portion (six 120 ml moulds; checked 
 | 02 | Dark chocolate | milk 180, sugar 50, + 100 g 70% chocolate (chopped), gelatin 7 | chocolate sauce | peeler shavings, sea salt | satin cocoa-brown, dark pool |
 | 03 | Pistachio | milk 170, + 70 g pistachio paste | pistachio cream | chopped pistachios | muted natural green |
 | 04 | Espresso | milk 160, sugar 75, + 60 g espresso | espresso caramel | 4 chocolate-coated coffee beans each, cocoa dust | café-au-lait, near-black pool |
-| 05 | Coconut & lime | coconut milk 400 + cream 200, lime zest | coconut caramel | toasted coconut chips, zest | snow white, pale gold pool |
+| 05 | Coconut & lime | coconut milk 400 + cream 200, lime zest | coconut caramel | toasted desiccated coconut, lime zest | snow white, pale gold pool |
 | 06 | Mango | cream 350, milk 100, sugar 60, + 200 g TINNED mango purée (raw mango stops the set), gelatin 10 | mango coulis | mango cubes, mint | pastel yellow, orange pool |
 | 07 | Matcha | sugar 75, + 8 g matcha | matcha sauce | matcha dust, one thin white chocolate shard | soft matcha green, deep green pool |
 | 08 | Raspberry | milk 100, + 150 g sieved purée (after 5 min cooling), gelatin 10 | raspberry coulis | raspberries, mint | soft pink, ruby pool |
 | 09 | Passion fruit & white chocolate | sugar 40, + 60 g chopped white chocolate, gelatin 8 (1.07%: white chocolate firms a little) | passion fruit sauce with seeds | pulp with seeds | ivory, golden pool with black seeds |
-| 10 | Wild blueberry | milk 100, + 150 g sieved purée (after 5 min cooling), gelatin 10 | blueberry compote | blueberries, mint | soft lilac, deep violet pool |
+| 10 | Blueberry | milk 100, + 150 g sieved purée (after 5 min cooling), gelatin 10 | blueberry compote | blueberries, mint | soft lilac, deep violet pool |
