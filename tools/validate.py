@@ -1,0 +1,181 @@
+"""Check a post's content file against the skill's rules (skill/references/2-6).
+
+  python tools/validate.py content/pannacotta.json
+
+FAIL = must fix before rendering. WARN = read it and decide. Exit code 1 if anything FAILs.
+Ranges for the setting agent, sugar and portion come from RULES (per dish; panna cotta first).
+"""
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+
+RULES = {  # per dish: dishes/<dish>.md explains each range
+    'panna cotta': {'gelatin_pct': (1.0, 1.45), 'sugar_pct': (4.0, 11.5), 'portion_g': (105, 140),
+                    'bloom_water_x': 5},
+}
+ENZYME_FRUITS = ['pineapple', 'kiwi', 'mango', 'papaya', 'fig', 'guava', 'ginger']
+SAFE_WORDS = ['tinned', 'canned', 'cooked', 'simmer', 'boil', 'heat the purée', 'heated']
+STOP = {'heavy', 'whole', 'fresh', 'dark', 'white', 'cold', 'warm', 'hot', 'full', 'fat', 'full-fat', 'culinary',
+        'grade', 'bloom', 'sieved', 'split', 'chopped', 'toasted', 'flaky', 'sea', 'shards', 'curls', 'wild', 'pulp'}
+QTY = re.compile(r'^(\d+(\.\d+)?\s?(g|kg|ml)|\d+½?|½|\d+ (lime|lemon|orange|large|medium|small)s?|to finish)$')
+
+out = {'FAIL': [], 'WARN': [], 'OK': []}
+
+
+def say(level, where, msg):
+    out[level].append(f'{where}: {msg}')
+
+
+def grams(q):
+    m = re.match(r'^(\d+(\.\d+)?)\s?g$', q.strip())
+    return float(m.group(1)) if m else None
+
+
+def words(name):
+    base = re.sub(r'\(.*?\)', ' ', name.lower()).replace(',', ' ').replace('&', ' ')
+    return [w.rstrip('s') for w in re.findall(r"[a-zéè\-]+", base) if len(w) > 3 and w not in STOP]
+
+
+def check(path):
+    c = json.loads(Path(path).read_text())
+    rules = RULES.get(c.get('dish', '').lower(), {})
+    if not rules:
+        say('WARN', 'dish', f"no ratio rules for '{c.get('dish')}' in RULES - add them with the dish brief")
+    for k in ('dish', 'series', 'serves', 'photos', 'cover', 'recipes', 'closing'):
+        if k not in c:
+            say('FAIL', 'file', f'missing field {k}')
+    if out['FAIL']:
+        return
+    photo_dir = ROOT / c['photos']
+    cv = c['cover']
+    for k in ('photo', 'number', 'title', 'script', 'label', 'subtitle', 'meta', 'swipe'):
+        if k not in cv:
+            say('FAIL', 'cover', f'missing {k}')
+    if len(cv.get('meta', [])) != 3:
+        say('FAIL', 'cover', 'meta must have 3 badges (Easy, time, cards)')
+    if not (photo_dir / cv.get('photo', '')).exists():
+        say('FAIL', 'cover', f"photo not found: {cv.get('photo')}")
+    if len(cv.get('subtitle', '')) > 52:
+        say('WARN', 'cover', f"subtitle {len(cv['subtitle'])} chars (aim <= 50)")
+    n_rec = len(c['recipes'])
+    if cv.get('number') != str(n_rec):
+        say('FAIL', 'cover', f"number {cv.get('number')} but {n_rec} recipes")
+    serves = re.search(r'\d+', c['serves'])
+    serves = int(serves.group()) if serves else None
+    seen = {'short': set(), 'tagline': set(), 'notes': {}}
+    all_degrees_ok = True
+    for i, r in enumerate(c['recipes'], 1):
+        w = f"card {r.get('n', i)}"
+        if r.get('n') != f'{i:02d}':
+            say('FAIL', w, f"numbering: expected {i:02d}")
+        if not (photo_dir / r.get('photo', '')).exists():
+            say('FAIL', w, f"photo not found: {r.get('photo')}")
+        # names
+        if len(r.get('title', [])) != 2:
+            say('FAIL', w, 'title must be 2 lines')
+        for t in r.get('title', []):
+            if len(t) > 18:
+                say('WARN', w, f"title line '{t}' {len(t)} chars (aim <= 16; it will shrink)")
+        for k, lim in (('short', 18), ('tagline', 56)):
+            v = r.get(k, '')
+            if len(v) > lim:
+                say('WARN', w, f"{k} {len(v)} chars (aim <= {lim})")
+            if v.lower() in seen[k]:
+                say('FAIL', w, f"{k} repeated: '{v}'")
+            seen[k].add(v.lower())
+        # lists
+        base, sauce = r.get('base', []), r.get('sauce', [])
+        if not 1 <= len(base) <= 6:
+            say('FAIL', w, f'base has {len(base)} lines (max 6)')
+        if len(sauce) > 4:
+            say('FAIL', w, f'sauce & garnish has {len(sauce)} lines (max 4)')
+        for name, q in base + sauce:
+            if len(name) > 26:
+                say('WARN', w, f"ingredient name '{name}' {len(name)} chars (aim <= 24)")
+            if not QTY.match(q.strip()):
+                say('FAIL', w, f"quantity format '{q}' for {name}")
+        # method and tips
+        method, notes = r.get('method', []), r.get('notes', [])
+        if len(method) != 5:
+            say('FAIL', w, f'method has {len(method)} steps (must be 5)')
+        if len(notes) != 3:
+            say('FAIL', w, f'Quick Tips has {len(notes)} (must be 3)')
+        for s in method:
+            if len(s) > 102:
+                say('WARN', w, f'step {len(s)} chars (aim <= 100): {s[:40]}...')
+        for s in notes:
+            if len(s) > 84:
+                say('WARN', w, f'tip {len(s)} chars (aim <= 80): {s[:40]}...')
+            seen['notes'].setdefault(s.lower(), []).append(r['n'])
+        for s in method + notes:
+            for m in re.finditer(r'°C', s):
+                if '°F' not in s[m.end():m.end() + 20]:
+                    say('FAIL', w, f"°C without °F: '{s[:50]}...'")
+                    all_degrees_ok = False
+        text = ' '.join(method + notes).lower()
+        for name, q in base:
+            ws = words(name)
+            if ws and not any(x in text for x in ws):
+                say('WARN', w, f"base item '{name}' not mentioned in the method or tips")
+        for name, q in sauce:
+            ws = words(name)
+            if q != 'to finish' and ws and not any(x in text for x in ws):
+                say('WARN', w, f"sauce item '{name}' not mentioned in the method or tips")
+        # enzyme fruits
+        names = ' '.join(n.lower() for n, _ in base)
+        for f in ENZYME_FRUITS:
+            if f in names and 'gelatin' in names:
+                line = next(n.lower() for n, _ in base if f in n.lower())
+                safe_line = any(s in line for s in SAFE_WORDS)
+                safe_tip = any(f in t.lower() and any(s in t.lower() for s in SAFE_WORDS) for t in notes + method)
+                if not (safe_line and safe_tip):
+                    say('FAIL', w, f"{f} with gelatin: the list must say tinned/cooked and a tip or step must explain it")
+        # ratios
+        g_list = [(n, grams(q)) for n, q in base]
+        total = sum(g for _, g in g_list if g)
+        gel = next((g for n, g in g_list if 'gelatin' in n.lower() and g), None)
+        water = next((g for n, g in g_list if 'water' in n.lower() and g), None)
+        sugar = next((g for n, g in g_list if n.lower().startswith('sugar') and g), None)
+        if rules and total:
+            if gel:
+                pct = 100 * gel / total
+                lo, hi = rules['gelatin_pct']
+                if not lo <= pct <= hi:
+                    lvl = 'WARN' if r.get('set_note') else 'FAIL'
+                    say(lvl, w, f"gelatin {pct:.2f}% of base (range {lo}-{hi}%)"
+                        + (f" - set_note: {r['set_note']}" if r.get('set_note') else ' - add set_note if intended'))
+                if water and abs(water - gel * rules['bloom_water_x']) > 2:
+                    say('WARN', w, f"bloom water {water:g} g, expected about {gel * rules['bloom_water_x']:g} g")
+            if sugar:
+                sp = 100 * sugar / total
+                lo, hi = rules['sugar_pct']
+                if not lo <= sp <= hi:
+                    say('WARN', w, f'sugar {sp:.1f}% of base (range {lo}-{hi}%)')
+            if serves:
+                por = total / serves
+                lo, hi = rules['portion_g']
+                if not lo <= por <= hi:
+                    say('WARN', w, f'portion {por:.0f} g (range {lo}-{hi} g)')
+            say('OK', w, f"base {total:g} g, portion {total / serves:.0f} g" if serves else f'base {total:g} g'
+                + (f", gelatin {100 * gel / total:.2f}%" if gel else ''))
+            if gel:
+                out['OK'][-1] += f", gelatin {100 * gel / total:.2f}%, sugar {100 * (sugar or 0) / total:.1f}%"
+        if serves and not any(f'{serves} ' in s for s in method):
+            say('WARN', w, f'method never says {serves} (moulds/portions) to match "{c["serves"]}"')
+    for s, cards in seen['notes'].items():
+        if len(cards) > 1:
+            say('WARN', 'tips', f"same tip on cards {', '.join(cards)}: {s[:50]}...")
+    if all_degrees_ok:
+        say('OK', 'temperatures', 'every °C has its °F')
+
+
+if __name__ == '__main__':
+    check(sys.argv[1])
+    for lvl in ('FAIL', 'WARN', 'OK'):
+        for line in out[lvl]:
+            print(f'{lvl:4s}  {line}')
+    print(f"\n{len(out['FAIL'])} FAIL, {len(out['WARN'])} WARN")
+    sys.exit(1 if out['FAIL'] else 0)

@@ -1,0 +1,67 @@
+# 5. Imagery: the photos
+
+Goal: every photo looks like one shoot, matches its recipe exactly, and is safe to post (licence, AI label).
+
+## 5.1 House style (locked - DECISIONS D4-D6; prompts only in `jobs/house_style.py`)
+- Seamless plain warm ivory-cream background and tabletop of the same colour, no props.
+- Camera about 35 degrees above the table; the plate a wide oval, centred, filling about 85% of the width.
+- Soft diffused daylight from the upper left; a soft natural shadow under the plate.
+- **Plate: wide shallow ivory porcelain coupe plate with a thin gold rim** (every dish).
+- **Serving form: smooth dome** for panna cotta; each new dish defines its form in `dishes/<dish>.md`.
+- The dessert stands in a wide, even, glossy pool of its sauce; a small, precise garnish on top.
+- **Covers: the whole dessert, untouched - no spoon, no bite.**
+- Hyper-real, Michelin-style restraint, but a garnish a home cook can copy.
+
+## 5.2 Shot list per post
+| Shot | Size | How many | Model |
+|---|---|---|---|
+| Master = card 01 flavour | 1792 x 896 (2:1) | 3 seeds | Z-Image-Turbo, 9 steps |
+| Covers (card 01 flavour, whole) | 1440 x 1152 (5:4) | 4 seeds | Z-Image-Turbo |
+| Cards 02-N | 1792 x 896 | 1 each (+ retries) | Qwen-Image-Edit-2511 + Lightning 8 steps, edited from the master |
+
+Editing from one master keeps plate, light and angle identical across the post.
+
+## 5.3 The photo must match the recipe
+For every card, write the photo plan from the recipe, never the other way round:
+- **Dessert look**: colour the ingredients would really give (150 g raspberry purée in about 800 g cream = soft
+  pink, not magenta), texture (satin, glossy), and "no specks" unless the recipe has vanilla seeds.
+- **Sauce**: the sauce in the list, its real colour and gloss.
+- **Garnish**: exactly the garnish line(s) of the list - same items, small count (1-3 elements).
+- Nothing in the photo that is not in the recipe; nothing in the garnish line that is missing from the photo.
+
+## 5.4 Prompt anatomy
+- **Master** (`house_style.master_prompt(dessert, sauce, garnish, extra)`):
+  "A dessert: {form + flavour + colour + texture}, {plate}. It stands in a wide, even, glossy pool of {sauce}...
+  {garnish}" + camera and format text from house_style.
+- **Edit** (`house_style.edit_prompt(dessert_look, sauce, garnish)` + KEEP):
+  "Change only the dessert, its sauce and its garnish. The dessert becomes {look}. The sauce pool becomes {sauce},
+  the same size and shape. Replace everything on top with {garnish}" + "Keep everything else exactly the same..."
+- **Cover extra**: "The dessert is whole and untouched, with no spoon or cutlery anywhere in the frame."
+
+## 5.5 Prompt lessons (add new ones as they are learned)
+- Say what you want; leave out what you don't. Negations backfire ("not crossed" gave crossed vanilla pods).
+- No camera or lens hardware words (they put cameras in the picture).
+- "A spoonful of ..." adds a spoon: say "a small dollop ... on top".
+- Chopped nuts: "roughly chopped ... irregular green and pale-yellow shards with a little skin" (else peas).
+- Fruit-coloured desserts keep vanilla specks unless the look says "no specks".
+- Natural colours: "soft, muted, natural ... (not neon)".
+
+## 5.6 Quality check - every image, pass or redo
+- [ ] Same form and size as the master; dome smooth and intact.
+- [ ] Gold-rim plate, cream background, same angle and light.
+- [ ] Sauce pool even and the right colour; garnish matches the list.
+- [ ] Colour natural and right for the ingredients; no specks unless vanilla.
+- [ ] No extra objects (spoons, cameras, hands, props), no text, no warped shapes or doubled garnish.
+- [ ] Cover: whole dessert, no spoon, no bite.
+Redo a failed card with a new seed (about 15 s); after 3 tries, reword the prompt and record the lesson.
+
+## 5.7 Run, review, store
+- Spec -> `python jobs/launch.py launch TAG jobs/studio_job.py 900 a100-large SPEC.json` (about $0.20; worst case
+  $0.63). Over $1: ask Albert first.
+- Contact sheet with `jobs/sheet.py`; send it to Albert with the cover options; he picks the cover.
+- Approved set -> `assets/<dish>/NN_<short>.jpg` (JPEG quality 92) and `cover.jpg`; full PNGs stay on Hugging Face.
+
+## 5.8 Licences and labels
+- Models: Z-Image-Turbo, Qwen-Image-Edit-2511, Lightning LoRA - all Apache 2.0 (commercial use allowed).
+- Never use FLUX.1-dev / FLUX.2-dev (non-commercial).
+- Photorealistic AI images: post with Instagram's AI label on (rule from 2 Dec 2026).

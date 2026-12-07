@@ -51,6 +51,11 @@ python sheet.py OUT.jpg COLS W H FILES...                 # contact sheet for re
 - `jobs/spec_pannacotta.py` - the first dish: ten panna cotta flavours.
 - `jobs/gen_test*.py` - the look tests that led to the house style (kept for reference).
 
+## Check the content
+
+`python tools/validate.py content/pannacotta.json` - FAIL must be fixed, WARN must be read. Rules:
+`skill/references/2-4`.
+
 ## Slides (the carousel)
 
 `python render.py content/pannacotta.json` writes `slides/pannacotta/`: `01_cover.png`, `02`-`11` recipe cards,

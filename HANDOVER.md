@@ -18,10 +18,11 @@ Albert works from an Android phone, often by voice. Keep messages short, show co
 | Photo house style | **Done, locked** | `jobs/house_style.py`, `DECISIONS.md` |
 | Photo pipeline (HF GPU jobs) | **Done** for one dish | `jobs/studio_job.py`, `jobs/launch.py`, `jobs/spec_pannacotta.py` |
 | Slide templates (cover, card, closing) | **Done, theme A chosen** | `render.py` |
-| Recipe content | Written by hand for panna cotta | `content/pannacotta.json` |
+| Recipe content | Panna cotta written, checked: 0 FAIL (7 Dec: mango made tinned, matcha °F added, chocolate set_note) | `content/pannacotta.json`, `dishes/pannacotta.md` |
 | First post | **Rendered, not yet posted** | `slides/pannacotta/` (PNGs on Hugging Face), `docs/review/` |
 | Caption, hashtags, alt text | **Next** | to build: `content/<dish>.json` fields + a caption writer |
-| Skill (dish -> post) | Draft v0.1 | `skill/SKILL.md` |
+| Skill (dish -> post) | **v0.2: sections 0-8 + reference files** | `skill/SKILL.md`, `skill/references/1-6`, `dishes/` |
+| Content checker | **Done** (ratios, formats, °F, lists vs method, enzyme fruits) | `tools/validate.py` |
 | Generic spec builder (any dish) | To build | today `jobs/spec_pannacotta.py` is panna-cotta specific |
 
 ## 3. Next steps, in order
@@ -30,7 +31,7 @@ Albert works from an Android phone, often by voice. Keep messages short, show co
    the content file and write `slides/<dish>/caption.txt` and `alt_text.txt` from `render.py` or a small `post.py`.
 2. **Generic dish pipeline**: one content file per dish that also holds the photo plan (base dessert, sauce, garnish
    per flavour), so `jobs/spec_from_content.py` can build the GPU spec for any dish. Panna cotta becomes the first file.
-3. **Recipe writer rules** in `skill/SKILL.md`: base recipe + flavour swaps, checked ratios, distinct flavours.
+3. ~~Recipe writer rules~~ done in v0.2 (`skill/references/1-4`); add new dish ratios to `tools/validate.py` RULES.
 4. **Finish the skill** (`skill/SKILL.md`) and re-propose it to Albert as an account skill after each big change.
 5. Later: more dishes (tiramisu, cheesecake, mousse, crème brûlée...), a posting calendar, Reels.
 
@@ -67,4 +68,7 @@ About $1.70 of GPU time on 7 Dec 2026: five look tests (~$1.00), panna cotta set
 - `docs/INSTAGRAM_RULES.md` - platform rules checked on 7 Dec 2026 (sizes, hashtags, AI label), with sources.
 - `docs/REFERENCE_FORMAT.md` - the reference post's format, in words (what we copied, what we improved).
 - `docs/review/` - the contact sheets Albert chose from, in order.
-- `skill/SKILL.md` - the skill draft; keep it in step with the code.
+- `skill/SKILL.md` + `skill/references/` - the skill (sections: concept, ingredients, quantities, method,
+  imagery, content file); keep it in step with the code. The account copy is a .skill package built from this folder.
+- `dishes/<dish>.md` - the dish brief (base formula, ratios with sources, flavour table).
+- `tools/validate.py` - checks a content file before rendering.

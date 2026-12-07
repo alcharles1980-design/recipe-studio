@@ -3,58 +3,91 @@ name: easy-recipes-post
 description: Turn a dish name into a finished Easy Recipes Made Simple Instagram carousel (photos, recipe cards, slides) using Albert's recipe-studio repo.
 ---
 
-# Easy Recipes Made Simple: dish -> Instagram carousel (v0.1, 7 Dec 2026)
+# Easy Recipes Made Simple: dish -> Instagram carousel (v0.2, 7 Dec 2026)
 
-Use when Albert names a dish for his recipe account (@easy_recipes_simple), e.g. "do tiramisu", "next post:
-cheesecake", or asks to change the post format, photos or slides. The source of truth is the private repo
-`alcharles1980-design/recipe-studio`: read its `HANDOVER.md`, `DECISIONS.md` and `CLAUDE.md` first, and update this
-file there (`skill/SKILL.md`) whenever the process changes. Albert reads on his phone: short lines, contact sheets,
-standout first.
+Use when Albert names a dish for his recipe account (@easy_recipes_simple) - "do tiramisu", "next post:
+cheesecake" - or asks to change the recipes, photos or slides. The source of truth is the private repo
+`alcharles1980-design/recipe-studio`: read `HANDOVER.md`, `DECISIONS.md` and `CLAUDE.md` first. This skill has one
+section per part of a post; each points to its reference file with the full rules.
 
-## 0. Set up (once per workspace)
-1. Attach and clone the repo (`add_repo` alcharles1980-design / recipe-studio, push access), `register_repo_root`.
-2. `pip install --break-system-packages -r requirements.txt`; slides use `/usr/bin/google-chrome`.
-3. Hugging Face token via the lab's key handoff (HANDOVER.md section 4). Never ask Albert to paste a key.
+## Golden rules
+1. **Accuracy first.** Every quantity, temperature and time must be right for a home kitchen; ratios come from the
+   dish brief and are checked by `tools/validate.py`. When unsure, research two reputable sources and record them.
+2. **The recipe drives the photo.** What is in the photo is in the ingredient list, and the reverse.
+3. **Decided things stay decided.** DECISIONS.md (house photo style, dome on gold-rim plate, no spoon on covers,
+   theme A fonts, Quick Tips, cover badges) changes only when Albert asks.
+4. **Spend.** GPU runs up to $1 go ahead; above that, state the cost and wait for his yes.
+5. **Phone-first reporting.** Standout first, short lines, contact sheets.
 
-## 1. Plan the post
-- N variations (default 10) of the dish, all different, mixing classic and modern. One base recipe; each variation
-  swaps one or two ingredients and gets its own sauce and garnish.
-- Each flavour needs a distinct look (dessert colour, sauce colour, garnish) so the closing grid reads well.
-- Tell Albert the flavour list in one message before spending on photos if the dish is new.
+## Section 0 - Set up (once per workspace)
+Attach and clone the repo (`add_repo` alcharles1980-design / recipe-studio, push), `register_repo_root`;
+`pip install --break-system-packages -r requirements.txt`; Hugging Face token via the lab's key handoff
+(HANDOVER.md section 4). Never ask Albert to paste a key.
 
-## 2. Write the recipes -> `content/<dish>.json`
-- Same structure as `content/pannacotta.json`: series, serves, cover (number, title, script, label, subtitle,
-  meta badges: Easy / time / N recipes, swipe), recipes (n, photo, title [2 lines], short, tagline, base, sauce,
-  method [5 steps], notes [3] = the Quick Tips panel), closing.
-- Grams, °C with °F, UK spelling. Check the ratios and food-science traps (docs/CHECKLIST.md section 2).
-- Hands-on time and setting/chilling time go in the cover's time badge.
+## Section 1 - Clarify and plan the dish -> `references/1_recipe_concept.md`
+- Ask Albert only what is unclear, in one message (which exact dish, how many variations, any angle, flavours in or
+  out). If he is away, take the defaults and say which.
+- Write the **dish brief** `dishes/<dish>.md`: what it is, the serving form for the photos, the base formula with
+  checked ratios and sources, the variation mechanics, and the **flavour table** (one row per card: flavour, change
+  to base, sauce, garnish, photo look). `dishes/pannacotta.md` is the worked example.
+- Variations: default 10, all different, a balanced mix, each with a distinct look; card 01 = the base flavour.
+- Send Albert the flavour list before spending on photos for a new dish.
+Gate: the flavour table is complete and every flavour is chemically safe for the base.
 
-## 3. Make the photos (Hugging Face GPU, house style)
-- House style is locked (`jobs/house_style.py`, DECISIONS D4-D6): cream seamless background, 35-degree view,
-  smooth dome (or the dish's natural shape) on the gold-rim coupe plate, sauce pool, small garnish; cover = whole
-  dessert, no spoon, no bite.
-- Write a spec (copy `jobs/spec_pannacotta.py`): master = flavour 01 at 1792 x 896 (3 seeds), covers at 1440 x 1152
-  (4 seeds), edits = the other flavours from the master (dessert look, sauce, garnish), Lightning 8 steps.
-- `python jobs/launch.py launch TAG jobs/studio_job.py 900 a100-large SPEC.json` (about $0.20; cap 15 min = $0.63).
-- Fetch, build a contact sheet (`jobs/sheet.py`), check every flavour; redo single flavours with another seed.
-- Prompt lessons: README "Prompt lessons so far" (don't negate - leave things out; no camera words; describe
-  chopped nuts as irregular shards; "dollop", never "spoonful").
-- Send Albert the set and the cover options; he picks the cover. Save the approved set as JPEG in `assets/<dish>/`.
+## Section 2 - Ingredients -> `references/2_ingredients.md`
+- Generic names with the spec that matters (fat %, cocoa %, bloom, full-fat), preparation after a comma.
+- Base list in a fixed order (liquids, sugar, flavouring, setting agent, its water); sauce, then garnish.
+- At most 6 base lines and 4 sauce & garnish lines; names up to about 24 characters.
+- Everything listed is used; everything used is listed; the photo's garnish is the listed garnish.
+- Handle the traps: enzyme fruits (pineapple, kiwi, mango, papaya, figs, guava, ginger root) only tinned or
+  cooked with gelatin; never boil gelatin; cool before acidic purées; chocolate firms the set.
+Gate: lists complete, consistent across cards, traps handled on the card.
 
-## 4. Render the slides
-- `python render.py content/<dish>.json` -> `slides/<dish>/` (12 PNGs at 1080 x 1440 + contact sheet). Theme A
-  (Playfair Display + EB Garamond) is Albert's choice (D11); B-D exist only as options.
-- Fix any "STILL OVERFLOWS" warning by shortening text in the content file, not by shrinking the design.
-- Look at every slide. Upload slides to Hugging Face `recipe/posts/<dish>/`.
+## Section 3 - Quantities -> `references/3_quantities.md`
+- Grams for everything weighable (liquids too), counts only where natural, `to finish` only for garnish.
+- Temperatures always °C with °F; round by the table; whole grams for setting agents.
+- Yield = servings x portion (panna cotta 110-130 g); sauce 20-30 g a serving.
+- Ratios per dish (panna cotta: gelatin 1.1-1.4%, chocolate 0.8-1.0% with `set_note`; bloom water 5x; sugar
+  8-11%); gelatin sheet conversions in a tip on card 01.
+- Cover time badge: hands-on minutes + waiting time.
+Gate: `python tools/validate.py content/<dish>.json` shows 0 FAIL, and every WARN is read and accepted.
 
-## 5. Caption, hashtags, alt text (to build next)
-- Caption and hashtag rules: docs/CHECKLIST.md section 5 (max 5 hashtags). Alt text per slide: section 6.
+## Section 4 - Method and Quick Tips -> `references/4_method.md`
+- Exactly 5 steps, up to about 100 characters each, imperative, real order, temperature or cue in every heating
+  step, a time for every wait, the same wording for the same action on every card.
+- Set-dessert skeleton: bloom -> heat base -> off the heat, dissolve, strain -> pour into N moulds, chill -> sauce.
+- Quick Tips: exactly 3, up to about 80 characters: one success tip, one ingredient tip, one finish tip; no tip
+  repeated across cards; none contradicts the steps or photo.
+Gate: a beginner could follow it without guessing; safety points present.
 
-## 6. Deliver
-- Send the contact sheet, the cover and one card; then all slides as files when Albert wants to post.
-- Remind him: AI label ON when posting.
-- Commit content, assets and docs; push. Add any new decision to DECISIONS.md and any new lesson to README.
+## Section 5 - Imagery -> `references/5_imagery.md`
+- House style is locked (`jobs/house_style.py`): cream seamless background, 35-degree view, gold-rim coupe plate,
+  the dish's serving form, sauce pool, small garnish; cover = whole dessert, no spoon, no bite.
+- Shot list: master (card 01) 1792 x 896 x 3 seeds; covers 1440 x 1152 x 4 seeds; cards 02-N edited from the
+  master (Qwen-Image-Edit-2511 + Lightning, 8 steps) so the whole post matches.
+- Write each photo plan **from the recipe** (dessert colour and texture, sauce, garnish); follow the prompt lessons.
+- QA every image (form, plate, background, colour, garnish, no extra objects, no specks unless vanilla); redo with a
+  new seed; send Albert the set and cover options; save the approved set to `assets/<dish>/`.
+- Run: `python jobs/launch.py launch TAG jobs/studio_job.py 900 a100-large SPEC.json` (about $0.20).
+Gate: Albert has approved the set and picked the cover.
+
+## Section 6 - Content file, check, render -> `references/6_content_file.md`
+- Fill `content/<dish>.json` (copy `content/pannacotta.json`).
+- `python tools/validate.py content/<dish>.json` -> fix every FAIL.
+- `python render.py content/<dish>.json` -> 12 slides at 1080 x 1440 (theme A) + contact sheet; fix any
+  "STILL OVERFLOWS" by shortening text, not by shrinking the design; look at every slide.
+- Upload the slides to Hugging Face `recipe/posts/<dish>/`.
+
+## Section 7 - Caption, hashtags, alt text (to build next)
+Rules in `docs/CHECKLIST.md` sections 5-6: searchable first line, flavour list matching the slides, technique
+points, save prompt, a question, up to 5 hashtags, allergens and "contains gelatin"; alt text for every slide.
+
+## Section 8 - Deliver and record
+- Send Albert the contact sheet, the cover and one card; all slides as files when he wants to post.
+- Remind him: Instagram's AI label ON when posting.
+- Commit content, dish brief, assets and docs; push. New decision -> DECISIONS.md; new lesson -> the reference file
+  it belongs to; status -> HANDOVER.md.
 
 ## Keep this skill current
-After each change Albert approves, update this file in the repo, push, and offer him the updated skill card so his
-account copy stays in step.
+The repo copy (`skill/`) is the master. After each change Albert approves, update the section and its reference
+file, push, and send him the updated skill package so his account copy stays in step.

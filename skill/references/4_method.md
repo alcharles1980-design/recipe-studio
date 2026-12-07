@@ -1,0 +1,49 @@
+# 4. Method and Quick Tips: how the cooking instructions are written
+
+Goal: a home cook can follow the five steps without guessing, and the three tips save them from the usual failures.
+
+## 4.1 The five steps
+- **Exactly 5 steps** per card (the layout holds five two-line steps).
+- **Up to about 100 characters each** (two lines in the column).
+- **Imperative**, starting with a verb or a short lead-in: "Bloom...", "Heat...", "Off the heat, ...",
+  "Pour...", "For the sauce, ...".
+- **One stage per step**, in the real order of work.
+- **Every step that heats says the temperature** in °C (°F) or a visual cue; every wait says how long.
+- **Visual cues** a beginner can see: "until dissolved", "to amber", "until glossy", "until some burst".
+- Name ingredients as they appear in the list (shortened is fine: "the cream", "the purée").
+- Same action, same words on every card ("Pour into 6 lightly oiled dome moulds. Chill for 6 hours or overnight.").
+- No filler ("carefully", "simply"), no brand names, UK spelling.
+
+## 4.2 Standard skeleton for set desserts (panna cotta)
+1. Prepare the setting agent: "Bloom the gelatin in the cold water for 10 minutes."
+2. Heat the base with its flavour: "Heat the cream, milk and sugar to 80–85 °C (176–185 °F). Do not boil."
+3. Combine off the heat and strain: "Off the heat, stir in the gelatin until dissolved. Strain."
+   (fruit purée: "...; cool 5 minutes, then whisk in the purée. Strain.")
+4. Portion and set: "Pour into 6 lightly oiled dome moulds. Chill for 6 hours or overnight."
+5. The sauce: "For the sauce, ..." (with its own cue or time).
+Unmoulding, storage and make-ahead go in the tips, not the steps.
+
+Other dish types get their own skeleton in `dishes/<dish>.md` (e.g. baked: prepare tin, make base, make filling,
+bake with time + doneness cue, cool/chill), still 5 steps.
+
+## 4.3 Safety and failure points that must be in the steps or tips
+- Hot caramel: pour liquids in slowly (it spits).
+- Gelatin: never boil after it goes in.
+- Enzyme fruits: tinned or cooked (2_ingredients.md 2.5).
+- Acidic purée into hot cream: cool first.
+- Turning out: dip the mould in hot water for about 3 seconds, then invert.
+
+## 4.4 Quick Tips (the panel on every card)
+- **Exactly 3 tips**, each up to about **80 characters**, each true and actionable.
+- One tip of each kind:
+  1. **Success** - the one thing that makes this flavour work (technique, temperature, order).
+  2. **Ingredient** - which one to buy, or a swap that works.
+  3. **Finish** - garnish, serving, storage or make-ahead.
+- No tip repeated across cards, except a general one (turning out, gelatin sheets) which appears once, on card 01.
+- No tip may contradict the steps or the photo.
+
+## 4.5 Examples
+Good step: "For the sauce, cook the sugar to amber, then slowly whisk in the espresso and cream."
+Bad step: "Make the sauce." (no method, no cue)
+Good tip: "Raw mango can stop gelatin setting: use tinned purée or simmer fresh purée first."
+Bad tip: "Use quality ingredients." (not specific, not actionable)
