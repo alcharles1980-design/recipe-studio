@@ -1,0 +1,66 @@
+# Recipe Studio
+
+Albert's pipeline for the recipe Instagram account: name a dish, get a finished carousel post
+(cover, ten recipe cards, closing slide, caption, hashtags, alt text). This repo holds the photo
+pipeline today; the slide layouts, recipe writer and caption template follow.
+
+## House photo style (chosen 7 Dec 2026)
+
+- **Format** (from the reference post Albert chose): seamless plain warm ivory-cream background and
+  tabletop of the same colour, no props; camera about 35 degrees above the table; the plate a wide
+  oval centred and filling about 85% of the frame width; soft diffused daylight from the upper left;
+  the dessert standing in a wide glossy pool of sauce; a small, precise garnish on top.
+- **Our plating**: a smooth dome, on a wide shallow ivory porcelain coupe plate with a thin gold rim.
+- **Covers**: the whole dessert, untouched - **no spoon, no bite taken**.
+- **Look**: hyper-real, Michelin-style restraint, but a garnish a home cook can copy.
+- Sizes: recipe card photo 1792 x 896 (2:1); cover 1440 x 1152 (5:4).
+
+All prompt wording lives in `jobs/house_style.py`; every dish builds on it, so posts match.
+
+## How a set is made
+
+1. **Main photo** (flavour 01) and **cover options**: Z-Image-Turbo (Tongyi-MAI, Apache 2.0),
+   8 steps, about 7 s each on an A100.
+2. **The other nine flavours**: Qwen-Image-Edit-2511 (Apache 2.0) with the Lightning 8-step LoRA
+   (lightx2v, Apache 2.0) edits the main photo, so plate, light and angle stay identical. About 14 s
+   each at full size.
+3. A full set (3 main candidates, 4 covers, 9 edits) runs in about 4-5 minutes, roughly $0.20.
+
+Both models are licensed for commercial use. Instagram requires the AI label on photorealistic AI
+images (from 2 Dec 2026), so every post is published with it switched on.
+
+## Run it
+
+Needs the Hugging Face token at `~/.cache/huggingface/token` (restore it with the lab's key
+handoff, see `quant-research-lab` docs/RESOURCES.md). Jobs run on Hugging Face Jobs, billed per
+minute; runs above $1 need Albert's approval.
+
+```bash
+cd jobs
+python spec_pannacotta.py pannacotta_v2.json            # write a spec (masters, covers, edits)
+python launch.py launch pannacotta_v2 studio_job.py 900 a100-large pannacotta_v2.json
+python launch.py status JOB_ID ; python launch.py logs JOB_ID
+python launch.py fetch pannacotta_v2 ../results          # PNGs land in results/<tag>/{masters,covers,edits}
+python sheet.py OUT.jpg COLS W H FILES...                 # contact sheet for review
+```
+
+- `jobs/studio_job.py` - the GPU job: reads `recipe/<tag>.json`, makes masters and covers, then edits.
+- `jobs/launch.py` - upload script + spec to the private dataset `Greattests/qrl-exp0070-job`
+  (folder `recipe/`), start the job, watch it, fetch outputs.
+- `jobs/house_style.py` - the house style prompts and sizes.
+- `jobs/spec_pannacotta.py` - the first dish: ten panna cotta flavours.
+- `jobs/gen_test*.py` - the look tests that led to the house style (kept for reference).
+
+## Prompt lessons so far
+
+- Saying "not crossed" still gave crossed vanilla pods: leave out what you don't want rather than negating it.
+- Mentioning camera hardware in the prompt can put cameras in the picture.
+- "Finely chopped pistachio kernels" came out as peas; describe irregular chopped shards with skins.
+- "A spoonful of ..." adds a spoon; say "a small dollop ... on top".
+- Each flavour edit must remove the vanilla specks ("no specks") or they stay in the new colour.
+
+## Status (7 Dec 2026)
+
+- Photos: done for panna cotta (set v2 approved in style; covers v3 without spoon).
+- Next: slide layouts (cover, ten cards, closing slide) with the brand name and handle, then the
+  recipe writer, caption and alt text, then the skill that runs it all from a dish name.
