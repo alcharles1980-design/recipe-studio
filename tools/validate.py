@@ -15,7 +15,7 @@ sys.path.insert(0, str(ROOT / 'tools'))
 from us_measures import us_measure  # noqa: E402
 
 RULES = {  # per dish: dishes/<dish>.md explains each range
-    'panna cotta': {'gelatin_pct': (1.0, 1.45), 'sugar_pct': (4.0, 11.5), 'portion_g': (105, 140),
+    'panna cotta': {'gelatin_pct': (1.0, 1.45), 'sugar_pct': (4.0, 11.5), 'portion_g': (110, 130),
                     'bloom_water_x': 5},
 }
 ENZYME_FRUITS = ['pineapple', 'kiwi', 'mango', 'papaya', 'fig', 'guava', 'ginger']
@@ -128,6 +128,21 @@ def check(path):
                     say('FAIL', w, f"°C without °F: '{s[:50]}...'")
                     all_degrees_ok = False
         text = ' '.join(method + notes).lower()
+        # rules added after the first independent review (7 Dec 2026)
+        for st in method:
+            low = st.lower()
+            if 'amber' in low and re.search(r'whisk in|stir in|add ', low) and 'slowly' not in low \
+                    and not any('spit' in t.lower() or 'slowly' in t.lower() for t in notes):
+                say('FAIL', w, f"hot caramel without 'slowly' or a spitting warning: '{st[:50]}...'")
+            if 'purée' in low and 'off the heat' in low and 'cool' not in low:
+                say('FAIL', w, f"purée into the hot base with no cooling: '{st[:50]}...'")
+            for m in re.finditer(r'\bcool\b', low):
+                if not re.search(r'minute|hour|room temperature', low[m.end():m.end() + 30]):
+                    say('WARN', w, f"'cool' with no time: '{st[:50]}...'")
+            if '80–85' in st and 'boil' not in low:
+                say('WARN', w, f"heats to 80–85 °C without 'Do not boil.': '{st[:50]}...'")
+        if not any(x[1] == 'to finish' for x in sauce) and not any('top' in t.lower() for t in notes):
+            say('WARN', w, 'no garnish: no "to finish" line and no tip says what goes on top')
         base2 = [(x[0], x[1]) for x in base]
         sauce2 = [(x[0], x[1]) for x in sauce]
         for s_ in method + notes:
@@ -184,6 +199,15 @@ def check(path):
                 out['OK'][-1] += f", gelatin {100 * gel / total:.2f}%, sugar {100 * (sugar or 0) / total:.1f}%"
         if serves and not any(f'{serves} ' in s for s in method):
             say('WARN', w, f'method never says {serves} (moulds/portions) to match "{c["serves"]}"')
+    cores = {}
+    for r in c['recipes']:
+        for item in r['base'] + r['sauce']:
+            name = item[0].split(',')[0].strip()
+            core = re.sub(r'\s*\(.*?\)', '', name).strip().lower()
+            cores.setdefault(core, set()).add(name)
+    for core, names in cores.items():
+        if len(names) > 1:
+            say('WARN', 'names', f"one ingredient, several names: {sorted(names)}")
     for s, cards in seen['notes'].items():
         if len(cards) > 1:
             say('WARN', 'tips', f"same tip on cards {', '.join(cards)}: {s[:50]}...")

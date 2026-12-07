@@ -45,6 +45,14 @@ For every card, write the photo plan from the recipe, never the other way round:
 - Chopped nuts: "roughly chopped ... irregular green and pale-yellow shards with a little skin" (else peas).
 - Fruit-coloured desserts keep vanilla specks unless the look says "no specks".
 - Natural colours: "soft, muted, natural ... (not neon)".
+- Fruit and nut flavours made from the vanilla master keep its specks unless the look says "a perfectly smooth,
+  even, uniform colour".
+- Give garnish counts in words that match the tips: "exactly three ... coffee beans".
+- Describe garnish the way the card says to make it: "small, thin, loosely curled shavings, as made with a
+  vegetable peeler" (not "curls", which gave tempered tubes and a chocolate plaque); "one thin, irregular, snapped
+  shard of plain white chocolate" (not "a shard", which gave a thick embossed block).
+- Coconut chips: "flat, thin, gently curved toasted coconut chips, golden-brown at the edges" (else rings).
+- Garnish quantity in the photo must fit the listed amount per serving (a few pieces, not a heap).
 
 ## 5.6 Quality check - every image, pass or redo
 - [ ] Same form and size as the master; dome smooth and intact.

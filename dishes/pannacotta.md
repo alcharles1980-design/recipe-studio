@@ -16,7 +16,7 @@ A **smooth dome** turned out onto the gold-rim coupe plate, standing in a pool o
 | Flavouring | per card | |
 | Gelatin (200 bloom) | 9 g | 1.26% of the base: firm enough to turn out, still wobbly |
 | Cold water | 45 g | bloom water, 5 x the gelatin |
-Base total about 715 g -> about 120 g per portion.
+Base total about 715-780 g -> 120-130 g per portion (six 120 ml moulds; checked by validate.py, range 110-130 g).
 
 ## Ratio rules (checked 7 Dec 2026)
 - Gelatin 1.1-1.4% for turned-out domes; 0.8-1.0% when chocolate is in (it firms the set); fruit-purée cards
@@ -30,19 +30,20 @@ Base total about 715 g -> about 120 g per portion.
   about 1.7 g / 230-250; one sheet of any grade sets about the same (zhengdabiology.com; latorta.com.au).
 
 ## Method skeleton
-1 Bloom gelatin 10 min. 2 Heat base + flavour to 80–85 °C (176–185 °F), don't boil. 3 Off the heat, gelatin in
-(purée after 5 min cooling), strain. 4 Pour into 6 oiled dome moulds, chill 6 h or overnight. 5 Sauce.
+1 Bloom gelatin 10 min. 2 Heat base + flavour to 80–85 °C (176–185 °F). Do not boil. 3 Off the heat, gelatin in
+(purée after 5 min cooling), strain. 4 Pour into 6 lightly oiled 120 ml (½ cup) moulds, chill 6 h or overnight.
+5 Sauce (caramel: liquids in slowly; every cooling step with a time).
 
 ## Flavour table (post 1)
 | n | Flavour | Change to base | Sauce | Garnish | Photo look |
 |---|---|---|---|---|---|
 | 01 | Vanilla bean & salted caramel | + vanilla bean | salted caramel | caramel shard, sea salt | ivory with seed flecks, amber pool |
-| 02 | Dark chocolate | milk 230, sugar 50, + 100 g 70% chocolate, gelatin 7 | chocolate sauce | chocolate curls, sea salt | satin cocoa-brown, dark pool |
-| 03 | Pistachio | + 70 g pistachio paste | pistachio cream | chopped pistachios | muted natural green |
-| 04 | Espresso | milk 160, sugar 75, + 60 g espresso | espresso caramel | chocolate coffee beans, cocoa | café-au-lait, near-black pool |
+| 02 | Dark chocolate | milk 180, sugar 50, + 100 g 70% chocolate (chopped), gelatin 7 | chocolate sauce | peeler shavings, sea salt | satin cocoa-brown, dark pool |
+| 03 | Pistachio | milk 170, + 70 g pistachio paste | pistachio cream | chopped pistachios | muted natural green |
+| 04 | Espresso | milk 160, sugar 75, + 60 g espresso | espresso caramel | 3 chocolate-coated coffee beans each, cocoa dust | café-au-lait, near-black pool |
 | 05 | Coconut & lime | coconut milk 400 + cream 200, lime zest | coconut caramel | toasted coconut chips, zest | snow white, pale gold pool |
 | 06 | Mango | cream 350, milk 100, sugar 60, + 200 g TINNED mango purée (raw mango stops the set), gelatin 10 | mango coulis | mango cubes, mint | pastel yellow, orange pool |
-| 07 | Matcha | sugar 75, + 8 g matcha | matcha sauce | matcha dust, white chocolate shard | soft matcha green, deep green pool |
-| 08 | Raspberry | milk 150, + 150 g sieved purée, gelatin 10 | raspberry coulis | raspberries, mint | soft pink, ruby pool |
-| 09 | Passion fruit & white chocolate | sugar 40, + 60 g white chocolate, gelatin 8 | passion fruit sauce with seeds | pulp with seeds | ivory, golden pool with black seeds |
-| 10 | Wild blueberry | milk 150, + 150 g sieved purée, gelatin 10 | blueberry compote | blueberries, mint | soft lilac, deep violet pool |
+| 07 | Matcha | sugar 75, + 8 g matcha | matcha sauce | matcha dust, one thin white chocolate shard | soft matcha green, deep green pool |
+| 08 | Raspberry | milk 100, + 150 g sieved purée (after 5 min cooling), gelatin 10 | raspberry coulis | raspberries, mint | soft pink, ruby pool |
+| 09 | Passion fruit & white chocolate | sugar 40, + 60 g chopped white chocolate, gelatin 8 (1.07%: white chocolate firms a little) | passion fruit sauce with seeds | pulp with seeds | ivory, golden pool with black seeds |
+| 10 | Wild blueberry | milk 100, + 150 g sieved purée (after 5 min cooling), gelatin 10 | blueberry compote | blueberries, mint | soft lilac, deep violet pool |

@@ -96,8 +96,8 @@ def thumbs(recipes, photo_dir, tmp):
     for r in recipes:
         im = Image.open(photo_dir / r['photo']).convert('RGB')
         w, h = im.size
-        s = int(h * 0.80)
-        cx, cy = w // 2, int(h * 0.50)
+        s = int(h * 0.86)
+        cx, cy = w // 2, int(h * 0.47)
         crop = im.crop((cx - s // 2, cy - s // 2, cx + s // 2, cy + s // 2)).resize((360, 360), Image.LANCZOS)
         p = tmp / f"thumb_{r['n']}.jpg"
         crop.save(p, quality=92)

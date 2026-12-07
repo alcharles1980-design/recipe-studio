@@ -48,10 +48,24 @@ def test_good_post_passes(tmp_path):
     ('gelatin far too low', lambda c: c['recipes'][0]['base'][4].__setitem__(1, '3 g'), 'gelatin'),
     ('missing photo', lambda c: c['recipes'][0].__setitem__('photo', 'nope.jpg'), 'photo not found'),
     ('cover count wrong', lambda c: c['cover'].__setitem__('number', '9'), 'recipes'),
+    ('hot caramel, no warning', lambda c: (c['recipes'][0]['method'].__setitem__(4, 'For the sauce, cook the sugar to amber, then whisk in the cream.'),
+                                          c['recipes'][0]['notes'].__setitem__(1, 'Snap the shards once set.')), 'caramel'),
+    ('purée into hot base', lambda c: c['recipes'][5]['method'].__setitem__(2, 'Off the heat, stir in the gelatin, then whisk in the purée. Strain.'), 'no cooling'),
 ])
 def test_checker_catches(fault, change, expect, tmp_path):
     fails = run(broken(change), tmp_path)['FAIL']
     assert any(expect in f for f in fails), f'{fault}: not caught; FAIL lines were {fails}'
+
+
+@pytest.mark.parametrize('fault, change, expect', [
+    ('cool with no time', lambda c: c['recipes'][2]['method'].__setitem__(4, 'For the sauce, whisk the paste and milk; cool.'), 'no time'),
+    ('no Do not boil', lambda c: c['recipes'][2]['method'].__setitem__(1, 'Heat the cream, milk and sugar to 80–85 °C (176–185 °F).'), 'Do not boil'),
+    ('two names', lambda c: c['recipes'][1]['sauce'][1].__setitem__(0, 'Heavy cream'), 'several names'),
+    ('portion too big', lambda c: c['recipes'][0]['base'][1].__setitem__(1, '320 g'), 'portion'),
+])
+def test_checker_warns(fault, change, expect, tmp_path):
+    warns = run(broken(change), tmp_path)['WARN']
+    assert any(expect in w for w in warns), f'{fault}: not warned; WARN lines were {warns}'
 
 
 @pytest.mark.parametrize('name, uk, us', [

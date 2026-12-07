@@ -11,7 +11,12 @@ Goal: a home cook can follow the five steps without guessing, and the three tips
 - **Every step that heats says the temperature** in °C (°F) or a visual cue; every wait says how long.
 - **Visual cues** a beginner can see: "until dissolved", "to amber", "until glossy", "until some burst".
 - Name ingredients as they appear in the list (shortened is fine: "the cream", "the purée").
-- Same action, same words on every card ("Pour into 6 lightly oiled dome moulds. Chill for 6 hours or overnight.").
+- Same action, same words on every card ("Pour into 6 lightly oiled 120 ml (½ cup) moulds. Chill for 6 hours or overnight.";
+  every 80–85 °C step ends "Do not boil.").
+- **Every cooling has a time** ("cool 5 minutes", "cool 15 minutes"); **every warm ingredient has a heating cue**
+  ("heat the cream until steaming"); **every flavouring is fully used** ("vanilla pod and scraped seeds").
+- **Garnish made from the sauce or caramel**: say when to take it out ("before adding the cream, spoon a little
+  caramel onto baking paper").
 - No filler ("carefully", "simply"), no brand names, UK spelling.
 
 ## 4.2 Standard skeleton for set desserts (panna cotta)
@@ -19,7 +24,8 @@ Goal: a home cook can follow the five steps without guessing, and the three tips
 2. Heat the base with its flavour: "Heat the cream, milk and sugar to 80–85 °C (176–185 °F). Do not boil."
 3. Combine off the heat and strain: "Off the heat, stir in the gelatin until dissolved. Strain."
    (fruit purée: "...; cool 5 minutes, then whisk in the purée. Strain.")
-4. Portion and set: "Pour into 6 lightly oiled dome moulds. Chill for 6 hours or overnight."
+4. Portion and set: "Pour into 6 lightly oiled 120 ml (½ cup) moulds. Chill for 6 hours or overnight."
+   (Give the mould size, not a shape word the photo may not match.)
 5. The sauce: "For the sauce, ..." (with its own cue or time).
 Unmoulding, storage and make-ahead go in the tips, not the steps.
 
@@ -27,10 +33,10 @@ Other dish types get their own skeleton in `dishes/<dish>.md` (e.g. baked: prepa
 bake with time + doneness cue, cool/chill), still 5 steps.
 
 ## 4.3 Safety and failure points that must be in the steps or tips
-- Hot caramel: pour liquids in slowly (it spits).
+- Hot caramel: "slowly whisk in" every time, or a tip that it spits (validate.py fails without it).
 - Gelatin: never boil after it goes in.
 - Enzyme fruits: tinned or cooked (2_ingredients.md 2.5).
-- Acidic purée into hot cream: cool first.
+- Purée into the hot base: "cool 5 minutes, then whisk in the purée" (validate.py fails without it).
 - Turning out: dip the mould in hot water for about 3 seconds, then invert.
 
 ## 4.4 Quick Tips (the panel on every card)

@@ -35,6 +35,7 @@ DENSITY = [
     ('coconut chips', ('cup', 60)),
     ('coconut milk', ('cup', 241)),
     ('chocolate coffee beans', None),
+    ('choc coffee beans', None),
     ('chocolate', ('oz',)),
     ('butter', ('cup', 227)),
     ('purée', ('cup', 250)),

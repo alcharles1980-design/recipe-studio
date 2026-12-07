@@ -1,0 +1,98 @@
+{
+ "edits": {
+  "from": "01_vanilla_s7",
+  "keep": "Keep everything else exactly the same: the same smooth dome shape and size, the same gold-rimmed plate, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.",
+  "items": [
+   {
+    "name": "02_chocolate_s0",
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes a dark chocolate panna cotta with a smooth, satin cocoa-brown surface and a perfectly even colour. The sauce pool becomes glossy dark chocolate sauce, the same size and shape. Replace everything on top with a few small, thin, loosely curled dark chocolate shavings, as made with a vegetable peeler, and a pinch of flaky sea salt.",
+    "seed": 0
+   },
+   {
+    "name": "02_chocolate_s1",
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes a dark chocolate panna cotta with a smooth, satin cocoa-brown surface and a perfectly even colour. The sauce pool becomes glossy dark chocolate sauce, the same size and shape. Replace everything on top with a few small, thin, loosely curled dark chocolate shavings, as made with a vegetable peeler, and a pinch of flaky sea salt.",
+    "seed": 1
+   },
+   {
+    "name": "03_pistachio_s0",
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes a pistachio panna cotta in a soft, muted, natural pistachio green with a perfectly smooth, even colour. The sauce pool becomes pale green pistachio cream sauce, the same size and shape. Replace everything on top with a small scatter of roughly chopped pistachio nuts, about a teaspoon: irregular green and pale-yellow shards with a little purple-brown skin.",
+    "seed": 0
+   },
+   {
+    "name": "03_pistachio_s1",
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes a pistachio panna cotta in a soft, muted, natural pistachio green with a perfectly smooth, even colour. The sauce pool becomes pale green pistachio cream sauce, the same size and shape. Replace everything on top with a small scatter of roughly chopped pistachio nuts, about a teaspoon: irregular green and pale-yellow shards with a little purple-brown skin.",
+    "seed": 1
+   },
+   {
+    "name": "04_espresso_s0",
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes an espresso panna cotta in a soft cafe-au-lait coffee colour with a perfectly smooth, even colour. The sauce pool becomes glossy dark espresso caramel sauce, the same size and shape. Replace everything on top with exactly three smooth, glossy, dark chocolate-coated coffee beans and a light dusting of cocoa powder.",
+    "seed": 0
+   },
+   {
+    "name": "04_espresso_s1",
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes an espresso panna cotta in a soft cafe-au-lait coffee colour with a perfectly smooth, even colour. The sauce pool becomes glossy dark espresso caramel sauce, the same size and shape. Replace everything on top with exactly three smooth, glossy, dark chocolate-coated coffee beans and a light dusting of cocoa powder.",
+    "seed": 1
+   },
+   {
+    "name": "05_coconut_s0",
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes a coconut panna cotta, pure snow white, satin-smooth with a perfectly even colour. The sauce pool becomes glossy pale golden coconut caramel sauce, the same size and shape. Replace everything on top with three or four flat, thin, gently curved toasted coconut chips, golden-brown at the edges, leaning on the top, and a few fine threads of bright green lime zest.",
+    "seed": 0
+   },
+   {
+    "name": "05_coconut_s1",
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes a coconut panna cotta, pure snow white, satin-smooth with a perfectly even colour. The sauce pool becomes glossy pale golden coconut caramel sauce, the same size and shape. Replace everything on top with three or four flat, thin, gently curved toasted coconut chips, golden-brown at the edges, leaning on the top, and a few fine threads of bright green lime zest.",
+    "seed": 1
+   },
+   {
+    "name": "06_mango_s0",
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes a mango panna cotta in a soft pastel mango yellow with a perfectly smooth, even colour. The sauce pool becomes glossy bright orange mango coulis, the same size and shape. Replace everything on top with three small neat cubes of fresh mango and one tiny mint leaf.",
+    "seed": 0
+   },
+   {
+    "name": "06_mango_s1",
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes a mango panna cotta in a soft pastel mango yellow with a perfectly smooth, even colour. The sauce pool becomes glossy bright orange mango coulis, the same size and shape. Replace everything on top with three small neat cubes of fresh mango and one tiny mint leaf.",
+    "seed": 1
+   },
+   {
+    "name": "07_matcha_s0",
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes a matcha panna cotta in a soft natural matcha green with a perfectly smooth, even colour. The sauce pool becomes glossy deep green matcha sauce, the same size and shape. Replace everything on top with a light dusting of matcha powder and one thin, irregular, snapped shard of plain white chocolate.",
+    "seed": 0
+   },
+   {
+    "name": "07_matcha_s1",
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes a matcha panna cotta in a soft natural matcha green with a perfectly smooth, even colour. The sauce pool becomes glossy deep green matcha sauce, the same size and shape. Replace everything on top with a light dusting of matcha powder and one thin, irregular, snapped shard of plain white chocolate.",
+    "seed": 1
+   },
+   {
+    "name": "08_raspberry_s0",
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes a raspberry panna cotta in a soft natural raspberry pink with a perfectly smooth, even, uniform colour. The sauce pool becomes glossy ruby-red raspberry coulis, the same size and shape. Replace everything on top with two fresh raspberries and one tiny mint leaf.",
+    "seed": 0
+   },
+   {
+    "name": "08_raspberry_s1",
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes a raspberry panna cotta in a soft natural raspberry pink with a perfectly smooth, even, uniform colour. The sauce pool becomes glossy ruby-red raspberry coulis, the same size and shape. Replace everything on top with two fresh raspberries and one tiny mint leaf.",
+    "seed": 1
+   },
+   {
+    "name": "09_passionfruit_s0",
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes a passion fruit panna cotta, ivory white, satin-smooth with a perfectly even colour. The sauce pool becomes glossy golden-yellow passion fruit sauce dotted with black passion fruit seeds, the same size and shape. Replace everything on top with a small dollop of glossy passion fruit pulp with its black seeds sitting on top of the dome, and no spoon.",
+    "seed": 0
+   },
+   {
+    "name": "09_passionfruit_s1",
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes a passion fruit panna cotta, ivory white, satin-smooth with a perfectly even colour. The sauce pool becomes glossy golden-yellow passion fruit sauce dotted with black passion fruit seeds, the same size and shape. Replace everything on top with a small dollop of glossy passion fruit pulp with its black seeds sitting on top of the dome, and no spoon.",
+    "seed": 1
+   },
+   {
+    "name": "10_blueberry_s0",
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes a wild blueberry panna cotta in a soft natural lilac-purple with a perfectly smooth, even, uniform colour. The sauce pool becomes glossy deep violet blueberry compote with a few whole blueberries, the same size and shape. Replace everything on top with a few fresh wild blueberries with a natural bloom and one tiny mint leaf.",
+    "seed": 0
+   },
+   {
+    "name": "10_blueberry_s1",
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes a wild blueberry panna cotta in a soft natural lilac-purple with a perfectly smooth, even, uniform colour. The sauce pool becomes glossy deep violet blueberry compote with a few whole blueberries, the same size and shape. Replace everything on top with a few fresh wild blueberries with a natural bloom and one tiny mint leaf.",
+    "seed": 1
+   }
+  ]
+ }
+}
