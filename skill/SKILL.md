@@ -3,7 +3,7 @@ name: easy-recipes-post
 description: Turn a dish name into a finished Easy Recipes Made Simple Instagram carousel (photos, recipe cards, slides) using Albert's recipe-studio repo.
 ---
 
-# Easy Recipes Made Simple: dish -> Instagram carousel (v0.2, 7 Dec 2026)
+# Easy Recipes Made Simple: dish -> Instagram carousel (v0.3, 7 Dec 2026)
 
 Use when Albert names a dish for his recipe account (@easy_recipes_simple) - "do tiramisu", "next post:
 cheesecake" - or asks to change the recipes, photos or slides. The source of truth is the private repo
@@ -44,11 +44,14 @@ Gate: the flavour table is complete and every flavour is chemically safe for the
 Gate: lists complete, consistent across cards, traps handled on the card.
 
 ## Section 3 - Quantities -> `references/3_quantities.md`
+- **UK and US side by side** (D14): each line is [name, UK grams, US measure]; the US column comes from
+  `python tools/us_measures.py fill content/<dish>.json` (cups / tbsp / tsp, oz for chocolate) - never by hand.
 - Grams for everything weighable (liquids too), counts only where natural, `to finish` only for garnish.
-- Temperatures always °C with °F; round by the table; whole grams for setting agents.
+- Temperatures always °C with °F; any gram figure in a step or tip gets its US measure "60 g (¼ cup)".
+- Round by the table; whole grams for setting agents.
 - Yield = servings x portion (panna cotta 110-130 g); sauce 20-30 g a serving.
 - Ratios per dish (panna cotta: gelatin 1.1-1.4%, chocolate 0.8-1.0% with `set_note`; bloom water 5x; sugar
-  8-11%); gelatin sheet conversions in a tip on card 01.
+  8-11%); gelatin powder / sheet conversions in a tip on card 01.
 - Cover time badge: hands-on minutes + waiting time.
 Gate: `python tools/validate.py content/<dish>.json` shows 0 FAIL, and every WARN is read and accepted.
 
@@ -72,7 +75,7 @@ Gate: a beginner could follow it without guessing; safety points present.
 Gate: Albert has approved the set and picked the cover.
 
 ## Section 6 - Content file, check, render -> `references/6_content_file.md`
-- Fill `content/<dish>.json` (copy `content/pannacotta.json`).
+- Fill `content/<dish>.json` (copy `content/pannacotta.json`), then `python tools/us_measures.py fill` it.
 - `python tools/validate.py content/<dish>.json` -> fix every FAIL.
 - `python render.py content/<dish>.json` -> 12 slides at 1080 x 1440 (theme A) + contact sheet; fix any
   "STILL OVERFLOWS" by shortening text, not by shrinking the design; look at every slide.

@@ -1,0 +1,154 @@
+"""US measures beside the UK (metric) grams on every recipe card (Albert, 7 Dec 2026: "quote both measurements,
+US and UK, side by side").
+
+  python tools/us_measures.py fill content/pannacotta.json     # add/refresh the US column in the content file
+  python tools/us_measures.py show content/pannacotta.json     # print UK | US | error for every line
+
+Each ingredient line in the content file becomes [name, UK, US], e.g. ["Heavy cream (35%)", "400 g", "1⅔ cups"].
+Liquids and soft ingredients go to cups / tablespoons / teaspoons (US cup 236.6 ml, tbsp 14.8 ml, tsp 4.9 ml);
+chocolate to ounces (as US recipes do); counts ("1", "18", "1 lime") and "to finish" stay as they are.
+
+Grams per US measure (checked 7 Dec 2026):
+- liquids: USDA FoodData Central household weights - heavy cream 238 g/cup, whole milk 244 g/cup, water 237 g/cup;
+  canned coconut milk 241 g/cup and lemon/lime juice 14 g/tbsp (King Arthur Ingredient Weight Chart)
+- solids: King Arthur Ingredient Weight Chart - granulated sugar 198-200 g/cup, butter 113 g per 8 tbsp, pistachio
+  paste 78 g per 1/4 cup, shelled pistachios 60 g per 1/2 cup, large coconut flakes 60 g/cup, raspberries 120 g/cup,
+  blueberries 140-170 g/cup, matcha 12 g per 2 tbsp, Diamond Crystal kosher salt 8 g/tbsp
+- powdered gelatin: Knox 7 g envelope = 2 1/4-2 1/2 tsp -> about 2.9 g/tsp (9 g = 1 tbsp)
+- fruit purées and passion fruit pulp: about 1.0-1.05 g/ml -> 240-250 g/cup
+"""
+import json
+import re
+import sys
+from fractions import Fraction
+from pathlib import Path
+
+TSP_PER_CUP = 48
+# keyword (lower case, first match wins) -> ('cup', grams per cup) | ('tsp', grams per tsp) | ('oz',)
+DENSITY = [
+    ('gelatin', ('tsp', 2.9)),
+    ('salt', ('tsp', 2.7)),
+    ('matcha', ('tsp', 2.0)),
+    ('lemon juice', ('cup', 224)), ('lime juice', ('cup', 224)),
+    ('pistachio paste', ('cup', 312)),
+    ('pistachio', ('cup', 120)),
+    ('coconut chips', ('cup', 60)),
+    ('coconut milk', ('cup', 241)),
+    ('chocolate coffee beans', None),
+    ('chocolate', ('oz',)),
+    ('butter', ('cup', 227)),
+    ('purée', ('cup', 250)),
+    ('passion fruit pulp', ('cup', 240)),
+    ('raspberries', ('cup', 120)),
+    ('blueberries', ('cup', 155)),
+    ('cream', ('cup', 238)),
+    ('milk', ('cup', 244)),
+    ('espresso', ('cup', 237)),
+    ('water', ('cup', 237)),
+    ('sugar', ('cup', 200)),
+]
+CUP_FRACS = [Fraction(0), Fraction(1, 4), Fraction(1, 3), Fraction(1, 2), Fraction(2, 3), Fraction(3, 4)]
+TSP_STEPS = [Fraction(0), Fraction(1, 4), Fraction(1, 2), Fraction(3, 4), Fraction(1), Fraction(3, 2), Fraction(2),
+             Fraction(5, 2), Fraction(11, 4)]
+GLYPH = {Fraction(1, 4): '¼', Fraction(1, 3): '⅓', Fraction(1, 2): '½', Fraction(2, 3): '⅔', Fraction(3, 4): '¾'}
+
+
+def num(f):
+    whole, part = int(f), f - int(f)
+    if part == 0:
+        return str(whole)
+    g = GLYPH.get(part)
+    if g is None:
+        return f'{float(f):g}'
+    return f'{whole}{g}' if whole else g
+
+
+def plural(n, unit):
+    return unit + ('s' if unit == 'cup' and n > 1 else '')
+
+
+def spoons(tsp_total):
+    """Best cups / tbsp / tsp expression for a number of teaspoons: as few terms as reads naturally in a US kitchen,
+    error usually within 5% (never more than 8% unless nothing closer exists)."""
+    best = None
+    for wc in range(0, int(tsp_total // TSP_PER_CUP) + 2):
+        for cf in CUP_FRACS:
+            cups = wc + cf
+            if cups and cups < Fraction(1, 4):
+                continue
+            for tb in range(0, 4):
+                for ts in TSP_STEPS:
+                    v = cups * TSP_PER_CUP + tb * 3 + ts
+                    if v == 0:
+                        continue
+                    err = abs(float(v) - tsp_total) / tsp_total
+                    merged = not cups and tb >= 1 and ts == Fraction(3, 2)       # shown as "1½ tbsp"
+                    terms = (cups > 0) + (1 if merged else (tb > 0) + (ts > 0))
+                    score = terms + 20 * err
+                    if terms >= 3:
+                        score += 1
+                    if not merged and ts.denominator > 1 and (cups or tb):
+                        score += 0.4                                            # avoid "+ ½ tsp" tails
+                    if ts.denominator == 4:
+                        score += 0.3                                            # quarter teaspoons last
+                    if err > 0.08:
+                        score += 5
+                    if tsp_total >= 12 and not cups:
+                        score += 1                                              # a quarter cup or more: use cups
+                    if best is None or score < best[0]:
+                        best = (score, cups, tb, ts, err, merged)
+    _, cups, tb, ts, err, merged = best
+    if merged:
+        return f'{tb}½ tbsp', err
+    parts = []
+    if cups:
+        parts.append(f'{num(cups)} {plural(cups, "cup")}')
+    if tb:
+        parts.append(f'{tb} tbsp')
+    if ts:
+        parts.append(f'{num(ts)} tsp')
+    return ' + '.join(parts), err
+
+
+def us_measure(name, uk):
+    """US measure for one ingredient line, or the UK text itself for counts and 'to finish'."""
+    m = re.match(r'^(\d+(\.\d+)?)\s?g$', uk.strip())
+    if not m:
+        return uk, 0.0
+    g = float(m.group(1))
+    low = name.lower()
+    rule = next((r for k, r in DENSITY if k in low), 'missing')
+    if rule == 'missing':
+        raise KeyError(f'no US density for "{name}": add it to DENSITY with a source')
+    if rule is None:
+        return uk, 0.0
+    if rule[0] == 'oz':
+        oz = g / 28.35
+        q = round(oz * 4) / 4
+        return f'{num(Fraction(q).limit_denominator(4))} oz', abs(q - oz) / oz
+    tsp = g / rule[1] if rule[0] == 'tsp' else g / rule[1] * TSP_PER_CUP
+    return spoons(tsp)
+
+
+def fill(path):
+    p = Path(path)
+    c = json.loads(p.read_text())
+    for r in c['recipes']:
+        for key in ('base', 'sauce'):
+            r[key] = [[n, uk, us_measure(n, uk)[0]] for n, uk, *_ in r[key]]
+    p.write_text(json.dumps(c, indent=1, ensure_ascii=False))
+    print('filled', path)
+
+
+def show(path):
+    c = json.loads(Path(path).read_text())
+    for r in c['recipes']:
+        for n, uk, *rest in r['base'] + r['sauce']:
+            us, err = us_measure(n, uk)
+            stored = rest[0] if rest else '-'
+            flag = '' if stored == us else f'   (stored: {stored})'
+            print(f"{r['n']} {n:28s} {uk:>8s} | {us:<18s} {err * 100:4.1f}%{flag}")
+
+
+if __name__ == '__main__':
+    {'fill': fill, 'show': show}[sys.argv[1]](sys.argv[2])

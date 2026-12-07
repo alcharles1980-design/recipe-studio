@@ -11,6 +11,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'tools'))
+from us_measures import us_measure  # noqa: E402
 
 RULES = {  # per dish: dishes/<dish>.md explains each range
     'panna cotta': {'gelatin_pct': (1.0, 1.45), 'sugar_pct': (4.0, 11.5), 'portion_g': (105, 140),
@@ -92,11 +94,21 @@ def check(path):
             say('FAIL', w, f'base has {len(base)} lines (max 6)')
         if len(sauce) > 4:
             say('FAIL', w, f'sauce & garnish has {len(sauce)} lines (max 4)')
-        for name, q in base + sauce:
+        for item in base + sauce:
+            name, q = item[0], item[1]
             if len(name) > 26:
                 say('WARN', w, f"ingredient name '{name}' {len(name)} chars (aim <= 24)")
             if not QTY.match(q.strip()):
                 say('FAIL', w, f"quantity format '{q}' for {name}")
+            if len(item) < 3 or not item[2]:
+                say('FAIL', w, f"no US measure for {name} (run: python tools/us_measures.py fill FILE)")
+            else:
+                try:
+                    want = us_measure(name, q)[0]
+                    if want != item[2]:
+                        say('WARN', w, f"US measure for {name}: '{item[2]}', tool gives '{want}'")
+                except KeyError as e:
+                    say('FAIL', w, str(e))
         # method and tips
         method, notes = r.get('method', []), r.get('notes', [])
         if len(method) != 5:
@@ -116,25 +128,32 @@ def check(path):
                     say('FAIL', w, f"°C without °F: '{s[:50]}...'")
                     all_degrees_ok = False
         text = ' '.join(method + notes).lower()
-        for name, q in base:
+        base2 = [(x[0], x[1]) for x in base]
+        sauce2 = [(x[0], x[1]) for x in sauce]
+        for s_ in method + notes:
+            for m in re.finditer(r'\b\d+(\.\d+)? g\b', s_):
+                tail = s_[m.end():m.end() + 16]
+                if not re.search(r'\(|cup|tbsp|tsp|oz', tail):
+                    say('FAIL', w, f"grams without a US measure in text: '{s_[:50]}...'")
+        for name, q in base2:
             ws = words(name)
             if ws and not any(x in text for x in ws):
                 say('WARN', w, f"base item '{name}' not mentioned in the method or tips")
-        for name, q in sauce:
+        for name, q in sauce2:
             ws = words(name)
             if q != 'to finish' and ws and not any(x in text for x in ws):
                 say('WARN', w, f"sauce item '{name}' not mentioned in the method or tips")
         # enzyme fruits
-        names = ' '.join(n.lower() for n, _ in base)
+        names = ' '.join(n.lower() for n, _ in base2)
         for f in ENZYME_FRUITS:
             if f in names and 'gelatin' in names:
-                line = next(n.lower() for n, _ in base if f in n.lower())
+                line = next(n.lower() for n, _ in base2 if f in n.lower())
                 safe_line = any(s in line for s in SAFE_WORDS)
                 safe_tip = any(f in t.lower() and any(s in t.lower() for s in SAFE_WORDS) for t in notes + method)
                 if not (safe_line and safe_tip):
                     say('FAIL', w, f"{f} with gelatin: the list must say tinned/cooked and a tip or step must explain it")
         # ratios
-        g_list = [(n, grams(q)) for n, q in base]
+        g_list = [(n, grams(q)) for n, q in base2]
         total = sum(g for _, g in g_list if g)
         gel = next((g for n, g in g_list if 'gelatin' in n.lower() and g), None)
         water = next((g for n, g in g_list if 'water' in n.lower() and g), None)

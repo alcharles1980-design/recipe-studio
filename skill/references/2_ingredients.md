@@ -22,7 +22,8 @@ and with the photo: everything used is listed, everything listed is used, and wh
 
 ## 2.3 Limits (what fits the card at the design size)
 - Base: up to **6 lines**. Sauce & garnish: up to **4 lines**.
-- Ingredient name: up to about **24 characters**; quantity: up to about 8 characters.
+- Ingredient name: up to about **24 characters**; UK amount up to about 8 characters; US amount up to about
+  15 characters ("¼ cup + 3 tbsp").
 - If a flavour needs more lines, simplify (combine garnish, drop an optional extra) rather than shrink the text.
 
 ## 2.4 Completeness and consistency checks
@@ -47,7 +48,9 @@ and with the photo: everything used is listed, everything listed is used, and wh
   a tested ratio is in the dish file.
 - Flag alcohol if any card uses it.
 
-## 2.7 Example (card 01, panna cotta)
-Base: `Heavy cream (35%)` 400 g, `Whole milk` 200 g, `Sugar` 70 g, `Vanilla bean, split` 1,
-`Gelatin (200 bloom)` 9 g, `Cold water` 45 g.
-Sauce & garnish: `Sugar` 100 g, `Cream, warm` 90 g, `Butter` 20 g, `Flaky sea salt` 2 g.
+## 2.7 Example (card 01, panna cotta) - each line is [name, UK, US] (DECISIONS D14)
+Base: `Heavy cream (35%)` 400 g / 1⅔ cups, `Whole milk` 200 g / ¾ cup + 1 tbsp, `Sugar` 70 g / ⅓ cup,
+`Vanilla bean, split` 1, `Gelatin (200 bloom)` 9 g / 1 tbsp, `Cold water` 45 g / 3 tbsp.
+Sauce & garnish: `Sugar` 100 g / ½ cup, `Cream, warm` 90 g / ¼ cup + 2 tbsp, `Butter` 20 g / 1½ tbsp,
+`Flaky sea salt` 2 g / ¾ tsp.
+On the card the UK and US amounts sit side by side under small "UK" and "US" column labels.

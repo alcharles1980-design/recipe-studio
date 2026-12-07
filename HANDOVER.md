@@ -22,7 +22,8 @@ Albert works from an Android phone, often by voice. Keep messages short, show co
 | First post | **Rendered, not yet posted** | `slides/pannacotta/` (PNGs on Hugging Face), `docs/review/` |
 | Caption, hashtags, alt text | **Next** | to build: `content/<dish>.json` fields + a caption writer |
 | Skill (dish -> post) | **v0.2: sections 0-8 + reference files** | `skill/SKILL.md`, `skill/references/1-6`, `dishes/` |
-| Content checker | **Done** (ratios, formats, °F, lists vs method, enzyme fruits) | `tools/validate.py` |
+| Content checker | **Done** (ratios, formats, °F, US measures, lists vs method, enzyme fruits) | `tools/validate.py` |
+| UK + US measures | **Done** (D14): US column generated and checked | `tools/us_measures.py` |
 | Generic spec builder (any dish) | To build | today `jobs/spec_pannacotta.py` is panna-cotta specific |
 
 ## 3. Next steps, in order

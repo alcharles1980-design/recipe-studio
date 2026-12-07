@@ -147,9 +147,14 @@ body{{position:relative;color:{b['ink']};{font('body')};-webkit-font-smoothing:a
 .serves{{{font('italic')};font-size:{px(20, 'italic')};color:{b['muted']};letter-spacing:.02em}}
 .sub{{{font('label')};font-size:{px(14, 'label')};letter-spacing:.26em;text-transform:uppercase;color:{b['gold']};
   margin:12px 0 2px}}
-.row{{display:flex;justify-content:space-between;align-items:baseline;font-size:{px(20.5, 'body')};
-  line-height:{px(27, 'body')};border-bottom:1px solid rgba(60,45,30,.13);padding:0 2px}}
-.row span:last-child{{white-space:nowrap;padding-left:14px}}
+.row{{display:grid;grid-template-columns:1fr 60px 124px;column-gap:10px;align-items:baseline;
+  font-size:{px(20.5, 'body')};line-height:{px(27, 'body')};border-bottom:1px solid rgba(60,45,30,.13);padding:0 2px}}
+.row .uk{{text-align:right;white-space:nowrap}}
+.row .us{{text-align:right;white-space:nowrap;color:{b['muted']};font-size:{px(18.5, 'body')}}}
+.row .both{{grid-column:2 / 4;text-align:right;white-space:nowrap}}
+.units{{display:grid;grid-template-columns:1fr 60px 124px;column-gap:10px;padding:0 2px;margin-top:4px;
+  {font('label')};font-weight:600;font-size:{px(12.5, 'label')};letter-spacing:.24em;color:{b['gold']}}}
+.units span{{text-align:right}}
 .step{{display:flex;gap:14px;font-size:{px(20.5, 'body')};line-height:{px(26.5, 'body')};margin-top:11px}}
 .step i{{flex:0 0 26px;height:26px;border:1px solid {b['gold']};border-radius:50%;font-size:15px;
   line-height:24px;text-align:center;{font('label')};font-style:normal;color:{b['ink']};margin-top:1px}}
@@ -177,10 +182,18 @@ def page(bg, body):
     return f'<!doctype html><html><head><meta charset="utf-8"><style>{css(bg)}</style></head><body>{body}</body></html>'
 
 
+def ingredient_row(item):
+    """[name, UK, US] -> name | UK | US. Counts and 'to finish' (UK == US) span both columns."""
+    name, uk, us = (item + [item[1]])[:3] if len(item) == 2 else item
+    if uk == us:
+        return f'<div class="row"><span>{esc(name)}</span><span class="both">{esc(uk)}</span></div>'
+    return f'<div class="row"><span>{esc(name)}</span><span class="uk">{esc(uk)}</span><span class="us">{esc(us)}</span></div>'
+
+
 def card(c, r, photo, bg):
     t1, t2 = r['title']
-    base = ''.join(f'<div class="row"><span>{esc(a)}</span><span>{esc(b)}</span></div>' for a, b in r['base'])
-    sauce = ''.join(f'<div class="row"><span>{esc(a)}</span><span>{esc(b)}</span></div>' for a, b in r['sauce'])
+    base = ''.join(ingredient_row(x) for x in r['base'])
+    sauce = ''.join(ingredient_row(x) for x in r['sauce'])
     steps = ''.join(f'<div class="step"><i>{i}</i><span>{esc(s)}</span></div>' for i, s in enumerate(r['method'], 1))
     notes = ''.join(f'<li>{esc(n)}</li>' for n in r['notes'])
     return f"""
@@ -193,7 +206,8 @@ def card(c, r, photo, bg):
 <div class="box" style="position:absolute;left:62px;top:858px;width:436px;height:356px">
   <div style="display:flex;justify-content:space-between;align-items:baseline"><span class="h">Ingredients</span>
   <span class="serves">{esc(c['serves'])}</span></div>
-  <div style="margin-top:6px">{base}</div>
+  <div class="units"><span></span><span>UK</span><span>US</span></div>
+  <div style="margin-top:1px">{base}</div>
   <div class="sub">Sauce &amp; garnish</div>{sauce}
 </div>
 <div style="position:absolute;left:528px;top:866px;width:1px;height:340px;background:rgba(60,45,30,.22)"></div>

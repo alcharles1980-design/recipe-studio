@@ -24,8 +24,8 @@ One file per post. `render.py` builds the slides from it; `tools/validate.py` ch
 | `recipes[].title` | 2 texts | Line 1 flavour, line 2 dish (up to about 16 characters each) |
 | `recipes[].short` | text | Closing-grid name, up to 18 characters, unique |
 | `recipes[].tagline` | text | Up to about 55 characters, unique |
-| `recipes[].base` | up to 6 x [name, qty] | 2_ingredients.md, 3_quantities.md |
-| `recipes[].sauce` | up to 4 x [name, qty] | Sauce then garnish |
+| `recipes[].base` | up to 6 x [name, UK, US] | 2_ingredients.md, 3_quantities.md; US filled by `tools/us_measures.py fill` |
+| `recipes[].sauce` | up to 4 x [name, UK, US] | Sauce then garnish |
 | `recipes[].method` | exactly 5 texts | Up to about 100 characters each (4_method.md) |
 | `recipes[].notes` | exactly 3 texts | The Quick Tips, up to about 80 characters each |
 | `recipes[].set_note` | text, optional | Why this card's setting agent is outside the usual range (e.g. "chocolate firms the set") |
@@ -34,6 +34,7 @@ One file per post. `render.py` builds the slides from it; `tools/validate.py` ch
 
 Validate, then render:
 ```bash
+python tools/us_measures.py fill content/<dish>.json   # add the US column (UK grams -> US cups / spoons / oz)
 python tools/validate.py content/<dish>.json     # FAIL lines must be fixed; WARN lines must be read
 python render.py content/<dish>.json             # then look at every slide
 ```

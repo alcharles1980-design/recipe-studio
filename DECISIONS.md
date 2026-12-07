@@ -18,13 +18,14 @@ Review images for each step are in `docs/review/`.
 | D11 | 7 Dec 2026 02:25 | **Fonts: theme A, Classic (Playfair Display + EB Garamond)** | B Bodoni+Jost, C Cormorant+Pinyon, D DM Serif+Manrope kept in render.py as options |
 | D12 | 7 Dec 2026 02:25 | **Save everything in the repo so another AI can pick up and keep updating the skill** | HANDOVER.md, this file, skill/SKILL.md |
 | D13 | 7 Dec 2026 02:27 | **Rename the "Chef's Notes" panel to "Quick Tips"** | Albert said "Quick Tip"; plural used because each card has three tips. Label set by `tips_label` in the content file (default "Quick Tips") |
+| D14 | 7 Dec 2026 02:39 | **Quote both measurements, UK and US, side by side on the recipe cards** | Ingredient lists have UK (grams) and US (cups / tbsp / tsp; oz for chocolate) columns; counts and "to finish" span both; temperatures already °C with °F; grams in tips get the US measure in brackets. Conversions by `tools/us_measures.py` (USDA, King Arthur chart, Knox), checked by `tools/validate.py` |
 
 ## Defaults chosen by Claude, not yet confirmed by Albert
 
 These were picked to get going; confirm or change when he says so.
 
 - Slide size 1080 x 1440 (3:4): Instagram's native portrait and the exact profile-grid tile.
-- UK spelling (flavour, moulds); grams only; temperatures in °C with °F.
+- UK spelling (flavour, moulds); temperatures in °C with °F. (Grams only was replaced by D14: UK + US side by side.)
 - 10 variations per post, all different, each with its own garnish; 12 slides (cover, 10 cards, closing).
 - Every recipe card includes its sauce and garnish quantities (the reference post left them out).
 - Closing slide: "Which one will you make first?", grid of all ten, save / share / follow.
