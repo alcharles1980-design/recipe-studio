@@ -3,8 +3,8 @@
 | File | Job tag | Image | Notes |
 |---|---|---|---|
 | 01_vanilla.jpg | pannacotta_v2 | masters/01_vanilla_s7.png | the master |
-| cover.jpg | pannacotta_cover_v3 | covers/cover_s23.png | Albert's pick (D8) |
-| 02_chocolate.jpg | pannacotta_v4 | edits/02_chocolate_s0.png | from clean base 00_clean_s0 |
+| cover.jpg | pannacotta_cover_v3 | covers/cover_s23.png | Albert's pick (D8); one tabletop crumb inpainted |
+| 02_chocolate.jpg | pannacotta_v4 | edits/02_chocolate_s0.png | from clean base 00_clean_s0; dome specks inpainted |
 | 03_pistachio.jpg | pannacotta_v6 | edits/03_pistachio_s0.png | from the retouched clean base 00_clean_r |
 | 04_espresso.jpg | pannacotta_v7 | edits/04_espresso_s1.png | from the retouched clean base 00_clean_r |
 | 05_coconut.jpg | pannacotta_v7 | edits/05_coconut_a_s1.png | from the retouched clean base; coconut only, no zest |

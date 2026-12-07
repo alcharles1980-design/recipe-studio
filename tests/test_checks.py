@@ -68,7 +68,9 @@ def test_checker_catches(fault, change, expect, tmp_path):
     ('cooling before the last addition', lambda c: c['recipes'][6]['method'].__setitem__(4, 'For the sauce, simmer the sugar and water 1 minute, cool 5 minutes, whisk in the matcha.'), 'cooling time'),
     ('cold liquid into caramel', lambda c: c['recipes'][3]['method'].__setitem__(4, 'For the sauce, cook the sugar to amber; slowly whisk in the espresso and cream; cool 15 minutes.'), 'heating cue'),
     ('vanilla pod vs bean', lambda c: c['recipes'][0]['method'].__setitem__(1, 'Heat the cream, milk, sugar, vanilla pod and scraped seeds to 80–85 °C (176–185 °F). Do not boil.'), 'two names'),
-    ('sieved in tip, not in list', lambda c: c['recipes'][9]['base'][3].__setitem__(0, 'Blueberry purée'), 'sieved'),
+    ('sieved in tip, not in list', lambda c: (c['recipes'][9]['base'][3].__setitem__(0, 'Blueberry purée'),
+                                              c['recipes'][9]['notes'].__setitem__(1, 'Sieve the purée well so the cream stays smooth.')), 'sieved'),
+    ('sieve for the purée, not in list', lambda c: c['recipes'][7]['base'][3].__setitem__(0, 'Raspberry purée'), 'sieved'),
 ])
 def test_checker_warns(fault, change, expect, tmp_path):
     warns = run(broken(change), tmp_path)['WARN']

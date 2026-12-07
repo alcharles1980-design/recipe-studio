@@ -3,7 +3,7 @@ name: easy-recipes-post
 description: Turn a dish name into a finished Easy Recipes Made Simple Instagram carousel (photos, recipe cards, slides) using Albert's recipe-studio repo.
 ---
 
-# Easy Recipes Made Simple: dish -> Instagram carousel (v0.4, 7 Dec 2026)
+# Easy Recipes Made Simple: dish -> Instagram carousel (v0.5, 7 Dec 2026)
 
 Use when Albert names a dish for his recipe account (@easy_recipes_simple) - "do tiramisu", "next post:
 cheesecake" - or asks to change the recipes, photos or slides. The source of truth is the private repo
@@ -90,6 +90,11 @@ Gate: Albert has approved the set and picked the cover.
   (completeness, ingredients vs method vs photo, quantities and US conversions, food safety, house rules).
 - Report saved as `reviews/<dish>_<date>.md`. Fix every BLOCKER and MAJOR, re-run, re-review until PASS.
 - Any new kind of fault found: add a test and a validate.py rule so it is caught automatically next time.
+- After any change to a passed post, run a short confirmation review (round N+1) before it goes to Albert.
+- Photo findings: retake from the (retouched) clean base with a reworded prompt, or change the card's words to
+  match a good photo (both are fine; the card and the photo must agree). Look at the clean base at 2x for specks
+  before any edit run. MINOR photo polish may be accepted with Albert; say so in the report.
+- Panna cotta: round 1 found 24 issues, round 2 15, round 3 12, round 4 PASS with 10 minor; `reviews/` keeps every report as the worked example.
 Gate: precheck PASS + independent review PASS, both saved in the repo.
 
 ## Section 8 - Caption, hashtags, alt text (to build next)

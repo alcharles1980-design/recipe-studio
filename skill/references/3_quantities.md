@@ -61,7 +61,7 @@ Goal: every number on a card is right, realistic for a home kitchen, and in one 
   within 5%, never "+ ¼ tsp" tails unless the amount is tiny.
 - Grams per US measure (sources in the tool's header): heavy cream 238 g/cup, whole milk 244, water / espresso 237
   (USDA FoodData Central); coconut milk 241 g/cup, sugar about 200 g/cup, butter 14.2 g/tbsp, pistachio paste 78 g
-  per ¼ cup, pistachios 60 g per ½ cup, coconut flakes 60 g/cup, raspberries 120 g/cup, blueberries about 155 g/cup,
+  per ¼ cup, pistachios 60 g per ½ cup, desiccated coconut 85 g/cup (coconut chips 60 g/cup), raspberries 120 g/cup, blueberries about 155 g/cup,
   matcha 6 g/tbsp, lemon/lime juice 14 g/tbsp, flaky salt about 2.7 g/tsp (King Arthur Ingredient Weight Chart);
   powdered gelatin about 2.9 g/tsp (Knox: a 7 g envelope is 2¼-2½ tsp, so 9 g = 1 tbsp); purées 240-250 g/cup.
 - A new ingredient without a density fails the check: add it to `DENSITY` in `tools/us_measures.py` with a source.

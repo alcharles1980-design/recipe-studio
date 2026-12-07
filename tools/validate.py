@@ -165,7 +165,7 @@ def check(path):
             for x, y in ((a, b), (b, a)):
                 if x in listed and y in ' '.join(method + notes).lower():
                     say('WARN', w, f"two names for one ingredient: list says '{x}', text says '{y}'")
-        for m in re.finditer(r'sieve the (\w+)', ' '.join(method + notes).lower()):
+        for m in re.finditer(r'sieve (?:for )?the (\w+)', ' '.join(method + notes).lower()):
             items = [x[0].lower() for x in base + sauce if m.group(1) in x[0].lower()]
             if items and not any('sieved' in i for i in items):
                 say('WARN', w, f"a step or tip sieves the {m.group(1)}, but its list line does not say ', sieved'")
