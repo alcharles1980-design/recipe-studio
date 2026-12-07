@@ -134,7 +134,7 @@ git add -A && git commit -m "..." && git push                  # commit lines pe
 python - <<'PY'   # slides to Hugging Face
 from huggingface_hub import HfApi
 HfApi().upload_folder(folder_path='slides/<dish>', path_in_repo='recipe/posts/<dish>',
-                      repo_id='Greattests/qrl-exp0070-job', repo_type='dataset', allow_patterns=['*.png', '*.json', '*.jpg'])
+                      repo_id='Greattests/qrl-exp0070-job', repo_type='dataset', allow_patterns=['*.png', '*.json', '*.jpg', '*.txt', '*.md'])  # caption files too
 PY
 # skill package: zip skill/SKILL.md + skill/references + dishes/<dish>.md + review/ under easy-recipes-post/
 ```

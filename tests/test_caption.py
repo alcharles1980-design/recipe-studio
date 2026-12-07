@@ -112,18 +112,31 @@ def test_allergens_count_every_match_and_plant_milks():
     assert 'caffeine' in caption.allergens(card_with('Bittersweet chocolate'))
     assert 'alcohol' in caption.allergens(card_with('Kirsch'))
     assert 'milk' in caption.allergens(card_with('Crème fraîche'))
+    # review r9 notes
+    assert caption.allergens(card_with('Cornflour')) == {} and caption.allergens(card_with('Rice flour')) == {}
+    assert caption.allergens(card_with('Plain flour')) == {'gluten': ['X']}
+    assert caption.allergens(card_with('Cream of tartar')) == {}
+    assert caption.allergens(card_with('Butterfly pea flower')) == {}
+    assert 'gluten' in caption.allergens(card_with('Rolled oats'))
+    assert 'gluten' in caption.allergens(card_with('Wafer rolls')) and 'praline' in caption.allergens(card_with('Praline'))
 
 
 def test_posting_steps_say_how():
     """E109 (review r7): saving the files to the phone, the order, the 3:4 check, where the AI label is."""
     md = caption.posting_md(CAP, CONTENT)
-    for must in ("phone's gallery", 'in this order', 'big number printed on each', 'check the preview is 3:4',
-                 'not the file name', 'before you tap', 'More options', 'Greattests/qrl-exp0070-job'):
+    for must in ("phone's gallery", 'in this order', 'big number printed at the top of each', 'check the preview is 3:4',
+                 'not the file name', 'before you tap', 'More options', 'Greattests/qrl-exp0070-job',
+                 'tap it to see it full size', '"Pick 1" text into the 1st', 'also holds caption.txt'):
         assert must in md, must
     assert '<dish>' not in md                                    # review r8 #1: no placeholder left in
+    for r in CONTENT['recipes']:                                 # review r9 #1: every printed title, in order
+        assert f"{r['n']} {' '.join(r['title'])}" in md
 
 
 def test_alt_text_file_puts_the_file_name_on_its_own_line():
     """E103 (review r7): only the text gets pasted, never the file name."""
     lines = caption.alt_text_file(CAP, CONTENT).splitlines()
-    assert lines[0] == '01_cover.png' and lines[1] == CAP['alt_text']['01_cover.png']
+    assert lines[0] == 'Pick 1 - cover (10 Panna Cotta) (01_cover.png)' and lines[1] == CAP['alt_text']['01_cover.png']
+    # review r9 #2: pick 2 is card 01 (file 02_...), so numbers never shift by one
+    assert lines[3] == 'Pick 2 - card 01 Vanilla Bean & Salted Caramel (02_vanilla.png)'
+    assert lines[-2].startswith('Pick 12 - closing slide')

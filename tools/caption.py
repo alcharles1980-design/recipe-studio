@@ -44,13 +44,20 @@ ALLERGEN_RULES = [
     ('macadamia', ['macadamia']), ('brazil nut', ['brazil nut']), ('peanut', ['peanuts']),
     ('egg', ['eggs']), ('meringue', ['eggs']), ('lemon curd', ['eggs', 'milk']), ('mayonnaise', ['eggs']),
     ('flour', ['gluten']), ('biscuit', ['gluten']), ('cookie', ['gluten']), ('sponge', ['gluten', 'eggs']),
+    ('wafer', ['gluten']), ('shortbread', ['gluten', 'milk']), ('graham', ['gluten']), ('digestive', ['gluten']),
+    ('praline', ['praline']),
     ('ladyfinger', ['gluten', 'eggs']), ('savoiardi', ['gluten', 'eggs']), ('breadcrumb', ['gluten']),
     ('sesame', ['sesame']), ('tahini', ['sesame']), ('halva', ['sesame']), ('soy', ['soy']),
 ]
 # caffeine: coffee, tea and any chocolate with cocoa solids (not white chocolate or cocoa butter) - review r7 #1, r8 note
 CAFFEINE = ['espresso', 'coffee', 'matcha', 'green tea', 'black tea', 'chai', 'cocoa', 'chocolate', 'choc ']
 NO_CAFFEINE = ['white chocolate', 'cocoa butter']
-NUTS = {'pistachio', 'almond', 'hazelnut', 'walnut', 'pecan', 'cashew', 'macadamia', 'brazil nut'}
+NUTS = {'pistachio', 'almond', 'hazelnut', 'walnut', 'pecan', 'cashew', 'macadamia', 'brazil nut', 'praline'}
+# not what they sound like (review r9 note): gluten-free flours, cream of tartar, butterfly pea flower
+GF_FLOURS = ['cornflour', 'corn flour', 'rice flour', 'almond flour', 'coconut flour', 'buckwheat flour',
+             'tapioca flour', 'potato flour', 'chickpea flour', 'gram flour', 'cornstarch']
+NOT_DAIRY = ['cream of tartar', 'butterfly pea', 'butternut']
+OATS_RE = re.compile(r'\boats?\b')            # oats are a gluten cereal on the UK list
 # a dairy word straight after one of these words is a plant product (coconut milk, almond milk, peanut butter,
 # cocoa butter); "whipped cream, toasted almonds" keeps its milk (review r7 and r8 notes)
 PLANT = ['coconut', 'almond', 'oat', 'soy', 'soya', 'rice', 'peanut', 'cashew', 'pistachio', 'hazelnut', 'walnut',
@@ -70,10 +77,17 @@ def allergens(content):
     for r in content['recipes']:
         for name, *_ in r['base'] + r['sauce']:
             low = name.lower() + ' '
+            for nd in NOT_DAIRY:
+                low = low.replace(nd, ' ')
             hit = []                              # every rule that matches counts (peanut butter = peanuts, not milk)
             for key, tags in ALLERGEN_RULES:
                 if key in low:
                     hit += [t for t in tags if t not in hit]
+            if 'gluten' in hit and 'flour' in low and any(g in low for g in GF_FLOURS) and \
+                    not any(k in low for k in ('biscuit', 'cookie', 'sponge', 'wafer', 'shortbread', 'graham')):
+                hit.remove('gluten')
+            if OATS_RE.search(low) and 'gluten' not in hit:
+                hit.append('gluten')
             if 'milk' in hit and PLANT_DAIRY_RE.search(low):
                 rest = PLANT_DAIRY_RE.sub(' ', low)                 # any other dairy word left keeps the milk
                 if not any(key in rest for key, tags in ALLERGEN_RULES if 'milk' in tags):
@@ -208,21 +222,24 @@ def posting_md(cap, content):
     names = slides(content)
     slug = content['dish'].lower().replace(' ', '')
     rs = content['recipes']
+    cards = '; '.join(f"{r['n']} {' '.join(r['title'])}" for r in rs)
     order = (f"the cover (big \"{content['cover']['number']} {content['cover']['title']}\"), then the recipe cards by "
-             f"the big number printed on each, {rs[0]['n']} to {rs[-1]['n']} ({rs[0]['n']} {rs[0]['short']} ... "
-             f"{rs[-1]['n']} {rs[-1]['short']}), then the closing slide (\"{content['closing']['heading']}\")")
+             f"the big number printed at the top of each - {cards} - then the closing slide "
+             f"(\"{content['closing']['heading']}\"). If a square thumbnail hides the number, tap it to see it full size")
     return '\n'.join([
         f"# Posting checklist: {content['series']}", '',
         'Post from the Instagram app: the official API cannot publish a 12-slide 3:4 carousel (max 10 items, 4:5).', '',
         f"0. Save the {len(names)} slide PNGs to the phone's gallery (from the chat's file cards, or the "
-        f"{HF_POSTS}/{slug}/).",
+        f"{HF_POSTS}/{slug}/, which also holds caption.txt, alt_text.txt and this file).",
         f"1. Tap + -> Post -> the select-multiple icon, then tap the slides in this order, going by what each one "
         f"shows (the picker shows pictures, not file names): {order}. Instagram numbers your picks 1-{len(names)}. "
         "Before Next, check the preview is 3:4, not cropped (tap the expand icon if it shows 4:5 or square): a 4:5 "
         "crop cuts the header line and the @ handle.",
         '2. Caption: paste the whole of caption.txt (it already holds the 5 hashtags and the allergen line).',
-        '3. Advanced settings (called "More options" in some app versions) -> Accessibility -> Write alt text: for '
-        'each slide paste the text line under its file name in alt_text.txt (not the file name).',
+        '3. Advanced settings (called "More options" in some app versions) -> Accessibility -> Write alt text. The '
+        'screen shows your pictures in pick order: paste "Pick 1" text into the 1st (the cover), "Pick 2" into the 2nd '
+        '(card 01) ... "Pick 12" into the last (the closing slide). Paste only the text line under each "Pick" line, '
+        'not the file name.',
         '4. **AI label: ON.** On the last screen before Share (or under Advanced settings / More options, depending on the app '
         'version) turn on the AI label ("Add AI label" / "Label as made with AI"). Check it is on before you tap '
         'Share - required for photorealistic AI images (E101).',
@@ -231,9 +248,19 @@ def posting_md(cap, content):
         '7. Record the post link and date in HANDOVER.md; insights after 48 hours (saves, shares, reach).', ''])
 
 
+def pick_labels(content):
+    """What each pick shows, in posting order: cover, card 01-N by printed title, closing slide."""
+    names = slides(content)
+    labels = [f"cover ({content['cover']['number']} {content['cover']['title']})"]
+    labels += [f"card {r['n']} {' '.join(r['title'])}" for r in content['recipes']]
+    labels += ['closing slide']
+    return list(zip(names, labels))
+
+
 def alt_text_file(cap, content):
-    """alt_text.txt: the slide's file name on its own line, then the text to paste (E103)."""
-    return '\n'.join(f'{s}\n{cap["alt_text"][s]}\n' for s in slides(content))
+    """alt_text.txt in pick order: "Pick N - what the slide shows (file)", then the text to paste (E103, review r9)."""
+    return '\n'.join(f'Pick {i} - {label} ({s})\n{cap["alt_text"][s]}\n'
+                      for i, (s, label) in enumerate(pick_labels(content), 1))
 
 
 def main(argv):

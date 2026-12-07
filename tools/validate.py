@@ -30,11 +30,14 @@ ALCOHOL = ['rum', 'brandy', 'cognac', 'marsala', 'liqueur', 'amaretto', 'kahlua'
            'kirsch', 'cointreau', 'triple sec', 'frangelico', 'tia maria', 'cider', 'stout', 'beer', 'ale', 'sake',
            'mirin', 'calvados', 'armagnac', 'madeira', 'vermouth', 'sambuca', 'ouzo', 'tequila', 'mezcal']
 # whole words only: "rum" must not fire on "crumbs", "port" on "portion", "gin" on "ginger" (review r8 note)
-ALCOHOL_RE = re.compile(r'\b(' + '|'.join(re.escape(a) for a in ALCOHOL) + r')\b')
+ALCOHOL_RE = re.compile(r'\b(' + '|'.join(re.escape(a) for a in ALCOHOL) + r')s?\b')   # plurals too
+NOT_ALCOHOL = ['brandy snap']                       # biscuits named after a drink (review r9 note)
 
 
 def has_alcohol(name):
-    return bool(ALCOHOL_RE.search(name.lower()))
+    import unicodedata
+    low = unicodedata.normalize('NFKD', name.lower()).encode('ascii', 'ignore').decode().replace("'", '')
+    return bool(ALCOHOL_RE.search(low)) and not any(n in low for n in NOT_ALCOHOL)
 ENZYME_FRUITS = ['pineapple', 'kiwi', 'mango', 'papaya', 'fig', 'guava', 'ginger']
 SAFE_WORDS = ['tinned', 'canned', 'cooked', 'simmer', 'boil', 'heat the purée', 'heated']
 STOP = {'heavy', 'whole', 'fresh', 'dark', 'white', 'cold', 'warm', 'hot', 'full', 'fat', 'full-fat', 'culinary',

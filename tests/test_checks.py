@@ -160,3 +160,7 @@ def test_alcohol_is_matched_as_a_whole_word():
     assert validate.has_alcohol('Dark rum') and validate.has_alcohol('Kirsch') and validate.has_alcohol('Marsala wine')
     assert not validate.has_alcohol('Biscuit crumbs') and not validate.has_alcohol('Ginger, grated')
     assert not validate.has_alcohol('Portion of cream')
+    # review r9 notes: plurals, accents, apostrophes; biscuits named after a drink
+    for n in ('Coffee liqueurs', 'Red wines', 'Kahlúa', "Bailey's"):
+        assert validate.has_alcohol(n), n
+    assert not validate.has_alcohol('Brandy snaps')

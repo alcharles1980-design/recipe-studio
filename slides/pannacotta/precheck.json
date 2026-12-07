@@ -4,7 +4,7 @@
  "content_sha256": "7e6d770b8f6ab295ed9625a2dcfe0d7b372d8eaf71da28f088cfd478935358cb",
  "caption": "content/pannacotta_caption.json",
  "caption_sha256": "51bd52b8cf5ae8ca752465d5e2268de28d1e6727194456a4a30d138977485ab1",
- "checked_at": "2026-12-07T23:48:07+00:00",
+ "checked_at": "2026-12-07T23:55:30+00:00",
  "slides": [
   "01_cover.png",
   "02_vanilla.png",

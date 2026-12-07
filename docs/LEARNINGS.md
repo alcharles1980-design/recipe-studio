@@ -41,6 +41,8 @@ been used on a post.
 - **Generate what can be generated**: the flavour list and the allergen line are built from the cards by
   `tools/caption.py`, so they cannot drift from the slides and need no checking by hand. Checking a typed list is
   slower and fails more often than not typing it. (7 Dec 2026)
+- **Write posting steps from what the poster sees** (pictures in pick order, numbers printed on the slides), never
+  from file names: three review rounds went on this. (7 Dec 2026)
 - **Write alt text from the photo, not the recipe** (sauce colour, garnish, counts as seen at 2x). (7 Dec 2026)
 
 ### Review loop
