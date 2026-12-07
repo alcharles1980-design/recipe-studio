@@ -61,6 +61,8 @@ python sheet.py OUT.jpg COLS W H FILES...                 # contact sheet for re
 
 ## Status (7 Dec 2026)
 
-- Photos: done for panna cotta (set v2 approved in style; covers v3 without spoon).
+- Photos: done for panna cotta. Approved set in `assets/pannacotta/` (card photos 01-10 from set v2; cover = covers v3
+  seed 23, chosen by Albert). Full-size PNGs: Hugging Face `Greattests/qrl-exp0070-job`, `recipe/outputs_pannacotta_v2_*`
+  and `recipe/outputs_pannacotta_cover_v3_A.tar.gz` (`python jobs/launch.py fetch TAG results`).
 - Next: slide layouts (cover, ten cards, closing slide) with the brand name and handle, then the
   recipe writer, caption and alt text, then the skill that runs it all from a dish name.
