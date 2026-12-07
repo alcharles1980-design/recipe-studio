@@ -72,6 +72,21 @@ For every card, write the photo plan from the recipe, never the other way round:
   edit run, and retouch specks first (OpenCV inpaint; `results/00_clean_r.png` is the retouched base, on Hugging Face
   as `recipe/pannacotta_v6_00_clean_r.png`).
 
+## 5.5a Garnish render list (catalogue E01) - choose from "renders well" when planning the dish
+| Renders well (tested wording in 5.5) | Avoid, or test with 3 seeds before planning around it |
+|---|---|
+| fresh raspberries, whole blueberries, one small mint leaf | wild (small) berries - come out cultivated size |
+| small neat mango cubes | lime / lemon zest - chives, then a dill sprig |
+| halved natural pistachio kernels | chopped nuts - peas, then glossy candy blocks |
+| snapped dark chocolate shards (flat, angular) | peeler shavings or curls - tempered tubes, loops, a plaque |
+| chocolate-coated coffee beans, "smooth all over ... one fifth of the width of the top" | plain "coffee beans" - roasted, creased |
+| one thin, flat white chocolate piece "lying flat on the top" | a standing white chocolate shard - a cheese wedge |
+| caramel brittle shard, flaky sea salt | coconut chips - rings, brain texture |
+| passion fruit pulp with seeds (a small dollop) | heavy dustings - crust and dots down the sides |
+| toasted desiccated coconut (reads a little like rice at 2x; fine at phone size) | |
+| a light dusting of cocoa | |
+Add every new garnish tried to this table with its result.
+
 ## 5.6 Quality check - every image, pass or redo
 - [ ] Same form and size as the master; dome smooth and intact.
 - [ ] Gold-rim plate, cream background, same angle and light.
@@ -79,6 +94,9 @@ For every card, write the photo plan from the recipe, never the other way round:
 - [ ] Colour natural and right for the ingredients; no specks unless vanilla.
 - [ ] No extra objects (spoons, cameras, hands, props), no text, no warped shapes or doubled garnish.
 - [ ] Cover: whole dessert, no spoon, no bite.
+- [ ] Every garnish cropped at 2x: it reads as what the card says (E61), the count matches the tip (E60), the size
+      fits the top (E63), dusting stays on top (E68), no flecks that look like seeds or nuts (E66), nothing stray (E67).
+- [ ] The base image passed `python tools/photo_check.py base` before the edit run (E62).
 Redo a failed card with a new seed (about 15 s); after 3 tries, reword the prompt and record the lesson.
 
 ## 5.7 Run, review, store

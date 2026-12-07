@@ -1,7 +1,8 @@
 # Handover: start here
 
-This repo is the working memory of the project. A new session (any AI) should be able to read this file, then
-`DECISIONS.md`, then `skill/SKILL.md`, and carry on without asking Albert to repeat anything.
+This repo is the working memory of the project. Any agent starts at `AGENTS.md` (read order, hard rules, the loop),
+then this file, `DECISIONS.md`, `skill/SKILL.md` and `skill/references/0_errors.md`, and carries on without asking
+Albert to repeat anything.
 
 ## 1. What this is
 
@@ -18,18 +19,21 @@ Albert works from an Android phone, often by voice. Keep messages short, show co
 | Photo house style | **Done, locked** | `jobs/house_style.py`, `DECISIONS.md` |
 | Photo pipeline (HF GPU jobs) | **Done** for one dish | `jobs/studio_job.py`, `jobs/launch.py`, `jobs/spec_pannacotta.py` |
 | Slide templates (cover, card, closing) | **Done, theme A chosen** | `render.py` |
-| Recipe content | Panna cotta written, checked: 0 FAIL (7 Dec: mango made tinned, matcha °F added, chocolate set_note) | `content/pannacotta.json`, `dishes/pannacotta.md` |
-| First post | **Rendered; review 1 FAIL (24 findings), review 2 FAIL (15), review 3 FAIL (1 MAJOR + 11 MINOR), review 4 PASS (10 MINOR); 7 of those polished, confirmation review 5 running** | `slides/pannacotta/`, `reviews/` |
+| Recipe content | Panna cotta written and reviewed: 0 FAIL, 1 accepted WARN (card 02 gelatin, set_note) | `content/pannacotta.json`, `dishes/pannacotta.md` |
+| First post | **Done: independent review PASS** (rounds 24 -> 15 -> 12 -> 10 -> 1 findings; round 5's one MINOR fixed word for word). Accepted photo polish: coconut texture at 2-4x, matcha dust texture, bean size about a quarter of the top, card 01 shard flecks | `slides/pannacotta/`, `reviews/`, HF `recipe/posts/pannacotta/` |
 | Caption, hashtags, alt text | **Next** | to build: `content/<dish>.json` fields + a caption writer |
-| Skill (dish -> post) | **v0.2: sections 0-8 + reference files** | `skill/SKILL.md`, `skill/references/1-6`, `dishes/` |
-| Content checker | **Done** (ratios, formats, °F, US measures, lists vs method, enzyme fruits) | `tools/validate.py` |
+| Skill (dish -> post) | **v0.6: pre-flight + sections 0-9 + reference files 0-7** | `skill/SKILL.md`, `skill/references/`, `dishes/`, `skill/easy-recipes-post.skill` |
+| Error catalogue (D16) | **Done: 87 errors, all 62 review findings classified, 37 caught by scripts** | `skill/errors.yaml`, `skill/references/0_errors.md`, `tools/errors.py` |
+| Hand-over for any agent (D17) | **Done** | `AGENTS.md`, `docs/WORKFLOW.md`, `docs/PROMPTS.md` (generated), `docs/LEARNINGS.md`, `docs/ALBERT_REQUESTS.md`, `review/prompts/` |
+| Speck scanner | **Done** (base gate + post aid) | `tools/photo_check.py` |
+| Content checker | **Done**: ratios, formats, °F, US measures (lists and text), lists vs method, enzyme fruits, caramel and cooling safety, synonyms, sieved purées and fruit yields, garnish lines, taglines | `tools/validate.py`, 57 tests |
 | UK + US measures | **Done** (D14): US column generated and checked | `tools/us_measures.py` |
 | Post gate: tests + independent review | **Done** (D15) | `tests/`, `tools/precheck.py`, `review/INDEPENDENT_REVIEW.md`, `reviews/` |
 | Generic spec builder (any dish) | To build | today `jobs/spec_pannacotta.py` is panna-cotta specific |
 
 ## 3. Next steps, in order
 
-1. **Caption, hashtags, alt text** for the panna cotta post (format in `docs/CHECKLIST.md` section 5-6). Add them to
+1. **Caption, hashtags, alt text** for the panna cotta post (catalogue E100-E103 list what it must get right) (format in `docs/CHECKLIST.md` section 5-6). Add them to
    the content file and write `slides/<dish>/caption.txt` and `alt_text.txt` from `render.py` or a small `post.py`.
 2. **Generic dish pipeline**: one content file per dish that also holds the photo plan (base dessert, sauce, garnish
    per flavour), so `jobs/spec_from_content.py` can build the GPU spec for any dish. Panna cotta becomes the first file.
@@ -58,8 +62,9 @@ python render.py content/pannacotta.json          # re-render the post (needs as
 
 ## 5. Costs so far
 
-About $1.70 of GPU time on 7 Dec 2026: five look tests (~$1.00), panna cotta set v1 + v2 (~$0.45), covers v3
-(~$0.08). A full 10-flavour set costs about $0.20 (4-5 minutes on an A100).
+About $2.90 of GPU time on 7 Dec 2026: five look tests (~$1.00), panna cotta v1 + v2 (~$0.45), covers v3 (~$0.08),
+retakes v3-v7 after the reviews (~$1.35; each run under $0.50 worst case). A batched job of 12 edits takes about
+4.5 minutes (about $0.19 on an A100 at $2.50 an hour).
 
 ## 6. Files
 
@@ -77,3 +82,9 @@ About $1.70 of GPU time on 7 Dec 2026: five look tests (~$1.00), panna cotta set
 - `tools/precheck.py` - the automated pre-post check (content + assets + render) -> `slides/<dish>/precheck.json`.
 - `tests/test_checks.py` - proves the checks pass a good post and catch every known fault (`python -m pytest -q tests/`).
 - `review/INDEPENDENT_REVIEW.md` - the brief for the independent reviewer agent; its reports go in `reviews/`.
+- `review/prompts/` - the exact prompts to launch a full or a confirmation review.
+- `AGENTS.md` - entry point for any agent or tool. `docs/WORKFLOW.md` - runbook with commands, times, costs.
+- `docs/PROMPTS.md` - every prompt in use (generated by `tools/prompts_doc.py`). `docs/LEARNINGS.md` - faster ways
+  and ideas. `docs/ALBERT_REQUESTS.md` - Albert's requests in order.
+- `skill/errors.yaml` -> `skill/references/0_errors.md` - the error catalogue (`tools/errors.py`).
+- `tools/photo_check.py` - speck scanner. `assets/<dish>/SOURCES.md` - where each published photo came from.

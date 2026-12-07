@@ -23,6 +23,16 @@ python tools/precheck.py content/<dish>.json      # this post: content rules + a
 - Fix every BLOCKER and MAJOR (content file, photos or render), re-run 7.1, and run a fresh review again until the
   verdict is PASS. MINOR items: fix or list them for Albert.
 - Keep every review file (they are the audit trail). Record the final verdict in HANDOVER.md status.
+- Launch the reviewer with the saved prompts: `review/prompts/full_review.md` (round 1 and every FAIL re-review) and
+  `review/prompts/confirmation_review.md` (after changes to a passed post). Fill in the placeholders; do not shorten.
+
+## 7.2a Learning from the review (the error catalogue)
+- Each finding carries an error id (E-number from `skill/errors.yaml`) or NEW.
+- `python tools/errors.py ingest reviews/<file>.md` records the tagged findings; NEW ones get an entry by hand with the
+  rule that would have prevented them (`prevent`), and an automatic check + test whenever a script can see it.
+- `python tools/errors.py md && python tools/errors.py check && python -m pytest -q tests/` must pass before commit.
+- `tests/test_errors_catalogue.py` fails if any finding in `reviews/` is unclassified, so nothing is lost.
+- A confirmation round is needed after any change to a passed post (E110).
 
 ## 7.3 What the reviewer cross-checks (summary of the brief)
 A. Slide text equals the content file: nothing cut off, missing or changed; cover and closing correct.

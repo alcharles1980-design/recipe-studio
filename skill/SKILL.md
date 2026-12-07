@@ -3,7 +3,7 @@ name: easy-recipes-post
 description: Turn a dish name into a finished Easy Recipes Made Simple Instagram carousel (photos, recipe cards, slides) using Albert's recipe-studio repo.
 ---
 
-# Easy Recipes Made Simple: dish -> Instagram carousel (v0.5, 7 Dec 2026)
+# Easy Recipes Made Simple: dish -> Instagram carousel (v0.6, 7 Dec 2026)
 
 Use when Albert names a dish for his recipe account (@easy_recipes_simple) - "do tiramisu", "next post:
 cheesecake" - or asks to change the recipes, photos or slides. The source of truth is the private repo
@@ -20,11 +20,21 @@ section per part of a post; each points to its reference file with the full rule
 5. **Phone-first reporting.** Standout first, short lines, contact sheets.
 6. **Nothing is posted unchecked.** Every post passes the automated tests AND an independent agent's cross-check
    (Section 7) before it goes to Albert for publishing.
+7. **Never make the same mistake twice.** `references/0_errors.md` (generated from `errors.yaml`) lists every error
+   found so far with the rule that prevents it. Read it before starting; tick each stage's list as you go; after every
+   review, add what was learned (Section 7 update protocol). Faster ways go in `docs/LEARNINGS.md`.
 
 ## Section 0 - Set up (once per workspace)
 Attach and clone the repo (`add_repo` alcharles1980-design / recipe-studio, push), `register_repo_root`;
 `pip install --break-system-packages -r requirements.txt`; Hugging Face token via the lab's key handoff
 (HANDOVER.md section 4). Never ask Albert to paste a key.
+
+## Pre-flight (every post, before Section 1) -> `references/0_errors.md`
+- Read the pre-flight checklist once (about 10 minutes; it holds every lesson from earlier posts).
+- At the end of each section below, run `python tools/errors.py checklist <stage>` and tick each line before its gate.
+  Stages: concept (1), ingredients (2), quantities (3), method + tips (4), prompts + imagery (5), layout + copy (6),
+  review (7), caption (8), process (always).
+- Read `docs/LEARNINGS.md` for the fastest known way to do each step.
 
 ## Section 1 - Clarify and plan the dish -> `references/1_recipe_concept.md`
 - Ask Albert only what is unclear, in one message (which exact dish, how many variations, any angle, flavours in or
@@ -34,7 +44,8 @@ Attach and clone the repo (`add_repo` alcharles1980-design / recipe-studio, push
   to base, sauce, garnish, photo look). `dishes/pannacotta.md` is the worked example.
 - Variations: default 10, all different, a balanced mix, each with a distinct look; card 01 = the base flavour.
 - Send Albert the flavour list before spending on photos for a new dish.
-Gate: the flavour table is complete and every flavour is chemically safe for the base.
+Gate: the flavour table is complete, every flavour is chemically safe for the base, every garnish is on the
+"renders well" list (5_imagery 5.5) or tested, and `errors.py checklist concept` is ticked.
 
 ## Section 2 - Ingredients -> `references/2_ingredients.md`
 - Generic names with the spec that matters (fat %, cocoa %, bloom, full-fat), preparation after a comma.
@@ -43,7 +54,7 @@ Gate: the flavour table is complete and every flavour is chemically safe for the
 - Everything listed is used; everything used is listed; the photo's garnish is the listed garnish.
 - Handle the traps: enzyme fruits (pineapple, kiwi, mango, papaya, figs, guava, ginger root) only tinned or
   cooked with gelatin; never boil gelatin; cool before acidic purées; chocolate firms the set.
-Gate: lists complete, consistent across cards, traps handled on the card.
+Gate: lists complete, consistent across cards, traps handled on the card; `errors.py checklist ingredients` ticked.
 
 ## Section 3 - Quantities -> `references/3_quantities.md`
 - **UK and US side by side** (D14): each line is [name, UK grams, US measure]; the US column comes from
@@ -63,7 +74,7 @@ Gate: `python tools/validate.py content/<dish>.json` shows 0 FAIL, and every WAR
 - Set-dessert skeleton: bloom -> heat base -> off the heat, dissolve, strain -> pour into N moulds, chill -> sauce.
 - Quick Tips: exactly 3, up to about 80 characters: one success tip, one ingredient tip, one finish tip; no tip
   repeated across cards; none contradicts the steps or photo.
-Gate: a beginner could follow it without guessing; safety points present.
+Gate: a beginner could follow it without guessing; safety points present; `errors.py checklist method tips` ticked.
 
 ## Section 5 - Imagery -> `references/5_imagery.md`
 - House style is locked (`jobs/house_style.py`): cream seamless background, 35-degree view, gold-rim coupe plate,
@@ -74,7 +85,8 @@ Gate: a beginner could follow it without guessing; safety points present.
 - QA every image (form, plate, background, colour, garnish, no extra objects, no specks unless vanilla); redo with a
   new seed; send Albert the set and cover options; save the approved set to `assets/<dish>/`.
 - Run: `python jobs/launch.py launch TAG jobs/studio_job.py 900 a100-large SPEC.json` (about $0.20).
-Gate: Albert has approved the set and picked the cover.
+Gate: `python tools/photo_check.py base <base image>` said BASE PASS before the edit run; every garnish checked at
+2x against its card (`errors.py checklist imagery`); Albert has approved the set and picked the cover.
 
 ## Section 6 - Content file, check, render -> `references/6_content_file.md`
 - Fill `content/<dish>.json` (copy `content/pannacotta.json`), then `python tools/us_measures.py fill` it.
@@ -89,6 +101,10 @@ Gate: Albert has approved the set and picked the cover.
   `review/INDEPENDENT_REVIEW.md`: it opens every slide and cross-checks slides <-> content <-> photos <-> rules
   (completeness, ingredients vs method vs photo, quantities and US conversions, food safety, house rules).
 - Report saved as `reviews/<dish>_<date>.md`. Fix every BLOCKER and MAJOR, re-run, re-review until PASS.
+- The reviewer tags every finding with its error id from `skill/errors.yaml`, or NEW.
+- **Update protocol (after every round, before fixing):** `python tools/errors.py ingest reviews/<file>.md` adds each
+  tagged finding to its error's `seen`; classify every NEW one by hand (new entry with a prevent rule); where a script
+  can catch it, add a validate.py rule + a test and set `check: auto`; then `python tools/errors.py md` and `check`.
 - Any new kind of fault found: add a test and a validate.py rule so it is caught automatically next time.
 - After any change to a passed post, run a short confirmation review (round N+1) before it goes to Albert.
 - Photo findings: retake from the (retouched) clean base with a reworded prompt, or change the card's words to

@@ -50,6 +50,7 @@ def test_good_post_passes(tmp_path):
     ('cover count wrong', lambda c: c['cover'].__setitem__('number', '9'), 'recipes'),
     ('hot caramel, no warning', lambda c: (c['recipes'][0]['method'].__setitem__(4, 'For the sauce, cook the sugar to amber, then whisk in the cream.'),
                                           c['recipes'][0]['notes'].__setitem__(1, 'Snap the shards once set.')), 'caramel'),
+    ('seven base lines', lambda c: c['recipes'][0]['base'].append(['Salt', '1 g', '¼ tsp']), 'max 6'),
     ('purée into hot base', lambda c: c['recipes'][5]['method'].__setitem__(2, 'Off the heat, stir in the gelatin, then whisk in the purée. Strain.'), 'no cooling'),
 ])
 def test_checker_catches(fault, change, expect, tmp_path):
@@ -70,6 +71,22 @@ def test_checker_catches(fault, change, expect, tmp_path):
     ('vanilla pod vs bean', lambda c: c['recipes'][0]['method'].__setitem__(1, 'Heat the cream, milk, sugar, vanilla pod and scraped seeds to 80–85 °C (176–185 °F). Do not boil.'), 'two names'),
     ('sieved in tip, not in list', lambda c: (c['recipes'][9]['base'][3].__setitem__(0, 'Blueberry purée'),
                                               c['recipes'][9]['notes'].__setitem__(1, 'Sieve the purée well so the cream stays smooth.')), 'sieved'),
+    # round 5 (7 Dec 2026)
+    ('too little fruit for the purée', lambda c: c['recipes'][7]['notes'].__setitem__(0, 'Blend 180 g (1½ cups) raspberries, fresh or frozen; sieve for the purée.'), 'sieved purée'),
+    ('US amount in a tip differs from the tool', lambda c: c['recipes'][7]['notes'].__setitem__(0, 'Blend 220 g (2 cups) raspberries, fresh or frozen; sieve for the purée.'), 'US amount in text'),
+    ('same word starts two garnish lines', lambda c: c['recipes'][9]['sauce'][3].__setitem__(0, 'Blueberries, mint'), 'starts two lines'),
+    ('sieved purée with no fruit amount', lambda c: c['recipes'][7]['notes'].__setitem__(0, 'Frozen raspberries work well for both the purée and the coulis.'), 'how much fruit'),
+    ('tagline repeats a word', lambda c: c['recipes'][4].__setitem__('tagline', 'Tropical coconut with toasted coconut and lime.'), 'repeats the word'),
+    # rules that had no test before the catalogue (7 Dec 2026)
+    ('no garnish at all', lambda c: (c['recipes'][1]['sauce'].pop(), c['recipes'][1]['notes'].__setitem__(1, 'Use a good bar of chocolate.')), 'no garnish'),
+    ('bloom water not 5x gelatin', lambda c: c['recipes'][0]['base'][5].__setitem__(1, '20 g'), 'bloom water'),
+    ('sugar too high', lambda c: c['recipes'][0]['base'][2].__setitem__(1, '140 g'), 'sugar'),
+    ('US measure changed by hand', lambda c: c['recipes'][0]['base'][0].__setitem__(2, '2 cups'), 'tool gives'),
+    ('base item never used', lambda c: c['recipes'][2]['base'].insert(3, ['Almond extract', '2 g', '½ tsp']), 'not mentioned'),
+    ('method never says 6', lambda c: c['recipes'][0]['method'].__setitem__(3, 'Pour into lightly oiled 120 ml (½ cup) moulds. Chill for 6 hours or overnight.'), 'never says 6'),
+    ('step too long', lambda c: c['recipes'][0]['method'].__setitem__(0, 'Bloom the gelatin in the cold water for 10 minutes, stirring once or twice so that no dry lumps of powder are left.'), 'chars'),
+    ('no ratio rules for the dish', lambda c: c.__setitem__('dish', 'Tiramisu'), 'no ratio rules'),
+    ('same tip on two cards', lambda c: c['recipes'][1]['notes'].__setitem__(0, c['recipes'][0]['notes'][0]), 'same tip on cards'),
     ('sieve for the purée, not in list', lambda c: c['recipes'][7]['base'][3].__setitem__(0, 'Raspberry purée'), 'sieved'),
 ])
 def test_checker_warns(fault, change, expect, tmp_path):

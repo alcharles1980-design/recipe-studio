@@ -1,0 +1,41 @@
+# What Albert asked for, in order
+
+His requests for this project, close to his own words (he dictates by voice on an Android phone). The decisions that
+came out of them are in `DECISIONS.md` (dated, with ids); this file keeps the intent behind them so any agent can see
+what he is aiming for. Add each new request at the end.
+
+## 7 Dec 2026 (first session)
+1. Shared the reference post (chef.marykh, "10 Panna Cotta Variations"): "see the posts, see the images, and I want to
+   recreate my own version."
+2. (12 screenshots) "I am setting up a new Instagram account designed to share recipes in the above style and format
+   with our own branding and design. Study all the elements of this, make a list of things that we will turn into a
+   skill with the objective of me saying, okay, this dish, and then we create our relevant content that I will then
+   post on Instagram. Study, learn, research everything, and then come back to me with a short summary of what we
+   will do and all the elements that we will create as a checklist for every post."
+3. "The first thing we need to do is images. We need a complete solution, so let's try Hugging Face."
+4. Look: cream, a kitchen setting, hyper-realistic, Michelin-style plating that still looks like home cooking.
+5. Then: "the angle and the shot and the plating style given here in this example is what we should follow. We can
+   perhaps just change the style of plating, but this angle and format is good."
+6. Plating: "smooth dome on a plate with a thin gold rim. The cleanest and most fine dining of the three."
+7. "No spoon and no bite taken" on covers; save everything to a repo.
+8. Cover pick: s23. Repo created (alcharles1980-design/recipe-studio).
+9. Brand: **Easy Recipes Made Simple**, handle **Easy_Recipes_Simple**.
+10. Fonts: options that stay elegant; the cover must say **Recipe Cards**, with an **Easy / home recipe** icon, the
+    **time needed**, and a **swipe for the full recipe cards** cue. Chose theme A. "Save everything in the repo so
+    another AI can pick up later and keep updating our skill as we progress."
+11. Rename "Chef's Notes" to **Quick Tips**.
+12. "Break down the skills into sections ... the recipe for each one, the cooking instruction, the ingredients, the
+    quantity, and the imagery. Make sure that we comprehensively get this pinned down and accurately structured."
+13. "On the recipe cards ... quote both measurements, as in US and UK, immediately side by side."
+14. "Make sure we update our skill in our repo, and we have a test and check for every recipe we post that everything
+    is cross-checked to ensure nothing is missing by an independent agent." (D15)
+15. 04:11 ET: schedule the work to continue in an hour; 04:40 ET: "Pick up and continue now."
+16. 04:42 ET: "Post completion of the reviews, we need to make a comprehensive checklist of errors to look out for from
+    the get-go on all preceding and new tasks on the skills, so that we optimize our workflows and do less and less.
+    Consider this like training our skill, and this also needs to continuously be updated in our repo so that any
+    other agent can pick up on this work and stay ahead with optimization. Do this very thoroughly." (D16)
+17. 04:52 ET: "After everything is done, we really need to make sure that all prompts and instructions are saved in the
+    repo that any other AI agent tool or system can completely pick up this work at the current stage and develop it
+    further ... optimize workflows from the learning and keep training our skill to become better, to avoid making the
+    same mistakes and errors again, but also learning new ways and faster ways to optimize and create better content."
+    (D17)

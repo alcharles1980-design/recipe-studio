@@ -1,6 +1,6 @@
 # Recipe Studio: rules for every session
 
-Albert's recipe Instagram account **Easy Recipes Made Simple (@easy_recipes_simple)**. Read in this order:
+Albert's recipe Instagram account **Easy Recipes Made Simple (@easy_recipes_simple)**. Start with `AGENTS.md`. Read in this order:
 `HANDOVER.md` (status, next steps, how to resume), `DECISIONS.md` (everything Albert chose - do not change without
 asking), `skill/SKILL.md` (the dish -> post process), `README.md` (pipeline, commands, prompt lessons).
 
@@ -22,5 +22,12 @@ asking), `skill/SKILL.md` (the dish -> post process), `README.md` (pipeline, com
 - **Every post is tested and independently reviewed before it goes to Albert for posting** (D15):
   `python -m pytest -q tests/`, `python tools/precheck.py content/<dish>.json` (PASS), then a fresh agent with
   `review/INDEPENDENT_REVIEW.md` -> `reviews/<dish>_<date>.md` (PASS). Fix and repeat until both pass.
+- **Never make the same mistake twice (D16):** read `skill/references/0_errors.md` before any post; run
+  `python tools/errors.py checklist <stage>` at each section; after every review, `python tools/errors.py ingest` the
+  report, classify NEW findings in `skill/errors.yaml` (prevent rule; validate rule + test if a script can see it),
+  then `python tools/errors.py md` and `check`.
+- **Any agent can pick this up (D17):** `AGENTS.md` is the entry point. Keep `docs/PROMPTS.md` current
+  (`python tools/prompts_doc.py`), keep job specs in `jobs/` and photo sources in `assets/<dish>/SOURCES.md`, add
+  faster ways to `docs/LEARNINGS.md` and new requests to `docs/ALBERT_REQUESTS.md`.
 - Keep `HANDOVER.md` status, `DECISIONS.md` and `skill/SKILL.md` up to date at the end of every working session.
 - Commits end with the `Co-Authored-By` and `Claude-Session` lines; push after every change.

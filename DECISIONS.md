@@ -20,6 +20,8 @@ Review images for each step are in `docs/review/`.
 | D13 | 7 Dec 2026 02:27 | **Rename the "Chef's Notes" panel to "Quick Tips"** | Albert said "Quick Tip"; plural used because each card has three tips. Label set by `tips_label` in the content file (default "Quick Tips") |
 | D14 | 7 Dec 2026 02:39 | **Quote both measurements, UK and US, side by side on the recipe cards** | Ingredient lists have UK (grams) and US (cups / tbsp / tsp; oz for chocolate) columns; counts and "to finish" span both; temperatures already °C with °F; grams in tips get the US measure in brackets. Conversions by `tools/us_measures.py` (USDA, King Arthur chart, Knox), checked by `tools/validate.py` |
 | D15 | 7 Dec 2026 02:44 | **Every recipe post is tested and cross-checked by an independent agent before posting, so nothing is missing**; keep the skill in the repo up to date | `tests/` + `tools/precheck.py` (automated), `review/INDEPENDENT_REVIEW.md` (fresh agent brief), reports in `reviews/`; skill Section 7 |
+| D16 | 7 Dec 2026 04:42 | **A comprehensive error checklist, used from the start of every post and updated after every review, so the skill learns and the work gets shorter** | `skill/errors.yaml` (source) -> `skill/references/0_errors.md`; `tools/errors.py` (checklist, review, ingest, metrics, check); pre-flight in SKILL.md; reviewers tag findings with error ids |
+| D17 | 7 Dec 2026 04:52 | **Every prompt and instruction saved in the repo so any AI agent, tool or system can pick the work up at its current stage; keep learning faster and better ways** | `AGENTS.md`, `docs/PROMPTS.md` (generated), `docs/WORKFLOW.md`, `docs/LEARNINGS.md`, `docs/ALBERT_REQUESTS.md`, `review/prompts/` |
 
 ## Defaults chosen by Claude, not yet confirmed by Albert
 
@@ -31,3 +33,6 @@ These were picked to get going; confirm or change when he says so.
 - Every recipe card includes its sauce and garnish quantities (the reference post left them out).
 - Closing slide: "Which one will you make first?", grid of all ten, save / share / follow.
 - Instagram AI label switched on for every post (required for photorealistic AI images from 2 Dec 2026).
+- (7 Dec 2026, proposed) A reviewer's own MINOR fix applied word for word, with tests and precheck PASS, needs no
+  extra confirmation round (used once: round 5's raspberry amount, 180 g -> 220 g). Any other change after a PASS
+  gets a confirmation review (E110).

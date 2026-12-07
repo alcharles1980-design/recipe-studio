@@ -1,0 +1,840 @@
+# Error catalogue: every mistake found so far, how to prevent it from the start, and how it is caught.
+# SOURCE OF TRUTH. After editing: python tools/errors.py md && python tools/errors.py check
+#
+# Fields
+#   id       E-number, never reused or renumbered (retire with `retired: <reason>` instead)
+#   stage    concept | ingredients | quantities | method | tips | imagery | prompts | layout | copy | caption | review | process
+#   title    the error in a few words
+#   what     what goes wrong, and why it matters to a cook or to the post
+#   prevent  what to do FROM THE START so it never happens (the pre-flight rule)
+#   check    auto        = tools/validate.py or tools/precheck.py catches it (rule + test required)
+#            auto+review = automation catches part of it; the reviewer checks the rest (rule + test required)
+#            precheck    = tools/precheck.py catches it on every post (rule required)
+#            tool        = a separate tool catches it (tools/photo_check.py ...; test required)
+#            review      = only a person or the independent reviewer can see it
+#            process     = a working rule for the agent (no content check)
+#            pending     = the stage is not built yet (Section 8 caption)
+#   rule     text that must appear in tools/*.py (the check's message) - for auto / auto+review / tool
+#   test     text that must appear in tests/*.py (the test case) - for auto / auto+review / tool
+#   seen     where it happened: "<dish> r<round>#<finding>" from reviews/, or "build" (found while building)
+#   ref      where the full rule lives in the skill
+
+# ------------------------------------------------------------------------------------------------ concept
+- id: E01
+  stage: concept
+  title: Garnish the image model cannot render
+  what: Some garnishes never come out right however the prompt is worded (coconut chips -> rings and brain texture;
+    lime zest -> chives or a dill sprig; wild blueberries -> cultivated size; peeler shavings -> tempered tubes, loops
+    or a plaque). Each one cost 1-3 retake rounds and kept the card and the photo out of step.
+  prevent: Choose garnishes from the "renders well" list in 5_imagery 5.5 (whole or halved berries, raspberries, one
+    mint leaf, mango cubes, halved pistachios, snapped chocolate shards, chocolate-coated beans "smooth all over",
+    caramel shard, flaky salt, passion fruit pulp, toasted desiccated coconut, cocoa dust). For anything new, test it
+    with 3 seeds before writing the card around it.
+  check: review
+  seen: [pannacotta r1#4, pannacotta r1#5, pannacotta r2#1, pannacotta r2#9, pannacotta r2#12]
+  ref: 5_imagery.md 5.5
+- id: E02
+  stage: concept
+  title: Raw enzyme fruit with gelatin
+  what: Raw pineapple, kiwi, mango, papaya, fig, guava or ginger root stop gelatin setting; the dessert never sets.
+  prevent: Use tinned or cooked fruit, say so in the list line ("Mango purée (tinned)") and explain it in a step or tip.
+  check: auto
+  rule: "with gelatin: the list must say tinned/cooked"
+  test: raw enzyme fruit
+  seen: [build]
+  ref: 2_ingredients.md 2.5
+- id: E03
+  stage: concept
+  title: No ratio rules for a new dish
+  what: Without RULES for the dish, validate.py cannot check set, sweetness or portion, so ratio errors reach review.
+  prevent: Write the dish brief (dishes/<dish>.md) with sourced ratio ranges and add them to RULES in tools/validate.py
+    before writing any card.
+  check: auto
+  rule: no ratio rules for
+  test: no ratio rules for the dish
+  seen: [build]
+  ref: 1_recipe_concept.md
+- id: E04
+  stage: concept
+  title: Two cards share a flavour or garnish
+  what: Repeats make the post look padded (DECISIONS - every flavour different, each with its own garnish).
+  prevent: Plan all 10 flavours and garnishes in the dish brief table first; check the table for repeats.
+  check: review
+  seen: [build]
+  ref: 1_recipe_concept.md
+
+# ---------------------------------------------------------------------------------------------- ingredients
+- id: E10
+  stage: ingredients
+  title: Something on top is in no list line
+  what: The photo or a tip shows a topping (cocoa dust, a chocolate plaque, matcha dust, a sauce dollop) that no line
+    lists, so the cook neither buys nor makes it. The most common MAJOR of round 1.
+  prevent: For every card, list everything visible on top and everything a tip puts on top. Each needs a line - an
+    amount, or "to finish" with its count in a tip. A pinch kept back from another ingredient is counted in that
+    line's amount ("Matcha 5 g" + "keep a pinch of the sauce's matcha back").
+  check: auto+review
+  rule: "no garnish: no"
+  test: no garnish at all
+  seen: [pannacotta r1#1, pannacotta r1#3, pannacotta r1#4, pannacotta r1#19, pannacotta r3#5]
+  ref: 2_ingredients.md 2.4
+- id: E11
+  stage: ingredients
+  title: One ingredient, different names across cards
+  what: '"Heavy cream (35%)" on one card, "Cream, warm" or "Heavy cream" on another; the post looks careless and a
+    cook wonders if they differ.'
+  prevent: Keep one master name per ingredient (2_ingredients 2.7) and copy it, never retype it.
+  check: auto
+  rule: one ingredient, several names
+  test: two names
+  seen: [pannacotta r1#16, pannacotta r2#8]
+  ref: 2_ingredients.md 2.4
+- id: E12
+  stage: ingredients
+  title: Two names for one ingredient on one card
+  what: The list says "Vanilla bean" and the method "vanilla pod"; the list says "shavings" and the tip "curls".
+  prevent: The method and tips use the list's own word (shortened is fine - "the cream"). Add any new synonym pair to
+    SYNONYMS in tools/validate.py.
+  check: auto+review
+  rule: two names for one ingredient
+  test: vanilla pod vs bean
+  seen: [pannacotta r2#8, pannacotta r3#11]
+  ref: 4_method.md 4.1
+- id: E13
+  stage: ingredients
+  title: Preparation missing or written two ways
+  what: Chocolate stirred in whole (not "chopped") melts unevenly; one card says "purée, sieved" and another sieves in
+    a tip only.
+  prevent: Every ingredient that is chopped, sieved, melted, toasted or split says so after a comma in its line, the same
+    way on every card.
+  check: auto+review
+  rule: "but its list line does not say ', sieved'"
+  test: sieved in tip, not in list
+  seen: [pannacotta r1#17, pannacotta r2#3, pannacotta r3#12]
+  ref: 2_ingredients.md 2.1
+- id: E14
+  stage: ingredients
+  title: The same word starts two lines of one list
+  what: '"Blueberries 150 g" and "Blueberries, mint - to finish" in one list read as a repeat.'
+  prevent: Garnish lines start "Fresh ..." (or another word) when the fruit is also an ingredient.
+  check: auto
+  rule: starts two lines of the
+  test: same word starts two garnish lines
+  seen: [pannacotta r4#9]
+  ref: 2_ingredients.md 2.1
+- id: E15
+  stage: ingredients
+  title: Specification brackets missing
+  what: Without fat %, cocoa %, bloom strength or "100%" paste the result changes from country to country.
+  prevent: Add the bracket whenever it changes the result (2_ingredients 2.1), in the master name.
+  check: review
+  seen: [pannacotta r1#16]
+  ref: 2_ingredients.md 2.1
+- id: E16
+  stage: ingredients
+  title: A listed item is never used
+  what: An ingredient in the list that no step or tip mentions; the cook has it left over and wonders.
+  prevent: Tick every list line against a step or tip when writing the method.
+  check: auto
+  rule: not mentioned in the method or tips
+  test: base item never used
+  seen: [build]
+  ref: 2_ingredients.md 2.4
+- id: E17
+  stage: ingredients
+  title: List longer than the card holds
+  what: More than 6 base lines or 4 sauce lines, or names over about 24 characters, overflow the layout.
+  prevent: Combine garnish lines, drop optional extras; never shrink the type.
+  check: auto
+  rule: (max 6)
+  test: seven base lines
+  seen: [build]
+  ref: 2_ingredients.md 2.3
+- id: E18
+  stage: ingredients
+  title: A purée the cook makes has no fruit amount
+  what: '"Raspberry purée, sieved 150 g" with no word on how much fruit to blend; a cook shopping from the card buys
+    too little.'
+  prevent: Every purée the cook makes gets a tip "Blend N g (US) <fruit>; sieve for the purée."
+  check: auto
+  rule: how much fruit to blend
+  test: sieved purée with no fruit amount
+  seen: [pannacotta r4#8]
+  ref: 2_ingredients.md 2.4
+- id: E19
+  stage: ingredients
+  title: Too little fruit for the sieve's loss
+  what: 180 g raspberries gives about 125 g sieved purée, not the 150 g the card needs (seeds take 20-35%).
+  prevent: Fruit to blend = purée needed / yield (FRUIT_YIELD in tools/validate.py - raspberry 0.70, blackberry 0.65,
+    blueberry 0.78, strawberry 0.85, cherry 0.80), rounded up.
+  check: auto
+  rule: g sieved purée
+  test: too little fruit for the purée
+  seen: [pannacotta r5#1]
+  ref: 3_quantities.md 3.4
+
+# ----------------------------------------------------------------------------------------------- quantities
+- id: E20
+  stage: quantities
+  title: Gelatin outside the dish's range
+  what: Too little and it will not turn out; too much and it is rubbery. Chocolate and white chocolate firm the set.
+  prevent: Work the gelatin from the dish brief's % of the base; when a flavour needs less, add a set_note saying why.
+  check: auto
+  rule: of base (range
+  test: gelatin far too low
+  seen: [pannacotta r1#19]
+  ref: 3_quantities.md 3.4
+- id: E21
+  stage: quantities
+  title: Portion too big for the moulds
+  what: 822-830 g of base for six 120 ml moulds overflows them.
+  prevent: Fix the mould size and count first; base total = count x portion (110-130 g for 120 ml); adjust milk.
+  check: auto
+  rule: portion
+  test: portion too big
+  seen: [pannacotta r1#15]
+  ref: 3_quantities.md 3.3
+- id: E22
+  stage: quantities
+  title: Bloom water not 5 x the gelatin
+  what: Too little water leaves lumps; too much softens the set.
+  prevent: Water = 5 x gelatin powder (sheets - soak and squeeze, no measured water).
+  check: auto
+  rule: bloom water
+  test: bloom water not 5x gelatin
+  seen: [build]
+  ref: 3_quantities.md 3.5
+- id: E23
+  stage: quantities
+  title: Sugar outside the range
+  what: Too sweet or flat.
+  prevent: Sugar % of base from the dish brief.
+  check: auto
+  rule: "% of base (range"
+  test: sugar too high
+  seen: [build]
+  ref: 3_quantities.md 3.4
+- id: E24
+  stage: quantities
+  title: US measure missing
+  what: The card must show UK and US side by side (DECISIONS D14).
+  prevent: Never type US measures - run python tools/us_measures.py fill content/<dish>.json after every list edit.
+  check: auto
+  rule: no US measure for
+  test: missing US measure
+  seen: [build]
+  ref: 3_quantities.md 3.7
+- id: E25
+  stage: quantities
+  title: US measure typed by hand
+  what: A hand-typed US amount drifts from the density table.
+  prevent: Same as E24 - the tool fills them; never edit the US column by hand.
+  check: auto
+  rule: tool gives
+  test: US measure changed by hand
+  seen: [build]
+  ref: 3_quantities.md 3.7
+- id: E26
+  stage: quantities
+  title: Grams in a step or tip without US
+  what: '"Brew 120 g" with no US amount leaves US cooks guessing.'
+  prevent: Every gram figure in text is followed by its US amount in brackets ("120 g (½ cup)").
+  check: auto
+  rule: grams without a US measure in text
+  test: grams in a tip without US
+  seen: [build]
+  ref: 3_quantities.md 3.7
+- id: E27
+  stage: quantities
+  title: US amount in text differs from the tool
+  what: A US amount written into a tip by hand can be wrong.
+  prevent: Get the US amount from python tools/us_measures.py (us_measure(name, "N g")) before writing it into text.
+  check: auto
+  rule: US amount in text
+  test: US amount in a tip differs from the tool
+  seen: [build]
+  ref: 3_quantities.md 3.7
+- id: E28
+  stage: quantities
+  title: °C without °F
+  what: US cooks need °F.
+  prevent: 'Always "80–85 °C (176–185 °F)".'
+  check: auto
+  rule: °C without °F
+  test: °C without °F
+  seen: [build]
+  ref: 3_quantities.md 3.1
+- id: E29
+  stage: quantities
+  title: Quantity in the wrong format
+  what: '"1/2", "approx", ranges and mixed units break the layout and the US tool.'
+  prevent: 'UK column: "400 g", "1", "1 lime", "to finish" only.'
+  check: auto
+  rule: quantity format
+  test: bad quantity format
+  seen: [build]
+  ref: 3_quantities.md 3.1
+- id: E30
+  stage: quantities
+  title: A fixed garnish has no count
+  what: '"to finish" used for a garnish with a set number (24 beans, 4 shards each) without saying how many.'
+  prevent: '"to finish" only for to-taste garnish; a counted garnish gets its count in a tip ("4 on each").'
+  check: review
+  seen: [pannacotta r2#7, pannacotta r4#1]
+  ref: 3_quantities.md 3.1
+- id: E31
+  stage: quantities
+  title: A yield or count stated from memory
+  what: '"60 g is about two shots" when the card needs 120 g; "about 5 passion fruit" for 120 g of pulp (it takes
+    6-8).'
+  prevent: Every "about N fruit / shots / lemons" is checked against a source and the figure recorded in the dish brief.
+  check: review
+  seen: [pannacotta r1#18, pannacotta r2#13]
+  ref: 3_quantities.md 3.2
+- id: E32
+  stage: quantities
+  title: Unknown ingredient converted silently
+  what: A density guess gives a wrong US amount nobody notices.
+  prevent: us_measures.py raises on an unknown ingredient; add its density from a cited chart (USDA, King Arthur).
+  check: auto
+  rule: raise KeyError
+  test: test_unknown_ingredient_has_no_silent_conversion
+  seen: [build]
+  ref: 3_quantities.md 3.7
+
+# --------------------------------------------------------------------------------------------- method / safety
+- id: E40
+  stage: method
+  title: Hot caramel with no spitting warning
+  what: Liquid into hot caramel spits and can burn; the warning must be on the card (safety).
+  prevent: 'Every caramel step says "slowly whisk in ..." or a tip warns it spits.'
+  check: auto
+  rule: hot caramel without
+  test: hot caramel, no warning
+  seen: [pannacotta r1#7]
+  ref: 4_method.md 4.3
+- id: E41
+  stage: method
+  title: A warm or hot ingredient with no heating cue
+  what: '"Pour the hot cream" when no step heats it; cold cream or cooled espresso into caramel seizes and spits more.'
+  prevent: 'Every liquid that must be hot says how ("steaming"), in the step where it is used ("both steaming").'
+  check: auto
+  rule: heating cue
+  test: cold liquid into caramel
+  seen: [pannacotta r1#13, pannacotta r2#4, pannacotta r3#3]
+  ref: 4_method.md 4.1
+- id: E42
+  stage: method
+  title: Fruit purée into the hot base
+  what: Acid fruit into very hot cream can split it and weakens the gelatin.
+  prevent: '"Off the heat, stir in the gelatin; cool 5 minutes, then whisk in the purée."'
+  check: auto
+  rule: purée into the hot base with no cooling
+  test: purée into hot base
+  seen: [pannacotta r1#8]
+  ref: 4_method.md 4.2
+- id: E43
+  stage: method
+  title: A cooling with no time
+  what: '"cool" or "cool a little" leaves the cook guessing.'
+  prevent: 'Every cooling has minutes: "cool 15 minutes".'
+  check: auto
+  rule: with no time
+  test: cool with no time
+  seen: [pannacotta r1#14]
+  ref: 4_method.md 4.1
+- id: E44
+  stage: method
+  title: Hot sauce meets the panna cotta
+  what: A hot sauce melts the turned-out panna cotta; cooling written before the last addition leaves it hot.
+  prevent: The sauce step ENDS with "cool N minutes", after the last thing goes in.
+  check: auto
+  rule: hot sauce with no cooling time
+  test: cooling before the last addition
+  seen: [pannacotta r2#5, pannacotta r3#2]
+  ref: 4_method.md 4.1
+- id: E45
+  stage: method
+  title: 80-85 °C without "Do not boil."
+  what: Boiling weakens gelatin and can split the cream.
+  prevent: Every 80-85 °C step ends "Do not boil." (same words on every card).
+  check: auto
+  rule: without 'Do not boil.'
+  test: no Do not boil
+  seen: [pannacotta r1#12]
+  ref: 4_method.md 4.1
+- id: E46
+  stage: method
+  title: Garnish made from a component the method has already changed
+  what: The caramel shard tip came after the caramel became a cream sauce, which never sets hard - no shard.
+  prevent: When a garnish comes from a component, the step or tip says when to set it aside, BEFORE the component
+    changes ("Before adding the cream, spoon a little caramel onto baking paper").
+  check: review
+  seen: [pannacotta r1#6]
+  ref: 4_method.md 4.1
+- id: E47
+  stage: method
+  title: A flavouring not fully used
+  what: A split vanilla pod heated and strained keeps its seeds; the photo shows seed flecks the method never gets.
+  prevent: '"vanilla bean and scraped seeds"; say what is strained out and what stays.'
+  check: review
+  seen: [pannacotta r1#10]
+  ref: 4_method.md 4.1
+- id: E48
+  stage: method
+  title: A tip contradicts a step
+  what: '"Keep matcha under 85 °C" beside a step heating to 80-85 °C; "keeps its dome shape" when no dome is made.'
+  prevent: Read each tip against the five steps before finishing a card.
+  check: review
+  seen: [pannacotta r1#12, pannacotta r2#2]
+  ref: 4_method.md 4.4
+- id: E49
+  stage: method
+  title: A tip about an ingredient that is not on the card
+  what: '"Lemon keeps the lilac colour" when the lilac base has no lemon (copied from another card).'
+  prevent: Write each card's tips from its own list; never copy tips between cards.
+  check: review
+  seen: [pannacotta r1#9]
+  ref: 4_method.md 4.4
+- id: E50
+  stage: method
+  title: The same action in different words
+  what: Step 4 and the 80-85 °C step must read the same on every card; servings must match the moulds.
+  prevent: Copy the standard skeleton (4_method 4.2) for steps 1-4.
+  check: auto+review
+  rule: (moulds/portions) to match
+  test: method never says 6
+  seen: [pannacotta r1#12]
+  ref: 4_method.md 4.2
+- id: E51
+  stage: method
+  title: A shape word the photos do not show
+  what: '"Dome moulds" while every photo shows a flat-topped pudding shape; a cook buys the wrong moulds.'
+  prevent: 'Describe moulds by size ("6 lightly oiled 120 ml (½ cup) moulds"), not shape; keep docs in step.'
+  check: review
+  seen: [pannacotta r1#21, pannacotta r2#2, pannacotta r2#15]
+  ref: 4_method.md 4.2
+- id: E52
+  stage: method
+  title: Melting with no gentle cue or setting time
+  what: White chocolate scorches easily; untempered shards stay bendy without a chill time.
+  prevent: '"Spread gently melted white chocolate thin on paper; chill 10 minutes, snap."'
+  check: review
+  seen: [pannacotta r2#14]
+  ref: 4_method.md 4.3
+- id: E53
+  stage: method
+  title: Gelatin sheet conversion incomplete
+  what: Sheet users add the measured water too and soften the set.
+  prevent: '"Gelatin: 9 g = 1 tbsp powder or 4½ gold sheets (soak, squeeze, skip the water)." on card 01.'
+  check: review
+  seen: [pannacotta r1#11]
+  ref: 3_quantities.md 3.5
+- id: E54
+  stage: method
+  title: Not exactly 5 steps, or a step too long
+  what: The layout holds five steps of two or three lines.
+  prevent: One stage per step; up to about 110 characters.
+  check: auto
+  rule: must be 5
+  test: step too long
+  seen: [build]
+  ref: 4_method.md 4.1
+
+# ----------------------------------------------------------------------------------------------------- tips
+- id: E55
+  stage: tips
+  title: Not exactly 3 tips, too long, or repeated
+  what: The panel holds three one-line tips; repeats across cards look lazy.
+  prevent: Three tips, up to about 80 characters, each unique in the post.
+  check: auto
+  rule: same tip on cards
+  test: same tip on two cards
+  seen: [build]
+  ref: 4_method.md 4.4
+- id: E56
+  stage: tips
+  title: The tip cannot make the garnish in the photo
+  what: The tip says "run a peeler along a bar" and the photo shows tempered loops or big shards. The most frequent
+    MAJOR (rounds 1, 2 and 3).
+  prevent: Choose the photo first, then write the garnish line and tip from what it shows; if the card's method is
+    fixed, retake the photo instead. Never leave them disagreeing.
+  check: review
+  seen: [pannacotta r1#4, pannacotta r2#1, pannacotta r3#1]
+  ref: 4_method.md 4.4
+- id: E57
+  stage: tips
+  title: A tip is unclear about which component it means
+  what: '"keep a pinch back" in a tip about mixing the base, when the pinch comes from the sauce.'
+  prevent: 'Name the component: "the sauce''s matcha", "the base''s cream".'
+  check: review
+  seen: [pannacotta r4#3]
+  ref: 4_method.md 4.4
+
+# -------------------------------------------------------------------------------------------------- imagery
+- id: E60
+  stage: imagery
+  title: Garnish count in the photo differs from the tip
+  what: 5 beans in the photo, 3 in the tip.
+  prevent: Put the count in the prompt in words ("exactly four ...") and count at 2x before accepting.
+  check: review
+  seen: [pannacotta r1#2]
+  ref: 5_imagery.md 5.6
+- id: E61
+  stage: imagery
+  title: The garnish reads as something else at 2x
+  what: Coffee beans as truffles or mini-eggs, coconut as rice or noodles, zest as chives, pistachios as candy, a white
+    chocolate shard as a cheese wedge, roasted beans when the card says chocolate-coated.
+  prevent: Use the tested wording in 5_imagery 5.5; make 3 seeds per retake; look at every garnish cropped at 2x
+    before picking; if 2 retakes fail, change the garnish (E01) or the words.
+  check: review
+  seen: [pannacotta r1#2, pannacotta r1#5, pannacotta r2#6, pannacotta r2#9, pannacotta r3#4, pannacotta r3#6,
+    pannacotta r3#9, pannacotta r4#2, pannacotta r4#5]
+  ref: 5_imagery.md 5.5
+- id: E62
+  stage: imagery
+  title: Specks carried from the base image
+  what: Tiny dark specks on the base image appear in every flavour edited from it (found in 4 of 5 rounds).
+  prevent: Before any edit run, python tools/photo_check.py base <base image> must say BASE PASS (retouch with OpenCV
+    inpaint first). After picking photos, python tools/photo_check.py post content/<dish>.json and look at the crops.
+  check: tool
+  rule: "BASE FAIL: retouch"
+  test: test_three_specks_are_found_at_the_known_places
+  seen: [pannacotta r1#20, pannacotta r2#11, pannacotta r3#8, pannacotta r4#2]
+  ref: 5_imagery.md 5.5
+- id: E63
+  stage: imagery
+  title: Garnish too big for the top
+  what: Beans a third of the top's width read as truffles or eggs.
+  prevent: 'Give size against the top: "each only about one fifth of the width of the top".'
+  check: review
+  seen: [pannacotta r2#6, pannacotta r3#7, pannacotta r4#6]
+  ref: 5_imagery.md 5.5
+- id: E64
+  stage: imagery
+  title: Marks that look like writing
+  what: Embossed squiggles or glyphs on a shard read as a logo or text (house rule - no text in photos).
+  prevent: '"plain, smooth, thin, flat ..." and check at 2x.'
+  check: review
+  seen: [pannacotta r1#22, pannacotta r2#10]
+  ref: 5_imagery.md 5.6
+- id: E65
+  stage: imagery
+  title: More garnish than the list gives
+  what: A heaped mound when the list gives a few grams a portion.
+  prevent: '"a small scatter, about a teaspoon" / "a few"; compare with the listed amount per portion.'
+  check: review
+  seen: [pannacotta r1#23]
+  ref: 5_imagery.md 5.3
+- id: E66
+  stage: imagery
+  title: A detail suggests an allergen the recipe does not have
+  what: Pale seed-like flecks on a caramel shard read as sesame or nut brittle.
+  prevent: '"one clear, glassy amber caramel shard"; keep the caption''s allergen line exact (E100).'
+  check: review
+  seen: [pannacotta r3#10, pannacotta r4#7]
+  ref: 5_imagery.md 5.6
+- id: E67
+  stage: imagery
+  title: Stray crumbs or objects in the frame
+  what: A crumb on the tabletop, a spoon, a hand, a camera.
+  prevent: Check the whole frame at 2x, not just the dessert; inpaint small crumbs.
+  check: review
+  seen: [pannacotta r4#7]
+  ref: 5_imagery.md 5.6
+- id: E68
+  stage: imagery
+  title: Dusting runs down the sides
+  what: A sifted pinch shows as a thick crust over the top and dots down the sides.
+  prevent: '"a very light, thin, sifted dusting on the flat top surface only, the sides smooth and clean".'
+  check: review
+  seen: [pannacotta r1#3, pannacotta r2#10, pannacotta r3#6, pannacotta r4#4]
+  ref: 5_imagery.md 5.5
+- id: E69
+  stage: imagery
+  title: Tall garnish clipped on the closing slide
+  what: The thumbnail crop cuts off a tall garnish.
+  prevent: Look at the closing slide after every photo change; keep garnish low.
+  check: review
+  seen: [pannacotta r1#24]
+  ref: 6_content_file.md
+- id: E70
+  stage: imagery
+  title: Photo source not recorded
+  what: Nobody can reproduce or retake a photo whose job, seed and prompt are unknown.
+  prevent: Every photo copied into assets/ gets a row in assets/<dish>/SOURCES.md (job tag, image, base, retouch) and
+    its spec JSON stays in jobs/.
+  check: process
+  seen: [build]
+  ref: 5_imagery.md 5.7
+
+# -------------------------------------------------------------------------------------------------- prompts
+- id: E75
+  stage: prompts
+  title: Negations backfire
+  what: '"not crossed" gave crossed vanilla pods; "no specks" can add specks.'
+  prevent: Say only what you want; leave out what you don't.
+  check: process
+  seen: [build]
+  ref: 5_imagery.md 5.5
+- id: E76
+  stage: prompts
+  title: Camera words put cameras in the picture
+  what: Lens or camera names in a prompt drew cameras on the table.
+  prevent: No camera or lens hardware words (house_style.CAMERA has none).
+  check: process
+  seen: [build]
+  ref: 5_imagery.md 5.5
+- id: E77
+  stage: prompts
+  title: '"Spoonful" adds a spoon'
+  what: Covers must show no spoon (DECISIONS); "a spoonful of" drew one.
+  prevent: '"a small dollop ... on top"; covers add "whole and untouched, with no spoon or cutlery anywhere".'
+  check: process
+  seen: [build]
+  ref: 5_imagery.md 5.5
+- id: E78
+  stage: prompts
+  title: Chopped nuts come out as peas or candy
+  what: '"chopped pistachios" gave peas, then glossy candy blocks.'
+  prevent: '"natural roasted kernels ... matte, unglazed ... thin papery purple-brown skin" - or use halved kernels.'
+  check: process
+  seen: [build, pannacotta r3#9]
+  ref: 5_imagery.md 5.5
+- id: E79
+  stage: prompts
+  title: Editing every flavour from the vanilla master
+  what: Vanilla seed specks and the vanilla garnish carry into every other flavour.
+  prevent: Make a CLEAN base first (specks and garnish removed), retouch it (E62), edit every flavour from it.
+  check: process
+  seen: [build]
+  ref: 5_imagery.md 5.5
+- id: E80
+  stage: prompts
+  title: Unnatural colour
+  what: Neon greens and pinks look fake.
+  prevent: '"soft, muted, natural ... with a perfectly smooth, even, uniform colour".'
+  check: process
+  seen: [build]
+  ref: 5_imagery.md 5.5
+
+# --------------------------------------------------------------------------------------------------- layout
+- id: E85
+  stage: layout
+  title: Text overflows its box
+  what: Clipped text on a slide.
+  prevent: Keep to the length limits (E17, E54, E55, E89); shorten words, never shrink the design.
+  check: precheck
+  rule: STILL OVERFLOWS
+  seen: [build]
+  ref: 6_content_file.md
+- id: E86
+  stage: layout
+  title: A number and its unit split across lines
+  what: '"80–85" on one line and "°C" on the next.'
+  prevent: render.esc() keeps number+unit and °C/°F ranges together; do not bypass it.
+  check: process
+  seen: [build]
+  ref: README.md
+- id: E87
+  stage: layout
+  title: Old-style numerals
+  what: Playfair's default old-style figures look uneven in quantities.
+  prevent: The CSS sets lining-nums; keep it.
+  check: process
+  seen: [build]
+  ref: README.md
+- id: E88
+  stage: layout
+  title: Rows squeezed after a layout change
+  what: Adding the UK / US header shrank the ingredient rows.
+  prevent: After any render.py change, look at every slide of a full post before committing.
+  check: process
+  seen: [build]
+  ref: README.md
+- id: E89
+  stage: layout
+  title: Title, short name or tagline too long
+  what: Long titles wrap badly; the closing slide uses the short name.
+  prevent: Title 2 lines, short up to 18 characters, tagline up to 56.
+  check: auto
+  rule: chars (aim <=
+  test: step too long
+  seen: [build]
+  ref: 6_content_file.md
+- id: E90
+  stage: layout
+  title: Slides older than the content or photos
+  what: A reviewer reads slides that no longer match the content file.
+  prevent: Always finish with python tools/precheck.py (it re-renders and records the content's sha256).
+  check: precheck
+  rule: content_sha256
+  seen: [build]
+  ref: 7_review.md
+
+# ----------------------------------------------------------------------------------------------------- copy
+- id: E95
+  stage: copy
+  title: Tagline repeats a word or promises a topping not shown
+  what: '"Tropical coconut with toasted coconut and lime" - "coconut" twice, and "with lime" reads as a topping.'
+  prevent: Write the tagline last, from the final photo and list.
+  check: auto+review
+  rule: tagline repeats the word
+  test: tagline repeats a word
+  seen: [pannacotta r4#10]
+  ref: 6_content_file.md
+- id: E96
+  stage: copy
+  title: A name promises what the photo cannot show
+  what: '"Wild Blueberry" when the photo shows cultivated-size berries.'
+  prevent: Name the card from the photo you have (E01).
+  check: review
+  seen: [pannacotta r2#12]
+  ref: 1_recipe_concept.md
+- id: E97
+  stage: copy
+  title: The same tagline on two cards
+  what: Looks copied.
+  prevent: Each tagline names its own flavour.
+  check: auto
+  rule: repeated
+  test: repeated tagline
+  seen: [build]
+  ref: 6_content_file.md
+
+# -------------------------------------------------------------------------------------------------- caption
+- id: E100
+  stage: caption
+  title: Allergens missing or wrong
+  what: Milk, nuts (pistachio), soy lecithin in chocolate, and gelatin (not vegetarian) must be stated exactly - no
+    more, no less (E66).
+  prevent: Build the allergen line from the lists, card by card; "contains gelatin, not vegetarian".
+  check: pending
+  seen: [build]
+  ref: docs/CHECKLIST.md 5
+- id: E101
+  stage: caption
+  title: AI label off
+  what: Photorealistic AI images must carry Instagram's AI label (rule from 2 Dec 2026).
+  prevent: Every delivery message to Albert ends with the AI-label reminder.
+  check: pending
+  seen: [build]
+  ref: docs/INSTAGRAM_RULES.md
+- id: E102
+  stage: caption
+  title: More than 5 hashtags
+  what: Instagram allows 5 since Dec 2025.
+  prevent: Pick 5.
+  check: pending
+  seen: [build]
+  ref: docs/INSTAGRAM_RULES.md
+- id: E103
+  stage: caption
+  title: Slides without alt text
+  what: Accessibility and search.
+  prevent: One alt text per slide.
+  check: pending
+  seen: [build]
+  ref: docs/CHECKLIST.md 6
+
+# --------------------------------------------------------------------------------------------------- review
+- id: E110
+  stage: review
+  title: A passed post changed without a confirmation review
+  what: Nothing may reach Albert unchecked (D15).
+  prevent: After any change to a passed post, run a confirmation review (round N+1). Proposed exception, awaiting
+    Albert's OK - a reviewer's own MINOR fix applied word for word, with tests and precheck PASS.
+  check: process
+  seen: [build]
+  ref: 7_review.md
+- id: E111
+  stage: review
+  title: A fix brings an old fault back
+  what: Giving the white chocolate its own line dropped the matcha dust line that round 1 had fixed.
+  prevent: After every fix, re-run validate and precheck; every review follows up every finding of the round before.
+  check: process
+  seen: [pannacotta r3#5]
+  ref: 7_review.md
+- id: E112
+  stage: review
+  title: A review stopped without its report
+  what: An interrupted reviewer writes nothing; the gate is not met.
+  prevent: Check that reviews/<dish>_<date>_rN.md exists before reading a verdict; relaunch with the same prompt
+    (review/prompts/) if not.
+  check: process
+  seen: [build]
+  ref: 7_review.md
+- id: E113
+  stage: review
+  title: Docs out of step with the card
+  what: The dish brief said 3 beans when the card said 4; a reference still said coconut flakes 60 g a cup.
+  prevent: Every card change updates dishes/<dish>.md in the same commit; grep the references for the old word.
+  check: process
+  seen: [pannacotta r2#15]
+  ref: 7_review.md
+
+# -------------------------------------------------------------------------------------------------- process
+- id: E120
+  stage: process
+  title: A GPU job fails on a missing dependency
+  what: The first Hugging Face job failed on jinja2 < 3.1.6.
+  prevent: Launch only through jobs/launch.py (it pins the packages).
+  check: process
+  seen: [build]
+  ref: README.md
+- id: E121
+  stage: process
+  title: Fetching job outputs before the job finished
+  what: FileNotFoundError; time lost.
+  prevent: Poll python jobs/launch.py status JOB until COMPLETED, then fetch.
+  check: process
+  seen: [build]
+  ref: README.md
+- id: E122
+  stage: process
+  title: A paid job with no timeout
+  what: Worst cost unbounded (spend rule - up to $1 without asking).
+  prevent: Every launch sets a timeout; worst cost = price x timeout (a100-large $2.50 an hour -> 12 min = $0.50).
+  check: process
+  seen: [build]
+  ref: CLAUDE.md
+- id: E123
+  stage: process
+  title: A test depends on the post's current wording
+  what: A test that relied on a tip's text broke when the tip was improved.
+  prevent: Each test builds its own faulty case (set every field it needs).
+  check: process
+  seen: [build]
+  ref: tests/test_checks.py
+- id: E124
+  stage: process
+  title: Writing a file changed since it was read
+  what: The write is refused or overwrites someone else's change.
+  prevent: Read, then edit; prefer small edits to whole-file rewrites.
+  check: process
+  seen: [build]
+  ref: README.md
+- id: E125
+  stage: process
+  title: A restart ends background waits
+  what: Waits and pollers left running in the background stop when the workspace restarts.
+  prevent: After a restart, re-check files and job status before redoing anything; keep waits in the foreground and
+    under 10 minutes.
+  check: process
+  seen: [build]
+  ref: HANDOVER.md
+- id: E126
+  stage: process
+  title: A key printed or committed
+  what: Security rule - never.
+  prevent: Keys come only from the lab key handoff into files; scripts read them; nothing prints them.
+  check: process
+  seen: [build]
+  ref: CLAUDE.md
+- id: E127
+  stage: process
+  title: A Python dict key used twice
+  what: The theme table's second "label" key silently replaced the theme's name.
+  prevent: Distinct keys; a test renders every theme.
+  check: process
+  seen: [build]
+  ref: render.py

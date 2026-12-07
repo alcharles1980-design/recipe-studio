@@ -21,6 +21,10 @@ RULES = {  # per dish: dishes/<dish>.md explains each range
 # UK / US / cook's synonyms: one card must use one name (round 3)
 SYNONYMS = [('vanilla bean', 'vanilla pod'), ('heavy cream', 'double cream'), ('icing sugar', 'powdered sugar'),
             ('cornflour', 'cornstarch'), ('caster sugar', 'superfine sugar'), ('coriander', 'cilantro')]
+# share of the fruit's weight that passes a fine sieve as purée (round 5: raspberry seeds and the pulp on them
+# take 20-35%; blueberry skins about 20-25%). Conservative middles; key = text inside the fruit word.
+FRUIT_YIELD = {'raspberr': 0.70, 'blackberr': 0.65, 'strawberr': 0.85, 'blueberr': 0.78, 'cherr': 0.80,
+               'mango': 0.95, 'peach': 0.90}
 ENZYME_FRUITS = ['pineapple', 'kiwi', 'mango', 'papaya', 'fig', 'guava', 'ginger']
 SAFE_WORDS = ['tinned', 'canned', 'cooked', 'simmer', 'boil', 'heat the purée', 'heated']
 STOP = {'heavy', 'whole', 'fresh', 'dark', 'white', 'cold', 'warm', 'hot', 'full', 'fat', 'full-fat', 'culinary',
@@ -165,6 +169,43 @@ def check(path):
             for x, y in ((a, b), (b, a)):
                 if x in listed and y in ' '.join(method + notes).lower():
                     say('WARN', w, f"two names for one ingredient: list says '{x}', text says '{y}'")
+        # rules added after the fifth review (7 Dec 2026)
+        for s_ in method + notes:
+            low = s_.lower()
+            # a US amount written in a step or tip must be the one the tool gives for that ingredient
+            for m in re.finditer(r'(\d+(?:\.\d+)?) g \(([^)]+)\)', s_):
+                cands = [x[0] for x in base + sauce if any(wd in low for wd in words(x[0]))]
+                got = []
+                for nm in cands:
+                    try:
+                        got.append(us_measure(nm, f'{m.group(1)} g')[0])
+                    except (KeyError, ValueError):
+                        pass
+                if got and m.group(2) not in got:
+                    say('WARN', w, f"US amount in text '{m.group(1)} g ({m.group(2)})', the tool gives {sorted(set(got))}")
+            # fruit blended for a sieved purée must cover the sieve's loss
+            for m in re.finditer(r'blend (\d+) g[^;.]*?(\b[a-z]+(?:berr(?:y|ies)|mango|cherr(?:y|ies)|peach(?:es)?)\b)', low):
+                fruit = next((k for k in FRUIT_YIELD if k in m.group(2)), None)
+                line = next((x for x in base if 'purée' in x[0].lower() and 'sieved' in x[0].lower() and fruit
+                             and fruit in x[0].lower()), None)
+                if fruit and line and grams(line[1]):
+                    gets = int(m.group(1)) * FRUIT_YIELD[fruit]
+                    if gets < grams(line[1]):
+                        say('WARN', w, f"{m.group(1)} g of {m.group(2)} gives about {gets:.0f} g sieved purée "
+                            f"(yield {FRUIT_YIELD[fruit]:.0%}); the card needs {line[1]}")
+        # catalogue E05: the same ingredient word starts two lines of one list (r4 #9)
+        for lst, nm in ((base, 'base'), (sauce, 'sauce & garnish')):
+            heads = [re.sub(r'\s*\(.*?\)', '', x[0].split(',')[0]).strip().lower() for x in lst]
+            for h in sorted({h for h in heads if heads.count(h) > 1}):
+                say('WARN', w, f"'{h}' starts two lines of the {nm} list - name the garnish line differently ('Fresh ...')")
+        # catalogue E06: a sieved purée the cook makes must say how much fruit to blend (r4 #8)
+        for x in base + sauce:
+            if 'purée' in x[0].lower() and 'sieved' in x[0].lower() and not re.search(r'\bblend \d+', ' '.join(method + notes).lower()):
+                say('WARN', w, f"'{x[0]}': no step or tip says how much fruit to blend for it ('Blend N g (US) ...')")
+        # catalogue E60: a tagline repeats a content word (r4 #10)
+        tw = [t for t in re.findall(r"[a-zé]+", r.get('tagline', '').lower()) if len(t) > 4]
+        for t in sorted({t for t in tw if tw.count(t) > 1}):
+            say('WARN', w, f"tagline repeats the word '{t}'")
         for m in re.finditer(r'sieve (?:for )?the (\w+)', ' '.join(method + notes).lower()):
             items = [x[0].lower() for x in base + sauce if m.group(1) in x[0].lower()]
             if items and not any('sieved' in i for i in items):
@@ -225,7 +266,7 @@ def check(path):
                 + (f", gelatin {100 * gel / total:.2f}%" if gel else ''))
             if gel:
                 out['OK'][-1] += f", gelatin {100 * gel / total:.2f}%, sugar {100 * (sugar or 0) / total:.1f}%"
-        if serves and not any(f'{serves} ' in s for s in method):
+        if serves and not any(re.search(rf'\b{serves}\b[^.]*?(mould|ramekin|glass|portion|serving|cup)', s) for s in method):
             say('WARN', w, f'method never says {serves} (moulds/portions) to match "{c["serves"]}"')
     cores = {}
     for r in c['recipes']:

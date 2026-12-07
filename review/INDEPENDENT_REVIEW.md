@@ -11,7 +11,19 @@ strict and specific; do not fix anything yourself; report.
 - `dishes/<dish>.md` - the dish brief (base formula, ratios with sources, flavour table).
 - `DECISIONS.md` - fixed choices (house style, covers, fonts, Quick Tips, UK + US measures).
 - `skill/references/2_ingredients.md`, `3_quantities.md`, `4_method.md`, `5_imagery.md` - the rules.
-- `slides/<dish>/precheck.json` - the automated check result (it must say PASS before you start).
+- `slides/<dish>/precheck.json` - the automated check result (it must say PASS before you start; its content_sha256
+  must equal the sha256 of the content file).
+- `skill/errors.yaml` / `skill/references/0_errors.md` - every error found in earlier posts, with ids (E-numbers).
+- `reviews/<dish>_*.md` - earlier rounds for this post, if any: follow up every one of their findings.
+
+## Order of work
+1. Do your own full review first (sections A-E below), with fresh eyes.
+2. Then run `python tools/errors.py review` and go through each listed error for every card: these are the things only
+   a person can see that earlier posts got wrong.
+3. Run `python tools/photo_check.py post content/<dish>.json` and look at `slides/<dish>/speck_candidates.jpg`
+   (lone dark dots on a dessert are findings; dusting, seeds and garnish edges are not).
+4. Crop every garnish at 2x (Python / PIL) and count anything a tip counts.
+5. Write the report. Tag every finding with the error id it matches, or NEW if no entry fits.
 
 ## What to check - every card, every line
 
@@ -52,9 +64,13 @@ strict and specific; do not fix anything yourself; report.
 Verdict: PASS | FAIL
 Checked: N slides, N cards, N ingredient lines, N US conversions spot-checked
 
-| # | Severity | Slide / card | Field | Problem | Suggested fix |
-|---|---|---|---|---|---|
+| # | Severity | Error id | Slide / card | Field | Problem | Suggested fix |
+|---|---|---|---|---|---|---|
 ```
 - Severity: **BLOCKER** (wrong or unsafe, must fix before posting), **MAJOR** (missing or inconsistent),
   **MINOR** (polish). Verdict is FAIL if there is any BLOCKER or MAJOR.
+- Error id: the E-number from `skill/errors.yaml` that the finding is an instance of (several allowed, "E61, E63"),
+  or NEW. `python tools/errors.py ingest` reads this column, so keep the column order exactly as above.
+- Round 2 onwards: write the file as `reviews/<dish>_<YYYY-MM-DD>_r<N>.md` and add a follow-up table of the previous
+  round's findings (FIXED / PARTLY / NOT FIXED / ACCEPTED, with evidence).
 - End with "What I checked and found correct" - one line per section A-E - so the reader knows the coverage.

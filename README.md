@@ -93,3 +93,10 @@ agent reviews with `review/INDEPENDENT_REVIEW.md` and writes `reviews/<dish>_<da
   and `recipe/outputs_pannacotta_cover_v3_A.tar.gz` (`python jobs/launch.py fetch TAG results`).
 - Slides: done (theme A, Quick Tips, cover badges); first post rendered in `slides/pannacotta/`.
 - Next: caption, hashtags, alt text; generic spec builder for any dish; finish `skill/SKILL.md`.
+
+## Learning loop and hand-over (D16, D17)
+- `AGENTS.md` - start here (any agent or tool). `docs/WORKFLOW.md` - the runbook.
+- `skill/errors.yaml` -> `skill/references/0_errors.md`: every mistake so far and its prevention rule.
+  `python tools/errors.py checklist [stage] | review | ingest REVIEW | metrics | md | check`.
+- `python tools/photo_check.py base IMG | post content/<dish>.json` - speck scanner (base gate, post aid).
+- `python tools/prompts_doc.py` -> `docs/PROMPTS.md` (every prompt in use); `docs/LEARNINGS.md` (faster ways).
