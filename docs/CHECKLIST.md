@@ -30,7 +30,7 @@ Every post must pass all of these before Albert gets it. Items marked (auto) are
 - [ ] (auto) Layout warnings: none, or only small shrinks. Fix any "STILL OVERFLOWS".
 - [ ] Look at every slide: numbers match the caption, nothing under the bottom-right corner (Instagram's sound icon).
 
-## 5. Caption (to build)
+## 5. Caption (built: `skill/references/8_caption.md`, `tools/caption.py`)
 - [ ] First line: dish name as people search it ("10 Panna Cotta Variations" + one emoji).
 - [ ] One-line hook; the flavour list exactly as on the slides; 3-4 technique points; "Save this for later";
       a question ("Which one would you make first?").

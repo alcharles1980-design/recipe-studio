@@ -29,6 +29,7 @@ Albert works from an Android phone, often by voice. Keep messages short, show co
 | Content checker | **Done**: ratios, formats, °F, US measures (lists and text), lists vs method, enzyme fruits, caramel and cooling safety, synonyms, sieved purées and fruit yields, garnish lines, taglines | `tools/validate.py`, `tests/` (run `python -m pytest -q tests/`) |
 | UK + US measures | **Done** (D14): US column generated and checked | `tools/us_measures.py` |
 | Post gate: tests + independent review | **Done** (D15); precheck also fails any warning not listed in the content file's `accepted_warnings` | `tests/`, `tools/precheck.py`, `review/INDEPENDENT_REVIEW.md`, `review/prompts/`, `reviews/` |
+| Caption pack (Section 8) | **Built 7 Dec**: caption, 5 hashtags, alt text for 12 slides, generated allergen line, posting steps; review round 7 checks it | `content/pannacotta_caption.json`, `tools/caption.py`, `slides/pannacotta/caption.txt`, `alt_text.txt`, `POSTING.md` |
 | Hand-over audit by a fresh agent | **Done 7 Dec**: READY WITH GAPS, 22 gaps; fixed all but the ones that need Albert (open questions below) | `docs/audits/handover_audit_2026-12-07.md` |
 | Generic spec builder (any dish) | To build | today `jobs/spec_pannacotta.py` is panna-cotta specific |
 
@@ -42,12 +43,11 @@ Albert works from an Android phone, often by voice. Keep messages short, show co
    120 ml (½ cup) moulds" with no shape word. OK, or should the cards name a shape?
 3. **Accepted photo polish on panna cotta** (all fine at phone size, reviewers flag them at 2-4x): coconut texture, matcha
    dust texture, espresso beans about a quarter of the top, pale flecks on card 01's caramel shard. Accept, or retake?
-   Round 6 called the coconut borderline (crinkly, paler than "until golden") and suggested a retake (about $0.20).
-   Three coconut retakes have already failed (E01: after 2, change the garnish), so the real choice is: accept it, or
-   change card 05's garnish to one from the render list (needs a new photo and a confirmation review).
+   **Coconut: answered 7 Dec 18:24 - keep it as it is (D18).** Matcha dust, bean size and shard flecks: not yet asked
+   on their own (reviews call them fair at phone size).
 4. **Confirmation rounds**: may a reviewer's own MINOR fix, applied word for word with tests and precheck PASS, skip the
    extra confirmation round? (Proposed in DECISIONS defaults; until he says yes, every change after a PASS gets one.)
-5. **What next**: caption, hashtags and alt text for panna cotta first (HANDOVER plan), or start the next dish?
+5. ~~What next~~ - answered 7 Dec: the caption pack first (D19), built the same evening.
 
 ## 3. Next steps, in order
 

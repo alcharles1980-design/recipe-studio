@@ -58,6 +58,17 @@ strict and specific; do not fix anything yourself; report.
 16. House photo style (cream seamless background, gold-rim plate, dome); cover photo: whole dessert, no spoon,
     no bite; nothing extra in any photo (spoons, cameras, hands, text).
 
+### F. Caption pack (when `content/<dish>_caption.json` exists)
+- Read `slides/<dish>/caption.txt`, `alt_text.txt` and `POSTING.md` (written by precheck from the caption file).
+- Hook: names the dish, under 125 characters, honest. Tips: each one agrees with the cards (temperatures, times,
+  tinned fruit, wording of the method). No claim the post cannot back (healthy, foolproof, tested, diet labels).
+- Allergen line: check it yourself against every list line of every card (milk, nuts, soy in chocolate, egg, gluten,
+  sesame, alcohol, caffeine, gelatin -> not vegetarian). Nothing missing, nothing extra.
+- Hashtags: at most 5, specific, lower case. Flavour list: same names and order as the slides.
+- Alt text: one line per slide, up to 100 characters; each describes what that slide's photo really shows (look at the
+  photo at 2x: sauce, garnish, counts); cards say "Recipe card."
+- POSTING.md: the AI label step is there; the steps would work for a person posting by hand in the app.
+
 ## Report format (write it to `reviews/<dish>_<YYYY-MM-DD>.md`)
 ```
 # Independent review: <dish> (<date>)

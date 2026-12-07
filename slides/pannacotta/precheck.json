@@ -2,7 +2,9 @@
  "verdict": "PASS",
  "content": "content/pannacotta.json",
  "content_sha256": "7e6d770b8f6ab295ed9625a2dcfe0d7b372d8eaf71da28f088cfd478935358cb",
- "checked_at": "2026-12-07T10:23:46+00:00",
+ "caption": "content/pannacotta_caption.json",
+ "caption_sha256": "af9525ed371d3bc7308b2b6f8f22fb7c111d319f03f307367a35dbe8c53d4fdb",
+ "checked_at": "2026-12-07T23:29:54+00:00",
  "slides": [
   "01_cover.png",
   "02_vanilla.png",

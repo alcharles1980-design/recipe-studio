@@ -37,6 +37,12 @@ been used on a post.
   types automatically. (7 Dec 2026)
 - **Tests build their own faulty case**, so improving the post never breaks a test (E123). (7 Dec 2026)
 
+### Caption
+- **Generate what can be generated**: the flavour list and the allergen line are built from the cards by
+  `tools/caption.py`, so they cannot drift from the slides and need no checking by hand. Checking a typed list is
+  slower and fails more often than not typing it. (7 Dec 2026)
+- **Write alt text from the photo, not the recipe** (sauce colour, garnish, counts as seen at 2x). (7 Dec 2026)
+
 ### Review loop
 - **Run the reviewer in the background and prepare the delivery meanwhile** (contact sheets, skill package): saves
   10 minutes a round. (7 Dec 2026)
@@ -54,6 +60,13 @@ been used on a post.
   and tool work in parallel instead. (7 Dec 2026)
 
 ## Ideas to try next (not yet proven)
+- **From the research report (7 Dec 2026)**, in its suggested order: Qwen3-VL (Apache 2.0) photo-vs-card QC on an
+  L4 job; OCR (Tesseract / PaddleOCR) of rendered slides against the content file; Reels with Wan 2.2 TI2V-5B
+  (Apache 2.0) + FFmpeg/MoviePy + Kokoro TTS + faster-whisper + ACE-Step 1.5 music; BiRefNet + Real-ESRGAN for
+  retouching; FLUX.2 [klein] 4B (Apache 2.0; NOT the 9B, which is non-commercial) as a second generator; a nightly
+  insights job (sends/reach, saves/reach). Avoid: FLUX.1-dev, SUPIR, F5-TTS, XTTS-v2, MusicGen weights, HunyuanVideo
+  (licence excludes the UK and EU), instagrapi and any private-API or engagement bot.
+- **A 10-slide 4:5 variant** of the template if posting is ever automated (the API's carousel limit).
 - **A vision-model pre-check of each photo** against its card (garnish identity, count, size, specks), run on Hugging
   Face before the human review, e.g. an open VLM (Qwen2.5-VL) given the garnish line and tip. Could catch E60-E68
   before a reviewer does. Estimate first: one small GPU job per post.

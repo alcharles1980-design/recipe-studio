@@ -102,6 +102,15 @@ python tools/precheck.py content/<dish>.json                 # re-renders slides
 ```
 Look at every slide (contact sheet) after any render.py change (E88).
 
+## 6a. Caption pack
+```bash
+cp content/pannacotta_caption.json content/<dish>_caption.json   # write hook, intro, tips, save, question, hashtags,
+                                                                  # alt text (from the photos at 2x)
+python tools/caption.py check content/<dish>_caption.json       # 0 FAIL, 0 WARN
+python tools/precheck.py content/<dish>.json                     # also writes caption.txt, alt_text.txt, POSTING.md
+```
+The flavour list and allergen line are generated from the cards; never type them (E100, E105).
+
 ## 7. Independent review
 - Launch a NEW agent (no shared context) with `review/prompts/full_review.md`, filled in.
 - While it runs, prepare the delivery files (contact sheets, skill package) - do not wait idle.

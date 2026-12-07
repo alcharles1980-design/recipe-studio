@@ -195,14 +195,17 @@ def render_md(entries, revs):
 
 
 def test_cases():
-    """{error id: [(fault, expected text)]} from tests/test_checks.py CATCHES and WARNS."""
+    """{error id: [(fault, expected text)]} from the CATCHES and WARNS lists of every tests/test_*.py."""
     import importlib.util
-    spec = importlib.util.spec_from_file_location('_cases', ROOT / 'tests' / 'test_checks.py')
-    mod = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(mod)
     out = defaultdict(list)
-    for eid, fault, _, expect in list(mod.CATCHES) + list(mod.WARNS):
-        out[eid].append((fault, expect))
+    for f in sorted((ROOT / 'tests').glob('test_*.py')):
+        if 'CATCHES =' not in f.read_text():
+            continue
+        spec = importlib.util.spec_from_file_location(f'_cases_{f.stem}', f)
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        for eid, fault, _, expect in list(mod.CATCHES) + list(getattr(mod, 'WARNS', [])):
+            out[eid].append((fault, expect))
     return out
 
 

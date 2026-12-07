@@ -32,8 +32,9 @@ can pick the work up at its current stage without asking Albert to repeat anythi
 ## 3. Where things stand (7 Dec 2026)
 - First post, **10 Panna Cotta Variations**: done and independently reviewed (5 rounds, final PASS). Slides in
   `slides/pannacotta/`, photos in `assets/pannacotta/`, recipes in `content/pannacotta.json`.
-- Next: caption, hashtags, alt text, allergens (Section 8), then a generic dish pipeline and the next dish.
-  Details: HANDOVER.md section 3.
+- Caption pack (Section 8) built 7 Dec: `content/pannacotta_caption.json` -> `slides/pannacotta/caption.txt`,
+  `alt_text.txt`, `POSTING.md`. Albert posts by hand in the app (AI label on).
+- Next: open questions for Albert (HANDOVER 2a), then a generic dish pipeline and the next dish.
 
 ## 4. The loop for every post (short form; full form in docs/WORKFLOW.md)
 1. Pre-flight: read `skill/references/0_errors.md`; `python tools/errors.py checklist <stage>` at each section.

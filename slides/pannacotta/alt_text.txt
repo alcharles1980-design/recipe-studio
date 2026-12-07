@@ -1,0 +1,12 @@
+01_cover.png: Cover: 10 Panna Cotta Variations recipe cards, a vanilla panna cotta in salted caramel.
+02_vanilla.png: Vanilla panna cotta in salted caramel, topped with a caramel shard and sea salt. Recipe card.
+03_chocolate.png: Dark chocolate panna cotta in chocolate sauce with chocolate shards and salt. Recipe card.
+04_pistachio.png: Pistachio panna cotta in pistachio sauce, topped with halved pistachios. Recipe card.
+05_espresso.png: Espresso panna cotta in espresso caramel with 4 chocolate coffee beans. Recipe card.
+06_coconut.png: Coconut and lime panna cotta in coconut caramel, topped with toasted coconut. Recipe card.
+07_mango.png: Mango panna cotta in mango sauce, topped with mango cubes and mint. Recipe card.
+08_matcha.png: Matcha panna cotta in matcha syrup, dusted with matcha, with white chocolate. Recipe card.
+09_raspberry.png: Raspberry panna cotta in raspberry coulis, topped with raspberries and mint. Recipe card.
+10_passionfruit.png: White chocolate panna cotta in passion fruit sauce, topped with passion fruit. Recipe card.
+11_blueberry.png: Blueberry panna cotta in blueberry compote, topped with blueberries and mint. Recipe card.
+12_closing.png: All 10 panna cottas in a grid. Which one will you make first? Save and share this post.

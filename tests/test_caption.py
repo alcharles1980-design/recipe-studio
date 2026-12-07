@@ -1,0 +1,87 @@
+"""The caption pack: a good pack passes; every known caption fault is caught (catalogue E100-E107)."""
+import copy
+import json
+import sys
+from pathlib import Path
+
+import pytest
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'tools'))
+import caption  # noqa: E402
+
+CAP, CONTENT = caption.load(ROOT / 'content' / 'pannacotta_caption.json')
+
+
+def run(change):
+    cap = copy.deepcopy(CAP)
+    change(cap)
+    return caption.check(cap, CONTENT)
+
+
+def test_good_pack_passes():
+    fails, warns = caption.check(CAP, CONTENT)
+    assert fails == [] and warns == []
+
+
+# (error id, fault, how to break the good pack, text the check must print) - read by tools/errors.py check
+CATCHES = [
+    ('E102', 'six hashtags', lambda c: c['hashtags'].append('#dessert'), 'hashtags'),
+    ('E102', 'hashtag with capitals', lambda c: c['hashtags'].__setitem__(0, '#PannaCotta'), 'lower-case'),
+    ('E102', 'a hashtag hidden in the text', lambda c: c.__setitem__('intro', c['intro'] + ' #yum'), '6 hashtags'),
+    ('E103', 'a slide with no alt text', lambda c: c['alt_text'].pop('05_espresso.png'), 'no alt text'),
+    ('E103', 'alt text too long', lambda c: c['alt_text'].__setitem__('02_vanilla.png', 'Vanilla panna cotta ' * 6), 'characters'),
+    ('E103', 'alt text for the wrong flavour', lambda c: c['alt_text'].__setitem__('04_pistachio.png', 'Mango panna cotta in mango sauce. Recipe card.'), 'flavour'),
+    ('E103', 'alt text without the dish', lambda c: c['alt_text'].__setitem__('07_mango.png', 'Mango dessert in mango sauce. Recipe card.'), 'name the dish'),
+    ('E104', 'caption too long', lambda c: c.__setitem__('intro', 'x' * 2100), 'caption'),
+    ('E105', 'hook too long', lambda c: c.__setitem__('hook', 'Panna cotta ' + 'and so on ' * 14), 'hook'),
+    ('E105', 'hook without the dish', lambda c: c.__setitem__('hook', '10 creamy desserts for any night of the week.'), 'name the dish'),
+    ('E106', 'unbacked claim', lambda c: c.__setitem__('intro', 'Healthy, guilt-free and foolproof.'), 'cannot back'),
+    ('E107', 'no send or share ask', lambda c: c.__setitem__('save', 'Save this for later.'), 'send or share'),
+    ('E107', 'no question', lambda c: c.__setitem__('question', 'Tell me in the comments.'), 'question'),
+]
+WARNS = [
+    ('E103', 'card alt text not saying recipe card', lambda c: c['alt_text'].__setitem__('07_mango.png', 'Mango panna cotta in mango sauce, topped with mango cubes and mint.'), 'recipe card'),
+]
+
+
+@pytest.mark.parametrize('eid, fault, change, expect', CATCHES)
+def test_caption_catches(eid, fault, change, expect):
+    fails, _ = run(change)
+    assert any(expect in f for f in fails), (fault, fails)
+
+
+@pytest.mark.parametrize('eid, fault, change, expect', WARNS)
+def test_caption_warns(eid, fault, change, expect):
+    fails, warns = run(change)
+    assert any(expect in w for w in warns), (fault, warns)
+
+
+def test_allergen_line_is_built_from_the_cards():
+    """E100: milk on every card, pistachio on one, soy where there is chocolate, gelatin -> not vegetarian, caffeine."""
+    line = caption.allergen_line(CONTENT)
+    assert 'milk (every recipe)' in line and 'pistachio (Pistachio)' in line
+    assert 'soy in most chocolate (Dark Chocolate, Espresso, Matcha, Passion Fruit)' in line
+    assert 'not vegetarian' in line and 'Caffeine: Espresso, Matcha' in line
+    assert caption.allergen_line(CONTENT) in caption.caption_text(CAP, CONTENT)
+
+
+def test_allergen_line_finds_egg_and_gluten():
+    """E100: a tiramisu-style card gets eggs and gluten."""
+    c = copy.deepcopy(CONTENT)
+    c['recipes'][0]['base'].append(['Egg yolks (large, pasteurised)', '4', '4'])
+    c['recipes'][0]['sauce'].append(['Ladyfingers (savoiardi)', '200 g', '7 oz'])
+    line = caption.allergen_line(c)
+    assert 'eggs (Vanilla & Caramel)' in line and 'gluten (Vanilla & Caramel)' in line
+
+
+def test_flavour_list_matches_the_cards():
+    """E105: the caption's flavour list is generated from the cards' short names, in order."""
+    text = caption.caption_text(CAP, CONTENT)
+    for i, r in enumerate(CONTENT['recipes'], 1):
+        assert f"{i}. {r['short']}" in text
+
+
+def test_posting_checklist_has_the_ai_label():
+    """E101: every posting checklist tells the poster to switch the AI label on."""
+    assert 'AI label: ON' in caption.posting_md(CAP, CONTENT)

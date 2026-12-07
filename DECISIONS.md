@@ -22,6 +22,8 @@ Review images for each step are in `docs/review/`.
 | D15 | 7 Dec 2026 02:44 | **Every recipe post is tested and cross-checked by an independent agent before posting, so nothing is missing**; keep the skill in the repo up to date | `tests/` + `tools/precheck.py` (automated), `review/INDEPENDENT_REVIEW.md` (fresh agent brief), reports in `reviews/`; skill Section 7 |
 | D16 | 7 Dec 2026 04:42 | **A comprehensive error checklist, used from the start of every post and updated after every review, so the skill learns and the work gets shorter** | `skill/errors.yaml` (source) -> `skill/references/0_errors.md`; `tools/errors.py` (checklist, review, ingest, metrics, check); pre-flight in SKILL.md; reviewers tag findings with error ids |
 | D17 | 7 Dec 2026 04:52 | **Every prompt and instruction saved in the repo so any AI agent, tool or system can pick the work up at its current stage; keep learning faster and better ways** | `AGENTS.md`, `docs/PROMPTS.md` (generated), `docs/WORKFLOW.md`, `docs/LEARNINGS.md`, `docs/ALBERT_REQUESTS.md`, `review/prompts/` |
+| D18 | 7 Dec 2026 18:24 | **Keep the coconut photo (card 05) as it is** | Answers open question 3 for the coconut; the other accepted polish (matcha dust, bean size, shard flecks) stands as reviewed |
+| D19 | 7 Dec 2026 17:50-18:24 | **Caption pack for panna cotta before the next dish** | Section 8 built: `content/pannacotta_caption.json`, `tools/caption.py`, `skill/references/8_caption.md` |
 
 ## Defaults chosen by Claude, not yet confirmed by Albert
 

@@ -37,7 +37,7 @@ It is how the skill learns: every review finding becomes a rule here, and where 
 
 Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - pannacotta: 6 rounds, first PASS in round 4.
 
-## Coverage: 95 errors; 44 caught by a script or tool (34 auto, 6 auto + look, 2 precheck, 2 tool); 24 only by looking; 23 working rules; 4 for the caption stage still to build.
+## Coverage: 99 errors; 52 caught by a script or tool (40 auto, 8 auto + look, 2 precheck, 2 tool); 24 only by looking; 23 working rules; 0 for the caption stage still to build.
 
 **Most frequent so far:** E61 The garnish reads as something else at 2x (9); E10 Something on top is in no list line (6); E01 Garnish the image model cannot render (5); E56 The tip cannot make the garnish in the photo (4); E62 Specks carried from the base image (4); E68 Dusting runs down the sides (4); E13 Preparation missing or written two ways (3); E41 A warm or hot ingredient with no heating cue (3).
 
@@ -139,10 +139,14 @@ Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - p
 - [ ] **E97 The same tagline on two cards** (auto). Each tagline names its own flavour.
 
 ### Caption, hashtags, alt text (Section 8)
-- [ ] **E100 Allergens missing or wrong** (to build). Build the allergen line from the lists, card by card; "contains gelatin, not vegetarian".
-- [ ] **E101 AI label off** (to build). Every delivery message to Albert ends with the AI-label reminder.
-- [ ] **E102 More than 5 hashtags** (to build). Pick 5.
-- [ ] **E103 Slides without alt text** (to build). One alt text per slide.
+- [ ] **E100 Allergens missing or wrong** (auto). Never type the allergen line - tools/caption.py writes it from the cards' lists (ALLERGEN_RULES, UK FSA's 14 allergens plus gelatin and caffeine); add any new ingredient to ALLERGEN_RULES first.
+- [ ] **E101 AI label off** (auto + look). The generated POSTING.md puts "AI label: ON" in the posting steps; the delivery message repeats it. The toggle itself is Albert's, in the app.
+- [ ] **E102 More than 5 hashtags, or badly formed ones** (auto). Pick 5 specific tags (dish, dish + recipe kind, dessert kind, method, cuisine); lower case; none in the text.
+- [ ] **E103 Alt text missing, too long or wrong** (auto + look). One line per slide, up to 100 characters - dish, flavour, sauce, garnish as the photo shows it, and "Recipe card." on cards. Write it from the photo, cropped at 2x, not from the recipe.
+- [ ] **E104 Caption longer than Instagram allows** (auto). Keep the caption to hook, one-line intro, the generated flavour list, 3-4 tips, save line, question, allergens, AI note and hashtags.
+- [ ] **E105 Hook that hides the dish or runs past the fold** (auto). First line names the dish as people search it ("10 Panna Cotta Variations"), under 125 characters; the flavour list is generated from the cards.
+- [ ] **E106 A claim the post cannot back** (auto). Describe, don't claim; BANNED in tools/caption.py lists the words.
+- [ ] **E107 No ask to save, send or answer** (auto). A save line that also asks to send or share ("send it to the friend who always brings dessert"), and one question.
 
 ### Review loop (Section 7)
 - [ ] **E110 A passed post changed without a confirmation review** (rule). After any change to a passed post, run a confirmation review (round N+1). Proposed exception, awaiting Albert's OK - a reviewer's own MINOR fix applied word for word, with tests and precheck PASS.
@@ -243,10 +247,14 @@ Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - p
 | E95 | copy | Tagline repeats a word or promises a topping not shown | "Tropical coconut with toasted coconut and lime" - "coconut" twice, and "with lime" reads as a topping. | pannacotta r4#10 | MINOR | auto + look: `tagline repeats the word` | 6_content_file.md |
 | E96 | copy | A name promises what the photo cannot show | "Wild Blueberry" when the photo shows cultivated-size berries. | pannacotta r2#12 | MINOR | look | 1_recipe_concept.md |
 | E97 | copy | The same tagline on two cards | Looks copied. | build | build | auto: `repeated` | 6_content_file.md |
-| E100 | caption | Allergens missing or wrong | Milk, nuts (pistachio), soy lecithin in chocolate, egg, gluten, alcohol, caffeine, and gelatin (not vegetarian) must be stated exactly - no more, no less (E66). | build | build | to build | docs/CHECKLIST.md 5 |
-| E101 | caption | AI label off | Photorealistic AI images must carry Instagram's AI label (rule from 2 Dec 2026). | build | build | to build | docs/INSTAGRAM_RULES.md |
-| E102 | caption | More than 5 hashtags | Instagram allows 5 since Dec 2025. | build | build | to build | docs/INSTAGRAM_RULES.md |
-| E103 | caption | Slides without alt text | Accessibility and search. | build | build | to build | docs/CHECKLIST.md 6 |
+| E100 | caption | Allergens missing or wrong | Milk, nuts (pistachio), soy lecithin in chocolate, egg, gluten, alcohol, caffeine, and gelatin (not vegetarian) must be stated exactly - no more, no less (E66). | build | build | auto: `gelatin in the recipes but the caption` / test `test_allergen_line_is_built_from_the_cards` | 8_caption.md |
+| E101 | caption | AI label off | Photorealistic AI images must carry Instagram's AI label (rule from 2 Dec 2026); posts without it lose recommendations. | build | build | auto + look: `AI label: ON` / test `test_posting_checklist_has_the_ai_label` | 8_caption.md |
+| E102 | caption | More than 5 hashtags, or badly formed ones | Instagram allows 5 since Dec 2025 (counting tags anywhere in the caption); capitals and repeats waste them. | build | build | auto: `hashtags (Instagram allows` | 8_caption.md |
+| E103 | caption | Alt text missing, too long or wrong | Every slide needs alt text that a screen-reader user can rely on; the app's limit is unpublished, so long text risks a cut. | build | build | auto + look: `no alt text for` | 8_caption.md |
+| E104 | caption | Caption longer than Instagram allows | Instagram cuts captions at 2,200 characters. | build | build | auto: `characters (max` | 8_caption.md |
+| E105 | caption | Hook that hides the dish or runs past the fold | Only about 125 characters show before "more", and people search by dish name; a vague first line wastes both. A flavour list typed by hand can drift from the slides. | build | build | auto: `show before 'more'` / test `test_flavour_list_matches_the_cards` | 8_caption.md |
+| E106 | caption | A claim the post cannot back | "Healthy", "foolproof", "kitchen-tested", "gluten-free" - nothing here has been tested or analysed, and diet claims carry legal and allergy risk. | build | build | auto: `claim the post cannot back` | 8_caption.md |
+| E107 | caption | No ask to save, send or answer | Saves and sends are among Instagram's strongest ranking signals (Mosseri, Jan 2025); a caption that does not ask for them leaves reach on the table. | build | build | auto: `saves and sends drive reach` | 8_caption.md |
 | E110 | review | A passed post changed without a confirmation review | Nothing may reach Albert unchecked (D15). | build | build | rule | 7_review.md |
 | E111 | review | A fix brings an old fault back | Giving the white chocolate its own line dropped the matcha dust line that round 1 had fixed. | pannacotta r3#5 | MINOR | rule | 7_review.md |
 | E112 | review | A review stopped without its report | An interrupted reviewer writes nothing; the gate is not met. | build | build | rule | 7_review.md |

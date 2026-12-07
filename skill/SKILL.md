@@ -114,9 +114,13 @@ Gate: `python tools/photo_check.py base <base image>` said BASE PASS before the 
 - Panna cotta: round 1 found 24 issues, round 2 15, round 3 12, round 4 PASS with 10 minor, round 5 PASS with 1 minor; `reviews/` keeps every report as the worked example.
 Gate: precheck PASS + independent review PASS, both saved in the repo.
 
-## Section 8 - Caption, hashtags, alt text (to build next)
-Rules in `docs/CHECKLIST.md` sections 5-6: searchable first line, flavour list matching the slides, technique
-points, save prompt, a question, up to 5 hashtags, allergens and "contains gelatin"; alt text for every slide.
+## Section 8 - Caption, hashtags, alt text, allergens -> `references/8_caption.md`
+- Write `content/<dish>_caption.json`: hook (names the dish, under 125 characters), intro, 3-4 tips that match the
+  cards, a save-and-send line, one question, an AI note, 5 hashtags, alt text for every slide (up to 100 characters).
+- The flavour list and the allergen line are generated from the cards by `tools/caption.py` - never typed.
+- `python tools/caption.py check ...` then `python tools/precheck.py content/<dish>.json` (it checks the caption and
+  writes `caption.txt`, `alt_text.txt`, `POSTING.md`).
+Gate: 0 FAIL; `errors.py checklist caption` ticked; the independent review's section F passed.
 
 ## Section 9 - Deliver and record
 - Only after Section 7 passes: send Albert the contact sheet, the cover and one card, the review verdict, and all

@@ -14,6 +14,26 @@ Re-check these every few months; platform rules change.
 - Sources: later.com/blog/instagram-hashtags, socialmediatoday.com (Instagram implements new limits on hashtag use),
   businesstoday.in (19 Dec 2025).
 
+## Captions and alt text (checked 7 Dec 2026)
+- Caption limit 2,200 characters; about the first 125 show in the feed before "more" (an observed cut, not an official
+  figure). Sources: sendible.com/insights/instagram-character-limit, hootsuite.com caption preview tool (read 7 Dec 2026).
+- Alt text: Meta's Content Publishing API documents `alt_text` "up to 1000 character", for single images and images in
+  a carousel (not Reels or Stories). The app's limit is unpublished; some guides quote 100. We keep to 100.
+  Sources: adaptlypost.com/blog/instagram-api-alt-text-character-limit (quoting Meta's reference),
+  lilachbullock.com (read 7 Dec 2026). In the app: Advanced settings -> Accessibility -> Write alt text, one box per
+  carousel image (help.instagram.com/503708446705527).
+
+## Publishing through the API (for later automation)
+- Carousels: at most 10 items, JPEG, aspect 4:5 to 1.91:1, cropped to the first image; 100 API posts per 24 hours.
+  Our 12-slide 3:4 posts therefore go up by hand in the app (in-app carousels allow up to 20 items and 3:4).
+  Source: the research report of 7 Dec 2026 (Meta Content Publishing guide as quoted by third parties).
+- Music on business accounts: Meta's Sound Collection (royalty-free, usable commercially); the main music library is
+  for personal, non-commercial use.
+
+## Ranking signals (official)
+- Adam Mosseri (Jan 2025): watch time, likes and sends are the top three signals; sends matter more for non-followers.
+  Originality is a stated 2026 priority. Hashtags help categorisation, not reach.
+
 ## AI label
 - From **2 Dec 2026** realistic AI-generated images need Instagram's AI label; unlabeled realistic AI posts are not
   recommended, and accounts that keep skipping it can lose recommendations profile-wide. Stylised art and minor AI

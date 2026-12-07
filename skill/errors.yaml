@@ -728,34 +728,88 @@
   title: Allergens missing or wrong
   what: Milk, nuts (pistachio), soy lecithin in chocolate, egg, gluten, alcohol, caffeine, and gelatin (not vegetarian)
     must be stated exactly - no more, no less (E66).
-  prevent: Build the allergen line from the lists, card by card; "contains gelatin, not vegetarian".
-  check: pending
+  prevent: Never type the allergen line - tools/caption.py writes it from the cards' lists (ALLERGEN_RULES, UK FSA's
+    14 allergens plus gelatin and caffeine); add any new ingredient to ALLERGEN_RULES first.
+  check: auto
+  rule: gelatin in the recipes but the caption
+  test: test_allergen_line_is_built_from_the_cards
   seen: [build]
-  ref: docs/CHECKLIST.md 5
+  ref: 8_caption.md
 - id: E101
   stage: caption
   title: AI label off
-  what: Photorealistic AI images must carry Instagram's AI label (rule from 2 Dec 2026).
-  prevent: Every delivery message to Albert ends with the AI-label reminder.
-  check: pending
+  what: Photorealistic AI images must carry Instagram's AI label (rule from 2 Dec 2026); posts without it lose
+    recommendations.
+  prevent: 'The generated POSTING.md puts "AI label: ON" in the posting steps; the delivery message repeats it. The
+    toggle itself is Albert''s, in the app.'
+  check: auto+review
+  rule: "AI label: ON"
+  test: test_posting_checklist_has_the_ai_label
   seen: [build]
-  ref: docs/INSTAGRAM_RULES.md
+  ref: 8_caption.md
 - id: E102
   stage: caption
-  title: More than 5 hashtags
-  what: Instagram allows 5 since Dec 2025.
-  prevent: Pick 5.
-  check: pending
+  title: More than 5 hashtags, or badly formed ones
+  what: Instagram allows 5 since Dec 2025 (counting tags anywhere in the caption); capitals and repeats waste them.
+  prevent: Pick 5 specific tags (dish, dish + recipe kind, dessert kind, method, cuisine); lower case; none in the text.
+  check: auto
+  rule: hashtags (Instagram allows
   seen: [build]
-  ref: docs/INSTAGRAM_RULES.md
+  ref: 8_caption.md
 - id: E103
   stage: caption
-  title: Slides without alt text
-  what: Accessibility and search.
-  prevent: One alt text per slide.
-  check: pending
+  title: Alt text missing, too long or wrong
+  what: Every slide needs alt text that a screen-reader user can rely on; the app's limit is unpublished, so long text
+    risks a cut.
+  prevent: One line per slide, up to 100 characters - dish, flavour, sauce, garnish as the photo shows it, and "Recipe
+    card." on cards. Write it from the photo, cropped at 2x, not from the recipe.
+  check: auto+review
+  rule: no alt text for
   seen: [build]
-  ref: docs/CHECKLIST.md 6
+  ref: 8_caption.md
+- id: E104
+  stage: caption
+  title: Caption longer than Instagram allows
+  what: Instagram cuts captions at 2,200 characters.
+  prevent: Keep the caption to hook, one-line intro, the generated flavour list, 3-4 tips, save line, question,
+    allergens, AI note and hashtags.
+  check: auto
+  rule: characters (max
+  seen: [build]
+  ref: 8_caption.md
+- id: E105
+  stage: caption
+  title: Hook that hides the dish or runs past the fold
+  what: Only about 125 characters show before "more", and people search by dish name; a vague first line wastes both.
+    A flavour list typed by hand can drift from the slides.
+  prevent: First line names the dish as people search it ("10 Panna Cotta Variations"), under 125 characters; the
+    flavour list is generated from the cards.
+  check: auto
+  rule: show before 'more'
+  test: test_flavour_list_matches_the_cards
+  seen: [build]
+  ref: 8_caption.md
+- id: E106
+  stage: caption
+  title: A claim the post cannot back
+  what: '"Healthy", "foolproof", "kitchen-tested", "gluten-free" - nothing here has been tested or analysed, and diet
+    claims carry legal and allergy risk.'
+  prevent: Describe, don't claim; BANNED in tools/caption.py lists the words.
+  check: auto
+  rule: claim the post cannot back
+  seen: [build]
+  ref: 8_caption.md
+- id: E107
+  stage: caption
+  title: No ask to save, send or answer
+  what: Saves and sends are among Instagram's strongest ranking signals (Mosseri, Jan 2025); a caption that does not ask
+    for them leaves reach on the table.
+  prevent: A save line that also asks to send or share ("send it to the friend who always brings dessert"), and one
+    question.
+  check: auto
+  rule: saves and sends drive reach
+  seen: [build]
+  ref: 8_caption.md
 
 # --------------------------------------------------------------------------------------------------- review
 - id: E110

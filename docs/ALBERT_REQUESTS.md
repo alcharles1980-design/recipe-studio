@@ -39,3 +39,8 @@ what he is aiming for. Add each new request at the end.
     further ... optimize workflows from the learning and keep training our skill to become better, to avoid making the
     same mistakes and errors again, but also learning new ways and faster ways to optimize and create better content."
     (D17)
+18. 05:50 ET: "Research, find all possible open source libraries, tools and resources that we can download and install
+    and set up. That will help us with the objective of viral marketing on Instagram and content creation." (Research
+    report of 7 Dec 2026, delivered in the chat; its key facts are in docs/INSTAGRAM_RULES.md and docs/LEARNINGS.md.)
+19. 17:50 ET: "Is our first panna cotta post ready?" - slides yes, caption pack not yet.
+20. 18:24 ET: "Yes" - write the caption pack now, keeping the coconut photo as it is (D18, D19).
