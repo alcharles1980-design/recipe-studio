@@ -4,7 +4,7 @@ Goal: a home cook can follow the five steps without guessing, and the three tips
 
 ## 4.1 The five steps
 - **Exactly 5 steps** per card (the layout holds five two-line steps).
-- **Up to about 100 characters each** (two lines in the column).
+- **Up to about 100 characters each** (two lines in the column); the sauce step may run to about 110 (three lines).
 - **Imperative**, starting with a verb or a short lead-in: "Bloom...", "Heat...", "Off the heat, ...",
   "Pour...", "For the sauce, ...".
 - **One stage per step**, in the real order of work.
@@ -13,6 +13,7 @@ Goal: a home cook can follow the five steps without guessing, and the three tips
 - Name ingredients as they appear in the list (shortened is fine: "the cream", "the purée").
 - Same action, same words on every card ("Pour into 6 lightly oiled 120 ml (½ cup) moulds. Chill for 6 hours or overnight.";
   every 80–85 °C step ends "Do not boil.").
+- **Every hot sauce cools for a stated time before it meets the panna cotta** ("cool 15 minutes").
 - **Every cooling has a time** ("cool 5 minutes", "cool 15 minutes"); **every warm ingredient has a heating cue**
   ("heat the cream until steaming"); **every flavouring is fully used** ("vanilla pod and scraped seeds").
 - **Garnish made from the sauce or caramel**: say when to take it out ("before adding the cream, spoon a little

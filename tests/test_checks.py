@@ -62,6 +62,8 @@ def test_checker_catches(fault, change, expect, tmp_path):
     ('no Do not boil', lambda c: c['recipes'][2]['method'].__setitem__(1, 'Heat the cream, milk and sugar to 80–85 °C (176–185 °F).'), 'Do not boil'),
     ('two names', lambda c: c['recipes'][1]['sauce'][1].__setitem__(0, 'Heavy cream'), 'several names'),
     ('portion too big', lambda c: c['recipes'][0]['base'][1].__setitem__(1, '320 g'), 'portion'),
+    ('warm with no cue', lambda c: c['recipes'][0]['method'].__setitem__(4, 'For the sauce, cook the sugar to amber; slowly whisk in the warm cream; cool 15 minutes.'), 'heating cue'),
+    ('hot sauce, no cooling', lambda c: c['recipes'][8]['method'].__setitem__(4, 'For the sauce, warm the pulp and sugar until the sugar dissolves.'), 'cooling time'),
 ])
 def test_checker_warns(fault, change, expect, tmp_path):
     warns = run(broken(change), tmp_path)['WARN']

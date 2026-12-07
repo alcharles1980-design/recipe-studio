@@ -5,7 +5,9 @@ Goal: every number on a card is right, realistic for a home kitchen, and in one 
 ## 3.1 Units and format
 - **Grams** for everything you can weigh, liquids included (water, milk, cream: 1 g is about 1 ml).
 - **Counts** only where natural: `1` vanilla bean, `18` coffee beans, `1 lime` (zest), `2 large` eggs.
-- `to finish` only for garnish that is to taste (herbs, zest, a few berries).
+- `to finish` only for garnish that is to taste (herbs, zest, a few berries), or for a combined garnish line
+  whose exact count is given in a tip ("Choc coffee beans, cocoa" + tip "Top each with 4 ..."). Garnish with a
+  fixed weight gets its own line with grams ("White chocolate 20 g").
 - **UK and US side by side (DECISIONS D14)**: every ingredient line is `[name, UK, US]` - UK in grams, US in
   cups / tablespoons / teaspoons (ounces for chocolate). See 3.8.
 - Format: number, space, unit - `400 g`, `9 g`; ranges with an en dash - `80–85 °C`. US: `1⅔ cups`, `¾ cup + 1 tbsp`,

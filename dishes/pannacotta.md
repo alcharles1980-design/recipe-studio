@@ -5,7 +5,9 @@ Sweetened cream and milk, flavoured, set with gelatin, chilled, and turned out o
 bloomed gelatin into a hot (not boiling) base, strain, chill until set.
 
 ## Serving form (photos)
-A **smooth dome** turned out onto the gold-rim coupe plate, standing in a pool of its sauce, garnish on top.
+A **smooth dome** turned out onto the gold-rim coupe plate, standing in a pool of its sauce, garnish on top. In the
+approved photos (D5, D8) the dome is the flat-topped pudding-mould shape; the steps name the mould by size
+(120 ml / ½ cup) so a cook can use any pudding or dariole mould of that size.
 
 ## Base formula (serves 6; six 120 ml dome moulds)
 | Ingredient | Amount | Why |
@@ -40,7 +42,7 @@ Base total about 715-780 g -> 120-130 g per portion (six 120 ml moulds; checked 
 | 01 | Vanilla bean & salted caramel | + vanilla bean | salted caramel | caramel shard, sea salt | ivory with seed flecks, amber pool |
 | 02 | Dark chocolate | milk 180, sugar 50, + 100 g 70% chocolate (chopped), gelatin 7 | chocolate sauce | peeler shavings, sea salt | satin cocoa-brown, dark pool |
 | 03 | Pistachio | milk 170, + 70 g pistachio paste | pistachio cream | chopped pistachios | muted natural green |
-| 04 | Espresso | milk 160, sugar 75, + 60 g espresso | espresso caramel | 3 chocolate-coated coffee beans each, cocoa dust | café-au-lait, near-black pool |
+| 04 | Espresso | milk 160, sugar 75, + 60 g espresso | espresso caramel | 4 chocolate-coated coffee beans each, cocoa dust | café-au-lait, near-black pool |
 | 05 | Coconut & lime | coconut milk 400 + cream 200, lime zest | coconut caramel | toasted coconut chips, zest | snow white, pale gold pool |
 | 06 | Mango | cream 350, milk 100, sugar 60, + 200 g TINNED mango purée (raw mango stops the set), gelatin 10 | mango coulis | mango cubes, mint | pastel yellow, orange pool |
 | 07 | Matcha | sugar 75, + 8 g matcha | matcha sauce | matcha dust, one thin white chocolate shard | soft matcha green, deep green pool |

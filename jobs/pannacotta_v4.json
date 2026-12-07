@@ -1,0 +1,102 @@
+{
+ "edits": {
+  "from": "01_vanilla_s7",
+  "keep": "Keep everything else exactly the same: the same smooth dome shape and size, the same gold-rimmed plate, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.",
+  "items": [
+   {
+    "name": "00_clean_s0",
+    "prompt": "Change only the dessert and its top: make the panna cotta a plain, smooth, uniform ivory-white with a perfectly even colour, and remove everything on top so the top is bare and smooth. Keep the amber caramel sauce pool exactly as it is.",
+    "seed": 0
+   },
+   {
+    "name": "00_clean_s1",
+    "prompt": "Change only the dessert and its top: make the panna cotta a plain, smooth, uniform ivory-white with a perfectly even colour, and remove everything on top so the top is bare and smooth. Keep the amber caramel sauce pool exactly as it is.",
+    "seed": 1
+   },
+   {
+    "name": "02_chocolate_s0",
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes a dark chocolate panna cotta with a smooth, satin cocoa-brown surface and a perfectly even colour. The sauce pool becomes glossy dark chocolate sauce, the same size and shape. Replace everything on top with four or five small, short, flaky dark chocolate shavings with soft irregular edges, as made by pulling a vegetable peeler along a bar, and a pinch of flaky sea salt.",
+    "seed": 0,
+    "from": "00_clean_s0"
+   },
+   {
+    "name": "02_chocolate_s1",
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes a dark chocolate panna cotta with a smooth, satin cocoa-brown surface and a perfectly even colour. The sauce pool becomes glossy dark chocolate sauce, the same size and shape. Replace everything on top with four or five small, short, flaky dark chocolate shavings with soft irregular edges, as made by pulling a vegetable peeler along a bar, and a pinch of flaky sea salt.",
+    "seed": 1,
+    "from": "00_clean_s0"
+   },
+   {
+    "name": "03_pistachio_s0",
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes a pistachio panna cotta in a soft, muted, natural pistachio green with a perfectly smooth, even colour. The sauce pool becomes pale green pistachio cream sauce, the same size and shape. Replace everything on top with a small scatter of roughly chopped pistachio nuts, about a teaspoon: irregular green and pale-yellow shards with a little purple-brown skin.",
+    "seed": 0,
+    "from": "00_clean_s0"
+   },
+   {
+    "name": "03_pistachio_s1",
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes a pistachio panna cotta in a soft, muted, natural pistachio green with a perfectly smooth, even colour. The sauce pool becomes pale green pistachio cream sauce, the same size and shape. Replace everything on top with a small scatter of roughly chopped pistachio nuts, about a teaspoon: irregular green and pale-yellow shards with a little purple-brown skin.",
+    "seed": 1,
+    "from": "00_clean_s0"
+   },
+   {
+    "name": "04_espresso_s0",
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes an espresso panna cotta in a soft cafe-au-lait coffee colour with a perfectly smooth, even colour. The sauce pool becomes glossy dark espresso caramel sauce, the same size and shape. Replace everything on top with exactly four small, oval, glossy chocolate-coated coffee beans, each the size of a coffee bean, and a light dusting of cocoa powder.",
+    "seed": 0,
+    "from": "00_clean_s0"
+   },
+   {
+    "name": "04_espresso_s1",
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes an espresso panna cotta in a soft cafe-au-lait coffee colour with a perfectly smooth, even colour. The sauce pool becomes glossy dark espresso caramel sauce, the same size and shape. Replace everything on top with exactly four small, oval, glossy chocolate-coated coffee beans, each the size of a coffee bean, and a light dusting of cocoa powder.",
+    "seed": 1,
+    "from": "00_clean_s0"
+   },
+   {
+    "name": "05_coconut_s0",
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes a coconut panna cotta, pure snow white, satin-smooth with a perfectly even colour. The sauce pool becomes glossy pale golden coconut caramel sauce, the same size and shape. Replace everything on top with three thin, flat, golden toasted coconut chips with smooth surfaces and light-brown edges, leaning on the top, and a few fine, short threads of dark-green lime zest.",
+    "seed": 0,
+    "from": "00_clean_s0"
+   },
+   {
+    "name": "05_coconut_s1",
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes a coconut panna cotta, pure snow white, satin-smooth with a perfectly even colour. The sauce pool becomes glossy pale golden coconut caramel sauce, the same size and shape. Replace everything on top with three thin, flat, golden toasted coconut chips with smooth surfaces and light-brown edges, leaning on the top, and a few fine, short threads of dark-green lime zest.",
+    "seed": 1,
+    "from": "00_clean_s0"
+   },
+   {
+    "name": "07_matcha_s0",
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes a matcha panna cotta in a soft natural matcha green with a perfectly smooth, even colour. The sauce pool becomes glossy deep green matcha sauce, the same size and shape. Replace everything on top with a fine, even, sifted dusting of matcha powder on the top surface only, and one plain, smooth, thin, irregular snapped shard of white chocolate.",
+    "seed": 0,
+    "from": "00_clean_s0"
+   },
+   {
+    "name": "07_matcha_s1",
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes a matcha panna cotta in a soft natural matcha green with a perfectly smooth, even colour. The sauce pool becomes glossy deep green matcha sauce, the same size and shape. Replace everything on top with a fine, even, sifted dusting of matcha powder on the top surface only, and one plain, smooth, thin, irregular snapped shard of white chocolate.",
+    "seed": 1,
+    "from": "00_clean_s0"
+   },
+   {
+    "name": "08_raspberry_s0",
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes a raspberry panna cotta in a soft natural raspberry pink with a perfectly smooth, even, uniform colour. The sauce pool becomes glossy ruby-red raspberry coulis, the same size and shape. Replace everything on top with two fresh raspberries and one tiny mint leaf.",
+    "seed": 0,
+    "from": "00_clean_s0"
+   },
+   {
+    "name": "08_raspberry_s1",
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes a raspberry panna cotta in a soft natural raspberry pink with a perfectly smooth, even, uniform colour. The sauce pool becomes glossy ruby-red raspberry coulis, the same size and shape. Replace everything on top with two fresh raspberries and one tiny mint leaf.",
+    "seed": 1,
+    "from": "00_clean_s0"
+   },
+   {
+    "name": "10_blueberry_s0",
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes a wild blueberry panna cotta in a soft natural lilac-purple with a perfectly smooth, even, uniform colour. The sauce pool becomes glossy deep violet blueberry compote with a few small wild blueberries, the same size and shape. Replace everything on top with a few small, pea-sized wild blueberries with a matte dusty bloom and one tiny mint leaf.",
+    "seed": 0,
+    "from": "00_clean_s0"
+   },
+   {
+    "name": "10_blueberry_s1",
+    "prompt": "Change only the dessert, its sauce and its garnish. The dessert becomes a wild blueberry panna cotta in a soft natural lilac-purple with a perfectly smooth, even, uniform colour. The sauce pool becomes glossy deep violet blueberry compote with a few small wild blueberries, the same size and shape. Replace everything on top with a few small, pea-sized wild blueberries with a matte dusty bloom and one tiny mint leaf.",
+    "seed": 1,
+    "from": "00_clean_s0"
+   }
+  ]
+ }
+}

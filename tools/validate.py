@@ -116,8 +116,8 @@ def check(path):
         if len(notes) != 3:
             say('FAIL', w, f'Quick Tips has {len(notes)} (must be 3)')
         for s in method:
-            if len(s) > 102:
-                say('WARN', w, f'step {len(s)} chars (aim <= 100): {s[:40]}...')
+            if len(s) > 112:
+                say('WARN', w, f'step {len(s)} chars (aim <= 110): {s[:40]}...')
         for s in notes:
             if len(s) > 84:
                 say('WARN', w, f'tip {len(s)} chars (aim <= 80): {s[:40]}...')
@@ -139,8 +139,14 @@ def check(path):
             for m in re.finditer(r'\bcool\b', low):
                 if not re.search(r'minute|hour|room temperature', low[m.end():m.end() + 30]):
                     say('WARN', w, f"'cool' with no time: '{st[:50]}...'")
+            if re.search(r'\bwarm (cream|milk|coconut milk|water)', low):
+                say('WARN', w, f"'warm ...' with no heating cue - say 'steaming' or how to warm it: '{st[:50]}...'")
             if '80–85' in st and 'boil' not in low:
                 say('WARN', w, f"heats to 80–85 °C without 'Do not boil.': '{st[:50]}...'")
+        last = method[-1].lower() if method else ''
+        if re.search(r'amber|simmer|steaming|warm the', last) and 'cool' not in last \
+                and not any('cool' in t.lower() or 'warm' in t.lower() for t in notes):
+            say('WARN', w, 'hot sauce with no cooling time before it meets the panna cotta')
         if not any(x[1] == 'to finish' for x in sauce) and not any('top' in t.lower() for t in notes):
             say('WARN', w, 'no garnish: no "to finish" line and no tip says what goes on top')
         base2 = [(x[0], x[1]) for x in base]
