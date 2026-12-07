@@ -119,3 +119,11 @@ def test_every_us_conversion_close():
 def test_unknown_ingredient_has_no_silent_conversion():
     with pytest.raises(KeyError):
         us_measures.us_measure('Saffron threads', '1 g')
+
+
+def test_precheck_fails_an_unaccepted_warning():
+    sys.path.insert(0, str(ROOT / 'tools'))
+    from precheck import unaccepted
+    warns = ['content: card 02: gelatin 0.91% of base', 'content: card 05: tagline repeats the word', 'render: note']
+    acc = [{'match': 'card 02: gelatin 0.91%', 'why': 'chocolate firms the set'}]
+    assert unaccepted(warns, acc) == ['content: card 05: tagline repeats the word']

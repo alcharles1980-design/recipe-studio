@@ -778,5 +778,11 @@
     "save": "Save this post for later",
     "follow": "for more easy recipes, made simple.",
     "share": "Share it with someone who loves dessert."
-  }
+  },
+  "accepted_warnings": [
+    {
+      "match": "card 02: gelatin 0.91%",
+      "why": "Dark chocolate firms the set, so card 02 uses less gelatin (set_note); checked by reviews 1-5."
+    }
+  ]
 }

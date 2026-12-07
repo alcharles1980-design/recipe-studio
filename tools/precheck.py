@@ -23,6 +23,13 @@ sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / 'tools'))
 
 
+def unaccepted(warns, accepted):
+    """Content warnings not covered by an entry of the content file's "accepted_warnings" (each entry: a text that
+    appears in the warning, plus why it is fine). Catalogue E93: a warning nobody read must not pass."""
+    keys = [a['match'] if isinstance(a, dict) else a for a in accepted]
+    return [w for w in warns if w.startswith('content:') and not any(k in w for k in keys)]
+
+
 def main(content_path):
     content_path = Path(content_path)
     c = json.loads(content_path.read_text())
@@ -33,6 +40,8 @@ def main(content_path):
     validate.check(content_path)
     fails += [f'content: {x}' for x in validate.out['FAIL']]
     warns += [f'content: {x}' for x in validate.out['WARN']]
+    for w in unaccepted(warns, c.get('accepted_warnings', [])):
+        fails.append(f'unaccepted warning (fix it, or add it to "accepted_warnings" with the reason): {w}')
 
     photo_dir = ROOT / c['photos']
     for f in [c['cover']['photo']] + [r['photo'] for r in c['recipes']]:
