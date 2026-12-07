@@ -26,7 +26,15 @@ SYNONYMS = [('vanilla bean', 'vanilla pod'), ('heavy cream', 'double cream'), ('
 FRUIT_YIELD = {'raspberr': 0.70, 'blackberr': 0.65, 'strawberr': 0.85, 'blueberr': 0.78, 'cherr': 0.80,
                'mango': 0.95, 'peach': 0.90}
 ALCOHOL = ['rum', 'brandy', 'cognac', 'marsala', 'liqueur', 'amaretto', 'kahlua', 'baileys', 'whisky', 'whiskey',
-           'bourbon', 'vodka', 'gin ', 'wine', 'prosecco', 'champagne', 'sherry', 'port ', 'limoncello', 'grand marnier']
+           'bourbon', 'vodka', 'gin', 'wine', 'prosecco', 'champagne', 'sherry', 'port', 'limoncello', 'grand marnier',
+           'kirsch', 'cointreau', 'triple sec', 'frangelico', 'tia maria', 'cider', 'stout', 'beer', 'ale', 'sake',
+           'mirin', 'calvados', 'armagnac', 'madeira', 'vermouth', 'sambuca', 'ouzo', 'tequila', 'mezcal']
+# whole words only: "rum" must not fire on "crumbs", "port" on "portion", "gin" on "ginger" (review r8 note)
+ALCOHOL_RE = re.compile(r'\b(' + '|'.join(re.escape(a) for a in ALCOHOL) + r')\b')
+
+
+def has_alcohol(name):
+    return bool(ALCOHOL_RE.search(name.lower()))
 ENZYME_FRUITS = ['pineapple', 'kiwi', 'mango', 'papaya', 'fig', 'guava', 'ginger']
 SAFE_WORDS = ['tinned', 'canned', 'cooked', 'simmer', 'boil', 'heat the purée', 'heated']
 STOP = {'heavy', 'whole', 'fresh', 'dark', 'white', 'cold', 'warm', 'hot', 'full', 'fat', 'full-fat', 'culinary',
@@ -203,7 +211,7 @@ def check(path):
             if not cooked:
                 say('FAIL', w, "raw egg: say 'pasteurised' in the line, or cook the egg mixture to 70 °C (158 °F) in a step")
         # catalogue E59: alcohol - an alcohol-free swap in a tip, and a caption note (E100)
-        alc = [x[0] for x in base + sauce if any(a in x[0].lower() for a in ALCOHOL)]
+        alc = [x[0] for x in base + sauce if has_alcohol(x[0])]
         if alc and not any(re.search(r'alcohol-free|leave (it|them) out|non-alcoholic|instead of the', t.lower()) for t in notes):
             say('WARN', w, f"contains alcohol ({', '.join(alc)}): give an alcohol-free swap in a tip; note it in the caption")
         # catalogue E14: the same ingredient word starts two lines of one list (r4 #9)

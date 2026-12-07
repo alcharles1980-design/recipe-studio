@@ -104,13 +104,23 @@ def test_allergens_count_every_match_and_plant_milks():
     assert caption.allergens(card_with('Coconut milk (full-fat)')) == {}
     assert 'alcohol' in caption.allergens(card_with('Marsala wine'))
     assert 'milk' in caption.allergens(card_with('Heavy cream (35%)'))
+    # review r8 notes
+    assert caption.allergens(card_with("Goat's cheese")) == {'milk': ['X']}
+    assert set(caption.allergens(card_with('Whipped cream, toasted almonds'))) == {'milk', 'almond'}
+    assert caption.allergens(card_with('Cocoa butter')) == {}
+    assert caption.allergens(card_with('Biscuit crumbs')) == {'gluten': ['X']}
+    assert 'caffeine' in caption.allergens(card_with('Bittersweet chocolate'))
+    assert 'alcohol' in caption.allergens(card_with('Kirsch'))
+    assert 'milk' in caption.allergens(card_with('Crème fraîche'))
 
 
 def test_posting_steps_say_how():
     """E109 (review r7): saving the files to the phone, the order, the 3:4 check, where the AI label is."""
     md = caption.posting_md(CAP, CONTENT)
-    for must in ("phone's gallery", 'in order', 'check the preview is 3:4', 'not the file name', 'before you tap'):
+    for must in ("phone's gallery", 'in this order', 'big number printed on each', 'check the preview is 3:4',
+                 'not the file name', 'before you tap', 'More options', 'Greattests/qrl-exp0070-job'):
         assert must in md, must
+    assert '<dish>' not in md                                    # review r8 #1: no placeholder left in
 
 
 def test_alt_text_file_puts_the_file_name_on_its_own_line():

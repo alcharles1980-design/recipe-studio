@@ -153,3 +153,10 @@ def test_fill_leaves_an_unchanged_file_alone(tmp_path):
     p.write_text(text)
     us_measures.fill(p)
     assert p.read_text() == text
+
+
+def test_alcohol_is_matched_as_a_whole_word():
+    """E59 (review r8 note): "rum" must not fire on "crumbs", "gin" on "ginger", "port" on "portion"."""
+    assert validate.has_alcohol('Dark rum') and validate.has_alcohol('Kirsch') and validate.has_alcohol('Marsala wine')
+    assert not validate.has_alcohol('Biscuit crumbs') and not validate.has_alcohol('Ginger, grated')
+    assert not validate.has_alcohol('Portion of cream')

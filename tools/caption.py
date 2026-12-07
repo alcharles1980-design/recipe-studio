@@ -20,7 +20,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
-from validate import ALCOHOL  # noqa: E402  (one alcohol list for the cards and the caption)
+from validate import has_alcohol  # noqa: E402  (one alcohol list for the cards and the caption)
 CAPTION_MAX = 2200          # Instagram caption limit
 HOOK_MAX = 125              # shown before "more" in the feed
 ALT_MAX = 100               # the app's limit is unpublished (API: 1,000); 100 is the most conservative figure quoted
@@ -30,24 +30,32 @@ BANNED = ['kitchen-tested', 'tested recipe', 'tried and tested', 'healthy', 'gui
           'keto', 'gluten-free', 'vegan', 'vegetarian-friendly', 'best ever', 'authentic', 'guaranteed', 'foolproof',
           'clinically', 'superfood', 'detox']
 
-# UK FSA's 14 allergens that can appear in desserts, plus gelatin and caffeine notes. First match per line wins.
+# UK FSA's 14 allergens that can appear in desserts, plus gelatin and caffeine notes. EVERY matching rule counts
+# (white chocolate = milk + soy; peanut butter = peanuts); see PLANT for plant "milks" and "butters".
 ALLERGEN_RULES = [
-    ('white chocolate', ['milk', 'soy']), ('chocolate', ['soy']), ('choc ', ['soy']), ('cocoa', []),
-    ('coconut milk', []), ('buttermilk', ['milk']), ('butter', ['milk']), ('cream cheese', ['milk']),
-    ('mascarpone', ['milk']), ('cream', ['milk']), ('milk', ['milk']), ('yogurt', ['milk']), ('yoghurt', ['milk']),
-    ('cheese', ['milk']),
-    ('pistachio', ['pistachio']), ('almond', ['almond']), ('hazelnut', ['hazelnut']), ('walnut', ['walnut']),
-    ('pecan', ['pecan']), ('cashew', ['cashew']), ('macadamia', ['macadamia']), ('peanut', ['peanuts']),
-    ('egg', ['eggs']), ('flour', ['gluten']), ('biscuit', ['gluten']), ('ladyfinger', ['gluten', 'eggs']),
-    ('savoiardi', ['gluten', 'eggs']), ('sesame', ['sesame']), ('tahini', ['sesame']), ('soy', ['soy']),
+    ('white chocolate', ['milk', 'soy']), ('milk chocolate', ['milk', 'soy']), ('chocolate', ['soy']),
+    ('choc ', ['soy']), ('nutella', ['hazelnut', 'milk', 'soy']),
+    ('buttermilk', ['milk']), ('butter', ['milk']), ('ghee', ['milk']), ('cream cheese', ['milk']),
+    ('mascarpone', ['milk']), ('ricotta', ['milk']), ('crème fraîche', ['milk']), ('creme fraiche', ['milk']),
+    ('quark', ['milk']), ('kefir', ['milk']), ('whey', ['milk']), ('custard', ['milk', 'eggs']),
+    ('cream', ['milk']), ('milk', ['milk']), ('yogurt', ['milk']), ('yoghurt', ['milk']), ('cheese', ['milk']),
+    ('pistachio', ['pistachio']), ('almond', ['almond']), ('marzipan', ['almond']), ('frangipane', ['almond', 'eggs', 'milk', 'gluten']),
+    ('hazelnut', ['hazelnut']), ('walnut', ['walnut']), ('pecan', ['pecan']), ('cashew', ['cashew']),
+    ('macadamia', ['macadamia']), ('brazil nut', ['brazil nut']), ('peanut', ['peanuts']),
+    ('egg', ['eggs']), ('meringue', ['eggs']), ('lemon curd', ['eggs', 'milk']), ('mayonnaise', ['eggs']),
+    ('flour', ['gluten']), ('biscuit', ['gluten']), ('cookie', ['gluten']), ('sponge', ['gluten', 'eggs']),
+    ('ladyfinger', ['gluten', 'eggs']), ('savoiardi', ['gluten', 'eggs']), ('breadcrumb', ['gluten']),
+    ('sesame', ['sesame']), ('tahini', ['sesame']), ('halva', ['sesame']), ('soy', ['soy']),
 ]
-CAFFEINE = ['espresso', 'coffee', 'matcha', 'cocoa', 'dark chocolate', 'milk chocolate', 'choc ']   # not white chocolate
-                                                                                    # (no cocoa solids) - review r7 #1
-NUTS = {'pistachio', 'almond', 'hazelnut', 'walnut', 'pecan', 'cashew', 'macadamia'}
-# a dairy word after one of these is a plant product (coconut milk, almond milk, peanut butter) - review r7 note
-PLANT = ['coconut', 'almond', 'oat', 'soy', 'rice', 'peanut', 'cashew', 'pistachio', 'hazelnut', 'walnut', 'macadamia']
-DAIRY_ALWAYS = ['heavy cream', 'double cream', 'single cream', 'whole milk', 'cream cheese', 'mascarpone',
-                'white chocolate', 'milk chocolate', 'butter,', 'unsalted butter', 'salted butter']
+# caffeine: coffee, tea and any chocolate with cocoa solids (not white chocolate or cocoa butter) - review r7 #1, r8 note
+CAFFEINE = ['espresso', 'coffee', 'matcha', 'green tea', 'black tea', 'chai', 'cocoa', 'chocolate', 'choc ']
+NO_CAFFEINE = ['white chocolate', 'cocoa butter']
+NUTS = {'pistachio', 'almond', 'hazelnut', 'walnut', 'pecan', 'cashew', 'macadamia', 'brazil nut'}
+# a dairy word straight after one of these words is a plant product (coconut milk, almond milk, peanut butter,
+# cocoa butter); "whipped cream, toasted almonds" keeps its milk (review r7 and r8 notes)
+PLANT = ['coconut', 'almond', 'oat', 'soy', 'soya', 'rice', 'peanut', 'cashew', 'pistachio', 'hazelnut', 'walnut',
+         'macadamia', 'cocoa', 'shea']
+PLANT_DAIRY_RE = re.compile(r'\b(' + '|'.join(PLANT) + r')\w*\s+(milk|cream|butter|yogh?urt|cheese)\b')
 
 
 def load(path):
@@ -66,11 +74,13 @@ def allergens(content):
             for key, tags in ALLERGEN_RULES:
                 if key in low:
                     hit += [t for t in tags if t not in hit]
-            if 'milk' in hit and any(p in low for p in PLANT) and not any(d in low for d in DAIRY_ALWAYS):
-                hit.remove('milk')
-            if any(c in low for c in CAFFEINE) and 'white chocolate' not in low:
+            if 'milk' in hit and PLANT_DAIRY_RE.search(low):
+                rest = PLANT_DAIRY_RE.sub(' ', low)                 # any other dairy word left keeps the milk
+                if not any(key in rest for key, tags in ALLERGEN_RULES if 'milk' in tags):
+                    hit.remove('milk')
+            if any(c in low for c in CAFFEINE) and not any(n in low for n in NO_CAFFEINE):
                 hit.append('caffeine')
-            if any(a in low for a in ALCOHOL):
+            if has_alcohol(name):
                 hit.append('alcohol')
             if 'gelatin' in low:
                 hit.append('gelatin')
@@ -191,20 +201,29 @@ def check(cap, content):
     return fails, warns
 
 
+HF_POSTS = 'Hugging Face dataset Greattests/qrl-exp0070-job, folder recipe/posts'
+
+
 def posting_md(cap, content):
     names = slides(content)
+    slug = content['dish'].lower().replace(' ', '')
+    rs = content['recipes']
+    order = (f"the cover (big \"{content['cover']['number']} {content['cover']['title']}\"), then the recipe cards by "
+             f"the big number printed on each, {rs[0]['n']} to {rs[-1]['n']} ({rs[0]['n']} {rs[0]['short']} ... "
+             f"{rs[-1]['n']} {rs[-1]['short']}), then the closing slide (\"{content['closing']['heading']}\")")
     return '\n'.join([
         f"# Posting checklist: {content['series']}", '',
         'Post from the Instagram app: the official API cannot publish a 12-slide 3:4 carousel (max 10 items, 4:5).', '',
-        f"0. Save the {len(names)} slide PNGs to the phone's gallery (from the chat's file cards or Hugging Face "
-        "recipe/posts/<dish>/). Saved files can list in reverse order - go by the number at the start of each name.",
-        f"1. Tap + -> Post -> the select-multiple icon, then tap the slides in order, {names[0]} first and {names[-1]} "
-        "last (the number on each thumbnail is its place). Before Next, check the preview is 3:4, not cropped "
-        "(tap the expand icon if it shows 4:5 or square): a 4:5 crop cuts the header line and the @ handle.",
+        f"0. Save the {len(names)} slide PNGs to the phone's gallery (from the chat's file cards, or the "
+        f"{HF_POSTS}/{slug}/).",
+        f"1. Tap + -> Post -> the select-multiple icon, then tap the slides in this order, going by what each one "
+        f"shows (the picker shows pictures, not file names): {order}. Instagram numbers your picks 1-{len(names)}. "
+        "Before Next, check the preview is 3:4, not cropped (tap the expand icon if it shows 4:5 or square): a 4:5 "
+        "crop cuts the header line and the @ handle.",
         '2. Caption: paste the whole of caption.txt (it already holds the 5 hashtags and the allergen line).',
-        '3. Advanced settings -> Accessibility -> Write alt text: for each slide paste the text line under its file '
-        'name in alt_text.txt (not the file name).',
-        '4. **AI label: ON.** On the last screen before Share (or under Advanced settings, depending on the app '
+        '3. Advanced settings (called "More options" in some app versions) -> Accessibility -> Write alt text: for '
+        'each slide paste the text line under its file name in alt_text.txt (not the file name).',
+        '4. **AI label: ON.** On the last screen before Share (or under Advanced settings / More options, depending on the app '
         'version) turn on the AI label ("Add AI label" / "Label as made with AI"). Check it is on before you tap '
         'Share - required for photorealistic AI images (E101).',
         '5. Optional: location; music only from Meta\'s Sound Collection (business accounts), kept quiet.',

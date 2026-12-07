@@ -15,7 +15,7 @@ the same checks, so a post cannot pass with a broken caption. Errors to avoid: c
 | `question` | written | one question ("Which one would you make first?") |
 | allergen line | **generated** from every list line (UK FSA 14 allergens + gelatin + caffeine, incl. dark chocolate and cocoa; alcohol) | never typed (E100); every matching rule counts; plant milks are not dairy; "not vegetarian" when gelatin is in |
 | `ai_note` | written | "Photos are AI-generated." (the AI label toggle is still required, E101) |
-| `hashtags` | written | at most 5 in the whole caption, lower case, specific: dish, dessert kind, method, cuisine (E102) |
+| `hashtags` | written | at most 5 in the whole caption, lower case, specific: dish, dish + recipe kind, dessert kind, method, cuisine (E102) |
 | `alt_text` | written, one per slide file | up to 100 characters; dish + flavour + sauce + garnish as the photo shows it; cards end "Recipe card."; the cover's includes its time badge (E103) |
 
 ## 8.2 Limits and the facts behind them (docs/INSTAGRAM_RULES.md has sources)

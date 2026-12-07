@@ -29,7 +29,7 @@ Albert works from an Android phone, often by voice. Keep messages short, show co
 | Content checker | **Done**: ratios, formats, °F, US measures (lists and text), lists vs method, enzyme fruits, caramel and cooling safety, synonyms, sieved purées and fruit yields, garnish lines, taglines | `tools/validate.py`, `tests/` (run `python -m pytest -q tests/`) |
 | UK + US measures | **Done** (D14): US column generated and checked | `tools/us_measures.py` |
 | Post gate: tests + independent review | **Done** (D15); precheck also fails any warning not listed in the content file's `accepted_warnings` | `tests/`, `tools/precheck.py`, `review/INDEPENDENT_REVIEW.md`, `review/prompts/`, `reviews/` |
-| Caption pack (Section 8) | **Built 7 Dec**: caption, 5 hashtags, alt text for 12 slides, generated allergen line, posting steps. Review 7 FAIL (1 MAJOR: dark chocolate's caffeine; 7 MINOR), all fixed; review 8 confirms | `content/pannacotta_caption.json`, `tools/caption.py`, `slides/pannacotta/caption.txt`, `alt_text.txt`, `POSTING.md` |
+| Caption pack (Section 8) | **Built 7 Dec**: caption, 5 hashtags, alt text for 12 slides, generated allergen line, posting steps. Review 7 FAIL (1 MAJOR: dark chocolate's caffeine; 7 MINOR), all fixed; review 8 PASS (4 MINOR, fixed); review 9 confirms | `content/pannacotta_caption.json`, `tools/caption.py`, `slides/pannacotta/caption.txt`, `alt_text.txt`, `POSTING.md` |
 | Hand-over audit by a fresh agent | **Done 7 Dec**: READY WITH GAPS, 22 gaps; fixed all but the ones that need Albert (open questions below) | `docs/audits/handover_audit_2026-12-07.md` |
 | Generic spec builder (any dish) | To build | today `jobs/spec_pannacotta.py` is panna-cotta specific |
 

@@ -765,7 +765,7 @@
     card." on cards. Write it from the photo, cropped at 2x, not from the recipe.
   check: auto+review
   rule: no alt text for
-  seen: [build, pannacotta r7#5, pannacotta r7#7]
+  seen: [build, pannacotta r7#5, pannacotta r7#7, pannacotta r8#4]
   ref: 8_caption.md
 - id: E104
   stage: caption
@@ -831,7 +831,7 @@
   check: auto
   rule: check the preview is 3:4
   test: test_posting_steps_say_how
-  seen: [pannacotta r7#6]
+  seen: [pannacotta r7#6, pannacotta r8#1, pannacotta r8#2, pannacotta r8#3]
   ref: 8_caption.md
 
 # --------------------------------------------------------------------------------------------------- review
