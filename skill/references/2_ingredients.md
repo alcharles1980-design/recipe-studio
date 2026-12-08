@@ -19,6 +19,10 @@ and with the photo: everything used is listed, everything listed is used, and wh
 ## 2.2 Order (the same pattern on every card of a post)
 - **Base**: main liquids (cream, milk or their replacement), sugar, the flavouring, the setting agent, its water.
 - **Sauce & garnish**: sauce ingredients in the order they are used, then garnish last.
+- **Savoury dishes** (spaghetti): the first list is the sauce, in the order the steps use it (E150); the second list,
+  "Pasta & finish", holds the pasta ("Spaghetti (dried)"), the salt for its water, and the garnish.
+- Give the US name once for UK-only names: chestnut (cremini) mushrooms, courgette (zucchini), aubergine (eggplant),
+  coriander (cilantro) (E149). Name the cheese type where it matters (Pecorino Romano) and egg size (large).
 
 ## 2.3 Limits (what fits the card at the design size)
 - Base: up to **6 lines**. Sauce & garnish: up to **4 lines**.

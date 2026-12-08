@@ -160,6 +160,10 @@ def check(path):
                     say('FAIL', w, f"°C without °F: '{s[:50]}...'")
                     all_degrees_ok = False
         text = ' '.join(method + notes).lower()
+        # E147 (spaghetti r1): a lone 'l' after a number reads as a digit ("4 l" -> "41") in the card font
+        for s_ in method + notes:
+            if re.search(r'\b\d+(\.\d+)? l\b', s_):
+                say('WARN', w, f"write 'litres', not 'l' (reads as a digit at phone size): '{s_[:50]}...'")
         # E140 (mousse r2): a heated base cooled before it is folded into whipped cream needs a doneness cue
         for i, st in enumerate(method):
             if re.search(r'\bcool\b', st.lower()) and any('fold' in x.lower() for x in method[i + 1:]) \

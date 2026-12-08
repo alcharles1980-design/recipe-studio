@@ -34,6 +34,10 @@ Goal: a home cook can follow the five steps without guessing, and the three tips
 5. The sauce: "For the sauce, ..." (with its own cue or time).
 Unmoulding, storage and make-ahead go in the tips, not the steps.
 
+Pasta (spaghetti, `dishes/spaghetti.md`): sauce -> "Boil the spaghetti in 4 litres (4 qt) of water with the salt until
+al dente; keep 250 ml (1 cup) pasta water." -> toss in the sauce with pasta water (eggs and cheese off the heat) ->
+4 bowls with the garnish. Claims about a dish's tradition need a source in the brief (E146).
+
 Folded desserts (mousse, `dishes/mousse.md`): bloom -> heat the milk / a third of the purée (or make the caramel)
 and dissolve or melt off the heat -> "cool N minutes, until just warm" -> whip the cream to soft peaks, fold in the
 base in two goes, fill 6 glasses of 180 ml (¾ cup), chill 4 hours -> the top layer and garnish.
@@ -58,6 +62,9 @@ bake with time + doneness cue, cool/chill), still 5 steps.
   (validate.py warns without it, E139).
 - Anything dairy or otherwise low-acid kept back for more than about 2 hours (caramel, custard, cream): say where it
   waits - "chill, covered" (E142). Fruit coulis, compotes and purées (high-acid) are exempt.
+
+- Liquid into hot oil or caramel: "off the heat" or "(it spits)" in the step (E148).
+- The same action takes the same time on every card (sliced garlic from cold oil, low heat: 4–5 minutes) (E50).
 
 ## 4.4 Quick Tips (the panel on every card)
 - **Exactly 3 tips**, each up to about **80 characters**, each true and actionable.

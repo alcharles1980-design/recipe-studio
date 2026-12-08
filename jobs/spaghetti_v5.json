@@ -1,0 +1,68 @@
+{
+ "edits": {
+  "from": "00_clean_r",
+  "keep": "Keep everything else exactly the same: the same bowl, the same shape and size of the twirled spaghetti nest, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.",
+  "items": [
+   {
+    "name": "02_bolognese_s1",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti bolognese: spaghetti tossed in a thick, saucy, deep red-brown rag\u00f9 in which the minced beef is fine, irregular and crumbly, broken into tiny shreds that melt into the tomato sauce, with a generous spoonful of rag\u00f9 on top of the nest. Replace everything on top with three thin, flat shavings of parmesan cheese lying on the rag\u00f9.",
+    "seed": 1
+   },
+   {
+    "name": "02_bolognese_s2",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti bolognese: spaghetti tossed in a thick, saucy, deep red-brown rag\u00f9 in which the minced beef is fine, irregular and crumbly, broken into tiny shreds that melt into the tomato sauce, with a generous spoonful of rag\u00f9 on top of the nest. Replace everything on top with three thin, flat shavings of parmesan cheese lying on the rag\u00f9.",
+    "seed": 2
+   },
+   {
+    "name": "02_bolognese_s3",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti bolognese: spaghetti tossed in a thick, saucy, deep red-brown rag\u00f9 in which the minced beef is fine, irregular and crumbly, broken into tiny shreds that melt into the tomato sauce, with a generous spoonful of rag\u00f9 on top of the nest. Replace everything on top with three thin, flat shavings of parmesan cheese lying on the rag\u00f9.",
+    "seed": 3
+   },
+   {
+    "name": "07_cacio_s1",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti cacio e pepe: spaghetti glistening in a smooth, glossy, creamy, pale ivory cheese sauce that coats every strand, with freshly cracked black pepper in small, irregular, angular flakes of different sizes. Replace everything on top with a light, fluffy snow of finely grated pecorino and a pinch of coarsely cracked black pepper flakes.",
+    "seed": 1
+   },
+   {
+    "name": "07_cacio_s2",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti cacio e pepe: spaghetti glistening in a smooth, glossy, creamy, pale ivory cheese sauce that coats every strand, with freshly cracked black pepper in small, irregular, angular flakes of different sizes. Replace everything on top with a light, fluffy snow of finely grated pecorino and a pinch of coarsely cracked black pepper flakes.",
+    "seed": 2
+   },
+   {
+    "name": "07_cacio_s3",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti cacio e pepe: spaghetti glistening in a smooth, glossy, creamy, pale ivory cheese sauce that coats every strand, with freshly cracked black pepper in small, irregular, angular flakes of different sizes. Replace everything on top with a light, fluffy snow of finely grated pecorino and a pinch of coarsely cracked black pepper flakes.",
+    "seed": 3
+   },
+   {
+    "name": "08_pesto_s1",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti with basil pesto: spaghetti coated in a vibrant, fresh green basil pesto. Replace everything on top with a small scatter of toasted pine nuts, small, slender and teardrop-shaped, lightly golden-brown on their edges, and one small fresh basil sprig.",
+    "seed": 1
+   },
+   {
+    "name": "08_pesto_s2",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti with basil pesto: spaghetti coated in a vibrant, fresh green basil pesto. Replace everything on top with a small scatter of toasted pine nuts, small, slender and teardrop-shaped, lightly golden-brown on their edges, and one small fresh basil sprig.",
+    "seed": 2
+   },
+   {
+    "name": "08_pesto_s3",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti with basil pesto: spaghetti coated in a vibrant, fresh green basil pesto. Replace everything on top with a small scatter of toasted pine nuts, small, slender and teardrop-shaped, lightly golden-brown on their edges, and one small fresh basil sprig.",
+    "seed": 3
+   },
+   {
+    "name": "09_aglio_s1",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti aglio e olio: spaghetti glossy with golden olive oil, with thin golden slices of garlic and a few red chilli flakes through it. Replace everything on top with a small scatter of thin, crisp, golden-brown fried garlic chips with darker golden edges and a pinch of red chilli flakes.",
+    "seed": 1
+   },
+   {
+    "name": "09_aglio_s2",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti aglio e olio: spaghetti glossy with golden olive oil, with thin golden slices of garlic and a few red chilli flakes through it. Replace everything on top with a small scatter of thin, crisp, golden-brown fried garlic chips with darker golden edges and a pinch of red chilli flakes.",
+    "seed": 2
+   },
+   {
+    "name": "09_aglio_s3",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti aglio e olio: spaghetti glossy with golden olive oil, with thin golden slices of garlic and a few red chilli flakes through it. Replace everything on top with a small scatter of thin, crisp, golden-brown fried garlic chips with darker golden edges and a pinch of red chilli flakes.",
+    "seed": 3
+   }
+  ]
+ }
+}

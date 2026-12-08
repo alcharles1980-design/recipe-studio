@@ -1,0 +1,38 @@
+{
+ "edits": {
+  "from": "00_clean_r",
+  "keep": "Keep everything else exactly the same: the same bowl, the same shape and size of the twirled spaghetti nest, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.",
+  "items": [
+   {
+    "name": "02_bolognese_s1",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti bolognese: spaghetti tossed in a thick, glossy, slow-cooked meat rag\u00f9 that looks like a smooth, deep red-brown tomato sauce with the meat broken down finely into it, coating the strands, with a spoonful of the same smooth rag\u00f9 on top of the nest. Replace everything on top with three thin, flat shavings of parmesan cheese lying on the rag\u00f9.",
+    "seed": 1
+   },
+   {
+    "name": "02_bolognese_s2",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti bolognese: spaghetti tossed in a thick, glossy, slow-cooked meat rag\u00f9 that looks like a smooth, deep red-brown tomato sauce with the meat broken down finely into it, coating the strands, with a spoonful of the same smooth rag\u00f9 on top of the nest. Replace everything on top with three thin, flat shavings of parmesan cheese lying on the rag\u00f9.",
+    "seed": 2
+   },
+   {
+    "name": "02_bolognese_s3",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti bolognese: spaghetti tossed in a thick, glossy, slow-cooked meat rag\u00f9 that looks like a smooth, deep red-brown tomato sauce with the meat broken down finely into it, coating the strands, with a spoonful of the same smooth rag\u00f9 on top of the nest. Replace everything on top with three thin, flat shavings of parmesan cheese lying on the rag\u00f9.",
+    "seed": 3
+   },
+   {
+    "name": "07_cacio_s1",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti cacio e pepe: spaghetti coated in a smooth, creamy, glossy pale ivory cheese sauce, lightly flecked with finely ground grey-black pepper like a soft dusting. Replace everything on top with a light, fluffy snow of finely grated pecorino.",
+    "seed": 1
+   },
+   {
+    "name": "07_cacio_s2",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti cacio e pepe: spaghetti coated in a smooth, creamy, glossy pale ivory cheese sauce, lightly flecked with finely ground grey-black pepper like a soft dusting. Replace everything on top with a light, fluffy snow of finely grated pecorino.",
+    "seed": 2
+   },
+   {
+    "name": "07_cacio_s3",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti cacio e pepe: spaghetti coated in a smooth, creamy, glossy pale ivory cheese sauce, lightly flecked with finely ground grey-black pepper like a soft dusting. Replace everything on top with a light, fluffy snow of finely grated pecorino.",
+    "seed": 3
+   }
+  ]
+ }
+}

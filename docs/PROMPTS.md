@@ -325,12 +325,12 @@ seed 23, 1792 x 896:
 Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A pasta dish: spaghetti marinara: al dente spaghetti tossed in a glossy, bright red tomato sauce with small soft pieces of tomato, a little sauce pooled at the base of the nest, served as a neat, generous twirled nest of spaghetti in the centre of the bowl, the sauce coating every strand, the bowl's rim clean, in a wide, shallow ivory porcelain pasta bowl with a broad flat rim edged with a thin gold line, standing alone on the table. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: three small fresh green basil leaves, torn, resting on top of the nest. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the bowl, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the bowl. Elegant, calm, minimal catalogue style.
 ```
 
-**02_bolognese.jpg** - job `spaghetti_v4`, image `edits/02_bolognese_s1.png` - retake: saucier ragù
+**02_bolognese.jpg** - job `spaghetti_v6`, image `edits/02_bolognese_s1.png` - review r1 #1: smooth slow-cooked ragù coating the strands, flat shavings
 
 seed 1, edited from `00_clean_r`:
 
 ```
-Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti bolognese: spaghetti tossed in a thick, glossy, saucy brown-red ragù of finely minced beef simmered in tomato, soft and spoonable, with a generous spoonful of ragù on top of the nest. Replace everything on top with a few thin, curled shavings of parmesan cheese.
+Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti bolognese: spaghetti tossed in a thick, glossy, slow-cooked meat ragù that looks like a smooth, deep red-brown tomato sauce with the meat broken down finely into it, coating the strands, with a spoonful of the same smooth ragù on top of the nest. Replace everything on top with three thin, flat shavings of parmesan cheese lying on the ragù.
 ```
 
 KEEP clause of this job:
@@ -381,7 +381,7 @@ KEEP clause of this job:
 Keep everything else exactly the same: the same bowl, the same shape and size of the twirled spaghetti nest, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.
 ```
 
-**06_alfredo.jpg** - job `spaghetti_v3`, image `edits/06_alfredo_s2.png` - chopped parsley
+**06_alfredo.jpg** - job `spaghetti_v3`, image `edits/06_alfredo_s2.png` - chopped parsley; faint grey flecks reduced with a despeckle box (RETOUCH.json, review r1 #29)
 
 seed 2, edited from `00_clean_r`:
 
@@ -395,12 +395,12 @@ KEEP clause of this job:
 Keep everything else exactly the same: the same bowl, the same shape and size of the twirled spaghetti nest, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.
 ```
 
-**07_cacio.jpg** - job `spaghetti_v4`, image `edits/07_cacio_s3.png` - retake: fewer pepper specks
+**07_cacio.jpg** - job `spaghetti_v6`, image `edits/07_cacio_s3.png` - review r1 #2: fine grey pepper dusting, fluffy pecorino
 
 seed 3, edited from `00_clean_r`:
 
 ```
-Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti cacio e pepe: spaghetti coated in a creamy, glossy, pale ivory pecorino cheese sauce with a fine, even scattering of freshly cracked black pepper. Replace everything on top with a small, soft mound of finely grated pecorino with a light pinch of coarsely cracked black pepper on it.
+Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti cacio e pepe: spaghetti coated in a smooth, creamy, glossy pale ivory cheese sauce, lightly flecked with finely ground grey-black pepper like a soft dusting. Replace everything on top with a light, fluffy snow of finely grated pecorino.
 ```
 
 KEEP clause of this job:
@@ -409,26 +409,26 @@ KEEP clause of this job:
 Keep everything else exactly the same: the same bowl, the same shape and size of the twirled spaghetti nest, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.
 ```
 
-**08_pesto.jpg** - job `spaghetti_v3`, image `edits/08_pesto_s1.png` - golden pine nuts, basil sprig
-
-seed 1, edited from `00_clean_r`:
-
-```
-Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti with basil pesto: spaghetti coated in a vibrant, fresh green basil pesto. Replace everything on top with a small scatter of toasted golden pine nuts and one small fresh basil leaf.
-```
-
-KEEP clause of this job:
-
-```
-Keep everything else exactly the same: the same bowl, the same shape and size of the twirled spaghetti nest, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.
-```
-
-**09_aglio.jpg** - job `spaghetti_v3`, image `edits/09_aglio_s2.png` - thin garlic slices
+**08_pesto.jpg** - job `spaghetti_v5`, image `edits/08_pesto_s2.png` - review r1 #19: slender golden toasted pine nuts, basil sprig
 
 seed 2, edited from `00_clean_r`:
 
 ```
-Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti aglio e olio: spaghetti glossy with golden olive oil, with thin golden slices of garlic and a few red chilli flakes through it. Replace everything on top with a small scatter of crisp golden garlic slices and a pinch of red chilli flakes.
+Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti with basil pesto: spaghetti coated in a vibrant, fresh green basil pesto. Replace everything on top with a small scatter of toasted pine nuts, small, slender and teardrop-shaped, lightly golden-brown on their edges, and one small fresh basil sprig.
+```
+
+KEEP clause of this job:
+
+```
+Keep everything else exactly the same: the same bowl, the same shape and size of the twirled spaghetti nest, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.
+```
+
+**09_aglio.jpg** - job `spaghetti_v5`, image `edits/09_aglio_s2.png` - review r1 #22: crisp golden garlic chips
+
+seed 2, edited from `00_clean_r`:
+
+```
+Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti aglio e olio: spaghetti glossy with golden olive oil, with thin golden slices of garlic and a few red chilli flakes through it. Replace everything on top with a small scatter of thin, crisp, golden-brown fried garlic chips with darker golden edges and a pinch of red chilli flakes.
 ```
 
 KEEP clause of this job:
@@ -463,6 +463,8 @@ Edit bases used (each flavour photo is an edit of one of these):
 
 - `00_clean_r` (job `spaghetti_v3`)
 - `00_clean_r` (job `spaghetti_v4`)
+- `00_clean_r` (job `spaghetti_v5`)
+- `00_clean_r` (job `spaghetti_v6`)
 
 ### Clean-base prompt for mousse (`jobs/spec_mousse.py`: turns the master into a plain base)
 

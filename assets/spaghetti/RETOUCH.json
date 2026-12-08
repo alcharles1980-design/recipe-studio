@@ -19,5 +19,26 @@
   "ellipses": [],
   "despeckle": [],
   "radius": 4
+ },
+ {
+  "name": "06_alfredo.jpg",
+  "date": "2026-12-07",
+  "source": "results/spaghetti_v3/edits/06_alfredo_s2.png",
+  "out": "assets/spaghetti/06_alfredo.jpg",
+  "spots": [],
+  "ellipses": [],
+  "despeckle": [
+   {
+    "box": [
+     560,
+     200,
+     1240,
+     660
+    ],
+    "thresh": 12,
+    "pixels": 5234
+   }
+  ],
+  "radius": 4
  }
 ]

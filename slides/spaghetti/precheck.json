@@ -1,10 +1,10 @@
 {
  "verdict": "PASS",
  "content": "content/spaghetti.json",
- "content_sha256": "f0bd678fa5e09a2e22b51ca447ca68288aa92ac98777ff5f304445d48aa0dd4b",
+ "content_sha256": "0c37fd565f55b2a023fbe5376c026da0c4b53ae6e143492d859cd708f35e6b2b",
  "caption": "content/spaghetti_caption.json",
- "caption_sha256": "3d3d9485d25813116ea91f4ca18723dd02779a1f67711ab37e9ea90a7c874b4f",
- "checked_at": "2026-12-08T04:27:57+00:00",
+ "caption_sha256": "6d661d3bec9f84354662afabb7e1fa29fbb8ad616d91ba9f147b2fd7025fbcb5",
+ "checked_at": "2026-12-08T04:49:38+00:00",
  "slides": [
   "01_cover.png",
   "02_marinara.png",

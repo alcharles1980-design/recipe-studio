@@ -77,6 +77,7 @@ def esc(s):
     s = html.escape(str(s)).replace('\u00a0', ' ')
     s = re.sub(r'(\d) (?=[A-Za-z°½])', '\\1\u00a0', s)
     s = re.sub(r'([¼½¾⅓⅔⅛]) (?=[A-Za-z])', '\\1\u00a0', s)   # (¾ cup) never splits (mousse r1#4)
+    s = re.sub(r'\b\d+–\d+\u00a0[a-z]+', lambda m: f'<span style="white-space:nowrap">{m.group(0)}</span>', s)  # 4–5 minutes
     return re.sub(r'\(?\d+–\d+\u00a0?°[CF]\)?', lambda m: f'<span style="white-space:nowrap">{m.group(0)}</span>', s)
 
 

@@ -1,8 +1,8 @@
 Pick 1 - cover (10 Spaghetti) (01_cover.png)
-Cover: 10 Spaghetti Sauces, easy, 15–30 min. Spaghetti marinara with basil in a gold-rimmed bowl.
+Cover: 10 Spaghetti Sauces, easy, 15–30 min (bolognese 1¼ h). Spaghetti marinara with basil.
 
 Pick 2 - card 01 Spaghetti Marinara (02_marinara.png)
-Spaghetti marinara in a gold-rimmed bowl, topped with tomato sauce and basil. Recipe card.
+Spaghetti marinara in a gold-rimmed bowl, topped with tomato sauce and a basil sprig. Recipe card.
 
 Pick 3 - card 02 Spaghetti Bolognese (03_bolognese.png)
 Spaghetti bolognese with a rich beef ragù and parmesan shavings on top. Recipe card.

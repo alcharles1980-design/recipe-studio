@@ -42,5 +42,8 @@ python render.py content/<dish>.json             # then look at every slide
 ## Optional fields (added 7 Dec 2026)
 - `"sauce_label"` on a recipe: the heading of its second list (default "Sauce & garnish"; e.g. "Topping" for a dish
   with no sauce).
+- `"caption_name"` on a recipe: a longer name for the caption's flavour list and allergen line when `short` drops part
+  of the flavour (E137). `"thumb_y"`: the closing-slide tile's vertical centre (0.43-0.5) for a tall garnish.
+- Write volumes in full where a lone letter could read as a digit: "4 litres (4 qt)", never "4 l" (E147).
 - `"accepted_warnings"` on the post: `[{"match": "<text in the warning>", "why": "<reason>"}]`. precheck fails any
   validate.py warning that is not listed here (E93).

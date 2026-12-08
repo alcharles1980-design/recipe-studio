@@ -13,6 +13,7 @@ M_GARNISH = 'three small fresh green basil leaves, torn, resting on top of the n
 # House rule (Albert, 7 Dec 2026): covers show the whole dish - no fork, spoon or bite taken.
 COVER_EXTRA = 'The dish is whole and untouched, with no fork, spoon or cutlery anywhere in the frame.'
 
+# Round-1 review retakes (spaghetti_v5) for 02, 07, 08, 09 use the wording in ROUND1 below.
 FLAVOURS = [  # name, the spaghetti and its sauce, garnish
     ('02_bolognese', 'spaghetti bolognese: spaghetti tossed in a thick, glossy, saucy brown-red ragù of finely minced beef '
      'simmered in tomato, soft and spoonable, with a generous spoonful of ragù on top of the nest',
@@ -38,6 +39,34 @@ FLAVOURS = [  # name, the spaghetti and its sauce, garnish
      'mushrooms through it',
      'a few golden sautéed mushroom slices and two small sprigs of fresh thyme with tiny, round, soft green leaves.'),
 ]
+ROUND1 = {
+ "02_bolognese": [
+  "spaghetti bolognese: spaghetti tossed in a thick, saucy, deep red-brown ragù in which the minced beef is fine, irregular and crumbly, broken into tiny shreds that melt into the tomato sauce, with a generous spoonful of ragù on top of the nest",
+  "three thin, flat shavings of parmesan cheese lying on the ragù."
+ ],
+ "07_cacio": [
+  "spaghetti cacio e pepe: spaghetti glistening in a smooth, glossy, creamy, pale ivory cheese sauce that coats every strand, with freshly cracked black pepper in small, irregular, angular flakes of different sizes",
+  "a light, fluffy snow of finely grated pecorino and a pinch of coarsely cracked black pepper flakes."
+ ],
+ "08_pesto": [
+  "spaghetti with basil pesto: spaghetti coated in a vibrant, fresh green basil pesto",
+  "a small scatter of toasted pine nuts, small, slender and teardrop-shaped, lightly golden-brown on their edges, and one small fresh basil sprig."
+ ],
+ "09_aglio": [
+  "spaghetti aglio e olio: spaghetti glossy with golden olive oil, with thin golden slices of garlic and a few red chilli flakes through it",
+  "a small scatter of thin, crisp, golden-brown fried garlic chips with darker golden edges and a pinch of red chilli flakes."
+ ]
+}
+ROUND1B = {
+ "02_bolognese": [
+  "spaghetti bolognese: spaghetti tossed in a thick, glossy, slow-cooked meat ragù that looks like a smooth, deep red-brown tomato sauce with the meat broken down finely into it, coating the strands, with a spoonful of the same smooth ragù on top of the nest",
+  "three thin, flat shavings of parmesan cheese lying on the ragù."
+ ],
+ "07_cacio": [
+  "spaghetti cacio e pepe: spaghetti coated in a smooth, creamy, glossy pale ivory cheese sauce, lightly flecked with finely ground grey-black pepper like a soft dusting",
+  "a light, fluffy snow of finely grated pecorino."
+ ]
+}  # spaghetti_v6
 CLEAN = ('Change only the spaghetti and its garnish: make it plain cooked spaghetti, pale golden and lightly glossy with a '
          'little olive oil, with no sauce and nothing on top. Keep the bowl and the shape and size of the twirled nest '
          'exactly as they are.')

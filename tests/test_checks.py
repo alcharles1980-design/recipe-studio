@@ -69,6 +69,7 @@ def test_checker_catches(eid, fault, change, expect, tmp_path):
 
 
 WARNS = [
+    ('E147', "a lone 'l' for litres", lambda c: c['recipes'][0]['notes'].__setitem__(0, 'Use 2 l of water for the bath.'), "write 'litres'"),
     ('E140', 'a cooled base folded into cream with no doneness cue',
      lambda c: (c['recipes'][0]['method'].__setitem__(2, 'Off the heat, stir in the gelatin; cool 15 minutes.'),
                 c['recipes'][0]['method'].__setitem__(3, 'Fold into the whipped cream; fill 6 glasses; chill 4 hours.')), 'until just warm'),
@@ -204,7 +205,7 @@ def test_spaghetti_rules_check_the_pasta():   # E03: the spaghetti dish brief's 
     c = json.loads((ROOT / 'content' / 'spaghetti.json').read_text())
     c['recipes'][0]['sauce'][0][1] = '250 g'           # 62 g a person
     c['recipes'][1]['sauce'][1][1] = '40 g'            # too much salt
-    c['recipes'][2]['sauce'] = [x for x in c['recipes'][2]['sauce'] if x[0] != 'Spaghetti']
+    c['recipes'][2]['sauce'] = [x for x in c['recipes'][2]['sauce'] if not x[0].startswith('Spaghetti')]
     with tempfile.NamedTemporaryFile('w', suffix='.json', dir=ROOT / 'content', delete=False) as f:
         json.dump(c, f, ensure_ascii=False)
     try:
