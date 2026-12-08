@@ -1,0 +1,23 @@
+{
+ "edits": {
+  "from": "04_cookies_c_s3",
+  "keep": "Keep everything else exactly the same: the same glass, its size and its fill level, the same gold-rimmed plate, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.",
+  "items": [
+   {
+    "name": "04_cookies_d_s1",
+    "prompt": "Change only the crumb layer on top of the mousse: make it irregular, flat, angular pieces of crushed dark chocolate cookie in mixed sizes, matte, with fine dark crumbs and a few tiny white flecks of cream filling, covering the top. Keep the standing sandwich cookie, the plain white cream below and the glass exactly as they are.",
+    "seed": 1
+   },
+   {
+    "name": "04_cookies_d_s2",
+    "prompt": "Change only the crumb layer on top of the mousse: make it irregular, flat, angular pieces of crushed dark chocolate cookie in mixed sizes, matte, with fine dark crumbs and a few tiny white flecks of cream filling, covering the top. Keep the standing sandwich cookie, the plain white cream below and the glass exactly as they are.",
+    "seed": 2
+   },
+   {
+    "name": "04_cookies_d_s3",
+    "prompt": "Change only the crumb layer on top of the mousse: make it irregular, flat, angular pieces of crushed dark chocolate cookie in mixed sizes, matte, with fine dark crumbs and a few tiny white flecks of cream filling, covering the top. Keep the standing sandwich cookie, the plain white cream below and the glass exactly as they are.",
+    "seed": 3
+   }
+  ]
+ }
+}

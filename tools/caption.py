@@ -100,8 +100,9 @@ def allergens(content):
                 hit.append('gelatin')
             for t in hit:
                 out.setdefault(t, [])
-                if r['short'] not in out[t]:
-                    out[t].append(r['short'])
+                name = r.get('caption_name', r['short'])     # same name as the flavour list (E137)
+                if name not in out[t]:
+                    out[t].append(name)
     return out
 
 

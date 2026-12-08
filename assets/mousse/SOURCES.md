@@ -20,3 +20,4 @@ Clean base: mousse_v2 edits/00_clean_s0.png (from master s23), one glass-edge hi
 Specs (exact prompts and seeds): `jobs/mousse_v<N>.json`, built by `jobs/spec_mousse.py`.
 Retakes: v4 (smooth-mousse wording, plain cookie, shelled pistachios; seed 0 dropped after E131), v5 (pistachio: the panna cotta chopped-kernel wording; cookies retake rejected - blotchy). Cards changed to match the photos: 4 mango cubes, blended unsieved blueberry and cherry (skin flecks), chopped pistachios.
 Round 1 fixes: v6 (cookies, two wordings, still dotted), v7 (cookies as plain cream under a crumb layer: used).
+Round 2: v8 (crumbs-only edit of v7 s3, 3 seeds): slabs of chocolate bar or no change - not used; the crumb look goes to Albert (HANDOVER 2a, question 6).

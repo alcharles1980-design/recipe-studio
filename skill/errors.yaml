@@ -83,7 +83,7 @@
   prevent: Keep one master name per ingredient (2_ingredients 2.7) and copy it, never retype it.
   check: auto
   rule: one ingredient, several names
-  seen: [pannacotta r1#16, pannacotta r2#8]
+  seen: [pannacotta r1#16, pannacotta r2#8, mousse r2#8]
   ref: 2_ingredients.md 2.4
 - id: E12
   stage: ingredients
@@ -93,7 +93,7 @@
     SYNONYMS in tools/validate.py.
   check: auto+review
   rule: two names for one ingredient
-  seen: [pannacotta r2#8, pannacotta r3#11]
+  seen: [pannacotta r2#8, pannacotta r3#11, mousse r2#4, mousse r2#8]
   ref: 4_method.md 4.1
 - id: E13
   stage: ingredients
@@ -299,7 +299,7 @@
   prevent: 'Every liquid that must be hot says how ("steaming"), in the step where it is used ("both steaming").'
   check: auto+review
   rule: heating cue
-  seen: [pannacotta r1#13, pannacotta r2#4, pannacotta r3#3, mousse r1#8]
+  seen: [pannacotta r1#13, pannacotta r2#4, pannacotta r3#3, mousse r1#8, mousse r2#9]
   ref: 4_method.md 4.1
 - id: E42
   stage: method
@@ -377,7 +377,7 @@
   prevent: Copy the standard skeleton (4_method 4.2) for steps 1-4.
   check: auto+review
   rule: (moulds/portions) to match
-  seen: [pannacotta r1#12, mousse r1#8, mousse r1#20]
+  seen: [pannacotta r1#12, mousse r1#8, mousse r1#20, mousse r2#1]
   ref: 4_method.md 4.2
 - id: E51
   stage: method
@@ -432,7 +432,7 @@
     fixed, retake the photo instead. Never leave them disagreeing.
   check: review
   seen: [pannacotta r1#4, pannacotta r2#1, pannacotta r3#1, pannacotta r4#2, mousse r1#1, mousse r1#7, mousse r1#9,
-    mousse r1#14, mousse r1#17]
+    mousse r1#14, mousse r1#17, mousse r2#2, mousse r2#3]
   ref: 4_method.md 4.4
 - id: E57
   stage: tips
@@ -440,7 +440,7 @@
   what: '"keep a pinch back" in a tip about mixing the base, when the pinch comes from the sauce.'
   prevent: 'Name the component: "the sauce''s matcha", "the base''s cream".'
   check: review
-  seen: [pannacotta r4#3]
+  seen: [pannacotta r4#3, mousse r2#6]
   ref: 4_method.md 4.4
 
 - id: E58
@@ -481,7 +481,7 @@
     before picking; if 2 retakes fail, change the garnish (E01) or the words.
   check: review
   seen: [pannacotta r1#2, pannacotta r1#5, pannacotta r2#6, pannacotta r2#9, pannacotta r3#4, pannacotta r3#6,
-    pannacotta r3#9, pannacotta r4#2, pannacotta r4#5, mousse r1#1]
+    pannacotta r3#9, pannacotta r4#2, pannacotta r4#5, mousse r1#1, mousse r2#2]
   ref: 5_imagery.md 5.5
 - id: E62
   stage: imagery
@@ -610,7 +610,7 @@
   what: Neon greens and pinks look fake.
   prevent: '"soft, muted, natural ... with a perfectly smooth, even, uniform colour".'
   check: process
-  seen: [build, mousse r1#16]
+  seen: [build, mousse r1#16, mousse r2#5]
   ref: 5_imagery.md 5.5
 
 # --------------------------------------------------------------------------------------------------- layout
@@ -855,7 +855,7 @@
     touched AND its neighbours on that card (a removed or merged line is the usual regression); give the diff to the
     confirmation reviewer. validate.py alone cannot see a dropped garnish line.
   check: process
-  seen: [pannacotta r3#5]
+  seen: [pannacotta r3#5, mousse r2#4, mousse r2#5]
   ref: 7_review.md
 - id: E112
   stage: review
@@ -872,7 +872,7 @@
   what: The dish brief said 3 beans when the card said 4; a reference still said coconut flakes 60 g a cup.
   prevent: Every card change updates dishes/<dish>.md in the same commit; grep the references for the old word.
   check: process
-  seen: [pannacotta r2#15, mousse r1#22]
+  seen: [pannacotta r2#15, mousse r1#22, mousse r2#11]
   ref: 7_review.md
 
 - id: E114
@@ -895,7 +895,7 @@
   prevent: Every "ask Albert" or "accept with Albert" goes into HANDOVER "Open questions for Albert" the same day; his
     answer becomes a D-row and the question is closed.
   check: process
-  seen: [pannacotta r1#21, pannacotta r2#15]
+  seen: [pannacotta r1#21, pannacotta r2#15, mousse r2#2]
   ref: HANDOVER.md
 # -------------------------------------------------------------------------------------------------- process
 - id: E120
@@ -1017,7 +1017,7 @@
   prevent: 'Describe the mousse as "smooth and creamy against the glass like softly whipped cream, with a perfectly even
     colour"; check the sides of every glass at 2x for dots; strawberry seeds only if the card leaves them in.'
   check: review
-  seen: [build, mousse r1#1, mousse r1#2]
+  seen: [build, mousse r1#1, mousse r1#2, mousse r2#3]
   ref: 5_imagery.md 5.5
 - id: E133
   stage: imagery
@@ -1071,7 +1071,7 @@
   check: auto
   rule: caption_name
   test: test_caption_name_is_used_in_the_flavour_list
-  seen: [mousse r1#21]
+  seen: [mousse r1#21, mousse r2#10]
   ref: 8_caption.md
 - id: E138
   stage: process
@@ -1093,4 +1093,26 @@
   check: auto
   rule: keeps its stone
   seen: [mousse r1#24]
+  ref: 4_method.md
+- id: E140
+  stage: method
+  title: A base cooled for the fold with no "until just warm" cue
+  what: The salted caramel base (near 100 °C when the gelatin went in) said only "cool 15 minutes"; still 50-65 °C, it
+    melts and deflates the whipped cream it is folded into.
+  prevent: Every step that cools a heated base before it is folded into whipped cream ends "cool N minutes, until just
+    warm"; size N for the hottest base (caramel 30 minutes). validate.py WARNs on a cooling step with no cue when a
+    later step folds.
+  check: auto
+  rule: add 'until just warm'
+  seen: [mousse r2#1]
+  ref: 4_method.md
+- id: E141
+  stage: method
+  title: Liquid too cool to melt a rich ganache
+  what: 100 g milk heated only "until steaming" poured over 175 g of 70% chocolate (1.75 x its weight) can leave
+    unmelted bits; rich ganache needs liquid brought to a simmer.
+  prevent: When chocolate weighs more than about 1.5 x the hot liquid, heat the liquid "until just simmering" and wait
+    2 minutes before stirring (gelatin-free cards only; with gelatin, dissolve it off the heat after).
+  check: review
+  seen: [mousse r2#7]
   ref: 4_method.md

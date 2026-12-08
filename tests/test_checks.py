@@ -69,6 +69,9 @@ def test_checker_catches(eid, fault, change, expect, tmp_path):
 
 
 WARNS = [
+    ('E140', 'a cooled base folded into cream with no doneness cue',
+     lambda c: (c['recipes'][0]['method'].__setitem__(2, 'Off the heat, stir in the gelatin; cool 15 minutes.'),
+                c['recipes'][0]['method'].__setitem__(3, 'Fold into the whipped cream; fill 6 glasses; chill 4 hours.')), 'until just warm'),
     ('E135', 'a US measure far from its spoon', lambda c: c['recipes'][0]['sauce'][3].__setitem__(1, '1 g'), 'converts within 10%'),
     ('E139', 'a whole cherry on top with no word on its stone',
      lambda c: c['recipes'][1]['sauce'].append(['Fresh cherries, stems on', 'to finish', 'to finish']), 'keeps its stone'),

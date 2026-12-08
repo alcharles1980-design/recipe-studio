@@ -50,6 +50,9 @@ Albert works from an Android phone, often by voice. Keep messages short, show co
 4. **Confirmation rounds**: may a reviewer's own MINOR fix, applied word for word with tests and precheck PASS, skip the
    extra confirmation round? (Proposed in DECISIONS defaults; until he says yes, every change after a PASS gets one.)
 5. ~~What next~~ - answered 7 Dec: the caption pack first (D19), built the same evening.
+6. **Mousse card 04 crumb look** (review r2 #2, E61/E115): the crumb layer on top reads as crushed cookie at phone
+   size but as round pellets (sprinkles) at 2x. Four photo attempts (v4-v8; folded crumbs always came out as polka
+   dots; slab-like crumbs on the last try). Accept it as it is, or swap the garnish? Asked 7 Dec 2026.
 
 ## 3. Next steps, in order
 

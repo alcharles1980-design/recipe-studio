@@ -1,10 +1,10 @@
 {
  "verdict": "PASS",
  "content": "content/mousse.json",
- "content_sha256": "9814919a04ac14026e6908680161ba1141a0b6a4e34be14635f3150e5f3087e5",
+ "content_sha256": "a1510bcd12d7a74dd4f5ed2bc4f5590fdd0b513dda3d03fc67d4e48b1aa5b677",
  "caption": "content/mousse_caption.json",
- "caption_sha256": "b1fe8280cd27a775484413b1c4fe0ba70a4339484154d985a734e2f529b09659",
- "checked_at": "2026-12-08T02:10:09+00:00",
+ "caption_sha256": "1f9310c3d75bf49f5c9bb78cc16ffb781f247e2ae81040c44cfd12469823f448",
+ "checked_at": "2026-12-08T02:29:58+00:00",
  "slides": [
   "01_cover.png",
   "02_darkchoc.png",

@@ -146,3 +146,5 @@ def test_caption_name_is_used_in_the_flavour_list():   # E137
     c = copy.deepcopy(CONTENT)
     c['recipes'][0]['caption_name'] = 'Vanilla Bean & Salted Caramel'
     assert caption.flavour_list(c).splitlines()[0] == '1. Vanilla Bean & Salted Caramel'
+    c['recipes'][1]['caption_name'] = 'Dark Chocolate & Sea Salt'          # a card the allergen line names (soy)
+    assert 'Dark Chocolate & Sea Salt' in caption.allergen_line(c)

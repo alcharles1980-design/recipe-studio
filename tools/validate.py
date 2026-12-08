@@ -155,6 +155,11 @@ def check(path):
                     say('FAIL', w, f"°C without °F: '{s[:50]}...'")
                     all_degrees_ok = False
         text = ' '.join(method + notes).lower()
+        # E140 (mousse r2): a heated base cooled before it is folded into whipped cream needs a doneness cue
+        for i, st in enumerate(method):
+            if re.search(r'\bcool\b', st.lower()) and any('fold' in x.lower() for x in method[i + 1:]) \
+                    and not re.search(r'just warm|lukewarm|room temperature', st.lower()):
+                say('WARN', w, f"cools a base before folding it into cream with no cue - add 'until just warm': '{st[:50]}...'")
         # rules added after the first independent review (7 Dec 2026)
         for st in method:
             low = st.lower()
