@@ -1,0 +1,1097 @@
+{
+  "dish": "Cookies",
+  "series": "15 Cookies",
+  "serves": "Makes 16",
+  "photos": "assets/cookies",
+  "cover": {
+    "photo": "cover.jpg",
+    "number": "15",
+    "title": "Cookies",
+    "script": "Made Easy",
+    "subtitle": "One easy dough, fifteen ways.",
+    "label": "Recipe Cards",
+    "meta": [
+      {
+        "icon": "hat",
+        "main": "Easy",
+        "sub": "One dough"
+      },
+      {
+        "icon": "clock",
+        "main": "25 min",
+        "sub": "Plus cooling"
+      },
+      {
+        "icon": "cards",
+        "main": "15 Recipes",
+        "sub": "Full recipe cards"
+      }
+    ],
+    "swipe": "Swipe for the full recipe cards"
+  },
+  "recipes": [
+    {
+      "n": "01",
+      "photo": "01_chocchip.jpg",
+      "title": [
+        "Chocolate",
+        "Chip"
+      ],
+      "short": "Chocolate Chip",
+      "tagline": "The classic: golden edges and a soft, chewy middle.",
+      "base": [
+        [
+          "Salted butter, softened",
+          "115 g",
+          "½ cup"
+        ],
+        [
+          "Light brown soft sugar",
+          "150 g",
+          "¾ cup"
+        ],
+        [
+          "Egg (medium)",
+          "1",
+          "1"
+        ],
+        [
+          "Vanilla extract",
+          "4 g",
+          "1 tsp"
+        ],
+        [
+          "Plain (all-purpose) flour",
+          "200 g",
+          "1⅔ cups"
+        ],
+        [
+          "Bicarbonate of soda",
+          "3 g",
+          "½ tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Dark chocolate chips",
+          "150 g",
+          "5¼ oz"
+        ],
+        [
+          "Sea salt flakes",
+          "to finish",
+          "to finish"
+        ]
+      ],
+      "sauce_label": "Add-ins & finish",
+      "method": [
+        "Heat the oven to 180 °C (160 °C fan, 350 °F); line 2 large trays with baking paper.",
+        "Beat the butter and sugar 2 minutes, until pale and fluffy; beat in the egg and vanilla.",
+        "Stir in the flour and bicarb (baking soda), then the chocolate chips, until just combined.",
+        "Roll into 16 equal balls; set 8 on each tray, 5 cm (2 in) apart.",
+        "Bake 10–12 minutes, until golden at the edges and soft in the middle; cool on the trays 10 minutes."
+      ],
+      "notes": [
+        "Chill the dough 30 minutes for thicker, chewier cookies.",
+        "Unsalted butter works too: add a pinch of salt with the flour.",
+        "Keep a few chips back; press them and salt flakes on top as they leave the oven."
+      ]
+    },
+    {
+      "n": "02",
+      "photo": "02_doublechoc.jpg",
+      "title": [
+        "Double",
+        "Chocolate"
+      ],
+      "short": "Double Chocolate",
+      "tagline": "Deep cocoa dough packed with dark chocolate chunks.",
+      "base": [
+        [
+          "Salted butter, softened",
+          "115 g",
+          "½ cup"
+        ],
+        [
+          "Light brown soft sugar",
+          "150 g",
+          "¾ cup"
+        ],
+        [
+          "Egg (medium)",
+          "1",
+          "1"
+        ],
+        [
+          "Plain (all-purpose) flour",
+          "170 g",
+          "1⅓ cups"
+        ],
+        [
+          "Cocoa powder",
+          "28 g",
+          "⅓ cup"
+        ],
+        [
+          "Bicarbonate of soda",
+          "3 g",
+          "½ tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Dark chocolate chunks",
+          "150 g",
+          "5¼ oz"
+        ],
+        [
+          "Dark chocolate, for shards",
+          "20 g",
+          "¾ oz"
+        ]
+      ],
+      "sauce_label": "Add-ins & finish",
+      "method": [
+        "Heat the oven to 180 °C (160 °C fan, 350 °F); line 2 large trays with baking paper.",
+        "Beat the butter and sugar 2 minutes, until pale and fluffy; beat in the egg.",
+        "Stir in the flour, cocoa and bicarb (baking soda), then the chocolate chunks, until just combined.",
+        "Roll into 16 equal balls; set 8 on each tray, 5 cm (2 in) apart.",
+        "Bake 10–12 minutes, until set at the edges and soft in the middle; cool on the trays 10 minutes."
+      ],
+      "notes": [
+        "Take them out while the middles look underdone: they firm as they cool.",
+        "Use cocoa powder, not drinking chocolate, which is mostly sugar.",
+        "Snap the shard chocolate into a few pieces and set them beside each stack."
+      ]
+    },
+    {
+      "n": "03",
+      "photo": "03_whitechocrasp.jpg",
+      "title": [
+        "White Choc",
+        "& Raspberry"
+      ],
+      "short": "White Choc Raspberry",
+      "tagline": "Creamy white chocolate with sharp bursts of raspberry.",
+      "base": [
+        [
+          "Salted butter, softened",
+          "115 g",
+          "½ cup"
+        ],
+        [
+          "Light brown soft sugar",
+          "150 g",
+          "¾ cup"
+        ],
+        [
+          "Egg (medium)",
+          "1",
+          "1"
+        ],
+        [
+          "Vanilla extract",
+          "4 g",
+          "1 tsp"
+        ],
+        [
+          "Plain (all-purpose) flour",
+          "200 g",
+          "1⅔ cups"
+        ],
+        [
+          "Bicarbonate of soda",
+          "3 g",
+          "½ tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "White chocolate chunks",
+          "120 g",
+          "4¼ oz"
+        ],
+        [
+          "Freeze-dried raspberries",
+          "14 g",
+          "½ oz"
+        ],
+        [
+          "Fresh raspberries",
+          "to finish",
+          "to finish"
+        ]
+      ],
+      "sauce_label": "Add-ins & finish",
+      "method": [
+        "Heat the oven to 180 °C (160 °C fan, 350 °F); line 2 large trays with baking paper.",
+        "Beat the butter and sugar 2 minutes, until pale and fluffy; beat in the egg and vanilla.",
+        "Stir in the flour and bicarb (baking soda), then the chocolate and freeze-dried raspberries.",
+        "Roll into 16 equal balls; set 8 on each tray, 5 cm (2 in) apart.",
+        "Bake 10–12 minutes, until golden at the edges and soft in the middle; cool on the trays 10 minutes."
+      ],
+      "notes": [
+        "Crumble the freeze-dried raspberries in gently so they stay in pieces.",
+        "Fresh raspberries are too wet for the dough: keep them for serving.",
+        "Serve with 2 fresh raspberries beside each stack."
+      ]
+    },
+    {
+      "n": "04",
+      "photo": "04_oatraisin.jpg",
+      "title": [
+        "Oatmeal",
+        "Raisin"
+      ],
+      "short": "Oatmeal Raisin",
+      "tagline": "Nubbly rolled oats, plump raisins and warm cinnamon.",
+      "base": [
+        [
+          "Salted butter, softened",
+          "115 g",
+          "½ cup"
+        ],
+        [
+          "Light brown soft sugar",
+          "150 g",
+          "¾ cup"
+        ],
+        [
+          "Egg (medium)",
+          "1",
+          "1"
+        ],
+        [
+          "Plain (all-purpose) flour",
+          "120 g",
+          "1 cup"
+        ],
+        [
+          "Rolled oats",
+          "90 g",
+          "1 cup"
+        ],
+        [
+          "Bicarbonate of soda",
+          "3 g",
+          "½ tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Raisins",
+          "112 g",
+          "¾ cup"
+        ],
+        [
+          "Ground cinnamon",
+          "3 g",
+          "1¼ tsp"
+        ]
+      ],
+      "sauce_label": "Add-ins & finish",
+      "method": [
+        "Heat the oven to 180 °C (160 °C fan, 350 °F); line 2 large trays with baking paper.",
+        "Beat the butter and sugar 2 minutes, until pale and fluffy; beat in the egg.",
+        "Stir in the flour, oats, cinnamon and bicarb (baking soda), then the raisins.",
+        "Roll into 16 equal balls; set 8 on each tray, 5 cm (2 in) apart.",
+        "Bake 10–12 minutes, until golden at the edges and soft in the middle; cool on the trays 10 minutes."
+      ],
+      "notes": [
+        "Use rolled (porridge) oats, not instant oats, for a chewy bite.",
+        "Soak the raisins in hot water 10 minutes and pat dry for plumper fruit.",
+        "Keep a few raisins back in step 3 and pile them beside the stack to serve."
+      ]
+    },
+    {
+      "n": "05",
+      "photo": "05_peanutbutter.jpg",
+      "title": [
+        "Peanut",
+        "Butter"
+      ],
+      "short": "Peanut Butter",
+      "tagline": "Soft and nutty, with a fork pattern on top.",
+      "base": [
+        [
+          "Salted butter, softened",
+          "75 g",
+          "⅓ cup"
+        ],
+        [
+          "Smooth peanut butter",
+          "120 g",
+          "½ cup"
+        ],
+        [
+          "Light brown soft sugar",
+          "150 g",
+          "¾ cup"
+        ],
+        [
+          "Egg (medium)",
+          "1",
+          "1"
+        ],
+        [
+          "Plain (all-purpose) flour",
+          "180 g",
+          "1½ cups"
+        ],
+        [
+          "Bicarbonate of soda",
+          "3 g",
+          "½ tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Roasted peanuts, halved",
+          "to finish",
+          "to finish"
+        ]
+      ],
+      "sauce_label": "Add-ins & finish",
+      "method": [
+        "Heat the oven to 180 °C (160 °C fan, 350 °F); line 2 large trays with baking paper.",
+        "Beat the butter, peanut butter and sugar 2 minutes, until creamy; beat in the egg.",
+        "Stir in the flour and bicarb (baking soda), until just combined.",
+        "Roll into 16 equal balls, 8 on each tray, 5 cm (2 in) apart; press a pattern into each with a fork.",
+        "Bake 10–12 minutes, until golden at the edges and soft in the middle; cool on the trays 10 minutes."
+      ],
+      "notes": [
+        "Use a no-stir peanut butter: natural ones make the dough oily.",
+        "Dip the fork in flour between cookies so it does not stick.",
+        "Scatter a few halved peanuts beside each stack to serve."
+      ]
+    },
+    {
+      "n": "06",
+      "photo": "06_snickerdoodle.jpg",
+      "title": [
+        "Snickerdoodle",
+        "Cookies"
+      ],
+      "short": "Snickerdoodle",
+      "tagline": "Pale, soft and rolled in a sparkle of cinnamon sugar.",
+      "base": [
+        [
+          "Salted butter, softened",
+          "115 g",
+          "½ cup"
+        ],
+        [
+          "Caster sugar",
+          "150 g",
+          "¾ cup"
+        ],
+        [
+          "Egg (medium)",
+          "1",
+          "1"
+        ],
+        [
+          "Vanilla extract",
+          "4 g",
+          "1 tsp"
+        ],
+        [
+          "Plain (all-purpose) flour",
+          "220 g",
+          "1¾ cups"
+        ],
+        [
+          "Bicarbonate of soda",
+          "3 g",
+          "½ tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Granulated sugar",
+          "25 g",
+          "2 tbsp"
+        ],
+        [
+          "Ground cinnamon",
+          "5 g",
+          "2 tsp"
+        ],
+        [
+          "Cinnamon stick",
+          "1",
+          "1"
+        ]
+      ],
+      "sauce_label": "Add-ins & finish",
+      "method": [
+        "Heat the oven to 180 °C (160 °C fan, 350 °F); line 2 large trays with baking paper.",
+        "Beat the butter and sugar 2 minutes, until pale and fluffy; beat in the egg and vanilla.",
+        "Stir in the flour and bicarb (baking soda), until just combined.",
+        "Mix the granulated sugar and cinnamon; roll 16 equal balls in it, 8 on each tray, 5 cm (2 in) apart.",
+        "Bake 10–12 minutes, until pale golden at the edges and crackled on top; cool on the trays 10 minutes."
+      ],
+      "notes": [
+        "Take them out while still pale: they stay soft and chewy.",
+        "Granulated sugar gives the coating its sparkle; caster would melt in.",
+        "Lay a cinnamon stick beside the stack to serve."
+      ]
+    },
+    {
+      "n": "07",
+      "photo": "07_saltedcaramel.jpg",
+      "title": [
+        "Salted",
+        "Caramel"
+      ],
+      "short": "Salted Caramel",
+      "tagline": "Pools of melting caramel and flakes of sea salt.",
+      "base": [
+        [
+          "Salted butter, softened",
+          "115 g",
+          "½ cup"
+        ],
+        [
+          "Light brown soft sugar",
+          "150 g",
+          "¾ cup"
+        ],
+        [
+          "Egg (medium)",
+          "1",
+          "1"
+        ],
+        [
+          "Vanilla extract",
+          "4 g",
+          "1 tsp"
+        ],
+        [
+          "Plain (all-purpose) flour",
+          "200 g",
+          "1⅔ cups"
+        ],
+        [
+          "Bicarbonate of soda",
+          "3 g",
+          "½ tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Soft caramel sweets",
+          "150 g",
+          "5¼ oz"
+        ],
+        [
+          "Sea salt flakes",
+          "to finish",
+          "to finish"
+        ],
+        [
+          "Hard caramel sweets",
+          "to finish",
+          "to finish"
+        ]
+      ],
+      "sauce_label": "Add-ins & finish",
+      "method": [
+        "Heat the oven to 180 °C (160 °C fan, 350 °F); line 2 large trays with baking paper.",
+        "Beat the butter and sugar 2 minutes, until pale and fluffy; beat in the egg and vanilla.",
+        "Stir in the flour and bicarb (baking soda), then 100 g (3½ oz) of the soft caramels, chopped.",
+        "Roll into 16 equal balls, 8 on each tray, 5 cm (2 in) apart; press a piece of the rest on top of each.",
+        "Bake 10–12 minutes, until golden at the edges and soft in the middle; cool on the trays 10 minutes."
+      ],
+      "notes": [
+        "Chop the soft caramels with an oiled knife so they do not stick.",
+        "Soft caramels melt into pools; keep hard ones for serving, as they burn.",
+        "Add a few salt flakes as they leave the oven, and snapped hard caramels beside."
+      ]
+    },
+    {
+      "n": "08",
+      "photo": "08_lemoncrinkle.jpg",
+      "title": [
+        "Lemon",
+        "Crinkle"
+      ],
+      "short": "Lemon Crinkle",
+      "tagline": "Zesty and soft, with snowy white cracks.",
+      "base": [
+        [
+          "Salted butter, softened",
+          "115 g",
+          "½ cup"
+        ],
+        [
+          "Caster sugar",
+          "150 g",
+          "¾ cup"
+        ],
+        [
+          "Egg (medium)",
+          "1",
+          "1"
+        ],
+        [
+          "Lemon, zested",
+          "1",
+          "1"
+        ],
+        [
+          "Plain (all-purpose) flour",
+          "210 g",
+          "1¾ cups"
+        ],
+        [
+          "Bicarbonate of soda",
+          "3 g",
+          "½ tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Icing sugar",
+          "38 g",
+          "⅓ cup"
+        ],
+        [
+          "Fresh lemon, sliced",
+          "to finish",
+          "to finish"
+        ]
+      ],
+      "sauce_label": "Add-ins & finish",
+      "method": [
+        "Heat the oven to 180 °C (160 °C fan, 350 °F); line 2 large trays with baking paper.",
+        "Beat the butter and sugar 2 minutes, until pale and fluffy; beat in the egg and lemon zest.",
+        "Stir in the flour and bicarb (baking soda), until just combined.",
+        "Roll 16 equal balls thickly in the icing sugar; set 8 on each tray, 5 cm (2 in) apart.",
+        "Bake 10–12 minutes, until set at the edges and cracked on top; cool on the trays 10 minutes."
+      ],
+      "notes": [
+        "Roll the balls twice in the icing (powdered) sugar for wide white cracks.",
+        "Zest only the yellow skin of the lemon: the white pith is bitter.",
+        "Serve with a thin slice of lemon beside the stack."
+      ]
+    },
+    {
+      "n": "09",
+      "photo": "09_redvelvet.jpg",
+      "title": [
+        "Red",
+        "Velvet"
+      ],
+      "short": "Red Velvet",
+      "tagline": "Deep red, cocoa-kissed and studded with white chocolate.",
+      "base": [
+        [
+          "Salted butter, softened",
+          "115 g",
+          "½ cup"
+        ],
+        [
+          "Light brown soft sugar",
+          "150 g",
+          "¾ cup"
+        ],
+        [
+          "Egg (medium)",
+          "1",
+          "1"
+        ],
+        [
+          "Plain (all-purpose) flour",
+          "185 g",
+          "1½ cups"
+        ],
+        [
+          "Cocoa powder",
+          "15 g",
+          "3 tbsp"
+        ],
+        [
+          "Bicarbonate of soda",
+          "3 g",
+          "½ tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Vanilla extract",
+          "4 g",
+          "1 tsp"
+        ],
+        [
+          "Red food colouring gel",
+          "5 g",
+          "1 tsp"
+        ],
+        [
+          "White chocolate chips",
+          "120 g",
+          "4¼ oz"
+        ]
+      ],
+      "sauce_label": "Flavour & add-ins",
+      "method": [
+        "Heat the oven to 180 °C (160 °C fan, 350 °F); line 2 large trays with baking paper.",
+        "Beat the butter and sugar 2 minutes, until pale and fluffy; beat in the egg, vanilla and colouring.",
+        "Stir in the flour, cocoa and bicarb (baking soda), then the white chocolate chips, until just combined.",
+        "Roll into 16 equal balls; set 8 on each tray, 5 cm (2 in) apart.",
+        "Bake 10–12 minutes, until set at the edges and soft in the middle; cool on the trays 10 minutes."
+      ],
+      "notes": [
+        "Use gel colouring (coloring): liquid colouring turns them pink, not red.",
+        "The little cocoa gives red velvet its gentle chocolate taste.",
+        "Keep a few white chocolate chips back in step 3 to set beside each stack."
+      ]
+    },
+    {
+      "n": "10",
+      "photo": "10_ginger.jpg",
+      "title": [
+        "Ginger",
+        "Molasses"
+      ],
+      "short": "Ginger Molasses",
+      "tagline": "Dark, spicy and chewy, with a crackled sugar crust.",
+      "base": [
+        [
+          "Salted butter, softened",
+          "115 g",
+          "½ cup"
+        ],
+        [
+          "Dark brown soft sugar",
+          "130 g",
+          "⅔ cup"
+        ],
+        [
+          "Black treacle",
+          "40 g",
+          "2 tbsp"
+        ],
+        [
+          "Egg (medium)",
+          "1",
+          "1"
+        ],
+        [
+          "Plain (all-purpose) flour",
+          "220 g",
+          "1¾ cups"
+        ],
+        [
+          "Bicarbonate of soda",
+          "3 g",
+          "½ tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Ground ginger",
+          "5 g",
+          "2¾ tsp"
+        ],
+        [
+          "Granulated sugar",
+          "25 g",
+          "2 tbsp"
+        ],
+        [
+          "Crystallised ginger",
+          "to finish",
+          "to finish"
+        ]
+      ],
+      "sauce_label": "Spice & coating",
+      "method": [
+        "Heat the oven to 180 °C (160 °C fan, 350 °F); line 2 large trays with baking paper.",
+        "Beat the butter, sugar and treacle 2 minutes, until pale and fluffy; beat in the egg.",
+        "Stir in the flour, ground ginger and bicarb (baking soda), until just combined.",
+        "Roll 16 equal balls in the granulated sugar; set 8 on each tray, 5 cm (2 in) apart.",
+        "Bake 10–12 minutes, until set at the edges and cracked on top; cool on the trays 10 minutes."
+      ],
+      "notes": [
+        "Black treacle is molasses in the US: weigh it straight into the bowl.",
+        "Add 1 tsp ground cinnamon with the ginger for a warmer spice.",
+        "Serve with 3 cubes of crystallised ginger beside each stack."
+      ]
+    },
+    {
+      "n": "11",
+      "photo": "11_matcha.jpg",
+      "title": [
+        "Matcha",
+        "White Choc"
+      ],
+      "short": "Matcha White Choc",
+      "tagline": "Soft green tea cookies with creamy white chocolate.",
+      "base": [
+        [
+          "Salted butter, softened",
+          "115 g",
+          "½ cup"
+        ],
+        [
+          "Caster sugar",
+          "150 g",
+          "¾ cup"
+        ],
+        [
+          "Egg (medium)",
+          "1",
+          "1"
+        ],
+        [
+          "Plain (all-purpose) flour",
+          "190 g",
+          "1½ cups"
+        ],
+        [
+          "Matcha powder",
+          "12 g",
+          "2 tbsp"
+        ],
+        [
+          "Bicarbonate of soda",
+          "3 g",
+          "½ tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "White chocolate chunks",
+          "150 g",
+          "5¼ oz"
+        ],
+        [
+          "Matcha powder, to dust",
+          "to finish",
+          "to finish"
+        ]
+      ],
+      "sauce_label": "Add-ins & finish",
+      "method": [
+        "Heat the oven to 180 °C (160 °C fan, 350 °F); line 2 large trays with baking paper.",
+        "Beat the butter and sugar 2 minutes, until pale and fluffy; beat in the egg.",
+        "Stir in the flour, matcha and bicarb (baking soda), then the white chocolate, until just combined.",
+        "Roll into 16 equal balls; set 8 on each tray, 5 cm (2 in) apart.",
+        "Bake 10–12 minutes, until set at the edges and soft in the middle; cool on the trays 10 minutes."
+      ],
+      "notes": [
+        "Caster sugar keeps the green bright; brown sugar dulls it.",
+        "Culinary-grade matcha is cheaper and bolder for baking.",
+        "Sift a little matcha on the plate beside the stack to serve."
+      ]
+    },
+    {
+      "n": "12",
+      "photo": "12_cranpecan.jpg",
+      "title": [
+        "Cranberry",
+        "Pecan"
+      ],
+      "short": "Cranberry Pecan",
+      "tagline": "Tart red cranberries and buttery pecans.",
+      "base": [
+        [
+          "Salted butter, softened",
+          "115 g",
+          "½ cup"
+        ],
+        [
+          "Light brown soft sugar",
+          "150 g",
+          "¾ cup"
+        ],
+        [
+          "Egg (medium)",
+          "1",
+          "1"
+        ],
+        [
+          "Vanilla extract",
+          "4 g",
+          "1 tsp"
+        ],
+        [
+          "Plain (all-purpose) flour",
+          "200 g",
+          "1⅔ cups"
+        ],
+        [
+          "Bicarbonate of soda",
+          "3 g",
+          "½ tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Dried cranberries",
+          "113 g",
+          "1 cup"
+        ],
+        [
+          "Pecans, chopped",
+          "60 g",
+          "½ cup"
+        ],
+        [
+          "Whole pecan halves",
+          "to finish",
+          "to finish"
+        ]
+      ],
+      "sauce_label": "Add-ins & finish",
+      "method": [
+        "Heat the oven to 180 °C (160 °C fan, 350 °F); line 2 large trays with baking paper.",
+        "Beat the butter and sugar 2 minutes, until pale and fluffy; beat in the egg and vanilla.",
+        "Stir in the flour and bicarb (baking soda), then the cranberries and chopped pecans, until just combined.",
+        "Roll into 16 equal balls; set 8 on each tray, 5 cm (2 in) apart.",
+        "Bake 10–12 minutes, until golden at the edges and soft in the middle; cool on the trays 10 minutes."
+      ],
+      "notes": [
+        "Toast the chopped pecans in a dry pan 3 minutes before step 3 for more flavour.",
+        "Dried cherries work in place of the cranberries.",
+        "Serve with 2 whole pecan halves beside each stack."
+      ]
+    },
+    {
+      "n": "13",
+      "photo": "13_smores.jpg",
+      "title": [
+        "S'mores",
+        "Cookies"
+      ],
+      "short": "S'mores",
+      "tagline": "Melting marshmallow, chocolate and biscuit crumbs.",
+      "base": [
+        [
+          "Salted butter, softened",
+          "115 g",
+          "½ cup"
+        ],
+        [
+          "Light brown soft sugar",
+          "150 g",
+          "¾ cup"
+        ],
+        [
+          "Egg (medium)",
+          "1",
+          "1"
+        ],
+        [
+          "Vanilla extract",
+          "4 g",
+          "1 tsp"
+        ],
+        [
+          "Plain (all-purpose) flour",
+          "200 g",
+          "1⅔ cups"
+        ],
+        [
+          "Bicarbonate of soda",
+          "3 g",
+          "½ tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Milk chocolate chunks",
+          "100 g",
+          "3½ oz"
+        ],
+        [
+          "Digestives, crushed",
+          "66 g",
+          "⅔ cup"
+        ],
+        [
+          "Mini marshmallows",
+          "50 g",
+          "1 cup"
+        ],
+        [
+          "Large marshmallows",
+          "to finish",
+          "to finish"
+        ]
+      ],
+      "sauce_label": "Add-ins & finish",
+      "method": [
+        "Heat the oven to 180 °C (160 °C fan, 350 °F); line 2 large trays with baking paper.",
+        "Beat the butter and sugar 2 minutes, until pale and fluffy; beat in the egg and vanilla.",
+        "Stir in the flour and bicarb (baking soda), then the chocolate and crushed digestives, until just combined.",
+        "Roll into 16 equal balls, 8 on each tray, 5 cm (2 in) apart; press the mini marshmallows on top.",
+        "Bake 10–12 minutes, until golden at the edges and soft in the middle; cool on the trays 10 minutes."
+      ],
+      "notes": [
+        "Press the mini marshmallows in well so they melt rather than scorch.",
+        "Digestives are the UK cousin of graham crackers: either works.",
+        "Serve with 1 or 2 large marshmallows beside each stack."
+      ]
+    },
+    {
+      "n": "14",
+      "photo": "14_hazelnut.jpg",
+      "title": [
+        "Hazelnut",
+        "Chocolate"
+      ],
+      "short": "Hazelnut Chocolate",
+      "tagline": "Swirls of chocolate hazelnut spread and toasted nuts.",
+      "base": [
+        [
+          "Salted butter, softened",
+          "75 g",
+          "⅓ cup"
+        ],
+        [
+          "Choc hazelnut spread",
+          "150 g",
+          "½ cup"
+        ],
+        [
+          "Light brown soft sugar",
+          "120 g",
+          "½ cup + 2 tbsp"
+        ],
+        [
+          "Egg (medium)",
+          "1",
+          "1"
+        ],
+        [
+          "Plain (all-purpose) flour",
+          "200 g",
+          "1⅔ cups"
+        ],
+        [
+          "Bicarbonate of soda",
+          "3 g",
+          "½ tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Hazelnuts, chopped",
+          "60 g",
+          "2 oz"
+        ],
+        [
+          "Whole hazelnuts",
+          "to finish",
+          "to finish"
+        ]
+      ],
+      "sauce_label": "Add-ins & finish",
+      "method": [
+        "Heat the oven to 180 °C (160 °C fan, 350 °F); line 2 large trays with baking paper.",
+        "Beat the butter, sugar and 100 g (⅓ cup) of the spread 2 minutes, until creamy; beat in the egg.",
+        "Stir in the flour and bicarb (baking soda), then the chopped hazelnuts, until just combined.",
+        "Roll into 16 equal balls, 8 on each tray, 5 cm (2 in) apart; swirl a little of the rest on top of each.",
+        "Bake 10–12 minutes, until golden at the edges and soft in the middle; cool on the trays 10 minutes."
+      ],
+      "notes": [
+        "Warm the kept spread 10 seconds in the microwave so it swirls easily.",
+        "Toast the hazelnuts, then rub off the skins in a clean tea towel.",
+        "Serve with 3 whole hazelnuts beside each stack."
+      ]
+    },
+    {
+      "n": "15",
+      "photo": "15_speculoos.jpg",
+      "title": [
+        "Speculoos",
+        "Cookies"
+      ],
+      "short": "Speculoos",
+      "tagline": "Spiced caramel biscuit spread and crunchy crumbs.",
+      "base": [
+        [
+          "Salted butter, softened",
+          "75 g",
+          "⅓ cup"
+        ],
+        [
+          "Speculoos spread",
+          "96 g",
+          "¼ cup + 2 tbsp"
+        ],
+        [
+          "Light brown soft sugar",
+          "120 g",
+          "½ cup + 2 tbsp"
+        ],
+        [
+          "Egg (medium)",
+          "1",
+          "1"
+        ],
+        [
+          "Plain (all-purpose) flour",
+          "200 g",
+          "1⅔ cups"
+        ],
+        [
+          "Bicarbonate of soda",
+          "3 g",
+          "½ tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Speculoos biscuits",
+          "10",
+          "10"
+        ]
+      ],
+      "sauce_label": "Add-ins & finish",
+      "method": [
+        "Heat the oven to 180 °C (160 °C fan, 350 °F); line 2 large trays with baking paper.",
+        "Beat the butter, sugar and spread 2 minutes, until pale and fluffy; beat in the egg.",
+        "Stir in the flour and bicarb (baking soda), then the 8 of the biscuits, crushed, until just combined.",
+        "Roll into 16 equal balls; set 8 on each tray, 5 cm (2 in) apart.",
+        "Bake 10–12 minutes, until golden at the edges and soft in the middle; cool on the trays 10 minutes."
+      ],
+      "notes": [
+        "Spiced caramel biscuits are sold as speculoos or Belgian biscuits.",
+        "Crush the biscuits in a bag with a rolling pin, leaving small pieces.",
+        "Stand one of the 2 kept biscuits against each stack to serve."
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Which one will you bake first?",
+    "save": "Save this post for later",
+    "follow": "for more easy recipes, made simple.",
+    "share": "Share it with someone who loves cookies."
+  },
+  "accepted_warnings": [
+    {
+      "match": "card 02: no garnish",
+      "reason": "the shards sit beside the stack; made from the listed shard chocolate (tip 3)"
+    },
+    {
+      "match": "card 04: no garnish",
+      "reason": "the kept raisins sit beside the stack (tip 3)"
+    },
+    {
+      "match": "card 09: no garnish",
+      "reason": "the kept white chocolate chips sit beside the stack (tip 3)"
+    },
+    {
+      "match": "card 03: short 20 chars",
+      "reason": "White Choc Raspberry fits the closing grid (checked on the render)"
+    },
+    {
+      "match": "card 15: no garnish",
+      "reason": "one kept biscuit stands beside each stack (tip 3)"
+    }
+  ]
+}

@@ -60,7 +60,7 @@ ALLERGEN_RULES = [
     # biryani post (8 Dec 2026): white fish fillets; shop-bought crispy onions are usually coated in wheat flour
     # Thai curry post (8 Dec 2026): fish sauce; soy sauce is usually wheat-brewed; tofu; pastes often hold shrimp paste
     ('fish sauce', ['fish']), ('soy sauce', ['soy_sauce', 'gluten']), ('tofu', ['soy_plain']),
-    ('curry paste', ['curry_paste']), ('panang', ['panang']), ('massaman curry paste', ['massaman_paste']),
+    ('curry paste', ['curry_paste']), ('panang', ['panang']), ('speculoos', ['speculoos']), ('massaman curry paste', ['massaman_paste']),
     ('white fish', ['fish']), ('fish fillet', ['fish']), ('crispy fried onions', ['gluten', 'gluten_onions']), ('fried shallots', ['gluten', 'gluten_shallots']), (' stock', ['celery_stock']), ('spice mix', ['spice_mix']),
     ('anchov', ['fish']), ('tuna', ['fish']), ('salmon', ['fish']), ('cod ', ['fish']),
     ('prawn', ['crustaceans']), ('shrimp', ['crustaceans']), ('crab', ['crustaceans']),
@@ -124,7 +124,7 @@ def allergens(content):
                 hit.append('caffeine')
             if has_alcohol(name):
                 hit.append('alcohol')
-            if 'gelatin' in low:
+            if 'gelatin' in low or 'marshmallow' in low:   # marshmallows are set with gelatin (cookie post)
                 hit.append('gelatin')
             for t in hit:
                 out.setdefault(t, [])
@@ -183,6 +183,8 @@ def allergen_line(content):
         line += ' The gluten is in shop-bought crispy fried onions: check their label if you avoid gluten.'
     if 'celery_stock' in a:   # Thai curry r3#1: shop-bought stock usually contains celery (UK 14)
         line += f" Shop-bought stock often contains celery ({', '.join(dict.fromkeys(a['celery_stock']))}): check the label."
+    if 'speculoos' in a:   # cookie post: speculoos spread and biscuits often contain soy flour or soy lecithin
+        line += f" Speculoos spread and biscuits can contain soy ({', '.join(dict.fromkeys(a['speculoos']))}): check the label."
     if 'gluten_shallots' in a:   # Thai curry r2#1: shop-bought crispy shallots are often coated in wheat flour
         line += ' Shop-bought crispy fried shallots are often coated in wheat flour: check their label.'
     if 'panang' in a or 'massaman_paste' in a:   # r2#17: both pastes often contain peanuts
@@ -253,7 +255,8 @@ def check(cap, content):
     if len(set(cap['hashtags'])) != len(cap['hashtags']):
         fails.append('E102 a hashtag is repeated')
     slug = '#' + re.sub(r'[^a-z0-9]', '', dish)
-    if not any(t.startswith(slug) and t != slug for t in cap['hashtags']):
+    stem = slug[:-1] if slug.endswith('s') and len(slug) > 5 else slug   # plural dish: #cookierecipe counts (cookie post)
+    if not any(t.startswith(stem) and t not in (slug, stem) for t in cap['hashtags']):
         warns.append(f'E102 no dish + recipe-kind hashtag (e.g. {slug}recipe) - two generic tags waste one of the five')
     names = slides(content)
     alt = cap.get('alt_text', {})

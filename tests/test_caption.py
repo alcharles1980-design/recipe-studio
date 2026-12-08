@@ -249,3 +249,17 @@ def test_stock_celery_note():   # E179, Thai curry r3#1: shop-bought stock usual
     c = {'recipes': [{'name': 'Jungle', 'short': 'Jungle', 'base': [['Chicken stock', '500 g', '2 cups']], 'sauce': []},
                      {'name': 'Red', 'short': 'Red', 'base': [['Pumpkin, in chunks', '600 g', '4 cups']], 'sauce': []}]}
     assert 'stock often contains celery (Jungle)' in caption.allergen_line(c)
+
+
+def test_marshmallow_gelatin_and_speculoos_soy():   # E179, cookie post
+    c = {'recipes': [{'name': 'Smores', 'short': "S'mores", 'base': [], 'sauce': [['Mini marshmallows', '50 g', '1 cup']]},
+                     {'name': 'Spec', 'short': 'Speculoos', 'base': [['Speculoos spread', '96 g', '6 tbsp']], 'sauce': []}]}
+    line = caption.allergen_line(c)
+    assert "Gelatin in S'mores (not vegetarian)" in line and 'can contain soy (Speculoos)' in line
+
+
+def test_plural_dish_hashtag():   # E102: dish 'Cookies' accepts #cookierecipe
+    import json
+    content = json.load(open('content/cookies.json')); cap = json.load(open('content/cookies_caption.json'))
+    fails, warns = caption.check(cap, content)[:2]
+    assert not [w for w in warns if 'E102' in w]

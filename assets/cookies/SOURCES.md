@@ -6,7 +6,7 @@ picks are seed 23 (speculoos seed 7: its seed-23 biscuit had a caramel drip and 
 
 | Photo | Job | Image | Notes |
 |---|---|---|---|
-| cover.jpg | cookies_v1 | cover_s23 | provisional until Albert picks (C7 / C23 / C51 / C88) |
+| cover.jpg | cookies_v1 | cover_s88 | Albert picked C88 (D47) |
 | 01-14 | cookies_v1 | <name>_s23 | |
 | 15_speculoos.jpg | cookies_v1 | 15_speculoos_s7 | |
 

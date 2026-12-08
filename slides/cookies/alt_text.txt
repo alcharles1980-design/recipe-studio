@@ -1,0 +1,50 @@
+Pick 1 - cover (15 Cookies) (01_cover.png)
+Cover: 15 Cookies, easy, 25 min. A stack of three chocolate chip cookies with chocolate chips.
+
+Pick 2 - card 01 Chocolate Chip (02_chocchip.png)
+Three chocolate chip cookies stacked on a plate with chips beside and sea salt on top. Recipe card.
+
+Pick 3 - card 02 Double Chocolate (03_doublechoc.png)
+Three dark double chocolate cookies stacked on a plate with chocolate shards beside. Recipe card.
+
+Pick 4 - card 03 White Choc & Raspberry (04_whitechocrasp.png)
+Three white chocolate and raspberry cookies stacked with two raspberries beside. Recipe card.
+
+Pick 5 - card 04 Oatmeal Raisin (05_oatraisin.png)
+Three oatmeal raisin cookies stacked on a plate with a few raisins beside. Recipe card.
+
+Pick 6 - card 05 Peanut Butter (06_peanutbutter.png)
+Three peanut butter cookies with fork patterns, halved peanuts beside the stack. Recipe card.
+
+Pick 7 - card 06 Snickerdoodle Cookies (07_snickerdoodle.png)
+Three snickerdoodle cookies with cinnamon sugar tops and a cinnamon stick beside. Recipe card.
+
+Pick 8 - card 07 Salted Caramel (08_saltedcaramel.png)
+Three salted caramel cookies, a caramel pool and salt on top, caramel beside. Recipe card.
+
+Pick 9 - card 08 Lemon Crinkle (09_lemoncrinkle.png)
+Three lemon crinkle cookies with white icing sugar cracks and a lemon slice. Recipe card.
+
+Pick 10 - card 09 Red Velvet (10_redvelvet.png)
+Three deep red velvet cookies with white chocolate, white chips beside the stack. Recipe card.
+
+Pick 11 - card 10 Ginger Molasses (11_ginger.png)
+Three ginger molasses cookies with sugar tops and crystallised ginger beside. Recipe card.
+
+Pick 12 - card 11 Matcha White Choc (12_matcha.png)
+Three green matcha cookies with white chocolate and a matcha dusting beside. Recipe card.
+
+Pick 13 - card 12 Cranberry Pecan (13_cranpecan.png)
+Three cranberry pecan cookies stacked on a plate with pecan halves beside. Recipe card.
+
+Pick 14 - card 13 S'mores Cookies (14_smores.png)
+Three s'mores cookies with marshmallow and chocolate, marshmallows beside. Recipe card.
+
+Pick 15 - card 14 Hazelnut Chocolate (15_hazelnut.png)
+Three hazelnut chocolate cookies with a spread swirl on top, hazelnuts beside. Recipe card.
+
+Pick 16 - card 15 Speculoos Cookies (16_speculoos.png)
+Three speculoos cookies stacked on a plate with a spiced biscuit beside. Recipe card.
+
+Pick 17 - closing slide (17_closing.png)
+All 15 cookies in a grid. Which one will you bake first? Save and share this post.

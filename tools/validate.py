@@ -36,7 +36,8 @@ RULES = {  # per dish: dishes/<dish>.md explains each range
     'thai curry': {'portion_g': (100, 700), 'rice_g_per_serving': (60, 90)},
     # cookies (D44-D46, dishes/cookies.md): 'Makes 16'; dough + add-ins per cookie 35-55 g (BBC Good Food 150 g butter /
     # 150 g sugar / 200 g flour + 200 g chocolate = 16 ~44 g balls; delicious magazine 12 bigger ones)
-    'cookie': {'portion_g': (35, 55)},
+    # portion and sugar are of the dough list only (add-ins are in the second list): 25-45 g a cookie, sugar 15-35%
+    'cookies': {'portion_g': (25, 45), 'sugar_pct': (15, 35)},
 }
 # UK / US / cook's synonyms: one card must use one name (round 3)
 SYNONYMS = [('vanilla bean', 'vanilla pod'), ('heavy cream', 'double cream'), ('icing sugar', 'powdered sugar'),
@@ -395,7 +396,7 @@ def check(path):
             if gel:
                 out['OK'][-1] += f", gelatin {100 * gel / total:.2f}%, sugar {100 * (sugar or 0) / total:.1f}%"
         # one serving (an omelette): the dish itself is the portion, so there is nothing to divide
-        if serves and serves > 1 and not any(re.search(rf'\b{serves}\b[^.]*?(mould|ramekin|glass|portion|serving|cup|bowl|plate)', s) for s in method):
+        if serves and serves > 1 and not any(re.search(rf'\b{serves}\b[^.]*?(mould|ramekin|glass|portion|serving|cup|bowl|plate|ball|cookie)', s) for s in method):
             say('WARN', w, f'method never says {serves} (moulds/portions) to match "{c["serves"]}"')
     cores = {}
     for r in c['recipes']:

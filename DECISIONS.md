@@ -50,6 +50,8 @@ Review images for each step are in `docs/review/`.
 | D44 | 8 Dec 2026 17:16 | Cookies photo look: **a stack of 3 cookies on the gold-rim plate** (cream background, house angle); cover = whole cookies, no bite | Albert |
 | D45 | 8 Dec 2026 17:16 | **15 cookies**: Chocolate Chip, Double Chocolate, White Choc & Raspberry, Oatmeal Raisin, Peanut Butter, Snickerdoodle, Salted Caramel, Lemon Crinkle, Red Velvet, Ginger Molasses, Matcha White Choc, Cranberry Pecan, S'mores, Hazelnut Chocolate, Speculoos (17 slides; the app allows 20) | Albert |
 | D46 | 8 Dec 2026 17:16 | **One chewy base dough** (card 01), the others change sugar, flour or add-ins; **makes 16** | Albert |
+| D43 | 8 Dec 2026 17:42 | Thai curry cover **S7** (the delivered post is unchanged) | Albert |
+| D47 | 8 Dec 2026 17:42 | Cookies cover **C88**; the 15 cookie photos (cookies_v1 seed 23, speculoos seed 7) **approved** | Albert |
 
 ## Defaults chosen by Claude, not yet confirmed by Albert
 

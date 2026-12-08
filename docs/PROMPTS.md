@@ -53,9 +53,9 @@ Lightning 8-step LoRA, true_cfg_scale 1.0). Sizes: card 1792 x 896, cover 1440 x
 
 ### cookies
 
-**cover.jpg** - job `cookies_v1`, image `cover_s23` - provisional until Albert picks (C7 / C23 / C51 / C88)
+**cover.jpg** - job `cookies_v1`, image `cover_s88` - Albert picked C88 (D47)
 
-seed 23, 1440 x 1152:
+seed 88, 1440 x 1152:
 
 ```
 Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the cookies, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A baked treat: chewy golden chocolate chip cookies, served as a neat stack of three identical round cookies, each about 8 cm across and 1.5 cm thick, the top two set slightly off-centre, in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around the stack; homemade drop cookies with golden-brown edges, soft thick centres and a gently crackled top, every cookie whole. Melting chunks of dark chocolate show across the golden tops. Finished with Michelin-star restraint, small and precise, yet easy to copy at home: three small chunks of dark chocolate on the plate beside the stack and a few flakes of sea salt on the top cookie. The cookies are whole and untouched, each a complete round with a smooth unbroken edge, and no fork, spoon or cutlery anywhere in the frame. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.

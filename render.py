@@ -246,8 +246,13 @@ def closing(c, th, bg):
     cols = 5 if n <= 10 else -(-n // 2)
     gap = 18 if cols == 5 else 14
     tw = 178 if cols == 5 else (964 - (cols - 1) * gap) // cols
+    iw, rgap, dy = tw, 34, 0
+    if n > 12:                            # 13-15 cards (cookie post, D45): 3 rows of 5, smaller photos, full-width names
+        cols, gap = 5, 16
+        tw = (964 - (cols - 1) * gap) // cols
+        iw, rgap, dy = 150, 20, 100
     tiles = ''.join(
-        f"""<div style="width:{tw}px;text-align:center"><div style="width:{tw}px;height:{tw}px;border-radius:16px;
+        f"""<div style="width:{tw}px;text-align:center"><div style="width:{iw}px;height:{iw}px;border-radius:16px;margin:0 auto;
         background:url('{th[r['n']].as_uri()}') center/cover"></div>
         <div class="num" style="font-size:{px(22, 'num')};margin-top:10px">{esc(r['n'])}</div>
         <div class="fit1" style="font-size:{px(19, 'body')};line-height:23px;white-space:nowrap">{esc(r['short'])}</div></div>"""
@@ -257,13 +262,13 @@ def closing(c, th, bg):
     return f"""
 <div class="abs kicker fit1" style="top:66px">{esc(c['series'])}</div>
 <div class="abs script fit1" style="top:118px;font-size:{px(58, 'script')};line-height:76px">{esc(cl['heading'])}</div>
-<div style="position:absolute;left:58px;top:250px;width:964px;display:flex;flex-wrap:wrap;gap:34px {gap}px">{tiles}</div>
-<div class="abs" style="top:860px;display:flex;justify-content:center"><div style="width:90px;height:1px;background:{BRAND['ink']};opacity:.55"></div></div>
-<div class="abs" style="top:930px;display:flex;justify-content:center;align-items:center;gap:22px">{bookmark}
+<div style="position:absolute;left:58px;top:250px;width:964px;display:flex;flex-wrap:wrap;gap:{rgap}px {gap}px">{tiles}</div>
+<div class="abs" style="top:{860 + dy}px;display:flex;justify-content:center"><div style="width:90px;height:1px;background:{BRAND['ink']};opacity:.55"></div></div>
+<div class="abs" style="top:{930 + dy}px;display:flex;justify-content:center;align-items:center;gap:22px">{bookmark}
   <span class="title" style="font-size:{px(44, 'display')}">{esc(cl['save'])}</span></div>
-<div class="abs tag" style="top:1040px;font-size:{px(30, 'italic')}">{esc(cl['share'])}</div>
-<div class="abs script" style="top:1150px;font-size:{px(46, 'script')}">Follow {esc(BRAND['handle'])}</div>
-<div class="abs tag" style="top:1222px;font-size:{px(30, 'italic')}">{esc(cl['follow'])}</div>
+<div class="abs tag" style="top:{1040 + dy}px;font-size:{px(30, 'italic')}">{esc(cl['share'])}</div>
+<div class="abs script" style="top:{1150 + dy * 3 // 4}px;font-size:{px(46, 'script')}">Follow {esc(BRAND['handle'])}</div>
+<div class="abs tag" style="top:{1222 + dy * 3 // 4}px;font-size:{px(30, 'italic')}">{esc(cl['follow'])}</div>
 <div class="abs foot" style="top:1392px">{esc(BRAND['name'])}</div>"""
 
 

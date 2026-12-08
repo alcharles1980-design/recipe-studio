@@ -1,0 +1,35 @@
+{
+ "verdict": "PASS",
+ "content": "content/cookies.json",
+ "content_sha256": "a9adf16c483f74bf2efcadb2c8e4f04839eade7aed88dd7e3ddb315e86de8cdb",
+ "caption": "content/cookies_caption.json",
+ "caption_sha256": "3c6eec5b2b75f5a6276146ab824eb9720e709eb317683b4b84abbcb466a0abdf",
+ "checked_at": "2026-12-08T22:49:44+00:00",
+ "slides": [
+  "01_cover.png",
+  "02_chocchip.png",
+  "03_doublechoc.png",
+  "04_whitechocrasp.png",
+  "05_oatraisin.png",
+  "06_peanutbutter.png",
+  "07_snickerdoodle.png",
+  "08_saltedcaramel.png",
+  "09_lemoncrinkle.png",
+  "10_redvelvet.png",
+  "11_ginger.png",
+  "12_matcha.png",
+  "13_cranpecan.png",
+  "14_smores.png",
+  "15_hazelnut.png",
+  "16_speculoos.png",
+  "17_closing.png"
+ ],
+ "fails": [],
+ "warnings": [
+  "content: card 02: no garnish: no \"to finish\" line and no tip says what goes on top",
+  "content: card 03: short 20 chars (aim <= 18)",
+  "content: card 04: no garnish: no \"to finish\" line and no tip says what goes on top",
+  "content: card 09: no garnish: no \"to finish\" line and no tip says what goes on top",
+  "content: card 15: no garnish: no \"to finish\" line and no tip says what goes on top"
+ ]
+}

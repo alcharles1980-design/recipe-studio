@@ -103,6 +103,25 @@ DENSITY = [
     ('pepper, diced', ('cup', 149)),          # USDA sweet pepper, chopped: 1 cup = 149 g
     ('mince', ('oz',)), ('guanciale', ('oz',)), ('pancetta', ('oz',)), ('spaghetti', ('oz',)),
     ('vanilla extract', ('tsp', 4.2)),        # USDA FoodData Central: 1 tsp = 4.2 g
+    # cookie post (8 Dec 2026): King Arthur ingredient weight chart unless marked USDA or label
+    ('plain (all-purpose) flour', ('cup', 120)),  # King Arthur all-purpose flour: 1 cup = 120 g
+    ('bicarbonate of soda', ('tsp', 6.0)),    # King Arthur baking soda: 1 tsp = 6 g
+    ('rolled oats', ('cup', 89)),             # King Arthur old-fashioned rolled oats: 1 cup = 89 g
+    ('raisins', ('cup', 149)),                # King Arthur raisins, packed: 1 cup = 149 g
+    ('ground cinnamon', ('tsp', 2.3)),        # King Arthur cinnamon: 1 tbsp = 7 g
+    ('ground ginger', ('tsp', 1.8)),          # USDA spices, ginger, ground: 1 tsp = 1.8 g
+    ('black treacle', ('tsp', 7.0)), ('molasses', ('tsp', 7.0)),  # King Arthur molasses: 1 tbsp = 21 g
+    ('salted butter', ('cup', 227)),          # as butter; listed before 'salt' (cookie post: 'Salted' matched salt)
+    ('red food colouring', ('tsp', 5.0)),     # gel colouring: 1 tsp = 5 g (label)
+    ('soft caramel', ('oz',)),                # weighed sweets: oz
+    ('freeze-dried', ('oz',)),                # freeze-dried fruit is light and uneven by volume: oz
+    ('dried cranberries', ('cup', 113)),      # King Arthur dried cranberries: 1 cup = 113 g
+    ('pecans, chopped', ('cup', 113)),        # King Arthur pecans, diced: 1 cup = 113 g
+    ('hazelnuts, chopped', ('oz',)),          # weighed nuts: oz
+    ('digestives', ('cup', 99)),              # King Arthur graham cracker crumbs: 1 cup = 99 g
+    ('mini marshmallows', ('cup', 50)),       # USDA marshmallows, miniature: 1 cup = 50 g
+    ('choc hazelnut spread', ('tsp', 6.17)), # label: 2 tbsp = 37 g
+    ('speculoos spread', ('tsp', 5.33)),      # label (cookie butter): 2 tbsp = 32 g
     ('sandwich cookies', ('oz',)),            # weighed, crushed: oz (about 11 g a cookie)
     ('strawberries', ('cup', 152)),           # USDA: 1 cup halves = 152 g
     ('cherries', ('cup', 154)),               # USDA: 1 cup sweet cherries, pitted = 154 g
