@@ -48,3 +48,4 @@ what he is aiming for. Add each new request at the end.
     optimizations." - v0.7 built and sent.
 22. 20:05 ET: "Let's work on the next post, different types of mousses." Answers: glasses on the gold-rim plate; "Let's
     make a without eggs version"; the 10 proposed flavours (D20-D22).
+23. 20:22 ET: "Cover s23" - the mousse cover (assets/mousse/SOURCES.md).

@@ -90,3 +90,10 @@ been used on a post.
   Judge a mousse master by eye at 2x; run the BASE gate on the clean ivory base, where a speck is a real flaw.
 - A ganache + whipped cream mousse photographs medium cocoa brown, not near-black: that is how the real dessert looks
   (the cream lightens it), so the card stays "dark chocolate" and the photo is right.
+- Faster: one masters job (3 masters + 4 covers, 2 min of GPU), one clean-base job, then ONE edit job with 3 seeds for
+  every flavour (27 edits in about 8 minutes, $0.40). Retakes only for what failed (8 flavours, then 2).
+- Seed 0 of the edit model corrupted every frame from the glass base (background turned to coloured blocks); seeds 1-3
+  were clean. `photo_check.py edits` now flags it (background noise ~34 vs ~2.5).
+- When a photo keeps showing something true to a simpler recipe (skin flecks from unsieved berries, 4 mango cubes),
+  change the card to match rather than retaking: cheaper, and the cook's job gets easier.
+- Whole mousse post photos: $0.08 + $0.10 + $0.40 + $0.35 + $0.15, about $1.10 over 5 jobs, none above $0.63.

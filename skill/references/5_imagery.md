@@ -81,7 +81,7 @@ For every card, write the photo plan from the recipe, never the other way round:
 |---|---|
 | fresh raspberries, whole blueberries, one small mint leaf | wild (small) berries - come out cultivated size |
 | small neat mango cubes | lime / lemon zest - chives, then a dill sprig |
-| halved natural pistachio kernels | chopped nuts - peas, then glossy candy blocks |
+| roughly chopped natural roasted pistachio kernels (the panna cotta wording, word for word; worked on mousse v5 s3) | "halved ... pistachio kernels" on a mousse - whole nuts in their shells, twice (E133) |
 | snapped dark chocolate shards (flat, angular) | peeler shavings or curls - tempered tubes, loops, a plaque |
 | chocolate-coated coffee beans, "smooth all over ... one fifth of the width of the top" | plain "coffee beans" - roasted, creased |
 | one thin, flat white chocolate piece "lying flat on the top" | a standing white chocolate shard - a cheese wedge |
@@ -89,7 +89,24 @@ For every card, write the photo plan from the recipe, never the other way round:
 | passion fruit pulp with seeds (a small dollop) | heavy dustings - crust and dots down the sides |
 | toasted desiccated coconut (reads a little like rice at 2x; fine at phone size) | |
 | a light dusting of cocoa | |
+| whipped cream dollop + 2 snapped dark chocolate shards (mousse master, 3 of 3 seeds) | "chocolate sandwich cookie" alone - a famous brand's embossing (E134) |
+| one thin half-moon slice of fresh lemon standing behind a cream dollop (mousse, 3 of 3) | "fine velvety texture" for a mousse - dark dots that read as seeds (E132) |
+| one fresh dark red cherry with its stem (mousse, 3 of 3; check the stem stays inside the slide crop) | "crumbly bits ... swirled unevenly" for cookies & cream - cow-print blotches |
+| a sandwich cookie with "two plain, smooth, flat dark chocolate wafers" (no brand pattern; v4 s3) | |
+| thin layer of coulis / caramel / purée / compote on top of a glass (mousse, 3 of 3 each) | |
 Add every new garnish tried to this table with its result.
+
+## 5.5b Desserts in a glass (mousse, 7 Dec 2026)
+- Serving form: `GLASS` and `KEEP_GLASS` in `jobs/house_style.py`; masters with `glass_master_prompt`, edits with
+  `glass_edit_prompt` (change only the mousse, its top layer and its garnish).
+- Mousse look: "an airy X mousse in a soft <colour>, smooth and creamy against the glass like softly whipped cream,
+  with a perfectly even colour" (E132). For a fruit mousse with a purée top add "paler than the purée on top".
+- Edit seeds start at 1: seed 0 corrupted every frame from the glass base (E131); run
+  `python tools/photo_check.py edits results/<tag>/edits` after every edit job.
+- The speck scanner reads a mousse's air pockets as specks: judge mousse masters and picks by eye at 2x; the BASE gate
+  still runs on the clean ivory base.
+- Blended, unsieved fruit shows skin or seed flecks in the photo: if the photo has them, the card blends without
+  sieving and says so in a tip (blueberry, cherry, strawberry).
 
 ## 5.6 Quality check - every image, pass or redo
 - [ ] Same form and size as the master; dome smooth and intact.
