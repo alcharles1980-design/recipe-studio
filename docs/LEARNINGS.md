@@ -117,3 +117,14 @@ been used on a post.
 - Shared steps in the content builder: one string change fixes all 12 cards, but a step over ~104 characters wraps to 3
   lines and shrinks every method box - re-render after any change to a shared step.
 - Whole photos: biryani_v1 + keema retake + kofta, about $0.80.
+
+## Thai curry post (8 Dec 2026)
+- If the A100 queue sits in SCHEDULING for 10+ minutes, cancel and relaunch on h200 ($5/h; 10-minute timeout = $0.83):
+  it ran at once.
+- Z-Image will not draw peeled prawns (head-on on 7 of 7 seeds, even with "headless ... tail shell" wording): plan cards
+  with whole prawns, or skip prawns on top.
+- Savoury posts bring allergens desserts never had: fish sauce, soy sauce (soy + gluten), shop-bought stock (celery),
+  crispy shallots (flour), panang / massaman pastes (peanuts), curry pastes (shrimp). All are caption.py rules now
+  (E179) - three review rounds each found one more; check every shop-bought item's label contents before round 1.
+- The paste can be fried in 3 tbsp of coconut milk instead of oil (Thai method) - frees a list line when a card is full.
+- Photos: thaicurry_v1 (A100) + khao soi + retake1 (H200), under $2 worst case by their timeouts.

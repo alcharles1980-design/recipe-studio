@@ -366,7 +366,7 @@
   prevent: Read each tip against the five steps before finishing a card.
   check: review
   seen: [pannacotta r1#12, pannacotta r2#2, spaghetti r1#18, spaghetti r1#25, omelette r1#17, omelette r2#2,
-    biryani r1#2, biryani r1#5, thaicurry r1#4, thaicurry r1#20, thaicurry r3#2]
+    biryani r1#2, biryani r1#5, thaicurry r1#4, thaicurry r1#20, thaicurry r3#2, thaicurry r4#1]
   ref: 4_method.md 4.4
 - id: E49
   stage: method
@@ -442,7 +442,7 @@
     mousse r1#14, mousse r1#17, mousse r2#2, mousse r2#3, spaghetti r1#4, spaghetti r1#6, spaghetti r1#14,
     spaghetti r2#9, omelette r1#5, omelette r1#6, omelette r1#7, omelette r1#8, omelette r1#9, omelette r1#10,
     omelette r2#8, biryani r1#3, biryani r1#16, biryani r1#17, biryani r1#24, biryani r2#4, biryani r2#8,
-    biryani r2#9]
+    biryani r2#9, thaicurry r4#1, thaicurry r4#2]
   ref: 4_method.md 4.4
 - id: E57
   stage: tips
@@ -495,7 +495,8 @@
     pannacotta r3#9, pannacotta r4#2, pannacotta r4#5, mousse r1#1, mousse r2#2, spaghetti r1#1, spaghetti r1#2,
     spaghetti r1#8, spaghetti r1#13, spaghetti r1#14, spaghetti r1#19, spaghetti r1#22, spaghetti r2#1,
     spaghetti r2#2, spaghetti r2#9, spaghetti r2#10, spaghetti r2#11, spaghetti r3#5, biryani r1#23, thaicurry r1#3,
-    thaicurry r1#4, thaicurry r1#15, thaicurry r1#16, thaicurry r2#14, thaicurry r2#12, thaicurry r3#3]
+    thaicurry r1#4, thaicurry r1#15, thaicurry r1#16, thaicurry r2#14, thaicurry r2#12, thaicurry r3#3,
+    thaicurry r4#2]
   ref: 5_imagery.md 5.5
 - id: E62
   stage: imagery
@@ -893,7 +894,7 @@
   seen: [pannacotta r2#15, mousse r1#22, mousse r2#11, mousse r3#4, mousse r4#1, mousse r4#3, mousse r4#4,
     spaghetti r1#33, spaghetti r2#13, spaghetti r2#15, spaghetti r3#6, spaghetti r4#5, omelette r1#23, omelette r2#5,
     omelette r2#6, biryani r1#2, biryani r1#29, biryani r2#12, thaicurry r1#4, thaicurry r1#12, thaicurry r2#16,
-    thaicurry r3#6]
+    thaicurry r3#6, thaicurry r4#3]
   ref: 7_review.md
 
 - id: E114

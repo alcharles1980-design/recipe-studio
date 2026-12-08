@@ -4,7 +4,7 @@
  "content_sha256": "3d312717e43071c5fc26242ec9bc656bfb20f0121a5aed01ee4c5e5c4b0f9b4c",
  "caption": "content/thaicurry_caption.json",
  "caption_sha256": "e289012aa3602f243ac997e49d690f1d6c89c48955931125ccaa55ce5b948424",
- "checked_at": "2026-12-08T22:01:10+00:00",
+ "checked_at": "2026-12-08T22:05:15+00:00",
  "slides": [
   "01_cover.png",
   "02_greenchicken.png",

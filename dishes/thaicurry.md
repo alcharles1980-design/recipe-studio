@@ -20,7 +20,7 @@ One Z-Image master per flavour on 3 seeds plus 4 covers (job thaicurry_v1).
 | Coconut milk | one 400 ml tin (400 g), full-fat | Tesco Real Food, goodtoknow, BBC Good Food (all 400 ml for 4) |
 | Paste | 60 g (4 tbsp) UK-style paste | Tesco Real Food 4 tbsp; olive massaman 4 tbsp; SBS: Mae Ploy only 1 tbsp (tip) |
 | Protein | 500 g meat; 400 g prawns or tofu | Tesco Real Food, goodtoknow (500 g chicken for 4) |
-| Fish sauce / sugar | 30 g (2 tbsp) / 9 g (2 tsp) | goodtoknow 2 tbsp fish sauce; BBC Good Food fish sauce + sugar |
+| Fish sauce / sugar | 30 g (1 tbsp + 2 tsp) / 9 g (2 tsp) | goodtoknow 2 tbsp fish sauce; BBC Good Food fish sauce + sugar |
 | Jasmine rice | 300 g in 480 ml water, covered, low 12 min, rest 10 | 75 g a person, as the biryani post |
 | Massaman | beef 1 hour covered, potatoes 25 min more | olive (stewing beef, 1 hr+); food.com (stew, then potatoes 20 min) |
 | Khao soi | 4 drumsticks (one a bowl, as in the photo), red paste, coconut milk, stock, egg noodles | olive easy khao soi (red paste, drumsticks, noodles) |
