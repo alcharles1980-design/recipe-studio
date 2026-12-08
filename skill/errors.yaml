@@ -127,7 +127,7 @@
   what: Without fat %, cocoa %, bloom strength or "100%" paste the result changes from country to country.
   prevent: Add the bracket whenever it changes the result (2_ingredients 2.1), in the master name.
   check: review
-  seen: [pannacotta r1#16, spaghetti r1#12, omelette r1#15, omelette r2#10]
+  seen: [pannacotta r1#16, spaghetti r1#12, omelette r1#15, omelette r2#10, cookies r2#6]
   ref: 2_ingredients.md 2.1
 - id: E16
   stage: ingredients
@@ -385,7 +385,7 @@
   check: auto+review
   rule: (moulds/portions) to match
   seen: [pannacotta r1#12, mousse r1#8, mousse r1#20, mousse r2#1, spaghetti r1#9, spaghetti r1#17, omelette r1#18,
-    omelette r2#9, biryani r1#11, biryani r2#1, cookies r1#14]
+    omelette r2#9, biryani r1#11, biryani r2#1, cookies r1#14, cookies r2#2]
   ref: 4_method.md 4.2
 - id: E51
   stage: method
@@ -443,7 +443,8 @@
     mousse r1#14, mousse r1#17, mousse r2#2, mousse r2#3, spaghetti r1#4, spaghetti r1#6, spaghetti r1#14,
     spaghetti r2#9, omelette r1#5, omelette r1#6, omelette r1#7, omelette r1#8, omelette r1#9, omelette r1#10,
     omelette r2#8, biryani r1#3, biryani r1#16, biryani r1#17, biryani r1#24, biryani r2#4, biryani r2#8,
-    biryani r2#9, thaicurry r4#1, thaicurry r4#2, cookies r1#2, cookies r1#3, cookies r1#8, cookies r1#9]
+    biryani r2#9, thaicurry r4#1, thaicurry r4#2, cookies r1#2, cookies r1#3, cookies r1#8, cookies r1#9,
+    cookies r2#3]
   ref: 4_method.md 4.4
 - id: E57
   stage: tips
@@ -482,7 +483,7 @@
   prevent: Put the count in the prompt in words ("exactly four ...") and count at 2x before accepting.
   check: review
   seen: [pannacotta r1#2, mousse r1#13, spaghetti r1#4, spaghetti r1#24, omelette r1#9, omelette r2#1, biryani r1#4,
-    biryani r1#19, biryani r2#1, cookies r1#4]
+    biryani r1#19, biryani r2#1, cookies r1#4, cookies r2#4]
   ref: 5_imagery.md 5.6
 - id: E61
   stage: imagery
@@ -497,7 +498,7 @@
     spaghetti r1#8, spaghetti r1#13, spaghetti r1#14, spaghetti r1#19, spaghetti r1#22, spaghetti r2#1,
     spaghetti r2#2, spaghetti r2#9, spaghetti r2#10, spaghetti r2#11, spaghetti r3#5, biryani r1#23, thaicurry r1#3,
     thaicurry r1#4, thaicurry r1#15, thaicurry r1#16, thaicurry r2#14, thaicurry r2#12, thaicurry r3#3,
-    thaicurry r4#2, cookies r1#2, cookies r1#5, cookies r1#10]
+    thaicurry r4#2, cookies r1#2, cookies r1#5, cookies r1#10, cookies r2#3]
   ref: 5_imagery.md 5.5
 - id: E62
   stage: imagery
@@ -840,7 +841,8 @@
   prevent: Write each caption tip from the card's own step or tip, keeping its alternatives and hedges ("can stop",
     "or simmer fresh purée first"); read it against the card and the photo before checking.
   check: review
-  seen: [pannacotta r7#3, mousse r1#15, spaghetti r1#32, omelette r1#28, omelette r2#4, biryani r1#27, cookies r1#17]
+  seen: [pannacotta r7#3, mousse r1#15, spaghetti r1#32, omelette r1#28, omelette r2#4, biryani r1#27, cookies r1#17,
+    cookies r2#8]
   ref: 8_caption.md
 - id: E109
   stage: caption
@@ -895,7 +897,7 @@
   seen: [pannacotta r2#15, mousse r1#22, mousse r2#11, mousse r3#4, mousse r4#1, mousse r4#3, mousse r4#4,
     spaghetti r1#33, spaghetti r2#13, spaghetti r2#15, spaghetti r3#6, spaghetti r4#5, omelette r1#23, omelette r2#5,
     omelette r2#6, biryani r1#2, biryani r1#29, biryani r2#12, thaicurry r1#4, thaicurry r1#12, thaicurry r2#16,
-    thaicurry r3#6, thaicurry r4#3, cookies r1#18]
+    thaicurry r3#6, thaicurry r4#3, cookies r1#18, cookies r2#7]
   ref: 7_review.md
 
 - id: E114
@@ -1345,7 +1347,7 @@
     minutes" gave neither a heat level nor what done looks like.
   prevent: Every frying step gives a heat level or a visible cue ("until tender", "until golden", "until soft").
   check: review
-  seen: [omelette r1#20, biryani r1#7, biryani r1#6, thaicurry r1#11, thaicurry r2#2, cookies r1#13]
+  seen: [omelette r1#20, biryani r1#7, biryani r1#6, thaicurry r1#11, thaicurry r2#2, cookies r1#13, cookies r2#2]
   ref: 4_method.md 4.1
 - id: E162
   stage: quantities
@@ -1407,7 +1409,7 @@
   prevent: A tip that adds an ingredient says how to prepare it and at which step it goes in ("soak...; drizzle on the
     rice before steaming").
   check: review
-  seen: [biryani r2#7, thaicurry r1#18, cookies r1#13]
+  seen: [biryani r2#7, thaicurry r1#18, cookies r1#13, cookies r2#9]
   ref: 4_method.md 4.4
 - id: E168
   stage: layout
@@ -1561,7 +1563,7 @@
   prevent: Add up every counted item (in the dough, on top, beside) against the batch and the photo's serving; write
     "one of the 2 left-over biscuits beside each serving", never a per-stack count the batch cannot give.
   check: review
-  seen: [cookies r1#6]
+  seen: [cookies r1#6, cookies r2#1]
   ref: 4_method.md
 - id: E184
   stage: quantities
@@ -1573,3 +1575,13 @@
   check: review
   seen: [cookies r1#15]
   ref: 3_quantities.md
+- id: E185
+  stage: quantities
+  title: A UK amount bent to fit a cup
+  what: Cookies r2 - brown sugar 120 g was cut to 107 g so the US column read a clean half cup; 11 percent less sugar,
+    an odd figure, and the brief was not told.
+  prevent: The UK amount comes from the sources; let the US column carry a small tail (half cup + 1 tbsp) rather than
+    change the recipe, and record any deliberate change in the dish brief.
+  check: review
+  seen: [cookies r2#5]
+  ref: 3_quantities.md 3.7

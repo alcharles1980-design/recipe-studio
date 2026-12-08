@@ -128,3 +128,12 @@ been used on a post.
   (E179) - three review rounds each found one more; check every shop-bought item's label contents before round 1.
 - The paste can be fried in 3 tbsp of coconut milk instead of oil (Thai method) - frees a list line when a card is full.
 - Photos: thaicurry_v1 (A100) + khao soi + retake1 (H200), under $2 worst case by their timeouts.
+
+## Cookie post (8 Dec 2026)
+- One Z-Image job drew 15 cookies x 3 seeds + 4 covers (cookies_v1, A100, under $0.83); every garnish rendered first
+  time. Seed 51 tends to stack 4 cookies when asked for 3: pick seeds 7 / 23.
+- Validator portion and sugar for cookies count the dough list only (add-ins are the second list): ranges 25-45 g, 15-35%.
+- "Salted butter" matched the salt density (word start 'salt'): add specific keys above general ones and re-run the
+  regression on every earlier content file (0 changes).
+- Tools find slides/<dish> from the dish name, the renderer from the file name: keep them the same ('Cookies').
+- 13-15 cards close on a 5 x 3 grid (render.py); 12 or fewer are unchanged.
