@@ -20,5 +20,20 @@
   "#easybreakfast",
   "#brunchideas"
  ],
- "alt_text": {}
+ "alt_text": {
+  "01_cover.png": "Cover: 12 Omelette Variations, easy, 10–15 min. French herb omelette topped with chives.",
+  "02_herb.png": "French herb omelette flecked with green herbs, chopped chives on top. Recipe card.",
+  "03_cheddar.png": "Cheddar omelette with melted cheese at the fold and grated cheddar on top. Recipe card.",
+  "04_hamcheese.png": "Ham and cheese omelette, ham and melted cheese in the fold, parsley on top. Recipe card.",
+  "05_mushroom.png": "Mushroom and Gruyère omelette with 3 mushroom slices and thyme on top. Recipe card.",
+  "06_spinach.png": "Spinach and feta omelette, spinach in the fold, crumbled feta on top. Recipe card.",
+  "07_salmon.png": "Smoked salmon omelette, salmon in the fold, a curl of salmon and dill on top. Recipe card.",
+  "08_caprese.png": "Caprese omelette: tomatoes and mozzarella in the fold, tomato and basil on top. Recipe card.",
+  "09_masala.png": "Masala omelette flecked with onion and tomato, coriander and 2 chilli slices on top. Recipe card.",
+  "10_chorizo.png": "Chorizo and pepper omelette with 2 chorizo slices on top and more in the fold. Recipe card.",
+  "11_asparagus.png": "Asparagus and goat's cheese omelette, 2 crossed asparagus tips on top. Recipe card.",
+  "12_denver.png": "Denver omelette with ham, pepper and cheddar in the fold, spring onion on top. Recipe card.",
+  "13_bacon.png": "Bacon and cheddar omelette, melted cheese in the fold, crisp bacon on top. Recipe card.",
+  "14_closing.png": "All 12 omelettes in a grid. Which one will you make first? Save and share this post."
+ }
 }

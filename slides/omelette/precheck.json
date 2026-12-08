@@ -1,0 +1,26 @@
+{
+ "verdict": "PASS",
+ "content": "content/omelette.json",
+ "content_sha256": "7eae13f00b3f16f9ad8c2fa6d0d6701fafd3eb1b91d16c8e5ec5a39e89ed2665",
+ "caption": "content/omelette_caption.json",
+ "caption_sha256": "59e51cc6ba541eab330b9d29e05aba20dbbb4ace97d130a302fbe439380fb42d",
+ "checked_at": "2026-12-08T06:39:57+00:00",
+ "slides": [
+  "01_cover.png",
+  "02_herb.png",
+  "03_cheddar.png",
+  "04_hamcheese.png",
+  "05_mushroom.png",
+  "06_spinach.png",
+  "07_salmon.png",
+  "08_caprese.png",
+  "09_masala.png",
+  "10_chorizo.png",
+  "11_asparagus.png",
+  "12_denver.png",
+  "13_bacon.png",
+  "14_closing.png"
+ ],
+ "fails": [],
+ "warnings": []
+}

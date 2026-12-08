@@ -30,5 +30,155 @@
    }
   ],
   "radius": 4
+ },
+ {
+  "name": "05_spinach",
+  "date": "2026-12-08",
+  "source": "results/omelette_fm/masters/05_spinach_m_s51.png",
+  "out": "assets/omelette/05_spinach.jpg (saved from the retouched PNG at quality 95)",
+  "spots": [],
+  "ellipses": [
+   [
+    990,
+    662,
+    20,
+    17
+   ],
+   [
+    990,
+    706,
+    12,
+    16
+   ]
+  ],
+  "despeckle": [],
+  "radius": 4
+ },
+ {
+  "name": "01_herb",
+  "date": "2026-12-08",
+  "source": "results/omelette_v2/masters/01_herb_a_s51.png",
+  "out": "assets/omelette/01_herb.jpg (retouched PNG saved at quality 95)",
+  "spots": [
+   [
+    679,
+    455,
+    4
+   ]
+  ],
+  "ellipses": [],
+  "despeckle": [],
+  "radius": 4
+ },
+ {
+  "name": "02_cheddar",
+  "date": "2026-12-08",
+  "source": "results/omelette_fm/masters/02_cheddar_m_s51.png",
+  "out": "assets/omelette/02_cheddar.jpg (retouched PNG saved at quality 95)",
+  "spots": [
+   [
+    679,
+    455,
+    4
+   ],
+   [
+    773,
+    493,
+    4
+   ]
+  ],
+  "ellipses": [],
+  "despeckle": [],
+  "radius": 4
+ },
+ {
+  "name": "03_hamcheese",
+  "date": "2026-12-08",
+  "source": "results/omelette_fm/masters/03_hamcheese_m_s51.png",
+  "out": "assets/omelette/03_hamcheese.jpg (retouched PNG saved at quality 95)",
+  "spots": [
+   [
+    773,
+    493,
+    4
+   ]
+  ],
+  "ellipses": [],
+  "despeckle": [],
+  "radius": 4
+ },
+ {
+  "name": "04_mushroom",
+  "date": "2026-12-08",
+  "source": "results/omelette_fm/masters/04_mushroom_m_s51.png",
+  "out": "assets/omelette/04_mushroom.jpg (retouched PNG saved at quality 95)",
+  "spots": [
+   [
+    772,
+    492,
+    4
+   ]
+  ],
+  "ellipses": [],
+  "despeckle": [],
+  "radius": 4
+ },
+ {
+  "name": "06_salmon",
+  "date": "2026-12-08",
+  "source": "results/omelette_fm/masters/06_salmon_m_s51.png",
+  "out": "assets/omelette/06_salmon.jpg (retouched PNG saved at quality 95)",
+  "spots": [
+   [
+    773,
+    492,
+    4
+   ]
+  ],
+  "ellipses": [],
+  "despeckle": [],
+  "radius": 4
+ },
+ {
+  "name": "10_asparagus",
+  "date": "2026-12-08",
+  "source": "results/omelette_fm/masters/10_asparagus_m_s51.png",
+  "out": "assets/omelette/10_asparagus.jpg (retouched PNG saved at quality 95)",
+  "spots": [
+   [
+    917,
+    374,
+    4
+   ],
+   [
+    903,
+    400,
+    4
+   ]
+  ],
+  "ellipses": [],
+  "despeckle": [],
+  "radius": 4
+ },
+ {
+  "name": "11_denver",
+  "date": "2026-12-08",
+  "source": "results/omelette_fm/masters/11_denver_m_s51.png",
+  "out": "assets/omelette/11_denver.jpg (retouched PNG saved at quality 95)",
+  "spots": [
+   [
+    773,
+    493,
+    4
+   ],
+   [
+    679,
+    454,
+    4
+   ]
+  ],
+  "ellipses": [],
+  "despeckle": [],
+  "radius": 4
  }
 ]

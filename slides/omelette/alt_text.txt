@@ -1,0 +1,41 @@
+Pick 1 - cover (12 Omelette) (01_cover.png)
+Cover: 12 Omelette Variations, easy, 10–15 min. French herb omelette topped with chives.
+
+Pick 2 - card 01 French Herb Omelette (02_herb.png)
+French herb omelette flecked with green herbs, chopped chives on top. Recipe card.
+
+Pick 3 - card 02 Cheddar Omelette (03_cheddar.png)
+Cheddar omelette with melted cheese at the fold and grated cheddar on top. Recipe card.
+
+Pick 4 - card 03 Ham & Cheese Omelette (04_hamcheese.png)
+Ham and cheese omelette, ham and melted cheese in the fold, parsley on top. Recipe card.
+
+Pick 5 - card 04 Mushroom & Gruyère (05_mushroom.png)
+Mushroom and Gruyère omelette with 3 mushroom slices and thyme on top. Recipe card.
+
+Pick 6 - card 05 Spinach & Feta Omelette (06_spinach.png)
+Spinach and feta omelette, spinach in the fold, crumbled feta on top. Recipe card.
+
+Pick 7 - card 06 Smoked Salmon & Dill (07_salmon.png)
+Smoked salmon omelette, salmon in the fold, a curl of salmon and dill on top. Recipe card.
+
+Pick 8 - card 07 Tomato, Mozzarella & Basil (08_caprese.png)
+Caprese omelette: tomatoes and mozzarella in the fold, tomato and basil on top. Recipe card.
+
+Pick 9 - card 08 Masala Omelette (09_masala.png)
+Masala omelette flecked with onion and tomato, coriander and 2 chilli slices on top. Recipe card.
+
+Pick 10 - card 09 Chorizo & Pepper Omelette (10_chorizo.png)
+Chorizo and pepper omelette with 2 chorizo slices on top and more in the fold. Recipe card.
+
+Pick 11 - card 10 Asparagus & Goat's Cheese (11_asparagus.png)
+Asparagus and goat's cheese omelette, 2 crossed asparagus tips on top. Recipe card.
+
+Pick 12 - card 11 Denver Omelette (12_denver.png)
+Denver omelette with ham, pepper and cheddar in the fold, spring onion on top. Recipe card.
+
+Pick 13 - card 12 Bacon & Cheddar Omelette (13_bacon.png)
+Bacon and cheddar omelette, melted cheese in the fold, crisp bacon on top. Recipe card.
+
+Pick 14 - closing slide (14_closing.png)
+All 12 omelettes in a grid. Which one will you make first? Save and share this post.
