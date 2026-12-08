@@ -56,8 +56,8 @@ bake with time + doneness cue, cool/chill), still 5 steps.
   just simmering" and wait 2 minutes before stirring; with gelatin, stir it in off the heat (E141).
 - A whole stone fruit on top (cherry, olive, date, lychee, apricot, plum): "(stone in)" in a tip, or pit it
   (validate.py warns without it, E139).
-- Anything kept back for later (caramel, sauce, cream): say where it waits - "chill, covered" - when the wait is longer
-  than about 2 hours (E142).
+- Anything dairy or otherwise low-acid kept back for more than about 2 hours (caramel, custard, cream): say where it
+  waits - "chill, covered" (E142). Fruit coulis, compotes and purées (high-acid) are exempt.
 
 ## 4.4 Quick Tips (the panel on every card)
 - **Exactly 3 tips**, each up to about **80 characters**, each true and actionable.

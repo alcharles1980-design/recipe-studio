@@ -31,13 +31,13 @@ Lemon juice yield: a medium lemon gives about 30-48 g juice (USDA FoodData Centr
 
 Rules in `tools/validate.py` RULES['mousse']: gelatin 0.5-1.2% of the whole mousse (base list incl. the whipped
 cream); added sugar 3-16%; portion 90-130 g; bloom water 5 x gelatin; **every card has gelatin or a set_note** naming
-what sets it (E130). Bloom gelatin in 5 x its weight of cold water for 10 minutes; dissolve it in a steaming (not
-boiling) liquid off the heat; never boil.
+what sets it (E130). Bloom gelatin in 5 x its weight of cold water for 10 minutes; dissolve it in a steaming or just-simmering
+(never boiling) liquid off the heat; never boil.
 
 ## Method skeleton (5 steps)
 1. Bloom the gelatin in the cold water for 10 minutes (gelatin cards) / chop the chocolate.
 2. Heat the milk or a third of the purée until steaming (or make the caramel); off the heat, dissolve the gelatin /
-   melt the chocolate.
+   melt the chocolate (cards 01 and 02: milk until just simmering, then 2 minutes before stirring - E141).
 3. Cool 10-30 minutes (caramel 30), until just warm but still pourable (too hot melts the cream; too cold and it sets in streaks).
 4. Whip the cream to soft peaks; fold in the base in two goes; fill 6 glasses of 180 ml (¾ cup); chill 4 hours.
 5. The top layer / garnish: coulis, compote or sauce simmered and cooled 15-20 minutes (cherry blended to a sauce);

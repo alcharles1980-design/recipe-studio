@@ -31,6 +31,7 @@ It is how the skill learns: every review finding becomes a rule here, and where 
 | mousse | 1 | 2026-12-07 | FAIL | 0 | 1 | 23 | 24 |
 | mousse | 2 | 2026-12-07 | FAIL | 0 | 1 | 10 | 11 |
 | mousse | 3 | 2026-12-07 | PASS | 0 | 0 | 5 | 5 |
+| mousse | 4 | 2026-12-07 | PASS | 0 | 0 | 4 | 4 |
 | pannacotta | 1 | 2026-12-07 | FAIL | 0 | 9 | 15 | 24 |
 | pannacotta | 2 | 2026-12-07 | FAIL | 0 | 1 | 14 | 15 |
 | pannacotta | 3 | 2026-12-07 | FAIL | 0 | 1 | 11 | 12 |
@@ -42,11 +43,11 @@ It is how the skill learns: every review finding becomes a rule here, and where 
 | pannacotta | 9 | 2026-12-07 | PASS | 0 | 0 | 3 | 3 |
 | pannacotta | 10 | 2026-12-07 | PASS | 0 | 0 | 1 | 1 |
 
-Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - mousse: 3 rounds, first PASS in round 3; pannacotta: 10 rounds, first PASS in round 4.
+Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - mousse: 4 rounds, first PASS in round 3; pannacotta: 10 rounds, first PASS in round 4.
 
 ## Coverage: 116 errors; 61 caught by a script or tool (46 auto, 8 auto + look, 2 precheck, 5 tool); 32 only by looking; 23 working rules; 0 for the caption stage still to build.
 
-**Most frequent so far:** E56 The tip cannot make the garnish in the photo (11); E61 The garnish reads as something else at 2x (11); E109 Posting steps say what, not how (8); E10 Something on top is in no list line (6); E01 Garnish the image model cannot render (5); E103 Alt text missing, too long or wrong (5); E41 A warm or hot ingredient with no heating cue (5); E62 Specks carried from the base image (5).
+**Most frequent so far:** E56 The tip cannot make the garnish in the photo (11); E61 The garnish reads as something else at 2x (11); E109 Posting steps say what, not how (8); E113 Docs out of step with the card (7); E10 Something on top is in no list line (6); E01 Garnish the image model cannot render (5); E103 Alt text missing, too long or wrong (5); E41 A warm or hot ingredient with no heating cue (5).
 
 ## Pre-flight checklist (what to do from the start)
 (auto = validate.py / precheck catches it; look = only a person sees it; tool = run the named tool; rule = how to work)
@@ -107,8 +108,8 @@ Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - m
 - [ ] **E58 Raw or lightly cooked egg** (auto). Use pasteurised eggs and say so in the line ("Egg yolks (large, pasteurised)"), or cook the egg mixture to 70 °C (158 °F) in a step (sabayon, custard). Add the caption note (E100).
 - [ ] **E139 A whole stone fruit on top with no word on its stone** (auto). A whole cherry, olive, date, lychee, apricot or plum on top gets "(stone in)" in a tip, or is pitted; validate.py WARNs otherwise.
 - [ ] **E140 A base cooled for the fold with no "until just warm" cue** (auto). Every step that cools a heated base before it is folded into whipped cream ends "cool N minutes, until just warm"; size N for the hottest base (caramel 30 minutes). validate.py WARNs on a cooling step with no cue when a later step folds.
-- [ ] **E141 Liquid too cool to melt a rich ganache** (look). When chocolate weighs more than about 1.5 x the hot liquid, heat the liquid "until just simmering" and wait 2 minutes before stirring (gelatin-free cards only; with gelatin, dissolve it off the heat after).
-- [ ] **E142 A kept-back component with nowhere to wait** (look). Anything kept back for more than about 2 hours (a dairy sauce, caramel, whipped cream) says where it waits - "chill, covered" - in the step or a tip (4_method.md 4.3).
+- [ ] **E141 Liquid too cool to melt a rich ganache** (look). When chocolate weighs more than about 1.5 x the hot liquid, heat the liquid "until just simmering" and wait 2 minutes before stirring; on a gelatin card, stir the gelatin into the hot liquid off the heat first, then pour (cards 01, 02).
+- [ ] **E142 A kept-back component with nowhere to wait** (look). Anything dairy or otherwise low-acid kept back for more than about 2 hours (caramel, custard, cream) says where it waits - "chill, covered" - in the step or a tip (4_method.md 4.3). Fruit coulis, compotes and purées (high-acid) are exempt.
 
 ### Quick Tips (Section 4)
 - [ ] **E55 Not exactly 3 tips, too long, or repeated** (auto). Three tips, up to about 80 characters, each unique in the post.
@@ -284,7 +285,7 @@ Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - m
 | E110 | review | A passed post changed without a confirmation review | Nothing may reach Albert unchecked (D15). | build | build | rule | 7_review.md |
 | E111 | review | A fix brings an old fault back | Giving the white chocolate its own line dropped the matcha dust line that round 1 had fixed. | pannacotta r3#5, mousse r2#4, mousse r2#5 | MINOR | rule | 7_review.md |
 | E112 | review | A review stopped without its report | An interrupted reviewer writes nothing; the gate is not met. | build | build | rule | 7_review.md |
-| E113 | review | Docs out of step with the card | The dish brief said 3 beans when the card said 4; a reference still said coconut flakes 60 g a cup. | pannacotta r2#15, mousse r1#22, mousse r2#11, mousse r3#4 | MINOR | rule | 7_review.md |
+| E113 | review | Docs out of step with the card | The dish brief said 3 beans when the card said 4; a reference still said coconut flakes 60 g a cup. | pannacotta r2#15, mousse r1#22, mousse r2#11, mousse r3#4, mousse r4#1, mousse r4#3, mousse r4#4 | MINOR | rule | 7_review.md |
 | E114 | review | Superseded advice left in the instructions | A doc still recommended peeler shavings, lime zest wisps and "no specks" after reviews proved them wrong; the next agent would repeat the mistake. | build | build | tool: `SUPERSEDED` / test `test_no_superseded_advice_in_the_instructions` | 7_review.md |
 | E115 | review | A question for Albert left unanswered in a report | Reviews twice said "ask Albert" (dome vs pudding shape; accepting photo polish) and no answer was recorded, so every new agent meets the same open point. | pannacotta r1#21, pannacotta r2#15, mousse r2#2 | MINOR | rule | HANDOVER.md |
 | E120 | process | A GPU job fails on a missing dependency | The first Hugging Face job failed on jinja2 < 3.1.6. | build | build | rule | README.md |
@@ -309,5 +310,5 @@ Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - m
 | E139 | method | A whole stone fruit on top with no word on its stone | Every cherry on the cherry card was pitted except the fresh one on top, which keeps its stone; nothing said so. | mousse r1#24 | MINOR | auto: `keeps its stone` | 4_method.md |
 | E140 | method | A base cooled for the fold with no "until just warm" cue | The salted caramel base (near 100 °C when the gelatin went in) said only "cool 15 minutes"; still 50-65 °C, it melts and deflates the whipped cream it is folded into. | mousse r2#1 | MAJOR | auto: `add 'until just warm'` | 4_method.md |
 | E141 | method | Liquid too cool to melt a rich ganache | 100 g milk heated only "until steaming" poured over 175 g of 70% chocolate (1.75 x its weight) can leave unmelted bits; rich ganache needs liquid brought to a simmer. | mousse r2#7, mousse r3#1 | MINOR | look | 4_method.md |
-| E142 | method | A kept-back component with nowhere to wait | 3 tbsp of milk caramel kept back for the top waited about 4½ hours (the mousse's chill) with no word on where; on the counter that is past the 2-hour food-safety guidance. | mousse r3#3 | MINOR | look | 4_method.md 4.3 |
+| E142 | method | A kept-back component with nowhere to wait | 3 tbsp of milk caramel kept back for the top waited about 4½ hours (the mousse's chill) with no word on where; on the counter that is past the 2-hour food-safety guidance. | mousse r3#3, mousse r4#2 | MINOR | look | 4_method.md 4.3 |
 | E143 | process | A new rule filed in the catalogue but not in its reference file | E139-E141 named 4_method.md as their reference, but the rules were never copied there, so an agent reading the reference file did not see them. | mousse r3#5 | MINOR | look | 7_review.md |

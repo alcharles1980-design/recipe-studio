@@ -872,7 +872,7 @@
   what: The dish brief said 3 beans when the card said 4; a reference still said coconut flakes 60 g a cup.
   prevent: Every card change updates dishes/<dish>.md in the same commit; grep the references for the old word.
   check: process
-  seen: [pannacotta r2#15, mousse r1#22, mousse r2#11, mousse r3#4]
+  seen: [pannacotta r2#15, mousse r1#22, mousse r2#11, mousse r3#4, mousse r4#1, mousse r4#3, mousse r4#4]
   ref: 7_review.md
 
 - id: E114
@@ -1112,7 +1112,8 @@
   what: 100 g milk heated only "until steaming" poured over 175 g of 70% chocolate (1.75 x its weight) can leave
     unmelted bits; rich ganache needs liquid brought to a simmer.
   prevent: When chocolate weighs more than about 1.5 x the hot liquid, heat the liquid "until just simmering" and wait
-    2 minutes before stirring (gelatin-free cards only; with gelatin, dissolve it off the heat after).
+    2 minutes before stirring; on a gelatin card, stir the gelatin into the hot liquid off the heat first, then pour
+    (cards 01, 02).
   check: review
   seen: [mousse r2#7, mousse r3#1]
   ref: 4_method.md
@@ -1121,10 +1122,11 @@
   title: A kept-back component with nowhere to wait
   what: 3 tbsp of milk caramel kept back for the top waited about 4½ hours (the mousse's chill) with no word on where;
     on the counter that is past the 2-hour food-safety guidance.
-  prevent: Anything kept back for more than about 2 hours (a dairy sauce, caramel, whipped cream) says where it waits -
-    "chill, covered" - in the step or a tip (4_method.md 4.3).
+  prevent: Anything dairy or otherwise low-acid kept back for more than about 2 hours (caramel, custard, cream) says
+    where it waits - "chill, covered" - in the step or a tip (4_method.md 4.3). Fruit coulis, compotes and purées
+    (high-acid) are exempt.
   check: review
-  seen: [mousse r3#3]
+  seen: [mousse r3#3, mousse r4#2]
   ref: 4_method.md 4.3
 - id: E143
   stage: process

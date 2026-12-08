@@ -22,9 +22,9 @@ Albert works from an Android phone, often by voice. Keep messages short, show co
 | Recipe content | Panna cotta written and reviewed: 0 FAIL, 1 accepted WARN (card 02 gelatin, set_note) | `content/pannacotta.json`, `dishes/pannacotta.md` |
 | First post | **Done: independent review PASS** (rounds 24 -> 15 -> 12 -> 10 -> 1 -> 0 findings; round 6 confirmed the round-5 fix, 0 findings). Accepted photo polish: coconut texture at 2-4x, matcha dust texture, bean size about a quarter of the top, card 01 shard flecks | `slides/pannacotta/`, `reviews/`, HF `recipe/posts/pannacotta/` |
 | Caption, hashtags, alt text | **Done** (see caption pack below) | `tools/caption.py`, `skill/references/8_caption.md` |
-| **Post 2: egg-free mousse, 10 flavours** | **Review r3 PASS (0/0/5) 7 Dec 2026**; rounds 24 -> 11 -> 5 findings; r3's minors fixed (02 melting, 03 caramel chilled, 10 flecks wording) -> confirmation round 4; open: Albert's call on the card 04 crumb look (2a question 6). Photos 9 GPU jobs, about $1.80, none above $0.63 | `content/mousse.json`, `content/mousse_caption.json`, `slides/mousse/`, `assets/mousse/`, `dishes/mousse.md`, `jobs/spec_mousse.py`, `reviews/mousse_2026-12-07*.md` |
+| **Post 2: egg-free mousse, 10 flavours** | **DONE 7 Dec 2026: review r3 PASS, confirmation r4 PASS (0/0/4, all doc drift, fixed); delivered to Albert; on Hugging Face `recipe/posts/mousse/`.** Rounds 24 -> 11 -> 5 -> 4 findings. Open: Albert's call on the card 04 crumb look (2a question 6). Photos 9 GPU jobs, about $1.80, none above $0.63 | `content/mousse.json`, `content/mousse_caption.json`, `slides/mousse/`, `assets/mousse/`, `dishes/mousse.md`, `jobs/spec_mousse.py`, `reviews/mousse_2026-12-07*.md` |
 | Skill (dish -> post) | **v0.7 (7 Dec evening): pre-flight + sections 0-9 + reference files 0-8; caption pack, delivery, review stop rule; account copy sent to Albert as a package** | `skill/SKILL.md`, `skill/references/`, `dishes/`, `skill/easy-recipes-post.skill` |
-| Error catalogue (D16) | **Done: 87 errors, all 62 review findings classified, 37 caught by scripts** | `skill/errors.yaml`, `skill/references/0_errors.md`, `tools/errors.py` |
+| Error catalogue (D16) | **Done: 116 errors, all 122 review findings classified (panna cotta + mousse rounds 1-4); every 'auto' / 'tool' entry proven by a test** | `skill/errors.yaml`, `skill/references/0_errors.md`, `tools/errors.py` |
 | Hand-over for any agent (D17) | **Done** | `AGENTS.md`, `docs/WORKFLOW.md`, `docs/PROMPTS.md` (generated), `docs/LEARNINGS.md`, `docs/ALBERT_REQUESTS.md`, `review/prompts/` |
 | Speck scanner | **Done** (base gate + post aid) | `tools/photo_check.py` |
 | Content checker | **Done**: ratios, formats, °F, US measures (lists and text), lists vs method, enzyme fruits, caramel and cooling safety, synonyms, sieved purées and fruit yields, garnish lines, taglines | `tools/validate.py`, `tests/` (run `python -m pytest -q tests/`) |
@@ -65,9 +65,8 @@ Albert works from an Android phone, often by voice. Keep messages short, show co
      brownie, pretzels, brandy snaps) give nothing; praline should name its nut. Add rules + tests in
      tests/test_caption.py.
 
-1. **Mousse post**: independent review (`review/prompts/full_review.md`, report `reviews/mousse_2026-12-07.md`);
-   ingest it (`python tools/errors.py ingest ...`), fix, re-review until PASS; then deliver (Section 9) and upload to
-   Hugging Face `recipe/posts/mousse/`.
+1. **Mousse post**: delivered 7 Dec. Ask Albert for the post link; after 48 hours read saves, sends and reach. Record his
+   answer on the card 04 crumb look (2a question 6) as a D-row; if he wants a change, it needs a confirmation round.
 2. **Generic dish pipeline**: one content file per dish that also holds the photo plan (base dessert, sauce, garnish
    per flavour), so `jobs/spec_from_content.py` can build the GPU spec for any dish. Panna cotta becomes the first file.
 3. ~~Recipe writer rules~~ done in v0.2 (`skill/references/1-4`); add new dish ratios to `tools/validate.py` RULES.

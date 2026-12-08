@@ -4,7 +4,7 @@
  "content_sha256": "ece6ac5bfd15e02e459d197af2809c052888a3a93de1e54e233ac3524d6b0d94",
  "caption": "content/mousse_caption.json",
  "caption_sha256": "1f9310c3d75bf49f5c9bb78cc16ffb781f247e2ae81040c44cfd12469823f448",
- "checked_at": "2026-12-08T02:44:16+00:00",
+ "checked_at": "2026-12-08T02:52:45+00:00",
  "slides": [
   "01_cover.png",
   "02_darkchoc.png",
