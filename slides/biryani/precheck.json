@@ -1,10 +1,10 @@
 {
  "verdict": "PASS",
  "content": "content/biryani.json",
- "content_sha256": "d75960dabeaecaf7f2b373e96fe7e420b96c1eeea3dd86c7b284218a609aa6e8",
+ "content_sha256": "a6c515c67e6e3eefee68bb444cacfd51908443fc9c21cd3985de13ea8315d324",
  "caption": "content/biryani_caption.json",
- "caption_sha256": "991b9ef359cb96bdd7d3979cb4d8ba0197284f0fd0e57c75a4a76ba255a877a0",
- "checked_at": "2026-12-08T07:35:14+00:00",
+ "caption_sha256": "81bf296677afc73e65bc8d070a135cee6b40dee16f93611e4020bb38f9ed9a09",
+ "checked_at": "2026-12-08T07:51:26+00:00",
  "slides": [
   "01_cover.png",
   "02_chicken.png",

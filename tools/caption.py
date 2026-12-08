@@ -58,7 +58,7 @@ ALLERGEN_RULES = [
     ('gruyère', ['milk', 'rennet']), ('gruyere', ['milk', 'rennet']), ('emmental', ['milk', 'rennet']),
     ('feta', ['milk', 'rennet_often']),     # PDO feta: traditional rennet; many brands vegetarian (omelette r1#29)
     # biryani post (8 Dec 2026): white fish fillets; shop-bought crispy onions are usually coated in wheat flour
-    ('white fish', ['fish']), ('fish fillet', ['fish']), ('crispy fried onions', ['gluten']),
+    ('white fish', ['fish']), ('fish fillet', ['fish']), ('crispy fried onions', ['gluten', 'gluten_onions']), ('spice mix', ['spice_mix']),
     ('anchov', ['fish']), ('tuna', ['fish']), ('salmon', ['fish']), ('cod ', ['fish']),
     ('prawn', ['crustaceans']), ('shrimp', ['crustaceans']), ('crab', ['crustaceans']),
     ('clam', ['molluscs']), ('mussel', ['molluscs']), ('squid', ['molluscs']),
@@ -163,6 +163,10 @@ def allergen_line(content):
         verb = 'is' if len(names) == 1 else 'are'
         line += f" {' and '.join([', '.join(names[:-1]), names[-1]] if len(names) > 1 else names)} {verb} made with " \
                 f"animal rennet (not vegetarian): {which('rennet')}."
+    if 'gluten_onions' in a and a['gluten_onions'] == a.get('gluten'):   # biryani r1#28: name the gluten source
+        line += ' The gluten is in shop-bought crispy fried onions: check their label if you avoid gluten.'
+    if 'spice_mix' in a:
+        line += ' Shop-bought spice mixes can contain mustard or celery: check the label.'
     if 'rennet_often' in a:
         line += f" Feta is often made with animal rennet too; vegetarians check the label: {which('rennet_often')}."
     if 'alcohol' in a:

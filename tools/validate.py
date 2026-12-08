@@ -258,7 +258,9 @@ def check(path):
         # catalogue E163: raw meat, poultry, fish or prawns need a visible doneness cue in a step (biryani post)
         raw = [x[0] for x in base + sauce if re.search(r'chicken|lamb|beef|pork|mince|prawn|shrimp|fish|cod|salmon fillet', x[0].lower())
                and not re.search(r'stock|smoked|cooked|sauce', x[0].lower())]
-        if raw and not any(re.search(r'no pink|until (just )?(cooked|tender|opaque|pink and opaque)|flakes|°C', st.lower()) for st in method):
+        # a visible cue only - 'until cooked' is not one (biryani r1#1)
+        if raw and not any(re.search(r'no pink|until (just )?(tender|opaque|pink and opaque)|until (the )?\w+ (is|are) (tender|opaque)|flakes|°C',
+                                     st.lower()) for st in method):
             say('FAIL', w, f"raw {', '.join(raw)}: a step must give a doneness cue ('no pink left', 'until tender', 'opaque', 'flakes') (E163)")
         # catalogue E59: alcohol - an alcohol-free swap in a tip, and a caption note (E100)
         alc = [x[0] for x in base + sauce if has_alcohol(x[0])]

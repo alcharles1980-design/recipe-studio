@@ -57,3 +57,4 @@ what he is aiming for. Add each new request at the end.
 27. 02:02 ET (8 Dec): "Keep as is" - the omelette cover B7 as retouched (D32).
 28. 02:12 ET (8 Dec): "Okay, for the next one now, let's do Biryani's." Answers: mound on the gold-rim plate; the 10 proposed + Kolkata-style chicken and Beef (12); layered, steamed on the hob; serves 4 (D33-D36).
 29. 02:40 ET (8 Dec): card 03 "Kofta biryani" in place of Keema (D37); cover "S51" (D38).
+30. 03:05 ET (8 Dec): biryani saffron "optional" (D39).

@@ -1,13 +1,13 @@
 {
  "content": "content/biryani.json",
  "hook": "12 Biryani Variations 🍛 From chicken to Kolkata-style, all layered and steamed on the hob.",
- "intro": "Swipe for all 12 recipe cards, with UK and US measures side by side. Each recipe serves 4.",
+ "intro": "Swipe for all 12 recipe cards, with UK and US measures side by side. Each recipe serves 4; saffron is optional (card 01).",
  "flavours_heading": "The biryanis:",
  "tips_heading": "How to get it right:",
  "tips": [
   "Boil the rice for just 5 minutes, then drain it: it finishes cooking in the steam.",
-  "Steam on low with the lid on, then rest 10 minutes before you fold the layers.",
-  "Cook the curry before the rice goes on: no pink left in the chicken or kofta, lamb and beef tender.",
+  "Cover tightly and steam on low, then rest 10 minutes before you fold the layers.",
+  "Check the meat: no pink left in chicken or kofta, prawns opaque, fish flaking, lamb and beef tender.",
   "Leftovers: chill within an hour, eat within a day and reheat once, until steaming hot."
  ],
  "save": "Save this for later, and send it to the friend who always orders the biryani.",

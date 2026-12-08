@@ -43,6 +43,7 @@ Review images for each step are in `docs/review/`.
 | D36 | 8 Dec 2026 02:12 | **Serves 4**, 300 g (1⅔ cups) basmati per card | Albert |
 | D37 | 8 Dec 2026 02:40 | **Card 03 Keema -> Kofta biryani** (lamb mince rolled into small meatballs) | The image model drew chunks, not mince, on 7 tries over 2 jobs; Albert chose Kofta |
 | D38 | 8 Dec 2026 02:40 | **Biryani cover: S51** (job biryani_v1, `cover_s51`) | Albert |
+| D39 | 8 Dec 2026 03:05 | **Biryani saffron is optional**: the cards stay without a saffron line; the yellow grains come from the masala as the layers are folded; the caption names saffron as an optional extra; card 01 drops "saffron rice" | Review r1 #3 asked; Albert chose optional over a line on every card |
 
 ## Defaults chosen by Claude, not yet confirmed by Albert
 

@@ -29,11 +29,14 @@ Lamb and beef simmer first until tender (BBC Good Food: lamb covered on low 20 m
 beef need about 1 hour and 1½ hours). Fish and prawns go in raw under the rice and cook in the steam.
 
 ## Card layout
-- Ingredients (6 max): protein (+ one extra), natural yogurt, ginger-garlic paste, biryani spice mix, fine salt.
+- Ingredients (6 max), in a fixed template order on every card (r1#13, recorded): protein, the card's extra (tomatoes,
+  peas, potatoes or chillies), then the marinade items - plain yogurt, ginger-garlic paste, biryani spice mix, fine salt.
   "Rice & finish" (4 max): basmati rice, ghee, crispy fried onions, garnish.
-- 5 steps: marinate; part-boil the rice; cook the curry (doneness cue, E163); layer and steam; rest, fold, serve on 4
-  plates with the garnish.
-- Saffron is a tip ("for deeper colour, drizzle a pinch of saffron soaked in 2 tbsp warm milk over the rice").
+- 5 steps: marinate (or brown, for lamb, beef and kofta); cook the curry with a visible cue; boil the rice 5 minutes and
+  spread it on top; add the rest of the ghee and the onions, cover tightly, steam on low (fish, prawns and kofta cook raw
+  in the steam, to a visible cue: flakes / opaque / no pink); rest 10 minutes, fold, serve on 4 plates.
+- Saffron is optional (D39): card 01 tip; the caption says so. The yellow grains in the photos come from the masala.
+- Order of work (r1#9, accepted): the rice water comes to the boil while the curry finishes; the steps run in order.
 
 ## Food safety
 - Chicken and mince: cooked until no pink is left; lamb and beef until tender; prawns pink and opaque; fish flakes
@@ -41,23 +44,28 @@ beef need about 1 hour and 1½ hours). Fish and prawns go in raw under the rice 
 - Rice (Food Standards Scotland; UK councils): serve straight away; chill leftovers within about an hour, eat within a
   day, reheat only once until steaming hot. In the caption and one card tip.
 
-## Flavour table (D34)
-| # | Biryani | Protein (+ extra) | Garnish (all new to the render list: 3 seeds) |
+## Flavour table (D34, D37)
+| # | Biryani | Protein (+ extra) | Garnish |
 |---|---|---|---|
-| 01 | Chicken | 500 g boneless chicken thighs, green chillies | coriander leaves |
+| 01 | Chicken | 500 g chicken thigh chunks, 2 green chillies | coriander leaves |
 | 02 | Lamb | 500 g diced lamb shoulder, tomatoes | mint leaves |
-| 03 | Kofta (was Keema, D37: the model drew chunks, never mince) | 500 g lamb mince rolled into 20 balls, frozen peas | green chilli slices |
-| 04 | Prawn | 400 g raw king prawns, tomatoes | a lemon wedge |
-| 05 | Fish | 500 g firm white fish, tomatoes | fried curry leaves |
-| 06 | Egg | 6 hard-boiled eggs, tomatoes | red onion rings |
-| 07 | Paneer | 400 g paneer, peas | toasted flaked almonds |
+| 03 | Kofta (D37, was Keema) | 500 g lamb mince in 20 balls, frozen peas | 2 green chillies, sliced |
+| 04 | Prawn | 400 g raw king prawns (cooked in the steam), tomatoes | a lemon wedge |
+| 05 | Fish | 500 g firm white fish chunks (cooked in the steam), tomatoes | 2 bay leaves a plate (8 in all; the model drew bay, not curry leaves) |
+| 06 | Egg | 6 boiled eggs, tomatoes | egg halves and red onion rings |
+| 07 | Paneer | 400 g paneer (fried golden), peas | toasted sliced almonds (skin-on slices in the photo) |
 | 08 | Vegetable | 500 g frozen mixed vegetables | toasted cashews |
-| 09 | Mushroom | 500 g chestnut mushrooms | spring onion |
+| 09 | Mushroom | 500 g mushrooms, halved | spring onion |
 | 10 | Chickpea | 2 tins chickpeas, tomatoes | pomegranate seeds |
 | 11 | Kolkata-style chicken | 500 g chicken, small potatoes; eggs on top | a potato half and an egg half |
-| 12 | Beef | 500 g diced braising beef, tomatoes | 4 red chilli slices |
+| 12 | Beef | 500 g diced braising beef, tomatoes | 2 red chillies, sliced |
+
+Shared looks, recorded (r1#22): egg halves on 06 (the protein) and 11 (Kolkata's signature, with the potato); chilli on
+03 (green) and 12 (red).
+Kolkata biryani is mild and potato-and-egg led (Cup of Yum, Kolkata chicken biryani: "A mild, flavorful, hearty meal";
+The Yummy Delights: potato, meat and egg make it unique) (r1#21).
 
 ## Allergens
 Milk (yogurt, ghee, paneer) on every card; eggs (06, 11); fish (05); crustaceans (04); tree nuts (07 almonds, 08
-cashews). Shop-bought crispy onions usually contain wheat flour (gluten): the caption says so; spice mixes can contain
-mustard - check the label.
+cashews). Gluten on every card from shop-bought crispy onions (wheat flour): the caption names the source; spice mixes
+can contain mustard or celery - the caption says to check the label (caption.py rules).

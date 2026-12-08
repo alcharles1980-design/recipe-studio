@@ -199,3 +199,10 @@ def test_biryani_allergens():   # biryani post: white fish -> fish; shop-bought 
                       'sauce': [['Crispy fried onions', '30 g', '½ cup']]}]}
     a = caption.allergens(c)
     assert a['fish'] == ['Fish'] and a['gluten'] == ['Fish']
+
+
+def test_biryani_allergen_notes():   # biryani r1#28: gluten source named; spice mixes can hold mustard
+    c = {'recipes': [{'name': 'Chicken', 'short': 'Chicken', 'base': [['Biryani spice mix', '15 g', '2½ tbsp']],
+                      'sauce': [['Crispy fried onions', '30 g', '½ cup']]}]}
+    line = caption.allergen_line(c)
+    assert 'gluten is in shop-bought crispy fried onions' in line and 'can contain mustard' in line

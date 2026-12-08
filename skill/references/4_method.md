@@ -3,6 +3,8 @@
 Goal: a home cook can follow the five steps without guessing, and the three tips save them from the usual failures.
 
 ## 4.1 The five steps
+- **Start long waits early** (water on to boil in step 1) and say what a finished component does while the next cooks
+  ("off the heat") (E165).
 - **Exactly 5 steps** per card (the layout holds five two-line steps).
 - **Up to about 100 characters each** (two lines in the column); the sauce step may run to about 110 (three lines).
 - **Imperative**, starting with a verb or a short lead-in: "Bloom...", "Heat...", "Off the heat, ...",

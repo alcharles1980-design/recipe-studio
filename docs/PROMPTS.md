@@ -49,6 +49,8 @@ Lightning 8-step LoRA, true_cfg_scale 1.0). Sizes: card 1792 x 896, cover 1440 x
 
 ## 2. Published photos: the exact prompt behind each one
 
+### biryani
+
 ### mousse
 
 **cover.jpg** - job `mousse_v1`, image `covers/cover_s23.png` - Albert's pick, 7 Dec 2026 20:22 ET ("Cover s23")

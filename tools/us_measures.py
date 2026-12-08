@@ -39,7 +39,7 @@ DENSITY = [
     ('pomegranate', ('cup', 174)),            # USDA pomegranate arils: 1 cup = 174 g
     ('fried onions', ('cup', 56)),            # USDA branded crispy fried onions: 2 tbsp = 7 g
     ('tomatoes, chopped', ('cup', 180)),      # USDA tomatoes, chopped: 1 cup = 180 g
-    ('mushrooms, quartered', ('oz',)),        # whole pieces: weighed
+    ('mushrooms, quartered', ('oz',)), ('mushrooms, halved', ('oz',)),   # whole pieces: weighed
     ('yogurt', ('cup', 245)), ('yoghurt', ('cup', 245)),   # USDA plain whole-milk yogurt: 1 cup = 245 g
     ('basmati', ('cup', 185)),                # USDA long-grain white rice, raw: 1 cup = 185 g
     ('ginger-garlic paste', ('tsp', 5.0)),    # USDA branded ginger garlic paste: 1 tsp = 5 g
