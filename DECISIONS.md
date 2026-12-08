@@ -36,6 +36,7 @@ Review images for each step are in `docs/review/`.
 | D29 | 8 Dec 2026 00:49 | **Eggs just set** - soft but cooked, safe with ordinary eggs | Raw-egg rule E58 |
 | D30 | 8 Dec 2026 00:49 | **Spelling "Omelette"** (UK, house style); one 3-egg omelette per card, serves 1 | Albert wrote "omelets"; asked, chose UK |
 | D31 | 8 Dec 2026 01:15 | **Omelette cover: B7** (job omelette_v2, `cover_b_s7`: French oval, whole, chives on top) | Albert picked from A51 / A7 / B51 / B7; the French oval fold stands (he did not ask for a half-moon) |
+| D32 | 8 Dec 2026 02:02 | **Omelette cover B7 kept as retouched** ("Keep as is"): the few dark dots left among the herb flecks stay | Review r1#4 asked; the clearest dots were already retouched (RETOUCH.json) |
 
 ## Defaults chosen by Claude, not yet confirmed by Albert
 

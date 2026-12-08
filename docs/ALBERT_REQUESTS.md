@@ -54,3 +54,4 @@ what he is aiming for. Add each new request at the end.
 25. 00:49 ET (8 Dec): "Okay, let's do the next one as omelets." Answers: folded on the plate; "Add 2 and 3 make it 12
     variations" (the 10 proposed plus Denver and Bacon & Cheddar); just set; "Omelette" (D27-D30).
 26. 01:15 ET (8 Dec): "B7" - the omelette cover (D31).
+27. 02:02 ET (8 Dec): "Keep as is" - the omelette cover B7 as retouched (D32).

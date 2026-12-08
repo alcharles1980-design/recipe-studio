@@ -63,7 +63,7 @@ Albert works from an Android phone, often by voice. Keep messages short, show co
    has black flecks on a marinara with no pepper. Accept them, or retake any? Asked 8 Dec 2026.
 8. **Omelette cover B7** (his pick, D31): at 2x it has small dark dots among the herb flecks (review r1#4).
    The clearest were retouched (RETOUCH.json); a few remain and read as herbs at phone size. Keep B7 as is, or use
-   A51 / B51 (fewer dots), or retake? Default: B7 as retouched.
+   A51 / B51 (fewer dots), or retake? **ANSWERED 02:02: "Keep as is" (D32).**
 
 ## 3. Next steps, in order
 
