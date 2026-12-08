@@ -61,3 +61,4 @@ what he is aiming for. Add each new request at the end.
 31. 16:09 ET (8 Dec): "Lets do thai curries next" - bowl + rice dome, these 12, shop-bought paste, serves 4 (D40-D42).
 32. 17:16 ET (8 Dec): "Lets do 15 cookies next" - stack of 3, the 15 proposed, one chewy base dough, makes 16 (D44-D46). D43 stays reserved for the Thai curry cover pick.
 33. 17:42 ET (8 Dec): cookies cover "C88", photos "Yes"; Thai cover "S7 is fine" (D43, D47).
+34. 18:05 ET (8 Dec): cookies r2 minors - "Fix" (done; confirmation r3 PASS).
