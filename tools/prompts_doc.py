@@ -55,7 +55,7 @@ def build():
              '',
              '## 1. House photo style (fixed - DECISIONS D4-D8; only in `jobs/house_style.py`)',
              '']
-    for name in ('CAMERA', 'FORMAT', 'PLATE', 'KEEP'):
+    for name in ('CAMERA', 'FORMAT', 'PLATE', 'KEEP', 'GLASS', 'KEEP_GLASS'):
         if hasattr(hs, name):
             lines += [f'**{name}**', '', '```', str(getattr(hs, name)).strip(), '```', '']
     lines += ['Templates: `master_prompt(dessert, sauce, garnish, extra)` for new images (Z-Image-Turbo, 9 steps,',

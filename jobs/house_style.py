@@ -28,3 +28,24 @@ def master_prompt(dessert, sauce, garnish, extra=''):
 def edit_prompt(dessert_look, sauce, garnish):
     return (f'Change only the dessert, its sauce and its garnish. The dessert becomes {dessert_look}. The sauce pool '
             f'becomes {sauce}, the same size and shape. Replace everything on top with {garnish}')
+
+
+# --- Serving form 2: a small glass on the plate (Albert, D20, 7 Dec 2026 20:05 - the mousse post). Same background,
+# angle, light and gold-rim plate as above; only the serving form changes.
+GLASS = ('a small, clear, straight-sided glass tumbler about 8 cm tall and 7 cm wide, filled to about 1.5 cm below '
+         'the rim, standing in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim; the plate '
+         'is otherwise empty')
+KEEP_GLASS = ('Keep everything else exactly the same: the same glass, its size and its fill level, the same '
+              'gold-rimmed plate, the same cream background, lighting, shadows, framing and camera angle. '
+              'Hyper-realistic food photograph.')
+
+
+def glass_master_prompt(dessert, top, garnish, extra=''):
+    """dessert: e.g. 'an airy dark chocolate mousse, deep cocoa brown'; top: the top layer or '' ."""
+    return (f'{CAMERA} A dessert: {dessert}, served in {GLASS}. The mousse is visible through the glass, smooth against '
+            f'the sides. {top} {PLATING} {garnish} {extra} {FORMAT}').replace('  ', ' ')
+
+
+def glass_edit_prompt(dessert_look, top, garnish):
+    return (f'Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes '
+            f'{dessert_look}. {top} Replace everything on top with {garnish}').replace('  ', ' ')

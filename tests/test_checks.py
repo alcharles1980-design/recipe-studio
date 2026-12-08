@@ -56,6 +56,8 @@ CATCHES = [
     ('E03', 'no ratio rules for the dish', lambda c: c.__setitem__('dish', 'Tiramisu'), 'no ratio rules'),
     ('E58', 'raw egg', lambda c: (c['recipes'][0]['base'].__setitem__(3, ['Egg yolks (large)', '2', '2']),
                                   c['recipes'][0]['method'].__setitem__(2, 'Off the heat, whisk in the egg yolks and gelatin until dissolved. Strain.')), 'raw egg'),
+    ('E130', 'a mousse card with nothing to set it', lambda c: (c.__setitem__('dish', 'Mousse'),
+        c['recipes'][0]['base'].__setitem__(4, ['Whole milk', '30 g', '2 tbsp']), c['recipes'][0].pop('set_note', None)), 'nothing sets'),
     ('E42', 'purée into hot base', lambda c: c['recipes'][5]['method'].__setitem__(2, 'Off the heat, stir in the gelatin, then whisk in the purée. Strain.'), 'no cooling'),
 ]
 

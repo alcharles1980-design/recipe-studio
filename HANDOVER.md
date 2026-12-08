@@ -21,7 +21,8 @@ Albert works from an Android phone, often by voice. Keep messages short, show co
 | Slide templates (cover, card, closing) | **Done, theme A chosen** | `render.py` |
 | Recipe content | Panna cotta written and reviewed: 0 FAIL, 1 accepted WARN (card 02 gelatin, set_note) | `content/pannacotta.json`, `dishes/pannacotta.md` |
 | First post | **Done: independent review PASS** (rounds 24 -> 15 -> 12 -> 10 -> 1 -> 0 findings; round 6 confirmed the round-5 fix, 0 findings). Accepted photo polish: coconut texture at 2-4x, matcha dust texture, bean size about a quarter of the top, card 01 shard flecks | `slides/pannacotta/`, `reviews/`, HF `recipe/posts/pannacotta/` |
-| Caption, hashtags, alt text | **Next** | to build: `content/<dish>.json` fields + a caption writer |
+| Caption, hashtags, alt text | **Done** (see caption pack below) | `tools/caption.py`, `skill/references/8_caption.md` |
+| **Post 2: egg-free mousse, 10 flavours** | **In progress (7 Dec 2026, 20:05)**: D20-D22; dish brief + RULES['mousse'] + E130 done; masters job `mousse_v1` done ($0.08); **waiting for Albert to pick master + cover** (recommended master s23, cover s88); next: clean base, retouch, edits | `dishes/mousse.md`, `jobs/spec_mousse.py`, `results/mousse_v1_*.jpg` |
 | Skill (dish -> post) | **v0.7 (7 Dec evening): pre-flight + sections 0-9 + reference files 0-8; caption pack, delivery, review stop rule; account copy sent to Albert as a package** | `skill/SKILL.md`, `skill/references/`, `dishes/`, `skill/easy-recipes-post.skill` |
 | Error catalogue (D16) | **Done: 87 errors, all 62 review findings classified, 37 caught by scripts** | `skill/errors.yaml`, `skill/references/0_errors.md`, `tools/errors.py` |
 | Hand-over for any agent (D17) | **Done** | `AGENTS.md`, `docs/WORKFLOW.md`, `docs/PROMPTS.md` (generated), `docs/LEARNINGS.md`, `docs/ALBERT_REQUESTS.md`, `review/prompts/` |
@@ -61,8 +62,9 @@ Albert works from an Android phone, often by voice. Keep messages short, show co
      brownie, pretzels, brandy snaps) give nothing; praline should name its nut. Add rules + tests in
      tests/test_caption.py.
 
-1. **Caption, hashtags, alt text** for the panna cotta post (catalogue E100-E103 list what it must get right) (format in `docs/CHECKLIST.md` section 5-6). Add them to
-   the content file and write `slides/<dish>/caption.txt` and `alt_text.txt` from `render.py` or a small `post.py`.
+1. **Mousse post** (Sections 5-9 of the skill): after Albert's pick, `python jobs/spec_mousse.py --clean-only --from
+   01_darkchoc_s<N>` (upload the master), retouch to BASE PASS, then `--from-image 00_clean_r --seeds 0,1,2` (3 seeds
+   for the NEW garnishes: cookie, lemon slice, cherry). Then `content/mousse.json`, caption pack, precheck, review.
 2. **Generic dish pipeline**: one content file per dish that also holds the photo plan (base dessert, sauce, garnish
    per flavour), so `jobs/spec_from_content.py` can build the GPU spec for any dish. Panna cotta becomes the first file.
 3. ~~Recipe writer rules~~ done in v0.2 (`skill/references/1-4`); add new dish ratios to `tools/validate.py` RULES.

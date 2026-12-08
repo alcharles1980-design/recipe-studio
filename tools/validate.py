@@ -17,6 +17,10 @@ from us_measures import us_measure  # noqa: E402
 RULES = {  # per dish: dishes/<dish>.md explains each range
     'panna cotta': {'gelatin_pct': (1.0, 1.45), 'sugar_pct': (4.0, 11.5), 'portion_g': (110, 130),
                     'bloom_water_x': 5},
+    # egg-free mousse in glasses (D20, D21): gelatin as % of the whole mousse incl. the whipped cream; cards set by
+    # chocolate, mascarpone or condensed milk + lemon have no gelatin and say so in set_note (dishes/mousse.md)
+    'mousse': {'gelatin_pct': (0.5, 1.2), 'sugar_pct': (3.0, 16.0), 'portion_g': (90, 130), 'bloom_water_x': 5,
+               'needs_set': True},
 }
 # UK / US / cook's synonyms: one card must use one name (round 3)
 SYNONYMS = [('vanilla bean', 'vanilla pod'), ('heavy cream', 'double cream'), ('icing sugar', 'powdered sugar'),
@@ -265,8 +269,11 @@ def check(path):
         total = sum(g for _, g in g_list if g)
         gel = next((g for n, g in g_list if 'gelatin' in n.lower() and g), None)
         water = next((g for n, g in g_list if 'water' in n.lower() and g), None)
-        sugar = next((g for n, g in g_list if n.lower().startswith('sugar') and g), None)
+        sugar = next((g for n, g in g_list if re.match(r'(icing |caster |granulated |brown )?sugar', n.lower()) and g), None)
         if rules and total:
+            if rules.get('needs_set') and not gel and not r.get('set_note'):
+                say('FAIL', w, 'nothing sets this card: add gelatin, or a set_note naming what sets it '
+                               '(chocolate, mascarpone, condensed milk + lemon)')
             if gel:
                 pct = 100 * gel / total
                 lo, hi = rules['gelatin_pct']

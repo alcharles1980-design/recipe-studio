@@ -31,6 +31,18 @@ in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim
 Keep everything else exactly the same: the same smooth dome shape and size, the same gold-rimmed plate, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.
 ```
 
+**GLASS**
+
+```
+a small, clear, straight-sided glass tumbler about 8 cm tall and 7 cm wide, filled to about 1.5 cm below the rim, standing in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim; the plate is otherwise empty
+```
+
+**KEEP_GLASS**
+
+```
+Keep everything else exactly the same: the same glass, its size and its fill level, the same gold-rimmed plate, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.
+```
+
 Templates: `master_prompt(dessert, sauce, garnish, extra)` for new images (Z-Image-Turbo, 9 steps,
 guidance 0); `edit_prompt(look, sauce, garnish)` + KEEP for flavour edits (Qwen-Image-Edit-2511 +
 Lightning 8-step LoRA, true_cfg_scale 1.0). Sizes: card 1792 x 896, cover 1440 x 1152.
@@ -151,6 +163,15 @@ Edit bases used (each flavour photo is an edit of one of these):
 - `00_clean_s0` (job `pannacotta_v4`)
 - `00_clean_r` (job `pannacotta_v6`)
 - `00_clean_r` (job `pannacotta_v7`)
+
+### Clean-base prompt for mousse (`jobs/spec_mousse.py`: turns the master into a plain base)
+
+```
+Change only the mousse and its top: make the mousse a plain, airy, uniform ivory-white with a perfectly even colour, and remove everything on top so the top surface is bare and smooth. Keep the glass and its fill level exactly as they are.
+```
+
+Then retouch it (`tools/retouch.py`, spots logged in assets/<dish>/RETOUCH.json) until
+`python tools/photo_check.py base` says BASE PASS (catalogue E62).
 
 ### Clean-base prompt for pannacotta (`jobs/spec_pannacotta.py`: turns the master into a plain base)
 

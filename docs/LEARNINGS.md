@@ -81,3 +81,12 @@ been used on a post.
 - **Caption writer** (Section 8) with the allergen line built from the lists automatically (E100).
 - **Proposed rule, awaiting Albert's OK**: a reviewer's own MINOR fix applied word for word, with tests and precheck
   PASS, needs no extra confirmation round (E110).
+
+## Mousse (7 Dec 2026)
+- The glass serving form works first time with Z-Image-Turbo: 3 of 3 masters and 4 of 4 covers show one clear tumbler,
+  centred on the gold-rim plate, mousse to about 1 cm below the rim, dollop + two shards. Masters job: 118 s on
+  a100-large (about $0.08).
+- `photo_check.py base` reads a mousse's tiny air pockets against the glass as specks (6 on master s23, all bubbles).
+  Judge a mousse master by eye at 2x; run the BASE gate on the clean ivory base, where a speck is a real flaw.
+- A ganache + whipped cream mousse photographs medium cocoa brown, not near-black: that is how the real dessert looks
+  (the cream lightens it), so the card stays "dark chocolate" and the photo is right.

@@ -985,3 +985,14 @@
   test: test_skill_md_has_no_dollar_digit
   seen: [build]
   ref: skill/SKILL.md
+- id: E130
+  stage: quantities
+  title: A card with nothing to set it
+  what: A mousse (or any set dessert) card whose gelatin line was dropped, with no other setting agent named, never
+    sets in the glass.
+  prevent: Every card of a set dessert has gelatin in its list, or a set_note naming what sets it (dark chocolate,
+    mascarpone, condensed milk + lemon); RULES 'needs_set' makes validate.py FAIL otherwise.
+  check: auto
+  rule: nothing sets this card
+  seen: [build]
+  ref: 3_quantities.md 3.4
