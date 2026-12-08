@@ -1,0 +1,349 @@
+{
+ "masters": [
+  {
+   "name": "01_french_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a classic French vinaigrette, glossy pale gold with tiny flecks of shallot, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is soft round butterhead lettuce leaves with a few snipped chives on top. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "01_french_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a classic French vinaigrette, glossy pale gold with tiny flecks of shallot, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is soft round butterhead lettuce leaves with a few snipped chives on top. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "01_french_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a classic French vinaigrette, glossy pale gold with tiny flecks of shallot, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is soft round butterhead lettuce leaves with a few snipped chives on top. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "02_balsamic_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a balsamic vinaigrette, glossy dark brown, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is peppery rocket leaves with a few halved red cherry tomatoes. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "02_balsamic_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a balsamic vinaigrette, glossy dark brown, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is peppery rocket leaves with a few halved red cherry tomatoes. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "02_balsamic_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a balsamic vinaigrette, glossy dark brown, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is peppery rocket leaves with a few halved red cherry tomatoes. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "03_honeymustard_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a honey mustard dressing, creamy golden yellow with a few whole mustard seeds, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is crisp little gem lettuce leaves with a few thin slices of green apple. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "03_honeymustard_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a honey mustard dressing, creamy golden yellow with a few whole mustard seeds, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is crisp little gem lettuce leaves with a few thin slices of green apple. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "03_honeymustard_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a honey mustard dressing, creamy golden yellow with a few whole mustard seeds, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is crisp little gem lettuce leaves with a few thin slices of green apple. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "04_caesar_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a Caesar dressing, thick, creamy and pale ivory, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is crisp torn romaine lettuce with a few golden croutons and thin shavings of parmesan. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "04_caesar_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a Caesar dressing, thick, creamy and pale ivory, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is crisp torn romaine lettuce with a few golden croutons and thin shavings of parmesan. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "04_caesar_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a Caesar dressing, thick, creamy and pale ivory, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is crisp torn romaine lettuce with a few golden croutons and thin shavings of parmesan. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "05_ranch_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a ranch dressing, thick creamy white with fine green flecks of chives and dill, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is a crunchy chopped salad of romaine lettuce, cucumber half-moons and halved cherry tomatoes. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "05_ranch_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a ranch dressing, thick creamy white with fine green flecks of chives and dill, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is a crunchy chopped salad of romaine lettuce, cucumber half-moons and halved cherry tomatoes. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "05_ranch_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a ranch dressing, thick creamy white with fine green flecks of chives and dill, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is a crunchy chopped salad of romaine lettuce, cucumber half-moons and halved cherry tomatoes. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "06_bluecheese_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a blue cheese dressing, thick creamy white with small crumbs of blue cheese, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is one neat wedge of crisp iceberg lettuce with a few crumbs of blue cheese and snipped chives on top. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "06_bluecheese_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a blue cheese dressing, thick creamy white with small crumbs of blue cheese, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is one neat wedge of crisp iceberg lettuce with a few crumbs of blue cheese and snipped chives on top. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "06_bluecheese_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a blue cheese dressing, thick creamy white with small crumbs of blue cheese, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is one neat wedge of crisp iceberg lettuce with a few crumbs of blue cheese and snipped chives on top. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "07_thousand_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a Thousand Island dressing, creamy pale pink-orange with tiny green flecks of gherkin, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is finely shredded iceberg lettuce with a few wedges of red tomato. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "07_thousand_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a Thousand Island dressing, creamy pale pink-orange with tiny green flecks of gherkin, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is finely shredded iceberg lettuce with a few wedges of red tomato. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "07_thousand_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a Thousand Island dressing, creamy pale pink-orange with tiny green flecks of gherkin, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is finely shredded iceberg lettuce with a few wedges of red tomato. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "08_greengoddess_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a green goddess dressing, creamy pale green flecked with fresh herbs, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is little gem lettuce leaves with thin slices of cucumber and radish. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "08_greengoddess_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a green goddess dressing, creamy pale green flecked with fresh herbs, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is little gem lettuce leaves with thin slices of cucumber and radish. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "08_greengoddess_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a green goddess dressing, creamy pale green flecked with fresh herbs, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is little gem lettuce leaves with thin slices of cucumber and radish. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "09_lemonherb_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a lemon herb vinaigrette, glossy pale yellow with fine green flecks of parsley, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is peppery rocket with very thin slices of fresh fennel and one thin lemon slice. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "09_lemonherb_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a lemon herb vinaigrette, glossy pale yellow with fine green flecks of parsley, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is peppery rocket with very thin slices of fresh fennel and one thin lemon slice. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "09_lemonherb_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a lemon herb vinaigrette, glossy pale yellow with fine green flecks of parsley, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is peppery rocket with very thin slices of fresh fennel and one thin lemon slice. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "10_tahini_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a tahini lemon dressing, smooth, creamy and pale beige, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is shredded curly kale with a few chickpeas and bright red pomegranate seeds. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "10_tahini_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a tahini lemon dressing, smooth, creamy and pale beige, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is shredded curly kale with a few chickpeas and bright red pomegranate seeds. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "10_tahini_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a tahini lemon dressing, smooth, creamy and pale beige, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is shredded curly kale with a few chickpeas and bright red pomegranate seeds. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "11_sesameginger_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a sesame ginger dressing, glossy amber-brown with a few sesame seeds, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is finely shredded purple cabbage and carrot ribbons with a sprinkle of white sesame seeds. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "11_sesameginger_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a sesame ginger dressing, glossy amber-brown with a few sesame seeds, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is finely shredded purple cabbage and carrot ribbons with a sprinkle of white sesame seeds. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "11_sesameginger_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a sesame ginger dressing, glossy amber-brown with a few sesame seeds, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is finely shredded purple cabbage and carrot ribbons with a sprinkle of white sesame seeds. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "12_miso_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a miso dressing, creamy pale caramel colour, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is baby spinach leaves with thin cucumber slices and a few bright green shelled edamame beans. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "12_miso_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a miso dressing, creamy pale caramel colour, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is baby spinach leaves with thin cucumber slices and a few bright green shelled edamame beans. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "12_miso_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a miso dressing, creamy pale caramel colour, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is baby spinach leaves with thin cucumber slices and a few bright green shelled edamame beans. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "13_raspberry_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a raspberry vinaigrette, glossy bright pink-red, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is baby spinach leaves with a few fresh whole raspberries and small crumbles of white goat's cheese. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "13_raspberry_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a raspberry vinaigrette, glossy bright pink-red, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is baby spinach leaves with a few fresh whole raspberries and small crumbles of white goat's cheese. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "13_raspberry_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a raspberry vinaigrette, glossy bright pink-red, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is baby spinach leaves with a few fresh whole raspberries and small crumbles of white goat's cheese. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "14_greek_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a Greek red wine vinaigrette, glossy golden with flecks of dried oregano, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is chunks of red tomato and cucumber with a slab of white feta cheese and a few black olives. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "14_greek_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a Greek red wine vinaigrette, glossy golden with flecks of dried oregano, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is chunks of red tomato and cucumber with a slab of white feta cheese and a few black olives. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "14_greek_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a Greek red wine vinaigrette, glossy golden with flecks of dried oregano, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is chunks of red tomato and cucumber with a slab of white feta cheese and a few black olives. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "15_avocadolime_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: an avocado lime dressing, thick, smooth and bright pale green, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is crisp romaine lettuce with golden sweetcorn kernels and halved cherry tomatoes. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "15_avocadolime_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: an avocado lime dressing, thick, smooth and bright pale green, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is crisp romaine lettuce with golden sweetcorn kernels and halved cherry tomatoes. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "15_avocadolime_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: an avocado lime dressing, thick, smooth and bright pale green, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is crisp romaine lettuce with golden sweetcorn kernels and halved cherry tomatoes. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  }
+ ],
+ "covers": [
+  {
+   "name": "cover_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a classic French vinaigrette, glossy pale gold with tiny flecks of shallot, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is soft round butterhead lettuce leaves with a few snipped chives on top. Everything is fresh and untouched, with no fork, spoon or cutlery anywhere in the frame. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1440,
+   "h": 1152,
+   "seed": 7
+  },
+  {
+   "name": "cover_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a classic French vinaigrette, glossy pale gold with tiny flecks of shallot, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is soft round butterhead lettuce leaves with a few snipped chives on top. Everything is fresh and untouched, with no fork, spoon or cutlery anywhere in the frame. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1440,
+   "h": 1152,
+   "seed": 23
+  },
+  {
+   "name": "cover_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a classic French vinaigrette, glossy pale gold with tiny flecks of shallot, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is soft round butterhead lettuce leaves with a few snipped chives on top. Everything is fresh and untouched, with no fork, spoon or cutlery anywhere in the frame. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1440,
+   "h": 1152,
+   "seed": 51
+  },
+  {
+   "name": "cover_s88",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A salad dressing: a classic French vinaigrette, glossy pale gold with tiny flecks of shallot, served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing. The salad is soft round butterhead lettuce leaves with a few snipped chives on top. Everything is fresh and untouched, with no fork, spoon or cutlery anywhere in the frame. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1440,
+   "h": 1152,
+   "seed": 88
+  }
+ ]
+}

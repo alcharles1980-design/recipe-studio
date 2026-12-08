@@ -143,3 +143,16 @@ def cookie_master_prompt(cookie, showing, garnish, extra=''):
     """cookie: e.g. 'chewy chocolate chip cookies'; showing: what shows in the dough; garnish: on top or beside."""
     return (f'{CAMERA} A baked treat: {cookie}, {COOKIE_STACK}. {showing} {COOKIE_PLATING} {garnish} {extra} '
             f'{FORMAT}').replace('crisp focus on the dessert', 'crisp focus on the cookies').replace('  ', ' ')
+
+
+# --- Serving form 8: salad dressings, a small salad with a little glass jug of the dressing (Albert, D48, 8 Dec 2026).
+# Positive wording only (E75).
+SALAD_JUG = ('served as a small, neat, airy salad heaped in the centre of a wide shallow ivory porcelain coupe plate with a thin '
+             'gold rim, with clean ivory plate all around it; a thin glossy drizzle of the dressing runs over the salad, and '
+             'beside the salad on the plate stands one small clear glass jug, about 7 cm tall, two-thirds full of the dressing')
+
+
+def dressing_master_prompt(dressing, salad, extra=''):
+    """dressing: e.g. 'a classic French vinaigrette, golden and glossy with tiny flecks of shallot'; salad: what is on the plate."""
+    return (f'{CAMERA_FOOD} A salad dressing: {dressing}, {SALAD_JUG}. The salad is {salad} {extra} '
+            f'{FORMAT}').replace('  ', ' ')

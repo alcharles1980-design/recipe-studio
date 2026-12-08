@@ -52,6 +52,10 @@ Review images for each step are in `docs/review/`.
 | D46 | 8 Dec 2026 17:16 | **One chewy base dough** (card 01), the others change sugar, flour or add-ins; **makes 16** | Albert |
 | D43 | 8 Dec 2026 17:42 | Thai curry cover **S7** (the delivered post is unchanged) | Albert |
 | D47 | 8 Dec 2026 17:42 | Cookies cover **C88**; the 15 cookie photos (cookies_v1 seed 23, speculoos seed 7) **approved** | Albert |
+| D48 | 8 Dec 2026 18:44 | Salad dressings photo look: **a small neat salad on the gold-rim plate, dressing drizzled on it, a little glass jug of the dressing beside** | Albert |
+| D49 | 8 Dec 2026 18:44 | **15 dressings**: Classic French Vinaigrette, Balsamic, Honey Mustard, Caesar, Ranch, Blue Cheese, Thousand Island, Green Goddess, Lemon Herb, Tahini Lemon, Sesame Ginger, Miso, Raspberry Vinaigrette, Greek (red wine & oregano), Avocado Lime | Albert |
+| D50 | 8 Dec 2026 18:44 | Each recipe **makes about 250 ml** (dresses about 4 big salads); storage time on each card | Albert |
+| D51 | 8 Dec 2026 18:44 | **Caesar on a shop-bought mayonnaise base** (no raw egg) | Albert |
 
 ## Defaults chosen by Claude, not yet confirmed by Albert
 
