@@ -3,7 +3,7 @@ name: easy-recipes-post
 description: Turn a dish name into a finished, independently reviewed Easy Recipes Made Simple Instagram carousel (photos, recipe cards, slides, caption, hashtags, alt text) using Albert's recipe-studio repo.
 ---
 
-# Easy Recipes Made Simple: dish -> Instagram carousel (v0.7, 7 Dec 2026)
+# Easy Recipes Made Simple: dish -> Instagram carousel (v0.8, 7 Dec 2026)
 
 Use when Albert names a dish for his recipe account (@easy_recipes_simple) - "do tiramisu", "next post:
 cheesecake" - or asks to change the recipes, photos, slides or caption. The source of truth is the private repo
@@ -22,7 +22,7 @@ The first post (10 Panna Cotta Variations) is the worked example for every step.
 5. **Phone-first reporting.** Start each message with one line naming the chat's objective and the current task;
    standout first, short lines, contact sheets.
 6. **Nothing reaches Albert unchecked.** Tests + precheck PASS AND an independent fresh-agent review PASS (Section 7).
-7. **Never make the same mistake twice.** `references/0_errors.md` (generated from `errors.yaml`: 101 errors, every
+7. **Never make the same mistake twice.** `references/0_errors.md` (generated from `errors.yaml`: 116 errors, every
    review finding filed) lists every mistake so far with the rule that prevents it. Read it before starting; tick each
    stage's list as you go; after every review, file what was learned (Section 7). Faster ways: `docs/LEARNINGS.md`.
 8. **Generate, don't type.** US measures (`us_measures.py fill`), the caption's flavour list and allergen line
@@ -49,7 +49,8 @@ status before redoing anything (background waits are gone).
 - Ask Albert only what is unclear, in one message (which exact dish, how many variations, any angle, flavours in or
   out). If he is away, take the defaults and say which.
 - **A dish that is not a dome in a sauce pool** (tiramisu, cheesecake, mousse in glasses): the house style locks the
-  dome and the pool (D4-D6). Ask Albert how it should look before any spend (HANDOVER open question 1).
+  dome and the pool (D4-D6). Ask Albert how it should look before any spend (HANDOVER open question 1). Desserts
+  in a glass already have a form: `GLASS` / `KEEP_GLASS` in `jobs/house_style.py` (mousse, D20; 5_imagery 5.5b).
 - Write the **dish brief** `dishes/<dish>.md`: what it is, the serving form for the photos, the base formula with
   checked ratios and sources, the variation mechanics, and the **flavour table** (one row per card: flavour, change
   to base, sauce, garnish, photo look). Add the dish's ratio RULES to `tools/validate.py` (a missing rule FAILs, E03).
@@ -103,12 +104,18 @@ Gate: a beginner could follow it without guessing; safety points present; `error
   2. `--clean-only --from <MASTER>` (upload the master PNG with the spec): the clean base.
   3. Retouch its specks: `tools/retouch.py ... --auto --log assets/<dish>/RETOUCH.json`; then
      `python tools/photo_check.py base results/00_clean_r.png` must say BASE PASS (E62).
-  4. `--from-image 00_clean_r --seeds 0,1,2`: every flavour from the retouched base (Qwen-Image-Edit-2511 +
+  4. `--from-image 00_clean_r --seeds 1,2,3`: every flavour from the retouched base (Qwen-Image-Edit-2511 +
      Lightning 8 steps; about 14 s an edit, 3 min model load - put every retake and wording variant in one job).
+     Seed 0 corrupted every frame from the glass base: start at 1, and run
+     `python tools/photo_check.py edits results/<tag>/edits` after every edit job (E131).
+  5. Retouch picks straight from the job's PNG into `assets/<dish>/` (never via /tmp): `--spot`, `--ellipse`, or a
+     `--despeckle X0,Y0,X1,Y1` box for a mousse the model filled with flecks; every retouch logged (E70, E132).
 - Write each photo plan from the recipe; use the tested wording in 5.5 (size garnish against the top, "smooth all
   over", "lying flat"; no negations, no camera words, "dollop" not "spoonful").
-- Pick at 2x: garnish identity, count, size, dusting only on top, nothing stray (E60-E68). After two failed retakes,
-  change the garnish or the card's words to match a good photo - never leave them disagreeing.
+- Pick at 2x: garnish identity, count, size, dusting only on top, nothing stray, no brand design on packaged foods,
+  no seed-like dots in a smooth mousse (E60-E68, E132-E134). After two failed retakes, change the garnish or the
+  card's words to match a good photo - never leave them disagreeing; if neither works, ask Albert (HANDOVER 2a).
+  Often the photo shows a simpler true recipe (unsieved fruit, 4 cubes, crumbs on top): change the card.
 - Record every pick in `assets/<dish>/SOURCES.md` (job, image, base, retouch); specs stay in `jobs/`.
 Gate: BASE PASS before the edit run; every garnish checked at 2x against its card (`errors.py checklist imagery`);
 Albert has approved the set and picked the cover.
@@ -135,7 +142,10 @@ Albert has approved the set and picked the cover.
 - Fix every BLOCKER and MAJOR and the cheap MINORs, re-run, re-review. Stop on PASS (golden rule 9).
 - After a big process change, or before a new dish: a cold-start audit with `review/prompts/handover_audit.md`.
 - Panna cotta history: slides 24 -> 15 -> 12 -> 10 -> 1 -> 0 findings (PASS from round 4); caption pack 8 -> 4 -> 3
-  -> 1 (PASS from round 8). `python tools/errors.py metrics` shows it; the goal is a first-round PASS.
+  -> 1 (PASS from round 8). Mousse (slides + caption together): 24 -> 11 -> 5 (PASS in round 3), one confirmation
+  round. `python tools/errors.py metrics` shows it; the goal is a first-round PASS. Most mousse findings were method
+  physics (base too hot for the fold, liquid too cool to melt chocolate) and words left behind by a change: after
+  any change, grep the card for the old word.
 Gate: precheck PASS + independent review PASS, both saved in the repo.
 
 ## Section 8 - Caption, hashtags, alt text, allergens -> `references/8_caption.md`
@@ -167,5 +177,7 @@ The repo copy (`skill/`) is the master. After each change: update the section an
 SKILL.md, references/, errors.yaml, dishes/, review/ incl. prompts, docs/ AGENTS + WORKFLOW + LEARNINGS +
 INSTAGRAM_RULES, zipped under `easy-recipes-post/`) and send it to Albert so his account copy stays in step.
 
-Version history: v0.7 (7 Dec 2026, evening) caption pack, delivery steps, review stop rule, photo job modes, retouch
+Version history: v0.8 (7 Dec 2026, night) desserts in a glass (mousse), corrupted-frame check, despeckle
+retouch, US spoon steps 1¼ / 1¾ tsp and the 10% rule, caption_name, cooling cue before a fold, stone-fruit and
+kept-back-component rules (E130-E143); v0.7 (7 Dec 2026, evening) caption pack, delivery steps, review stop rule, photo job modes, retouch
 log, raw egg / alcohol rules; v0.6 error catalogue and hand-over for any agent; v0.5 independent review gate.
