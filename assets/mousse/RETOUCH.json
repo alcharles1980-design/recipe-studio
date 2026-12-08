@@ -13,5 +13,85 @@
   ],
   "ellipses": [],
   "radius": 4
+ },
+ {
+  "name": "07_mango",
+  "date": "2026-12-07",
+  "source": "assets/mousse/07_mango.jpg",
+  "out": "/tmp/07_mango_r.png",
+  "spots": [
+   [
+    830,
+    414,
+    4
+   ],
+   [
+    1054,
+    426,
+    4
+   ],
+   [
+    992,
+    431,
+    4
+   ],
+   [
+    832,
+    449,
+    4
+   ],
+   [
+    1033,
+    448,
+    4
+   ],
+   [
+    1033,
+    477,
+    4
+   ],
+   [
+    849,
+    515,
+    4
+   ],
+   [
+    1037,
+    519,
+    4
+   ]
+  ],
+  "ellipses": [],
+  "radius": 4
+ },
+ {
+  "name": "09_pistachio",
+  "date": "2026-12-07",
+  "source": "assets/mousse/09_pistachio.jpg",
+  "out": "/tmp/09_pistachio_r.png",
+  "spots": [
+   [
+    997,
+    386,
+    4
+   ],
+   [
+    965,
+    423,
+    4
+   ],
+   [
+    848,
+    515,
+    4
+   ],
+   [
+    890,
+    518,
+    4
+   ]
+  ],
+  "ellipses": [],
+  "radius": 4
  }
 ]

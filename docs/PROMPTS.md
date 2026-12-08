@@ -67,6 +67,138 @@ seed 23, 1792 x 896:
 Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the dessert, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A dessert: an airy, light dark chocolate mousse in a deep, even cocoa brown with a fine, soft, velvety texture and a smooth, gently swirled top, served in a small, clear, straight-sided glass tumbler about 8 cm tall and 7 cm wide, filled to about 1.5 cm below the rim, standing in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim; the plate is otherwise empty. The mousse is visible through the glass, smooth against the sides. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: one small, neat dollop of softly whipped cream in the centre and two small, thin, flat, angular snapped dark chocolate shards leaning on it. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.
 ```
 
+**02_whitechoc.jpg** - job `mousse_v4`, image `edits/02_whitechoc_s2.png` - from the retouched clean base 00_clean_r
+
+seed 2, edited from `00_clean_r`:
+
+```
+Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy white chocolate mousse in a soft ivory white, smooth and creamy against the glass like softly whipped cream, with a perfectly even colour. A thin, even layer of glossy ruby-red raspberry coulis covers the top of the mousse. Replace everything on top with two fresh raspberries and one tiny mint leaf.
+```
+
+KEEP clause of this job:
+
+```
+Keep everything else exactly the same: the same glass, its size and its fill level, the same gold-rimmed plate, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.
+```
+
+**03_caramel.jpg** - job `mousse_v4`, image `edits/03_caramel_s2.png` - from the retouched clean base 00_clean_r
+
+seed 2, edited from `00_clean_r`:
+
+```
+Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy salted caramel mousse in a soft caramel beige, smooth and creamy against the glass like softly whipped cream, with a perfectly even colour. A thin, even layer of glossy amber caramel sauce covers the top of the mousse. Replace everything on top with one thin shard of golden caramel brittle standing at an angle and a few flakes of sea salt.
+```
+
+KEEP clause of this job:
+
+```
+Keep everything else exactly the same: the same glass, its size and its fill level, the same gold-rimmed plate, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.
+```
+
+**04_cookies.jpg** - job `mousse_v4`, image `edits/04_cookies_s3.png` - from the retouched clean base 00_clean_r
+
+seed 3, edited from `00_clean_r`:
+
+```
+Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy cookies and cream mousse, smooth creamy white lightly flecked with small, irregular dark cookie crumbs, flat to the rim. A light, even sprinkle of fine dark chocolate cookie crumbs covers the top. Replace everything on top with one small round chocolate sandwich cookie with two plain, smooth, flat dark chocolate wafers and a white cream filling, standing upright, half pushed into the mousse.
+```
+
+KEEP clause of this job:
+
+```
+Keep everything else exactly the same: the same glass, its size and its fill level, the same gold-rimmed plate, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.
+```
+
+**05_strawberry.jpg** - job `mousse_v4`, image `edits/05_strawberry_s2.png` - from the retouched clean base 00_clean_r
+
+seed 2, edited from `00_clean_r`:
+
+```
+Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy strawberry mousse in a soft, natural strawberry pink, smooth and creamy against the glass like softly whipped cream, with a perfectly even colour. Replace everything on top with one fresh strawberry cut in half, cut side facing the camera, and one tiny mint leaf.
+```
+
+KEEP clause of this job:
+
+```
+Keep everything else exactly the same: the same glass, its size and its fill level, the same gold-rimmed plate, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.
+```
+
+**06_lemon.jpg** - job `mousse_v3`, image `edits/06_lemon_s1.png` - from the retouched clean base 00_clean_r
+
+seed 1, edited from `00_clean_r`:
+
+```
+Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy lemon mousse in a soft, pale lemon yellow with a perfectly even colour. Replace everything on top with one small, neat dollop of softly whipped cream and one thin half-moon slice of fresh lemon.
+```
+
+KEEP clause of this job:
+
+```
+Keep everything else exactly the same: the same glass, its size and its fill level, the same gold-rimmed plate, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.
+```
+
+**07_mango.jpg** - job `mousse_v4`, image `edits/07_mango_s3.png` - from the retouched clean base 00_clean_r
+
+seed 3, edited from `00_clean_r`:
+
+```
+Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy mango mousse in a soft pastel mango yellow, paler than the purée on top, smooth and creamy against the glass like softly whipped cream, with a perfectly even colour. A thin, even layer of glossy bright orange mango purée covers the top of the mousse. Replace everything on top with three small neat cubes of fresh mango and one tiny mint leaf.
+```
+
+KEEP clause of this job:
+
+```
+Keep everything else exactly the same: the same glass, its size and its fill level, the same gold-rimmed plate, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.
+```
+
+**08_blueberry.jpg** - job `mousse_v4`, image `edits/08_blueberry_s1.png` - from the retouched clean base 00_clean_r
+
+seed 1, edited from `00_clean_r`:
+
+```
+Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy blueberry mousse in a soft, natural lilac-purple, smooth and creamy against the glass like softly whipped cream, with a perfectly even colour. A thin layer of glossy dark purple blueberry compote with a few whole berries covers the top. Replace everything on top with a few fresh blueberries and one tiny mint leaf.
+```
+
+KEEP clause of this job:
+
+```
+Keep everything else exactly the same: the same glass, its size and its fill level, the same gold-rimmed plate, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.
+```
+
+**09_pistachio.jpg** - job `mousse_v5`, image `edits/09_pistachio_s3.png` - from the retouched clean base 00_clean_r
+
+seed 3, edited from `00_clean_r`:
+
+```
+Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy pistachio mousse in a soft, muted, natural pistachio green, smooth and creamy against the glass like softly whipped cream, with a perfectly even colour. Replace everything on top with a small scatter of roughly chopped natural roasted pistachio kernels, about a teaspoon: matte, unglazed, irregular pieces with dull green and pale-yellow centres and thin papery purple-brown skin on some edges.
+```
+
+KEEP clause of this job:
+
+```
+Keep everything else exactly the same: the same glass, its size and its fill level, the same gold-rimmed plate, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.
+```
+
+**10_cherry.jpg** - job `mousse_v4`, image `edits/10_cherry_s1.png` - from the retouched clean base 00_clean_r
+
+seed 1, edited from `00_clean_r`:
+
+```
+Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy cherry mousse in a soft, natural rosy cherry pink, smooth and creamy against the glass like softly whipped cream, with a perfectly even colour. A thin layer of glossy deep red cherry compote covers the top of the mousse. Replace everything on top with one fresh dark red cherry with its stem.
+```
+
+KEEP clause of this job:
+
+```
+Keep everything else exactly the same: the same glass, its size and its fill level, the same gold-rimmed plate, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.
+```
+
+Edit bases used (each flavour photo is an edit of one of these):
+
+- `00_clean_r` (job `mousse_v3`)
+- `00_clean_r` (job `mousse_v4`)
+- `00_clean_r` (job `mousse_v5`)
+
 ### pannacotta
 
 **01_vanilla.jpg** - job `pannacotta_v2`, image `masters/01_vanilla_s7.png` - the master

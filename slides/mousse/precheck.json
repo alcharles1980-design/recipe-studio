@@ -1,0 +1,24 @@
+{
+ "verdict": "PASS",
+ "content": "content/mousse.json",
+ "content_sha256": "ed24757d6beca7893032cb4df49b46382cccce6a915616396875c0ddf0e13404",
+ "caption": "content/mousse_caption.json",
+ "caption_sha256": "6de73fd3600d353aa796aaf322190de2d7c8b4ffec88d93f8fd5c4d4c50f5594",
+ "checked_at": "2026-12-08T01:48:09+00:00",
+ "slides": [
+  "01_cover.png",
+  "02_darkchoc.png",
+  "03_whitechoc.png",
+  "04_caramel.png",
+  "05_cookies.png",
+  "06_strawberry.png",
+  "07_lemon.png",
+  "08_mango.png",
+  "09_blueberry.png",
+  "10_pistachio.png",
+  "11_cherry.png",
+  "12_closing.png"
+ ],
+ "fails": [],
+ "warnings": []
+}
