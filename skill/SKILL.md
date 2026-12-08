@@ -94,7 +94,7 @@ Gate: `python tools/photo_check.py base <base image>` said BASE PASS before the 
 - `python tools/validate.py content/<dish>.json` -> fix every FAIL.
 - `python render.py content/<dish>.json` -> 12 slides at 1080 x 1440 (theme A) + contact sheet; fix any
   "STILL OVERFLOWS" by shortening text, not by shrinking the design; look at every slide.
-- Upload the slides to Hugging Face `recipe/posts/<dish>/`.
+- Upload the slides and the caption files (caption.txt, alt_text.txt, POSTING.md) to Hugging Face `recipe/posts/<dish>/`.
 
 ## Section 7 - Test and independent review (every post, mandatory) -> `references/7_review.md`
 - `python -m pytest -q tests/` and `python tools/precheck.py content/<dish>.json` -> must end `PRECHECK PASS`.

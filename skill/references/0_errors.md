@@ -37,12 +37,13 @@ It is how the skill learns: every review finding becomes a rule here, and where 
 | pannacotta | 7 | 2026-12-07 | FAIL | 0 | 1 | 7 | 8 |
 | pannacotta | 8 | 2026-12-07 | PASS | 0 | 0 | 4 | 4 |
 | pannacotta | 9 | 2026-12-07 | PASS | 0 | 0 | 3 | 3 |
+| pannacotta | 10 | 2026-12-07 | PASS | 0 | 0 | 1 | 1 |
 
-Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - pannacotta: 9 rounds, first PASS in round 4.
+Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - pannacotta: 10 rounds, first PASS in round 4.
 
 ## Coverage: 101 errors; 53 caught by a script or tool (41 auto, 8 auto + look, 2 precheck, 2 tool); 25 only by looking; 23 working rules; 0 for the caption stage still to build.
 
-**Most frequent so far:** E61 The garnish reads as something else at 2x (9); E109 Posting steps say what, not how (7); E10 Something on top is in no list line (6); E01 Garnish the image model cannot render (5); E103 Alt text missing, too long or wrong (4); E56 The tip cannot make the garnish in the photo (4); E62 Specks carried from the base image (4); E68 Dusting runs down the sides (4).
+**Most frequent so far:** E61 The garnish reads as something else at 2x (9); E109 Posting steps say what, not how (8); E10 Something on top is in no list line (6); E01 Garnish the image model cannot render (5); E103 Alt text missing, too long or wrong (4); E56 The tip cannot make the garnish in the photo (4); E62 Specks carried from the base image (4); E68 Dusting runs down the sides (4).
 
 ## Pre-flight checklist (what to do from the start)
 (auto = validate.py / precheck catches it; look = only a person sees it; tool = run the named tool; rule = how to work)
@@ -261,7 +262,7 @@ Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - p
 | E106 | caption | A claim the post cannot back | "Healthy", "foolproof", "kitchen-tested", "gluten-free" - nothing here has been tested or analysed, and diet claims carry legal and allergy risk. | build | build | auto: `claim the post cannot back` | 8_caption.md |
 | E107 | caption | No ask to save, send or answer | Saves and sends are among Instagram's strongest ranking signals (Mosseri, Jan 2025); a caption that does not ask for them leaves reach on the table. | build | build | auto: `saves and sends drive reach` | 8_caption.md |
 | E108 | caption | A caption tip says more or less than its card | "Use tinned mango: fresh mango stops gelatin" when the card allows simmered fresh purée and tops it with fresh mango cubes; a cook reads "never use fresh mango" and the photo seems to break the rule. | pannacotta r7#3 | MINOR | look | 8_caption.md |
-| E109 | caption | Posting steps say what, not how | "Select the slides in order; keep them 3:4" did not say how to get the files onto the phone, how to pick them in order from thumbnails, how to avoid the 4:5 crop, or where the AI label switch is. | pannacotta r7#6, pannacotta r8#1, pannacotta r8#2, pannacotta r8#3, pannacotta r9#1, pannacotta r9#2, pannacotta r9#3 | MINOR | auto: `check the preview is 3:4` / test `test_posting_steps_say_how` | 8_caption.md |
+| E109 | caption | Posting steps say what, not how | "Select the slides in order; keep them 3:4" did not say how to get the files onto the phone, how to pick them in order from thumbnails, how to avoid the 4:5 crop, or where the AI label switch is. | pannacotta r7#6, pannacotta r8#1, pannacotta r8#2, pannacotta r8#3, pannacotta r9#1, pannacotta r9#2, pannacotta r9#3, pannacotta r10#1 | MINOR | auto: `check the preview is 3:4` / test `test_posting_steps_say_how` | 8_caption.md |
 | E110 | review | A passed post changed without a confirmation review | Nothing may reach Albert unchecked (D15). | build | build | rule | 7_review.md |
 | E111 | review | A fix brings an old fault back | Giving the white chocolate its own line dropped the matcha dust line that round 1 had fixed. | pannacotta r3#5 | MINOR | rule | 7_review.md |
 | E112 | review | A review stopped without its report | An interrupted reviewer writes nothing; the gate is not met. | build | build | rule | 7_review.md |

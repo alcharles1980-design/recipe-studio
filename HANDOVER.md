@@ -29,7 +29,7 @@ Albert works from an Android phone, often by voice. Keep messages short, show co
 | Content checker | **Done**: ratios, formats, °F, US measures (lists and text), lists vs method, enzyme fruits, caramel and cooling safety, synonyms, sieved purées and fruit yields, garnish lines, taglines | `tools/validate.py`, `tests/` (run `python -m pytest -q tests/`) |
 | UK + US measures | **Done** (D14): US column generated and checked | `tools/us_measures.py` |
 | Post gate: tests + independent review | **Done** (D15); precheck also fails any warning not listed in the content file's `accepted_warnings` | `tests/`, `tools/precheck.py`, `review/INDEPENDENT_REVIEW.md`, `review/prompts/`, `reviews/` |
-| Caption pack (Section 8) | **Built 7 Dec**: caption, 5 hashtags, alt text for 12 slides, generated allergen line, posting steps. Review 7 FAIL (1 MAJOR: dark chocolate's caffeine; 7 MINOR), all fixed; review 8 PASS (4 MINOR, fixed); review 9 PASS (3 MINOR, fixed); review 10 confirms | `content/pannacotta_caption.json`, `tools/caption.py`, `slides/pannacotta/caption.txt`, `alt_text.txt`, `POSTING.md` |
+| Caption pack (Section 8) | **Built 7 Dec**: caption, 5 hashtags, alt text for 12 slides, generated allergen line, posting steps. Review 7 FAIL (1 MAJOR: dark chocolate's caffeine; 7 MINOR), all fixed; review 8 PASS (4 MINOR, fixed); review 9 PASS (3 MINOR, fixed); **review 10 PASS (1 MINOR, see next steps) - READY TO POST 7 Dec 2026** | `content/pannacotta_caption.json`, `tools/caption.py`, `slides/pannacotta/caption.txt`, `alt_text.txt`, `POSTING.md` |
 | Hand-over audit by a fresh agent | **Done 7 Dec**: READY WITH GAPS, 22 gaps; fixed all but the ones that need Albert (open questions below) | `docs/audits/handover_audit_2026-12-07.md` |
 | Generic spec builder (any dish) | To build | today `jobs/spec_pannacotta.py` is panna-cotta specific |
 
@@ -50,6 +50,15 @@ Albert works from an Android phone, often by voice. Keep messages short, show co
 5. ~~What next~~ - answered 7 Dec: the caption pack first (D19), built the same evening.
 
 ## 3. Next steps, in order
+
+0. **Before the next post** (backlog from review 10, not blocking panna cotta):
+   - `tools/caption.py` posting_md step 1: say "go by the title (every title is different and shows in the
+     thumbnail); a tap also selects, so tap a wrong pick again to unselect"; describe the closing slide as "the grid of
+     10 small panna cottas" (its heading is cut on a square tile). Update `test_posting_steps_say_how`. (E109, r10 #1)
+   - Allergen detector gaps for future dishes (review 10 notes): "creamed coconut" / "coconut condensed milk" read as
+     milk; amaretti need almond + egg; "peanut butter cups" lose the chocolate's milk and soy; branded snacks (Oreo,
+     brownie, pretzels, brandy snaps) give nothing; praline should name its nut. Add rules + tests in
+     tests/test_caption.py.
 
 1. **Caption, hashtags, alt text** for the panna cotta post (catalogue E100-E103 list what it must get right) (format in `docs/CHECKLIST.md` section 5-6). Add them to
    the content file and write `slides/<dish>/caption.txt` and `alt_text.txt` from `render.py` or a small `post.py`.
