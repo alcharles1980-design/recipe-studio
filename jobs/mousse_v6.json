@@ -1,0 +1,38 @@
+{
+ "edits": {
+  "from": "00_clean_r",
+  "keep": "Keep everything else exactly the same: the same glass, its size and its fill level, the same gold-rimmed plate, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.",
+  "items": [
+   {
+    "name": "04_cookies_a_s1",
+    "prompt": "Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy cookies and cream mousse: a lightly greyed creamy white, with irregular crushed chocolate-cookie crumbs of mixed sizes and some fine dark cookie dust folded through it. A small scatter of coarse, irregular dark chocolate cookie crumbs lies on the flat top. Replace everything on top with one small round chocolate sandwich cookie with two plain, smooth, flat dark chocolate wafers and a white cream filling, standing upright, half pushed into the mousse.",
+    "seed": 1
+   },
+   {
+    "name": "04_cookies_a_s2",
+    "prompt": "Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy cookies and cream mousse: a lightly greyed creamy white, with irregular crushed chocolate-cookie crumbs of mixed sizes and some fine dark cookie dust folded through it. A small scatter of coarse, irregular dark chocolate cookie crumbs lies on the flat top. Replace everything on top with one small round chocolate sandwich cookie with two plain, smooth, flat dark chocolate wafers and a white cream filling, standing upright, half pushed into the mousse.",
+    "seed": 2
+   },
+   {
+    "name": "04_cookies_a_s3",
+    "prompt": "Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy cookies and cream mousse: a lightly greyed creamy white, with irregular crushed chocolate-cookie crumbs of mixed sizes and some fine dark cookie dust folded through it. A small scatter of coarse, irregular dark chocolate cookie crumbs lies on the flat top. Replace everything on top with one small round chocolate sandwich cookie with two plain, smooth, flat dark chocolate wafers and a white cream filling, standing upright, half pushed into the mousse.",
+    "seed": 3
+   },
+   {
+    "name": "04_cookies_b_s1",
+    "prompt": "Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy cookies and cream mousse in a soft grey-white, like cookies-and-cream ice cream, with small irregular dark cookie crumbs and fine cookie dust spread through it, its top flat. A small scatter of coarse, irregular dark chocolate cookie crumbs lies on the flat top. Replace everything on top with one small round chocolate sandwich cookie with two plain, smooth, flat dark chocolate wafers and a white cream filling, standing upright, half pushed into the mousse.",
+    "seed": 1
+   },
+   {
+    "name": "04_cookies_b_s2",
+    "prompt": "Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy cookies and cream mousse in a soft grey-white, like cookies-and-cream ice cream, with small irregular dark cookie crumbs and fine cookie dust spread through it, its top flat. A small scatter of coarse, irregular dark chocolate cookie crumbs lies on the flat top. Replace everything on top with one small round chocolate sandwich cookie with two plain, smooth, flat dark chocolate wafers and a white cream filling, standing upright, half pushed into the mousse.",
+    "seed": 2
+   },
+   {
+    "name": "04_cookies_b_s3",
+    "prompt": "Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy cookies and cream mousse in a soft grey-white, like cookies-and-cream ice cream, with small irregular dark cookie crumbs and fine cookie dust spread through it, its top flat. A small scatter of coarse, irregular dark chocolate cookie crumbs lies on the flat top. Replace everything on top with one small round chocolate sandwich cookie with two plain, smooth, flat dark chocolate wafers and a white cream filling, standing upright, half pushed into the mousse.",
+    "seed": 3
+   }
+  ]
+ }
+}

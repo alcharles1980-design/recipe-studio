@@ -15,10 +15,10 @@
   "radius": 4
  },
  {
-  "name": "07_mango",
+  "name": "07_mango.jpg",
   "date": "2026-12-07",
-  "source": "assets/mousse/07_mango.jpg",
-  "out": "/tmp/07_mango_r.png",
+  "source": "results/mousse_v4/edits/07_mango_s3.png",
+  "out": "assets/mousse/07_mango.jpg",
   "spots": [
    [
     830,
@@ -33,6 +33,11 @@
    [
     992,
     431,
+    4
+   ],
+   [
+    860,
+    433,
     4
    ],
    [
@@ -51,28 +56,50 @@
     4
    ],
    [
+    993,
+    495,
+    4
+   ],
+   [
     849,
     515,
     4
    ],
    [
-    1037,
-    519,
+    945,
+    515,
     4
    ]
   ],
   "ellipses": [],
+  "despeckle": [
+   {
+    "box": [
+     700,
+     280,
+     1095,
+     630
+    ],
+    "thresh": 10,
+    "pixels": 2721
+   }
+  ],
   "radius": 4
  },
  {
-  "name": "09_pistachio",
+  "name": "09_pistachio.jpg",
   "date": "2026-12-07",
-  "source": "assets/mousse/09_pistachio.jpg",
-  "out": "/tmp/09_pistachio_r.png",
+  "source": "results/mousse_v5/edits/09_pistachio_s3.png",
+  "out": "assets/mousse/09_pistachio.jpg",
   "spots": [
    [
-    997,
+    998,
     386,
+    4
+   ],
+   [
+    950,
+    393,
     4
    ],
    [
@@ -86,12 +113,47 @@
     4
    ],
    [
-    890,
-    518,
+    889,
+    517,
     4
    ]
   ],
   "ellipses": [],
+  "despeckle": [
+   {
+    "box": [
+     700,
+     300,
+     1095,
+     630
+    ],
+    "thresh": 10,
+    "pixels": 3952
+   }
+  ],
   "radius": 4
+ },
+ {
+  "name": "10_cherry.jpg",
+  "date": "2026-12-07",
+  "source": "results/mousse_v4/edits/10_cherry_s1.png",
+  "out": "assets/mousse/10_cherry.jpg",
+  "spots": [],
+  "ellipses": [
+   [
+    1005,
+    45,
+    17,
+    20
+   ],
+   [
+    1004,
+    62,
+    9,
+    4
+   ]
+  ],
+  "despeckle": [],
+  "radius": 6
  }
 ]

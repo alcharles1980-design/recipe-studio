@@ -58,6 +58,7 @@ DENSITY = [
     ('chocolate coffee beans', None),
     ('choc coffee beans', None),
     ('chocolate', ('oz',)),
+    ('choc', ('oz',)),                        # short form of chocolate in long names
     ('butter', ('cup', 227)),
     ('purée', ('cup', 250)),
     ('passion fruit pulp', ('cup', 240)),
@@ -70,7 +71,7 @@ DENSITY = [
     ('sugar', ('cup', 200)),
 ]
 CUP_FRACS = [Fraction(0), Fraction(1, 4), Fraction(1, 3), Fraction(1, 2), Fraction(2, 3), Fraction(3, 4)]
-TSP_STEPS = [Fraction(0), Fraction(1, 4), Fraction(1, 2), Fraction(3, 4), Fraction(1), Fraction(3, 2), Fraction(2),
+TSP_STEPS = [Fraction(0), Fraction(1, 4), Fraction(1, 2), Fraction(3, 4), Fraction(1), Fraction(5, 4), Fraction(3, 2), Fraction(7, 4), Fraction(2),
              Fraction(5, 2), Fraction(11, 4)]
 GLYPH = {Fraction(1, 4): '¼', Fraction(1, 3): '⅓', Fraction(1, 2): '½', Fraction(2, 3): '⅔', Fraction(3, 4): '¾'}
 

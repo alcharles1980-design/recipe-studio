@@ -28,6 +28,7 @@ It is how the skill learns: every review finding becomes a rule here, and where 
 
 | Dish | Round | Date | Verdict | BLOCKER | MAJOR | MINOR | Total |
 |---|---|---|---|---|---|---|---|
+| mousse | 1 | 2026-12-07 | FAIL | 0 | 1 | 23 | 24 |
 | pannacotta | 1 | 2026-12-07 | FAIL | 0 | 9 | 15 | 24 |
 | pannacotta | 2 | 2026-12-07 | FAIL | 0 | 1 | 14 | 15 |
 | pannacotta | 3 | 2026-12-07 | FAIL | 0 | 1 | 11 | 12 |
@@ -39,11 +40,11 @@ It is how the skill learns: every review finding becomes a rule here, and where 
 | pannacotta | 9 | 2026-12-07 | PASS | 0 | 0 | 3 | 3 |
 | pannacotta | 10 | 2026-12-07 | PASS | 0 | 0 | 1 | 1 |
 
-Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - pannacotta: 10 rounds, first PASS in round 4.
+Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - mousse: 1 rounds, no PASS yet; pannacotta: 10 rounds, first PASS in round 4.
 
-## Coverage: 107 errors; 56 caught by a script or tool (42 auto, 8 auto + look, 2 precheck, 4 tool); 28 only by looking; 23 working rules; 0 for the caption stage still to build.
+## Coverage: 112 errors; 60 caught by a script or tool (45 auto, 8 auto + look, 2 precheck, 5 tool); 29 only by looking; 23 working rules; 0 for the caption stage still to build.
 
-**Most frequent so far:** E61 The garnish reads as something else at 2x (9); E109 Posting steps say what, not how (8); E10 Something on top is in no list line (6); E01 Garnish the image model cannot render (5); E103 Alt text missing, too long or wrong (4); E56 The tip cannot make the garnish in the photo (4); E62 Specks carried from the base image (4); E68 Dusting runs down the sides (4).
+**Most frequent so far:** E61 The garnish reads as something else at 2x (10); E56 The tip cannot make the garnish in the photo (9); E109 Posting steps say what, not how (8); E10 Something on top is in no list line (6); E01 Garnish the image model cannot render (5); E103 Alt text missing, too long or wrong (5); E62 Specks carried from the base image (5); E13 Preparation missing or written two ways (4).
 
 ## Pre-flight checklist (what to do from the start)
 (auto = validate.py / precheck catches it; look = only a person sees it; tool = run the named tool; rule = how to work)
@@ -66,6 +67,7 @@ Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - p
 - [ ] **E18 A purée the cook makes has no fruit amount** (auto). Every purée the cook makes gets a tip "Blend N g (US) <fruit>; sieve for the purée."
 - [ ] **E19 Too little fruit for the sieve's loss** (auto). Fruit to blend = purée needed / yield (FRUIT_YIELD in tools/validate.py - raspberry 0.70, blackberry 0.65, blueberry 0.78, strawberry 0.85, cherry 0.80), rounded up.
 - [ ] **E59 Alcohol with no swap or note** (auto). A tip gives an alcohol-free swap ("leave it out, or use the same weight of coffee"); the caption says it contains alcohol (E100).
+- [ ] **E136 A base ingredient listed only under "To finish"** (look). An ingredient used in the base and on top is listed once with a section label that says both ("To season & finish"), or gets a line in each list.
 
 ### Quantities and US measures (Section 3)
 - [ ] **E20 Gelatin outside the dish's range** (auto). Work the gelatin from the dish brief's % of the base; when a flavour needs less, add a set_note saying why.
@@ -82,6 +84,7 @@ Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - p
 - [ ] **E31 A yield or count stated from memory** (look). Every "about N fruit / shots / lemons" is checked against a source and the figure recorded in the dish brief.
 - [ ] **E32 Unknown ingredient converted silently** (auto). us_measures.py raises on an unknown ingredient; add its density from a cited chart (USDA, King Arthur).
 - [ ] **E130 A card with nothing to set it** (auto). Every card of a set dessert has gelatin in its list, or a set_note naming what sets it (dark chocolate, mascarpone, condensed milk + lemon); RULES 'needs_set' makes validate.py FAIL otherwise.
+- [ ] **E135 A US measure far from its gram amount** (auto). The spoon steps include 1¼ and 1¾ tsp. Pick UK amounts that convert within 10% (extracts by the spoon - 4 g = 1 tsp vanilla); validate.py WARNs on any US measure more than 10% off.
 
 ### Method and food safety (Section 4)
 - [ ] **E40 Hot caramel with no spitting warning** (auto). Every caramel step says "slowly whisk in ..." or a tip warns it spits.
@@ -100,6 +103,7 @@ Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - p
 - [ ] **E53 Gelatin sheet conversion incomplete** (look). "Gelatin: 9 g = 1 tbsp powder or 4½ gold sheets (soak, squeeze, skip the water)." on card 01.
 - [ ] **E54 Not exactly 5 steps, or a step too long** (auto). One stage per step; up to about 110 characters.
 - [ ] **E58 Raw or lightly cooked egg** (auto). Use pasteurised eggs and say so in the line ("Egg yolks (large, pasteurised)"), or cook the egg mixture to 70 °C (158 °F) in a step (sabayon, custard). Add the caption note (E100).
+- [ ] **E139 A whole stone fruit on top with no word on its stone** (auto). A whole cherry, olive, date, lychee, apricot or plum on top gets "(stone in)" in a tip, or is pitted; validate.py WARNs otherwise.
 
 ### Quick Tips (Section 4)
 - [ ] **E55 Not exactly 3 tips, too long, or repeated** (auto). Three tips, up to about 80 characters, each unique in the post.
@@ -158,6 +162,7 @@ Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - p
 - [ ] **E107 No ask to save, send or answer** (auto). A save line that also asks to send or share ("send it to the friend who always brings dessert"), and one question.
 - [ ] **E108 A caption tip says more or less than its card** (look). Write each caption tip from the card's own step or tip, keeping its alternatives and hedges ("can stop", "or simmer fresh purée first"); read it against the card and the photo before checking.
 - [ ] **E109 Posting steps say what, not how** (auto). Write posting steps from what the person sees on the phone - pictures in pick order, the numbers and titles printed on the slides - never from file names. POSTING.md and alt_text.txt are generated by tools/caption.py in pick order ("Pick N - what it shows"); improve the template, not one post's copy (rounds 7-9).
+- [ ] **E137 A short name that drops a flavour** (auto). When the short name drops part of the flavour, give the recipe a `caption_name` (no width limit) for the caption list; keep `short` for the grid.
 
 ### Review loop (Section 7)
 - [ ] **E110 A passed post changed without a confirmation review** (rule). After any change to a passed post, run a confirmation review (round N+1). Proposed exception, awaiting Albert's OK - a reviewer's own MINOR fix applied word for word, with tests and precheck PASS.
@@ -178,6 +183,7 @@ Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - p
 - [ ] **E127 A Python dict key used twice** (rule). Distinct keys; a test renders every theme.
 - [ ] **E128 A tool rewrites a file with no change in its data** (auto). Tools write a file only when its data changed, in the file's own format; never run a writing command on the post while a review of it is running (read-only checks are fine).
 - [ ] **E129 A dollar sign before a digit in SKILL.md** (tool). Write amounts in SKILL.md as "one US dollar" or "USD 0.20"; a test fails on any dollar sign before a digit.
+- [ ] **E138 The speck scan switched off by vanilla extract** (tool). Only vanilla bean, seeds, paste or pod skip the scan (`skips_scan`).
 
 ## The catalogue
 
@@ -190,10 +196,10 @@ Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - p
 | E10 | ingredients | Something on top is in no list line | The photo or a tip shows a topping (cocoa dust, a chocolate plaque, matcha dust, a sauce dollop) that no line lists, so the cook neither buys nor makes it. The most common MAJOR of round 1. | pannacotta r1#1, pannacotta r1#3, pannacotta r1#4, pannacotta r1#19, pannacotta r3#5, pannacotta r1#6 | MAJOR | auto + look: `no garnish: no` | 2_ingredients.md 2.4 |
 | E11 | ingredients | One ingredient, different names across cards | "Heavy cream (35%)" on one card, "Cream, warm" or "Heavy cream" on another; the post looks careless and a cook wonders if they differ. | pannacotta r1#16, pannacotta r2#8 | MINOR | auto: `one ingredient, several names` | 2_ingredients.md 2.4 |
 | E12 | ingredients | Two names for one ingredient on one card | The list says "Vanilla bean" and the method "vanilla pod"; the list says "shavings" and the tip "curls". | pannacotta r2#8, pannacotta r3#11 | MINOR | auto + look: `two names for one ingredient` | 4_method.md 4.1 |
-| E13 | ingredients | Preparation missing or written two ways | Chocolate stirred in whole (not "chopped") melts unevenly; one card says "purée, sieved" and another sieves in a tip only. | pannacotta r1#17, pannacotta r2#3, pannacotta r3#12 | MINOR | auto + look: `but its list line does not say ', sieved'` | 2_ingredients.md 2.1 |
+| E13 | ingredients | Preparation missing or written two ways | Chocolate stirred in whole (not "chopped") melts unevenly; one card says "purée, sieved" and another sieves in a tip only. | pannacotta r1#17, pannacotta r2#3, pannacotta r3#12, mousse r1#12 | MINOR | auto + look: `but its list line does not say ', sieved'` | 2_ingredients.md 2.1 |
 | E14 | ingredients | The same word starts two lines of one list | "Blueberries 150 g" and "Blueberries, mint - to finish" in one list read as a repeat. | pannacotta r4#9 | MINOR | auto: `starts two lines of the` | 2_ingredients.md 2.1 |
 | E15 | ingredients | Specification brackets missing | Without fat %, cocoa %, bloom strength or "100%" paste the result changes from country to country. | pannacotta r1#16 | MINOR | look | 2_ingredients.md 2.1 |
-| E16 | ingredients | A listed item is never used | An ingredient in the list that no step or tip mentions; the cook has it left over and wonders. | build | build | auto: `not mentioned in the method or tips` | 2_ingredients.md 2.4 |
+| E16 | ingredients | A listed item is never used | An ingredient in the list that no step or tip mentions; the cook has it left over and wonders. | build, mousse r1#13 | MINOR | auto: `not mentioned in the method or tips` | 2_ingredients.md 2.4 |
 | E17 | ingredients | List longer than the card holds | More than 6 base lines or 4 sauce lines, or names over about 24 characters, overflow the layout. | build | build | auto: `(max 6)` | 2_ingredients.md 2.3 |
 | E18 | ingredients | A purée the cook makes has no fruit amount | "Raspberry purée, sieved 150 g" with no word on how much fruit to blend; a cook shopping from the card buys too little. | pannacotta r4#8 | MINOR | auto: `how much fruit to blend` | 2_ingredients.md 2.4 |
 | E19 | ingredients | Too little fruit for the sieve's loss | 180 g raspberries gives about 125 g sieved purée, not the 150 g the card needs (seeds take 20-35%). | pannacotta r5#1 | MINOR | auto: `g sieved purée` | 3_quantities.md 3.4 |
@@ -208,10 +214,10 @@ Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - p
 | E28 | quantities | °C without °F | US cooks need °F. | build | build | auto: `°C without °F` | 3_quantities.md 3.1 |
 | E29 | quantities | Quantity in the wrong format | "1/2", "approx", ranges and mixed units break the layout and the US tool. | build | build | auto: `quantity format` | 3_quantities.md 3.1 |
 | E30 | quantities | A fixed garnish has no count | "to finish" used for a garnish with a set number (24 beans, 4 shards each) without saying how many. | pannacotta r2#7, pannacotta r4#1 | MINOR | look | 3_quantities.md 3.1 |
-| E31 | quantities | A yield or count stated from memory | "60 g is about two shots" when the card needs 120 g; "about 5 passion fruit" for 120 g of pulp (it takes 6-8). | pannacotta r1#18, pannacotta r2#13 | MINOR | look | 3_quantities.md 3.2 |
+| E31 | quantities | A yield or count stated from memory | "60 g is about two shots" when the card needs 120 g; "about 5 passion fruit" for 120 g of pulp (it takes 6-8). | pannacotta r1#18, pannacotta r2#13, mousse r1#11 | MINOR | look | 3_quantities.md 3.2 |
 | E32 | quantities | Unknown ingredient converted silently | A density guess gives a wrong US amount nobody notices. | build | build | auto: `raise KeyError` / test `test_unknown_ingredient_has_no_silent_conversion` | 3_quantities.md 3.7 |
 | E40 | method | Hot caramel with no spitting warning | Liquid into hot caramel spits and can burn; the warning must be on the card (safety). | pannacotta r1#7 | MAJOR | auto: `hot caramel without` | 4_method.md 4.3 |
-| E41 | method | A warm or hot ingredient with no heating cue | "Pour the hot cream" when no step heats it; cold cream or cooled espresso into caramel seizes and spits more. | pannacotta r1#13, pannacotta r2#4, pannacotta r3#3 | MINOR | auto + look: `heating cue` | 4_method.md 4.1 |
+| E41 | method | A warm or hot ingredient with no heating cue | "Pour the hot cream" when no step heats it; cold cream or cooled espresso into caramel seizes and spits more. | pannacotta r1#13, pannacotta r2#4, pannacotta r3#3, mousse r1#8 | MINOR | auto + look: `heating cue` | 4_method.md 4.1 |
 | E42 | method | Fruit purée into the hot base | Acid fruit into very hot cream can split it and weakens the gelatin. | pannacotta r1#8 | MAJOR | auto: `purée into the hot base with no cooling` | 4_method.md 4.2 |
 | E43 | method | A cooling with no time | "cool" or "cool a little" leaves the cook guessing. | pannacotta r1#14 | MINOR | auto: `with no time` | 4_method.md 4.1 |
 | E44 | method | Hot sauce meets the panna cotta | A hot sauce melts the turned-out panna cotta; cooling written before the last addition leaves it hot. | pannacotta r2#5, pannacotta r3#2 | MINOR | auto: `hot sauce with no cooling time` | 4_method.md 4.1 |
@@ -220,35 +226,35 @@ Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - p
 | E47 | method | A flavouring not fully used | A split vanilla pod heated and strained keeps its seeds; the photo shows seed flecks the method never gets. | pannacotta r1#10 | MINOR | look | 4_method.md 4.1 |
 | E48 | method | A tip contradicts a step | "Keep matcha under 85 °C" beside a step heating to 80-85 °C; "keeps its dome shape" when no dome is made. | pannacotta r1#12, pannacotta r2#2 | MINOR | look | 4_method.md 4.4 |
 | E49 | method | A tip about an ingredient that is not on the card | "Lemon keeps the lilac colour" when the lilac base has no lemon (copied from another card). | pannacotta r1#9 | MAJOR | look | 4_method.md 4.4 |
-| E50 | method | The same action in different words | Step 4 and the 80-85 °C step must read the same on every card; servings must match the moulds. | pannacotta r1#12 | MINOR | auto + look: `(moulds/portions) to match` | 4_method.md 4.2 |
+| E50 | method | The same action in different words | Step 4 and the 80-85 °C step must read the same on every card; servings must match the moulds. | pannacotta r1#12, mousse r1#8, mousse r1#20 | MINOR | auto + look: `(moulds/portions) to match` | 4_method.md 4.2 |
 | E51 | method | A shape word the photos do not show | "Dome moulds" while every photo shows a flat-topped pudding shape; a cook buys the wrong moulds. | pannacotta r1#21, pannacotta r2#2, pannacotta r2#15 | MINOR | look | 4_method.md 4.2 |
-| E52 | method | Melting with no gentle cue or setting time | White chocolate scorches easily; untempered shards stay bendy without a chill time. | pannacotta r2#14 | MINOR | look | 4_method.md 4.3 |
+| E52 | method | Melting with no gentle cue or setting time | White chocolate scorches easily; untempered shards stay bendy without a chill time. | pannacotta r2#14, mousse r1#7 | MINOR | look | 4_method.md 4.3 |
 | E53 | method | Gelatin sheet conversion incomplete | Sheet users add the measured water too and soften the set. | pannacotta r1#11 | MINOR | look | 3_quantities.md 3.5 |
 | E54 | method | Not exactly 5 steps, or a step too long | The layout holds five steps of two or three lines. | build | build | auto: `must be 5` | 4_method.md 4.1 |
-| E55 | tips | Not exactly 3 tips, too long, or repeated | The panel holds three one-line tips; repeats across cards look lazy. | build | build | auto: `same tip on cards` | 4_method.md 4.4 |
-| E56 | tips | The tip cannot make the garnish in the photo | The tip says "run a peeler along a bar" and the photo shows tempered loops or big shards. The most frequent MAJOR (rounds 1, 2 and 3). | pannacotta r1#4, pannacotta r2#1, pannacotta r3#1, pannacotta r4#2 | MAJOR | look | 4_method.md 4.4 |
+| E55 | tips | Not exactly 3 tips, too long, or repeated | The panel holds three one-line tips; repeats across cards look lazy. | build, mousse r1#19 | MINOR | auto: `same tip on cards` | 4_method.md 4.4 |
+| E56 | tips | The tip cannot make the garnish in the photo | The tip says "run a peeler along a bar" and the photo shows tempered loops or big shards. The most frequent MAJOR (rounds 1, 2 and 3). | pannacotta r1#4, pannacotta r2#1, pannacotta r3#1, pannacotta r4#2, mousse r1#1, mousse r1#7, mousse r1#9, mousse r1#14, mousse r1#17 | MAJOR | look | 4_method.md 4.4 |
 | E57 | tips | A tip is unclear about which component it means | "keep a pinch back" in a tip about mixing the base, when the pinch comes from the sauce. | pannacotta r4#3 | MINOR | look | 4_method.md 4.4 |
 | E58 | method | Raw or lightly cooked egg | Raw egg (classic tiramisu, mousse) can carry salmonella; risky for pregnant, young, old and ill readers. | build | build | auto: `raw egg: say 'pasteurised'` | 4_method.md 4.3 |
 | E59 | ingredients | Alcohol with no swap or note | Rum, Marsala or liqueur in a recipe many readers make for children or avoid for faith or health reasons. | build | build | auto: `contains alcohol` | 2_ingredients.md 2.5 |
-| E60 | imagery | Garnish count in the photo differs from the tip | 5 beans in the photo, 3 in the tip. | pannacotta r1#2 | MAJOR | look | 5_imagery.md 5.6 |
-| E61 | imagery | The garnish reads as something else at 2x | Coffee beans as truffles or mini-eggs, coconut as rice or noodles, zest as chives, pistachios as candy, a white chocolate shard as a cheese wedge, roasted beans when the card says chocolate-coated. | pannacotta r1#2, pannacotta r1#5, pannacotta r2#6, pannacotta r2#9, pannacotta r3#4, pannacotta r3#6, pannacotta r3#9, pannacotta r4#2, pannacotta r4#5 | MAJOR | look | 5_imagery.md 5.5 |
-| E62 | imagery | Specks carried from the base image | Tiny dark specks on the base image appear in every flavour edited from it (found in 4 of 5 rounds). | pannacotta r1#20, pannacotta r2#11, pannacotta r3#8, pannacotta r4#2 | MINOR | tool: `BASE FAIL: retouch` / test `test_three_specks_are_found_at_the_known_places` | 5_imagery.md 5.5 |
+| E60 | imagery | Garnish count in the photo differs from the tip | 5 beans in the photo, 3 in the tip. | pannacotta r1#2, mousse r1#13 | MAJOR | look | 5_imagery.md 5.6 |
+| E61 | imagery | The garnish reads as something else at 2x | Coffee beans as truffles or mini-eggs, coconut as rice or noodles, zest as chives, pistachios as candy, a white chocolate shard as a cheese wedge, roasted beans when the card says chocolate-coated. | pannacotta r1#2, pannacotta r1#5, pannacotta r2#6, pannacotta r2#9, pannacotta r3#4, pannacotta r3#6, pannacotta r3#9, pannacotta r4#2, pannacotta r4#5, mousse r1#1 | MAJOR | look | 5_imagery.md 5.5 |
+| E62 | imagery | Specks carried from the base image | Tiny dark specks on the base image appear in every flavour edited from it (found in 4 of 5 rounds). | pannacotta r1#20, pannacotta r2#11, pannacotta r3#8, pannacotta r4#2, mousse r1#2 | MINOR | tool: `BASE FAIL: retouch` / test `test_three_specks_are_found_at_the_known_places` | 5_imagery.md 5.5 |
 | E63 | imagery | Garnish too big for the top | Beans a third of the top's width read as truffles or eggs. | pannacotta r2#6, pannacotta r3#7, pannacotta r4#6 | MINOR | look | 5_imagery.md 5.5 |
 | E64 | imagery | Marks that look like writing | Embossed squiggles or glyphs on a shard read as a logo or text (house rule - no text in photos). | pannacotta r1#22, pannacotta r2#10 | MINOR | look | 5_imagery.md 5.6 |
 | E65 | imagery | More garnish than the list gives | A heaped mound when the list gives a few grams a portion. | pannacotta r1#23 | MINOR | look | 5_imagery.md 5.3 |
 | E66 | imagery | A detail suggests an allergen the recipe does not have | Pale seed-like flecks on a caramel shard read as sesame or nut brittle. | pannacotta r3#10, pannacotta r4#7 | MINOR | look | 5_imagery.md 5.6 |
-| E67 | imagery | Stray crumbs or objects in the frame | A crumb on the tabletop, a spoon, a hand, a camera. | pannacotta r4#7 | MINOR | look | 5_imagery.md 5.6 |
+| E67 | imagery | Stray crumbs or objects in the frame | A crumb on the tabletop, a spoon, a hand, a camera. | pannacotta r4#7, mousse r1#17 | MINOR | look | 5_imagery.md 5.6 |
 | E68 | imagery | Dusting runs down the sides | A sifted pinch shows as a thick crust over the top and dots down the sides. | pannacotta r1#3, pannacotta r2#10, pannacotta r3#6, pannacotta r4#4 | MAJOR | look | 5_imagery.md 5.5 |
-| E69 | imagery | Tall garnish clipped on the closing slide | The thumbnail crop cuts off a tall garnish. | pannacotta r1#24 | MINOR | look | 6_content_file.md |
-| E70 | imagery | Photo source not recorded | Nobody can reproduce or retake a photo whose job, seed and prompt are unknown. | build | build | rule | 5_imagery.md 5.7 |
+| E69 | imagery | Tall garnish clipped on the closing slide | The thumbnail crop cuts off a tall garnish. | pannacotta r1#24, mousse r1#18 | MINOR | look | 6_content_file.md |
+| E70 | imagery | Photo source not recorded | Nobody can reproduce or retake a photo whose job, seed and prompt are unknown. | build, mousse r1#2 | MINOR | rule | 5_imagery.md 5.7 |
 | E75 | prompts | Negations backfire | "not crossed" gave crossed vanilla pods; "no specks" can add specks. | build | build | rule | 5_imagery.md 5.5 |
 | E76 | prompts | Camera words put cameras in the picture | Lens or camera names in a prompt drew cameras on the table. | build | build | rule | 5_imagery.md 5.5 |
 | E77 | prompts | "Spoonful" adds a spoon | Covers must show no spoon (DECISIONS); "a spoonful of" drew one. | build | build | rule | 5_imagery.md 5.5 |
 | E78 | prompts | Chopped nuts come out as peas or candy | "chopped pistachios" gave peas, then glossy candy blocks. | build, pannacotta r3#9 | MINOR | rule | 5_imagery.md 5.5 |
 | E79 | prompts | Editing every flavour from the vanilla master | Vanilla seed specks and the vanilla garnish carry into every other flavour. | build, pannacotta r1#20, pannacotta r2#11 | MINOR | rule | 5_imagery.md 5.5 |
-| E80 | prompts | Unnatural colour | Neon greens and pinks look fake. | build | build | rule | 5_imagery.md 5.5 |
+| E80 | prompts | Unnatural colour | Neon greens and pinks look fake. | build, mousse r1#16 | MINOR | rule | 5_imagery.md 5.5 |
 | E85 | layout | Text overflows its box | Clipped text on a slide. | build | build | precheck: `STILL OVERFLOWS` | 6_content_file.md |
-| E86 | layout | A number and its unit split across lines | "80–85" on one line and "°C" on the next. | build | build | rule | README.md |
+| E86 | layout | A number and its unit split across lines | "80–85" on one line and "°C" on the next. | build, mousse r1#4 | MINOR | rule | README.md |
 | E87 | layout | Old-style numerals | Playfair's default old-style figures look uneven in quantities. | build | build | rule | README.md |
 | E88 | layout | Rows squeezed after a layout change | Adding the UK / US header shrank the ingredient rows. | build | build | rule | README.md |
 | E89 | layout | Title, short name or tagline too long | Long titles wrap badly; the closing slide uses the short name. | build | build | auto: `chars (aim <=` | 6_content_file.md |
@@ -256,23 +262,23 @@ Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - p
 | E91 | layout | A photo file is missing | The slide renders without its photo, or the render stops. | build | build | auto: `photo not found` | 6_content_file.md |
 | E92 | layout | The cover's count differs from the cards | "10" on the cover with 9 cards in the post. | build | build | auto: `recipes` | 6_content_file.md |
 | E93 | layout | A warning nobody read passes the gate | validate.py warnings did not stop precheck, so a real problem could pass as "only a warning". | build | build | auto: `unaccepted warning` / test `test_precheck_fails_an_unaccepted_warning` | 7_review.md |
-| E95 | copy | Tagline repeats a word or promises a topping not shown | "Tropical coconut with toasted coconut and lime" - "coconut" twice, and "with lime" reads as a topping. | pannacotta r4#10 | MINOR | auto + look: `tagline repeats the word` | 6_content_file.md |
+| E95 | copy | Tagline repeats a word or promises a topping not shown | "Tropical coconut with toasted coconut and lime" - "coconut" twice, and "with lime" reads as a topping. | pannacotta r4#10, mousse r1#5, mousse r1#6 | MINOR | auto + look: `tagline repeats the word` | 6_content_file.md |
 | E96 | copy | A name promises what the photo cannot show | "Wild Blueberry" when the photo shows cultivated-size berries. | pannacotta r2#12 | MINOR | look | 1_recipe_concept.md |
 | E97 | copy | The same tagline on two cards | Looks copied. | build | build | auto: `repeated` | 6_content_file.md |
 | E100 | caption | Allergens missing or wrong | Milk, nuts (pistachio), soy lecithin in chocolate, egg, gluten, alcohol, caffeine, and gelatin (not vegetarian) must be stated exactly - no more, no less (E66). | build, pannacotta r7#1, pannacotta r7#2 | MAJOR | auto: `gelatin in the recipes but the caption` / test `test_allergen_line_is_built_from_the_cards` | 8_caption.md |
 | E101 | caption | AI label off | Photorealistic AI images must carry Instagram's AI label (rule from 2 Dec 2026); posts without it lose recommendations. | build, pannacotta r7#8 | MINOR | auto + look: `AI label: ON` / test `test_posting_checklist_has_the_ai_label` | 8_caption.md |
 | E102 | caption | More than 5 hashtags, or badly formed ones | Instagram allows 5 since Dec 2025 (counting tags anywhere in the caption); capitals and repeats waste them. | build, pannacotta r7#4 | MINOR | auto: `hashtags (Instagram allows` | 8_caption.md |
-| E103 | caption | Alt text missing, too long or wrong | Every slide needs alt text that a screen-reader user can rely on; the app's limit is unpublished, so long text risks a cut. | build, pannacotta r7#5, pannacotta r7#7, pannacotta r8#4, pannacotta r9#2 | MINOR | auto + look: `no alt text for` | 8_caption.md |
+| E103 | caption | Alt text missing, too long or wrong | Every slide needs alt text that a screen-reader user can rely on; the app's limit is unpublished, so long text risks a cut. | build, pannacotta r7#5, pannacotta r7#7, pannacotta r8#4, pannacotta r9#2, mousse r1#13 | MINOR | auto + look: `no alt text for` | 8_caption.md |
 | E104 | caption | Caption longer than Instagram allows | Instagram cuts captions at 2,200 characters. | build | build | auto: `characters (max` | 8_caption.md |
 | E105 | caption | Hook that hides the dish or runs past the fold | Only about 125 characters show before "more", and people search by dish name; a vague first line wastes both. A flavour list typed by hand can drift from the slides. | build | build | auto: `show before 'more'` / test `test_flavour_list_matches_the_cards` | 8_caption.md |
 | E106 | caption | A claim the post cannot back | "Healthy", "foolproof", "kitchen-tested", "gluten-free" - nothing here has been tested or analysed, and diet claims carry legal and allergy risk. | build | build | auto: `claim the post cannot back` | 8_caption.md |
 | E107 | caption | No ask to save, send or answer | Saves and sends are among Instagram's strongest ranking signals (Mosseri, Jan 2025); a caption that does not ask for them leaves reach on the table. | build | build | auto: `saves and sends drive reach` | 8_caption.md |
-| E108 | caption | A caption tip says more or less than its card | "Use tinned mango: fresh mango stops gelatin" when the card allows simmered fresh purée and tops it with fresh mango cubes; a cook reads "never use fresh mango" and the photo seems to break the rule. | pannacotta r7#3 | MINOR | look | 8_caption.md |
+| E108 | caption | A caption tip says more or less than its card | "Use tinned mango: fresh mango stops gelatin" when the card allows simmered fresh purée and tops it with fresh mango cubes; a cook reads "never use fresh mango" and the photo seems to break the rule. | pannacotta r7#3, mousse r1#15 | MINOR | look | 8_caption.md |
 | E109 | caption | Posting steps say what, not how | "Select the slides in order; keep them 3:4" did not say how to get the files onto the phone, how to pick them in order from thumbnails, how to avoid the 4:5 crop, or where the AI label switch is. | pannacotta r7#6, pannacotta r8#1, pannacotta r8#2, pannacotta r8#3, pannacotta r9#1, pannacotta r9#2, pannacotta r9#3, pannacotta r10#1 | MINOR | auto: `check the preview is 3:4` / test `test_posting_steps_say_how` | 8_caption.md |
 | E110 | review | A passed post changed without a confirmation review | Nothing may reach Albert unchecked (D15). | build | build | rule | 7_review.md |
 | E111 | review | A fix brings an old fault back | Giving the white chocolate its own line dropped the matcha dust line that round 1 had fixed. | pannacotta r3#5 | MINOR | rule | 7_review.md |
 | E112 | review | A review stopped without its report | An interrupted reviewer writes nothing; the gate is not met. | build | build | rule | 7_review.md |
-| E113 | review | Docs out of step with the card | The dish brief said 3 beans when the card said 4; a reference still said coconut flakes 60 g a cup. | pannacotta r2#15 | MINOR | rule | 7_review.md |
+| E113 | review | Docs out of step with the card | The dish brief said 3 beans when the card said 4; a reference still said coconut flakes 60 g a cup. | pannacotta r2#15, mousse r1#22 | MINOR | rule | 7_review.md |
 | E114 | review | Superseded advice left in the instructions | A doc still recommended peeler shavings, lime zest wisps and "no specks" after reviews proved them wrong; the next agent would repeat the mistake. | build | build | tool: `SUPERSEDED` / test `test_no_superseded_advice_in_the_instructions` | 7_review.md |
 | E115 | review | A question for Albert left unanswered in a report | Reviews twice said "ask Albert" (dome vs pudding shape; accepting photo polish) and no answer was recorded, so every new agent meets the same open point. | pannacotta r1#21, pannacotta r2#15 | MINOR | rule | HANDOVER.md |
 | E120 | process | A GPU job fails on a missing dependency | The first Hugging Face job failed on jinja2 < 3.1.6. | build | build | rule | README.md |
@@ -287,6 +293,11 @@ Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - p
 | E129 | process | A dollar sign before a digit in SKILL.md | The skill tool replaces "$1", "$2" ... with the words the user typed; "GPU runs up to $1 go ahead" was shown as "up to post: go ahead" when Albert asked for the mousse post. | build | build | tool: `SKILL_DOLLAR` / test `test_skill_md_has_no_dollar_digit` | skill/SKILL.md |
 | E130 | quantities | A card with nothing to set it | A mousse (or any set dessert) card whose gelatin line was dropped, with no other setting agent named, never sets in the glass. | build | build | auto: `nothing sets this card` | 3_quantities.md 3.4 |
 | E131 | imagery | A corrupted frame from the edit job | Every seed-0 edit from the mousse glass base (9 of 9) came out with its whole background turned into blocky colour noise; seeds 1 and 2 of the same job were clean. | build | build | tool: `CORRUPTED` / test `test_corrupted_background_is_flagged_and_a_clean_one_passes` | 5_imagery.md 5.5 |
-| E132 | imagery | Dots in the mousse that read as seeds | "Fine velvety texture" and "perfectly even colour" gave dark dots all over the mousse against the glass on 7 of 9 flavours; they read as seeds or chia, which the sieved recipes do not have. | build | build | look | 5_imagery.md 5.5 |
+| E132 | imagery | Dots in the mousse that read as seeds | "Fine velvety texture" and "perfectly even colour" gave dark dots all over the mousse against the glass on 7 of 9 flavours; they read as seeds or chia, which the sieved recipes do not have. | build, mousse r1#1, mousse r1#2 | MAJOR | look | 5_imagery.md 5.5 |
 | E133 | imagery | Nuts in their shells when the card says kernels | "Halved natural roasted pistachio kernels" gave whole pistachios in their shells (3 of 3 seeds); the card says halve the shelled nuts. | build | build | look | 5_imagery.md 5.5a |
 | E134 | imagery | A garnish that copies a brand's design | "Chocolate sandwich cookie" gave a cookie with a famous brand's embossed pattern; a brand's product design must not appear in the photos (and the card names no brand). | build | build | look | 5_imagery.md 5.5a |
+| E135 | quantities | A US measure far from its gram amount | 5 g gelatin came out as "1½ tsp" (13% short) and 5 g vanilla extract as "1 tsp" (16% short), because the spoon steps had no 1¼ or 1¾ tsp; 4 g and 5 g gelatin got the same US amount. | mousse r1#3 | MINOR | auto: `converts within 10%` | 3_quantities.md 3.2 |
+| E136 | ingredients | A base ingredient listed only under "To finish" | Half the flaky salt goes into the caramel in step 2, but its only line sat under "To finish"; a cook setting out the base from the list misses it. | mousse r1#10 | MINOR | look | 2_ingredients.md 2.2 |
+| E137 | caption | A short name that drops a flavour | The caption's flavour list and the closing grid said "White Chocolate" for "White Chocolate & Raspberry", because `short` is capped at 18 characters for the grid. | mousse r1#21 | MINOR | auto: `caption_name` / test `test_caption_name_is_used_in_the_flavour_list` | 8_caption.md |
+| E138 | process | The speck scan switched off by vanilla extract | photo_check skipped every card whose base named "vanilla", so vanilla extract (which leaves no specks) turned the scan off on the cookies card, the one with the dot problem. | mousse r1#23 | MINOR | tool: `vanilla (bean|seed|paste|pod)` / test `test_vanilla_extract_does_not_skip_the_scan` | 5_imagery.md 5.6 |
+| E139 | method | A whole stone fruit on top with no word on its stone | Every cherry on the cherry card was pitted except the fresh one on top, which keeps its stone; nothing said so. | mousse r1#24 | MINOR | auto: `keeps its stone` | 4_method.md |

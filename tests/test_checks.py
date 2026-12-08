@@ -69,6 +69,9 @@ def test_checker_catches(eid, fault, change, expect, tmp_path):
 
 
 WARNS = [
+    ('E135', 'a US measure far from its spoon', lambda c: c['recipes'][0]['sauce'][3].__setitem__(1, '1 g'), 'converts within 10%'),
+    ('E139', 'a whole cherry on top with no word on its stone',
+     lambda c: c['recipes'][1]['sauce'].append(['Fresh cherries, stems on', 'to finish', 'to finish']), 'keeps its stone'),
     ('E43', 'cool with no time', lambda c: c['recipes'][2]['method'].__setitem__(4, 'For the sauce, whisk the paste and milk; cool.'), 'no time'),
     ('E45', 'no Do not boil', lambda c: c['recipes'][2]['method'].__setitem__(1, 'Heat the cream, milk and sugar to 80–85 °C (176–185 °F).'), 'Do not boil'),
     ('E11', 'two names', lambda c: c['recipes'][1]['sauce'][1].__setitem__(0, 'Heavy cream'), 'several names'),
@@ -166,3 +169,28 @@ def test_alcohol_is_matched_as_a_whole_word():
     for n in ('Coffee liqueurs', 'Red wines', 'Kahlúa', "Bailey's"):
         assert validate.has_alcohol(n), n
     assert not validate.has_alcohol('Brandy snaps')
+
+
+def test_vanilla_extract_does_not_skip_the_scan():   # E138
+    sys.path.insert(0, str(ROOT / 'tools'))
+    from photo_check import skips_scan
+    assert skips_scan({'base': [['Vanilla bean, split', '1', '1']]})
+    assert skips_scan({'base': [['Vanilla bean paste', '5 g', '1 tsp']]})
+    assert not skips_scan({'base': [['Vanilla extract', '4 g', '1 tsp']]})
+
+
+def test_despeckle_removes_dots_and_keeps_an_edge():   # E132 (retouch aid)
+    import cv2
+    import numpy as np
+    sys.path.insert(0, str(ROOT / 'tools'))
+    from retouch import despeckle_mask, retouch
+    img = np.full((300, 300, 3), (120, 190, 235), np.uint8)          # smooth mango-coloured area (BGR)
+    img[:, 200:] = (240, 240, 240)                                    # a hard edge (glass)
+    dots = [(40, 40), (90, 120), (150, 60), (60, 220), (170, 170)]
+    for x, y in dots:
+        cv2.circle(img, (x, y), 1, (60, 90, 120), -1)
+    mask, _ = despeckle_mask(img, (0, 0, 300, 300), 10)
+    out, _, _ = retouch(img, extra_mask=mask)
+    for x, y in dots:
+        assert abs(int(out[y, x, 1]) - 190) < 15
+    assert (mask[:, 195:205] == 0).all()                              # the edge is not touched

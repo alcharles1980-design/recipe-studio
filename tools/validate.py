@@ -128,7 +128,10 @@ def check(path):
                 say('FAIL', w, f"no US measure for {name} (run: python tools/us_measures.py fill FILE)")
             else:
                 try:
-                    want = us_measure(name, q)[0]
+                    want, err = us_measure(name, q)
+                    if err > 0.10:
+                        say('WARN', w, f"US measure for {name} ({q} = {want}) is {err * 100:.0f}% off: "
+                                       f"choose a UK amount that converts within 10%")
                     if want != item[2]:
                         say('WARN', w, f"US measure for {name}: '{item[2]}', tool gives '{want}'")
                 except KeyError as e:
@@ -238,6 +241,10 @@ def check(path):
             items = [x[0].lower() for x in base + sauce if m.group(1) in x[0].lower()]
             if items and not any('sieved' in i for i in items):
                 say('WARN', w, f"a step or tip sieves the {m.group(1)}, but its list line does not say ', sieved'")
+        for x in sauce:
+            if x[1] == 'to finish' and re.search(r'cherr|olive|\bdates?\b|lychee|apricot|plum', x[0].lower()) \
+                    and 'pitted' not in x[0].lower() and not re.search(r'stone|pitted', ' '.join(method + notes).lower()):
+                say('WARN', w, f"'{x[0]}' on top keeps its stone: say so in a tip (stone in) or pit it (E139)")
         if not any(x[1] == 'to finish' for x in sauce) and not any('top' in t.lower() for t in notes):
             say('WARN', w, 'no garnish: no "to finish" line and no tip says what goes on top')
         base2 = [(x[0], x[1]) for x in base]

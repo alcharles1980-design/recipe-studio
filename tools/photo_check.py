@@ -12,6 +12,7 @@ so the hard gate is on that base; on finished photos the scan is an aid (dusted 
 Retouch with OpenCV inpaint (see skill/references/5_imagery.md 5.5) and run again.
 """
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -79,6 +80,11 @@ def background_noise(img):
     return float(patch.std(axis=(0, 1)).mean())
 
 
+def skips_scan(recipe):
+    """Vanilla bean, seeds or paste leave real specks, so the scan skips those cards; vanilla extract does not (E138)."""
+    return any(re.search(r'vanilla (bean|seed|paste|pod)', x[0].lower()) for x in recipe['base'])
+
+
 def main(argv):
     if len(argv) < 2 or argv[0] not in ('base', 'post', 'edits'):
         print(__doc__)
@@ -106,7 +112,7 @@ def main(argv):
     photos = ROOT / c['photos']
     items, report = [], {}
     for r in c['recipes']:
-        if any('vanilla' in x[0].lower() for x in r['base']):
+        if skips_scan(r):
             report[r['n']] = 'skipped (vanilla: specks expected)'
             continue
         img = cv2.imread(str(photos / r['photo']))

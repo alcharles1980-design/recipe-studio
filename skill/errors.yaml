@@ -105,7 +105,7 @@
     ("White chocolate, chopped" fits).
   check: auto+review
   rule: "but its list line does not say ', sieved'"
-  seen: [pannacotta r1#17, pannacotta r2#3, pannacotta r3#12]
+  seen: [pannacotta r1#17, pannacotta r2#3, pannacotta r3#12, mousse r1#12]
   ref: 2_ingredients.md 2.1
 - id: E14
   stage: ingredients
@@ -131,7 +131,7 @@
   prevent: Tick every list line against a step or tip when writing the method.
   check: auto
   rule: not mentioned in the method or tips
-  seen: [build]
+  seen: [build, mousse r1#13]
   ref: 2_ingredients.md 2.4
 - id: E17
   stage: ingredients
@@ -269,7 +269,7 @@
     6-8).'
   prevent: Every "about N fruit / shots / lemons" is checked against a source and the figure recorded in the dish brief.
   check: review
-  seen: [pannacotta r1#18, pannacotta r2#13]
+  seen: [pannacotta r1#18, pannacotta r2#13, mousse r1#11]
   ref: 3_quantities.md 3.2
 - id: E32
   stage: quantities
@@ -299,7 +299,7 @@
   prevent: 'Every liquid that must be hot says how ("steaming"), in the step where it is used ("both steaming").'
   check: auto+review
   rule: heating cue
-  seen: [pannacotta r1#13, pannacotta r2#4, pannacotta r3#3]
+  seen: [pannacotta r1#13, pannacotta r2#4, pannacotta r3#3, mousse r1#8]
   ref: 4_method.md 4.1
 - id: E42
   stage: method
@@ -377,7 +377,7 @@
   prevent: Copy the standard skeleton (4_method 4.2) for steps 1-4.
   check: auto+review
   rule: (moulds/portions) to match
-  seen: [pannacotta r1#12]
+  seen: [pannacotta r1#12, mousse r1#8, mousse r1#20]
   ref: 4_method.md 4.2
 - id: E51
   stage: method
@@ -393,7 +393,7 @@
   what: White chocolate scorches easily; untempered shards stay bendy without a chill time.
   prevent: '"Spread gently melted white chocolate thin on paper; chill 10 minutes, snap."'
   check: review
-  seen: [pannacotta r2#14]
+  seen: [pannacotta r2#14, mousse r1#7]
   ref: 4_method.md 4.3
 - id: E53
   stage: method
@@ -421,7 +421,7 @@
   prevent: Three tips, up to about 80 characters, each unique in the post.
   check: auto
   rule: same tip on cards
-  seen: [build]
+  seen: [build, mousse r1#19]
   ref: 4_method.md 4.4
 - id: E56
   stage: tips
@@ -431,7 +431,8 @@
   prevent: Choose the photo first, then write the garnish line and tip from what it shows; if the card's method is
     fixed, retake the photo instead. Never leave them disagreeing.
   check: review
-  seen: [pannacotta r1#4, pannacotta r2#1, pannacotta r3#1, pannacotta r4#2]
+  seen: [pannacotta r1#4, pannacotta r2#1, pannacotta r3#1, pannacotta r4#2, mousse r1#1, mousse r1#7, mousse r1#9,
+    mousse r1#14, mousse r1#17]
   ref: 4_method.md 4.4
 - id: E57
   stage: tips
@@ -469,7 +470,7 @@
   what: 5 beans in the photo, 3 in the tip.
   prevent: Put the count in the prompt in words ("exactly four ...") and count at 2x before accepting.
   check: review
-  seen: [pannacotta r1#2]
+  seen: [pannacotta r1#2, mousse r1#13]
   ref: 5_imagery.md 5.6
 - id: E61
   stage: imagery
@@ -480,7 +481,7 @@
     before picking; if 2 retakes fail, change the garnish (E01) or the words.
   check: review
   seen: [pannacotta r1#2, pannacotta r1#5, pannacotta r2#6, pannacotta r2#9, pannacotta r3#4, pannacotta r3#6,
-    pannacotta r3#9, pannacotta r4#2, pannacotta r4#5]
+    pannacotta r3#9, pannacotta r4#2, pannacotta r4#5, mousse r1#1]
   ref: 5_imagery.md 5.5
 - id: E62
   stage: imagery
@@ -491,7 +492,7 @@
   check: tool
   rule: "BASE FAIL: retouch"
   test: test_three_specks_are_found_at_the_known_places
-  seen: [pannacotta r1#20, pannacotta r2#11, pannacotta r3#8, pannacotta r4#2]
+  seen: [pannacotta r1#20, pannacotta r2#11, pannacotta r3#8, pannacotta r4#2, mousse r1#2]
   ref: 5_imagery.md 5.5
 - id: E63
   stage: imagery
@@ -531,7 +532,7 @@
   what: A crumb on the tabletop, a spoon, a hand, a camera.
   prevent: Check the whole frame at 2x, not just the dessert; inpaint small crumbs.
   check: review
-  seen: [pannacotta r4#7]
+  seen: [pannacotta r4#7, mousse r1#17]
   ref: 5_imagery.md 5.6
 - id: E68
   stage: imagery
@@ -550,7 +551,7 @@
   what: The thumbnail crop cuts off a tall garnish.
   prevent: Look at the closing slide after every photo change; keep garnish low.
   check: review
-  seen: [pannacotta r1#24]
+  seen: [pannacotta r1#24, mousse r1#18]
   ref: 6_content_file.md
 - id: E70
   stage: imagery
@@ -559,7 +560,7 @@
   prevent: Every photo copied into assets/ gets a row in assets/<dish>/SOURCES.md (job tag, image, base, retouch) and
     its spec JSON stays in jobs/.
   check: process
-  seen: [build]
+  seen: [build, mousse r1#2]
   ref: 5_imagery.md 5.7
 
 # -------------------------------------------------------------------------------------------------- prompts
@@ -609,7 +610,7 @@
   what: Neon greens and pinks look fake.
   prevent: '"soft, muted, natural ... with a perfectly smooth, even, uniform colour".'
   check: process
-  seen: [build]
+  seen: [build, mousse r1#16]
   ref: 5_imagery.md 5.5
 
 # --------------------------------------------------------------------------------------------------- layout
@@ -628,7 +629,7 @@
   what: '"80–85" on one line and "°C" on the next.'
   prevent: render.esc() keeps number+unit and °C/°F ranges together; do not bypass it.
   check: process
-  seen: [build]
+  seen: [build, mousse r1#4]
   ref: README.md
 - id: E87
   stage: layout
@@ -702,7 +703,7 @@
   prevent: Write the tagline last, from the final photo and list.
   check: auto+review
   rule: tagline repeats the word
-  seen: [pannacotta r4#10]
+  seen: [pannacotta r4#10, mousse r1#5, mousse r1#6]
   ref: 6_content_file.md
 - id: E96
   stage: copy
@@ -765,7 +766,7 @@
     card." on cards. Write it from the photo, cropped at 2x, not from the recipe.
   check: auto+review
   rule: no alt text for
-  seen: [build, pannacotta r7#5, pannacotta r7#7, pannacotta r8#4, pannacotta r9#2]
+  seen: [build, pannacotta r7#5, pannacotta r7#7, pannacotta r8#4, pannacotta r9#2, mousse r1#13]
   ref: 8_caption.md
 - id: E104
   stage: caption
@@ -819,7 +820,7 @@
   prevent: Write each caption tip from the card's own step or tip, keeping its alternatives and hedges ("can stop",
     "or simmer fresh purée first"); read it against the card and the photo before checking.
   check: review
-  seen: [pannacotta r7#3]
+  seen: [pannacotta r7#3, mousse r1#15]
   ref: 8_caption.md
 - id: E109
   stage: caption
@@ -871,7 +872,7 @@
   what: The dish brief said 3 beans when the card said 4; a reference still said coconut flakes 60 g a cup.
   prevent: Every card change updates dishes/<dish>.md in the same commit; grep the references for the old word.
   check: process
-  seen: [pannacotta r2#15]
+  seen: [pannacotta r2#15, mousse r1#22]
   ref: 7_review.md
 
 - id: E114
@@ -1016,7 +1017,7 @@
   prevent: 'Describe the mousse as "smooth and creamy against the glass like softly whipped cream, with a perfectly even
     colour"; check the sides of every glass at 2x for dots; strawberry seeds only if the card leaves them in.'
   check: review
-  seen: [build]
+  seen: [build, mousse r1#1, mousse r1#2]
   ref: 5_imagery.md 5.5
 - id: E133
   stage: imagery
@@ -1039,3 +1040,57 @@
   check: review
   seen: [build]
   ref: 5_imagery.md 5.5a
+- id: E135
+  stage: quantities
+  title: A US measure far from its gram amount
+  what: 5 g gelatin came out as "1½ tsp" (13% short) and 5 g vanilla extract as "1 tsp" (16% short), because the spoon
+    steps had no 1¼ or 1¾ tsp; 4 g and 5 g gelatin got the same US amount.
+  prevent: The spoon steps include 1¼ and 1¾ tsp. Pick UK amounts that convert within 10% (extracts by the spoon - 4 g =
+    1 tsp vanilla); validate.py WARNs on any US measure more than 10% off.
+  check: auto
+  rule: converts within 10%
+  seen: [mousse r1#3]
+  ref: 3_quantities.md 3.2
+- id: E136
+  stage: ingredients
+  title: A base ingredient listed only under "To finish"
+  what: Half the flaky salt goes into the caramel in step 2, but its only line sat under "To finish"; a cook setting out
+    the base from the list misses it.
+  prevent: An ingredient used in the base and on top is listed once with a section label that says both ("To season &
+    finish"), or gets a line in each list.
+  check: review
+  seen: [mousse r1#10]
+  ref: 2_ingredients.md 2.2
+- id: E137
+  stage: caption
+  title: A short name that drops a flavour
+  what: The caption's flavour list and the closing grid said "White Chocolate" for "White Chocolate & Raspberry",
+    because `short` is capped at 18 characters for the grid.
+  prevent: When the short name drops part of the flavour, give the recipe a `caption_name` (no width limit) for the
+    caption list; keep `short` for the grid.
+  check: auto
+  rule: caption_name
+  test: test_caption_name_is_used_in_the_flavour_list
+  seen: [mousse r1#21]
+  ref: 8_caption.md
+- id: E138
+  stage: process
+  title: The speck scan switched off by vanilla extract
+  what: photo_check skipped every card whose base named "vanilla", so vanilla extract (which leaves no specks) turned
+    the scan off on the cookies card, the one with the dot problem.
+  prevent: Only vanilla bean, seeds, paste or pod skip the scan (`skips_scan`).
+  check: tool
+  rule: vanilla (bean|seed|paste|pod)
+  test: test_vanilla_extract_does_not_skip_the_scan
+  seen: [mousse r1#23]
+  ref: 5_imagery.md 5.6
+- id: E139
+  stage: method
+  title: A whole stone fruit on top with no word on its stone
+  what: Every cherry on the cherry card was pitted except the fresh one on top, which keeps its stone; nothing said so.
+  prevent: A whole cherry, olive, date, lychee, apricot or plum on top gets "(stone in)" in a tip, or is pitted;
+    validate.py WARNs otherwise.
+  check: auto
+  rule: keeps its stone
+  seen: [mousse r1#24]
+  ref: 4_method.md

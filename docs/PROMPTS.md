@@ -95,12 +95,12 @@ KEEP clause of this job:
 Keep everything else exactly the same: the same glass, its size and its fill level, the same gold-rimmed plate, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.
 ```
 
-**04_cookies.jpg** - job `mousse_v4`, image `edits/04_cookies_s3.png` - from the retouched clean base 00_clean_r
+**04_cookies.jpg** - job `mousse_v7`, image `edits/04_cookies_c_s3.png` - from 00_clean_r; plain cream, crumb layer on top (review r1 #1: the folded-crumb versions v4-v6 showed seed-like dots)
 
 seed 3, edited from `00_clean_r`:
 
 ```
-Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy cookies and cream mousse, smooth creamy white lightly flecked with small, irregular dark cookie crumbs, flat to the rim. A light, even sprinkle of fine dark chocolate cookie crumbs covers the top. Replace everything on top with one small round chocolate sandwich cookie with two plain, smooth, flat dark chocolate wafers and a white cream filling, standing upright, half pushed into the mousse.
+Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy vanilla cream mousse in a soft, plain creamy white, smooth and creamy against the glass like softly whipped cream, with a perfectly even colour. A thick, even layer of coarse, irregular dark chocolate cookie crumbs covers the whole top. Replace everything on top with one small round chocolate sandwich cookie with two plain, smooth, flat dark chocolate wafers and a white cream filling, standing upright, half pushed into the crumbs.
 ```
 
 KEEP clause of this job:
@@ -137,7 +137,7 @@ KEEP clause of this job:
 Keep everything else exactly the same: the same glass, its size and its fill level, the same gold-rimmed plate, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.
 ```
 
-**07_mango.jpg** - job `mousse_v4`, image `edits/07_mango_s3.png` - from the retouched clean base 00_clean_r
+**07_mango.jpg** - job `mousse_v4`, image `edits/07_mango_s3.png` - from 00_clean_r; flecks removed with a despeckle box (RETOUCH.json)
 
 seed 3, edited from `00_clean_r`:
 
@@ -165,7 +165,7 @@ KEEP clause of this job:
 Keep everything else exactly the same: the same glass, its size and its fill level, the same gold-rimmed plate, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.
 ```
 
-**09_pistachio.jpg** - job `mousse_v5`, image `edits/09_pistachio_s3.png` - from the retouched clean base 00_clean_r
+**09_pistachio.jpg** - job `mousse_v5`, image `edits/09_pistachio_s3.png` - from 00_clean_r; flecks removed with a despeckle box (RETOUCH.json)
 
 seed 3, edited from `00_clean_r`:
 
@@ -179,7 +179,7 @@ KEEP clause of this job:
 Keep everything else exactly the same: the same glass, its size and its fill level, the same gold-rimmed plate, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.
 ```
 
-**10_cherry.jpg** - job `mousse_v4`, image `edits/10_cherry_s1.png` - from the retouched clean base 00_clean_r
+**10_cherry.jpg** - job `mousse_v4`, image `edits/10_cherry_s1.png` - from 00_clean_r; knob on the stem tip inpainted (RETOUCH.json)
 
 seed 1, edited from `00_clean_r`:
 
@@ -198,6 +198,7 @@ Edit bases used (each flavour photo is an edit of one of these):
 - `00_clean_r` (job `mousse_v3`)
 - `00_clean_r` (job `mousse_v4`)
 - `00_clean_r` (job `mousse_v5`)
+- `00_clean_r` (job `mousse_v7`)
 
 ### pannacotta
 

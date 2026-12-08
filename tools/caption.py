@@ -134,7 +134,7 @@ def allergen_line(content):
 
 
 def flavour_list(content):
-    return '\n'.join(f"{i}. {r['short']}" for i, r in enumerate(content['recipes'], 1))
+    return '\n'.join(f"{i}. {r.get('caption_name', r['short'])}" for i, r in enumerate(content['recipes'], 1))
 
 
 def caption_text(cap, content):

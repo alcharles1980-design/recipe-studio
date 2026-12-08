@@ -140,3 +140,9 @@ def test_alt_text_file_puts_the_file_name_on_its_own_line():
     # review r9 #2: pick 2 is card 01 (file 02_...), so numbers never shift by one
     assert lines[3] == 'Pick 2 - card 01 Vanilla Bean & Salted Caramel (02_vanilla.png)'
     assert lines[-2].startswith('Pick 12 - closing slide')
+
+
+def test_caption_name_is_used_in_the_flavour_list():   # E137
+    c = copy.deepcopy(CONTENT)
+    c['recipes'][0]['caption_name'] = 'Vanilla Bean & Salted Caramel'
+    assert caption.flavour_list(c).splitlines()[0] == '1. Vanilla Bean & Salted Caramel'

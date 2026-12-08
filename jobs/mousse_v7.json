@@ -1,0 +1,23 @@
+{
+ "edits": {
+  "from": "00_clean_r",
+  "keep": "Keep everything else exactly the same: the same glass, its size and its fill level, the same gold-rimmed plate, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.",
+  "items": [
+   {
+    "name": "04_cookies_c_s1",
+    "prompt": "Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy vanilla cream mousse in a soft, plain creamy white, smooth and creamy against the glass like softly whipped cream, with a perfectly even colour. A thick, even layer of coarse, irregular dark chocolate cookie crumbs covers the whole top. Replace everything on top with one small round chocolate sandwich cookie with two plain, smooth, flat dark chocolate wafers and a white cream filling, standing upright, half pushed into the crumbs.",
+    "seed": 1
+   },
+   {
+    "name": "04_cookies_c_s2",
+    "prompt": "Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy vanilla cream mousse in a soft, plain creamy white, smooth and creamy against the glass like softly whipped cream, with a perfectly even colour. A thick, even layer of coarse, irregular dark chocolate cookie crumbs covers the whole top. Replace everything on top with one small round chocolate sandwich cookie with two plain, smooth, flat dark chocolate wafers and a white cream filling, standing upright, half pushed into the crumbs.",
+    "seed": 2
+   },
+   {
+    "name": "04_cookies_c_s3",
+    "prompt": "Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy vanilla cream mousse in a soft, plain creamy white, smooth and creamy against the glass like softly whipped cream, with a perfectly even colour. A thick, even layer of coarse, irregular dark chocolate cookie crumbs covers the whole top. Replace everything on top with one small round chocolate sandwich cookie with two plain, smooth, flat dark chocolate wafers and a white cream filling, standing upright, half pushed into the crumbs.",
+    "seed": 3
+   }
+  ]
+ }
+}

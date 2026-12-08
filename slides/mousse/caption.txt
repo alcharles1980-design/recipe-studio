@@ -4,7 +4,7 @@ Swipe for all 10 recipe cards, with UK and US measures side by side. Each recipe
 
 The flavours:
 1. Dark Chocolate
-2. White Chocolate
+2. White Chocolate & Raspberry
 3. Salted Caramel
 4. Cookies & Cream
 5. Strawberry

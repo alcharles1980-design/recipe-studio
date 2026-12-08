@@ -76,6 +76,7 @@ def esc(s):
     """Escape, and keep numbers with their units on one line: 80–85 °C, (176–185 °F), 400 g, 6 hours."""
     s = html.escape(str(s)).replace('\u00a0', ' ')
     s = re.sub(r'(\d) (?=[A-Za-z°½])', '\\1\u00a0', s)
+    s = re.sub(r'([¼½¾⅓⅔⅛]) (?=[A-Za-z])', '\\1\u00a0', s)   # (¾ cup) never splits (mousse r1#4)
     return re.sub(r'\(?\d+–\d+\u00a0?°[CF]\)?', lambda m: f'<span style="white-space:nowrap">{m.group(0)}</span>', s)
 
 
@@ -97,7 +98,7 @@ def thumbs(recipes, photo_dir, tmp):
         im = Image.open(photo_dir / r['photo']).convert('RGB')
         w, h = im.size
         s = int(h * 0.86)
-        cx, cy = w // 2, int(h * 0.47)
+        cx, cy = w // 2, int(h * max(0.43, min(0.5, r.get('thumb_y', 0.47))))   # thumb_y: a tall garnish (r1#18)
         crop = im.crop((cx - s // 2, cy - s // 2, cx + s // 2, cy + s // 2)).resize((360, 360), Image.LANCZOS)
         p = tmp / f"thumb_{r['n']}.jpg"
         crop.save(p, quality=92)
