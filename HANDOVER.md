@@ -22,7 +22,7 @@ Albert works from an Android phone, often by voice. Keep messages short, show co
 | Recipe content | Panna cotta written and reviewed: 0 FAIL, 1 accepted WARN (card 02 gelatin, set_note) | `content/pannacotta.json`, `dishes/pannacotta.md` |
 | First post | **Done: independent review PASS** (rounds 24 -> 15 -> 12 -> 10 -> 1 -> 0 findings; round 6 confirmed the round-5 fix, 0 findings). Accepted photo polish: coconut texture at 2-4x, matcha dust texture, bean size about a quarter of the top, card 01 shard flecks | `slides/pannacotta/`, `reviews/`, HF `recipe/posts/pannacotta/` |
 | Caption, hashtags, alt text | **Next** | to build: `content/<dish>.json` fields + a caption writer |
-| Skill (dish -> post) | **v0.6: pre-flight + sections 0-9 + reference files 0-7** | `skill/SKILL.md`, `skill/references/`, `dishes/`, `skill/easy-recipes-post.skill` |
+| Skill (dish -> post) | **v0.7 (7 Dec evening): pre-flight + sections 0-9 + reference files 0-8; caption pack, delivery, review stop rule; account copy sent to Albert as a package** | `skill/SKILL.md`, `skill/references/`, `dishes/`, `skill/easy-recipes-post.skill` |
 | Error catalogue (D16) | **Done: 87 errors, all 62 review findings classified, 37 caught by scripts** | `skill/errors.yaml`, `skill/references/0_errors.md`, `tools/errors.py` |
 | Hand-over for any agent (D17) | **Done** | `AGENTS.md`, `docs/WORKFLOW.md`, `docs/PROMPTS.md` (generated), `docs/LEARNINGS.md`, `docs/ALBERT_REQUESTS.md`, `review/prompts/` |
 | Speck scanner | **Done** (base gate + post aid) | `tools/photo_check.py` |

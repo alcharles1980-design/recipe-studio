@@ -10,3 +10,18 @@ def test_no_superseded_advice_in_the_instructions():
     """E114"""
     hits = superseded.scan()
     assert not hits, '\n'.join(hits)
+
+
+def test_skill_package_has_every_reference_skill_md_points_to(tmp_path):
+    """The account copy of the skill must be complete: every references/*.md that SKILL.md names is in the package."""
+    import re
+    import zipfile
+    import package_skill
+    p = package_skill.build(tmp_path / 'x.skill')
+    names = set(zipfile.ZipFile(p).namelist())
+    assert 'easy-recipes-post/SKILL.md' in names
+    skill = (Path(__file__).resolve().parents[1] / 'skill' / 'SKILL.md').read_text()
+    for ref in set(re.findall(r'references/(\d_[a-z_]+\.md)', skill)):
+        assert f'easy-recipes-post/references/{ref}' in names, ref
+    for doc in ('docs/WORKFLOW.md', 'docs/LEARNINGS.md', 'docs/AGENTS.md', 'review/prompts/full_review.md', 'errors.yaml'):
+        assert f'easy-recipes-post/{doc}' in names, doc

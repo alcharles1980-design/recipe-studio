@@ -1,134 +1,170 @@
 ---
 name: easy-recipes-post
-description: Turn a dish name into a finished Easy Recipes Made Simple Instagram carousel (photos, recipe cards, slides) using Albert's recipe-studio repo.
+description: Turn a dish name into a finished, independently reviewed Easy Recipes Made Simple Instagram carousel (photos, recipe cards, slides, caption, hashtags, alt text) using Albert's recipe-studio repo.
 ---
 
-# Easy Recipes Made Simple: dish -> Instagram carousel (v0.6, 7 Dec 2026)
+# Easy Recipes Made Simple: dish -> Instagram carousel (v0.7, 7 Dec 2026)
 
 Use when Albert names a dish for his recipe account (@easy_recipes_simple) - "do tiramisu", "next post:
-cheesecake" - or asks to change the recipes, photos or slides. The source of truth is the private repo
-`alcharles1980-design/recipe-studio`: read `HANDOVER.md`, `DECISIONS.md` and `CLAUDE.md` first. This skill has one
-section per part of a post; each points to its reference file with the full rules.
+cheesecake" - or asks to change the recipes, photos, slides or caption. The source of truth is the private repo
+`alcharles1980-design/recipe-studio`: start at `AGENTS.md`, then `HANDOVER.md` (status, open questions), `DECISIONS.md`
+and `CLAUDE.md`. This skill has one section per part of a post; each points to its reference file with the full rules.
+The first post (10 Panna Cotta Variations) is the worked example for every step.
 
 ## Golden rules
 1. **Accuracy first.** Every quantity, temperature and time must be right for a home kitchen; ratios come from the
    dish brief and are checked by `tools/validate.py`. When unsure, research two reputable sources and record them.
-2. **The recipe drives the photo.** What is in the photo is in the ingredient list, and the reverse.
+2. **The recipe and the photo agree.** What is in the photo is in the ingredient list and the tips, and the reverse.
 3. **Decided things stay decided.** DECISIONS.md (house photo style, dome on gold-rim plate, no spoon on covers,
-   theme A fonts, Quick Tips, cover badges) changes only when Albert asks.
-4. **Spend.** GPU runs up to $1 go ahead; above that, state the cost and wait for his yes.
-5. **Phone-first reporting.** Standout first, short lines, contact sheets.
-6. **Nothing is posted unchecked.** Every post passes the automated tests AND an independent agent's cross-check
-   (Section 7) before it goes to Albert for publishing.
-7. **Never make the same mistake twice.** `references/0_errors.md` (generated from `errors.yaml`) lists every error
-   found so far with the rule that prevents it. Read it before starting; tick each stage's list as you go; after every
-   review, add what was learned (Section 7 update protocol). Faster ways go in `docs/LEARNINGS.md`.
+   theme A fonts, Quick Tips, cover badges, UK + US measures) changes only when Albert asks.
+4. **Spend.** GPU runs up to $1 go ahead; above that, state the cost and wait for his yes. Every job has a timeout.
+5. **Phone-first reporting.** Start each message with one line naming the chat's objective and the current task;
+   standout first, short lines, contact sheets.
+6. **Nothing reaches Albert unchecked.** Tests + precheck PASS AND an independent fresh-agent review PASS (Section 7).
+7. **Never make the same mistake twice.** `references/0_errors.md` (generated from `errors.yaml`: 101 errors, every
+   review finding filed) lists every mistake so far with the rule that prevents it. Read it before starting; tick each
+   stage's list as you go; after every review, file what was learned (Section 7). Faster ways: `docs/LEARNINGS.md`.
+8. **Generate, don't type.** US measures (`us_measures.py fill`), the caption's flavour list and allergen line
+   (`caption.py`), the posting steps and the alt-text file are generated from the cards, so they cannot drift.
+9. **Deliver on PASS.** A review that passes with only MINOR findings is a pass: deliver it as reviewed, and file the
+   minors (catalogue + HANDOVER backlog). Any change after the last PASS needs another confirmation round.
 
 ## Section 0 - Set up (once per workspace)
 Attach and clone the repo (`add_repo` alcharles1980-design / recipe-studio, push), `register_repo_root`;
-`pip install --break-system-packages -r requirements.txt`; Hugging Face token via the lab's key handoff
-(HANDOVER.md section 4). Never ask Albert to paste a key.
+`pip install --break-system-packages -r requirements.txt`; Hugging Face token via the lab's key handoff (any other
+tool or person: `hf auth login`; HANDOVER.md section 4). Never ask Albert to paste a key. Then
+`python -m pytest -q tests/` - everything green before you start. After a workspace restart, re-check files and job
+status before redoing anything (background waits are gone).
 
 ## Pre-flight (every post, before Section 1) -> `references/0_errors.md`
 - Read the pre-flight checklist once (about 10 minutes; it holds every lesson from earlier posts).
 - At the end of each section below, run `python tools/errors.py checklist <stage>` and tick each line before its gate.
   Stages: concept (1), ingredients (2), quantities (3), method + tips (4), prompts + imagery (5), layout + copy (6),
   review (7), caption (8), process (always).
-- Read `docs/LEARNINGS.md` for the fastest known way to do each step.
+- Read `docs/LEARNINGS.md` (fastest known way per step) and `docs/WORKFLOW.md` (the runbook with exact commands).
+- Check HANDOVER "Open questions for Albert": answer-dependent work waits for his answer.
 
 ## Section 1 - Clarify and plan the dish -> `references/1_recipe_concept.md`
 - Ask Albert only what is unclear, in one message (which exact dish, how many variations, any angle, flavours in or
   out). If he is away, take the defaults and say which.
+- **A dish that is not a dome in a sauce pool** (tiramisu, cheesecake, mousse in glasses): the house style locks the
+  dome and the pool (D4-D6). Ask Albert how it should look before any spend (HANDOVER open question 1).
 - Write the **dish brief** `dishes/<dish>.md`: what it is, the serving form for the photos, the base formula with
   checked ratios and sources, the variation mechanics, and the **flavour table** (one row per card: flavour, change
-  to base, sauce, garnish, photo look). `dishes/pannacotta.md` is the worked example.
+  to base, sauce, garnish, photo look). Add the dish's ratio RULES to `tools/validate.py` (a missing rule FAILs, E03).
 - Variations: default 10, all different, a balanced mix, each with a distinct look; card 01 = the base flavour.
+- Garnishes from the render list (`references/5_imagery.md` 5.5a); anything new is tested with 3 seeds first (E01).
 - Send Albert the flavour list before spending on photos for a new dish.
-Gate: the flavour table is complete, every flavour is chemically safe for the base, every garnish is on the
-"renders well" list (5_imagery 5.5) or tested, and `errors.py checklist concept` is ticked.
+Gate: the flavour table is complete, every flavour is chemically safe for the base, every garnish renders, and
+`errors.py checklist concept` is ticked.
 
 ## Section 2 - Ingredients -> `references/2_ingredients.md`
-- Generic names with the spec that matters (fat %, cocoa %, bloom, full-fat), preparation after a comma.
+- Generic names with the spec that matters (fat %, cocoa %, bloom, full-fat), preparation after a comma, the same
+  name on every card and in the method (SYNONYMS in validate.py).
 - Base list in a fixed order (liquids, sugar, flavouring, setting agent, its water); sauce, then garnish.
-- At most 6 base lines and 4 sauce & garnish lines; names up to about 24 characters.
-- Everything listed is used; everything used is listed; the photo's garnish is the listed garnish.
-- Handle the traps: enzyme fruits (pineapple, kiwi, mango, papaya, figs, guava, ginger root) only tinned or
-  cooked with gelatin; never boil gelatin; cool before acidic purées; chocolate firms the set.
+- At most 6 base lines and 4 sauce & garnish lines; names up to about 24 characters (shorten the name, not the prep).
+- Everything listed is used; everything used is listed; everything on top in the photo or a tip has a line.
+- A purée the cook makes gets a "Blend N g (US) fruit" tip sized for the sieve's loss (FRUIT_YIELD).
+- Food-safety traps: enzyme fruits (pineapple, kiwi, mango, papaya, figs, guava, ginger root) only tinned or cooked
+  with gelatin; never boil gelatin; cool before acidic purées; chocolate firms the set; **raw egg** only pasteurised or
+  cooked to 70 °C (validate FAILs, E58); **alcohol** needs an alcohol-free swap in a tip (E59).
 Gate: lists complete, consistent across cards, traps handled on the card; `errors.py checklist ingredients` ticked.
 
 ## Section 3 - Quantities -> `references/3_quantities.md`
 - **UK and US side by side** (D14): each line is [name, UK grams, US measure]; the US column comes from
-  `python tools/us_measures.py fill content/<dish>.json` (cups / tbsp / tsp, oz for chocolate) - never by hand.
-- Grams for everything weighable (liquids too), counts only where natural, `to finish` only for garnish.
-- Temperatures always °C with °F; any gram figure in a step or tip gets its US measure "60 g (¼ cup)".
-- Round by the table; whole grams for setting agents.
-- Yield = servings x portion (panna cotta 110-130 g); sauce 20-30 g a serving.
+  `python tools/us_measures.py fill content/<dish>.json` (cups / tbsp / tsp, oz for chocolate) - never by hand. An
+  unknown ingredient raises: add its density from King Arthur or USDA, specific names above general ones.
+- Grams for everything weighable (liquids too), counts only where natural, `to finish` only for to-taste garnish (a
+  counted garnish gets its count in a tip: "4 on each").
+- Temperatures always °C with °F; any gram figure in a step or tip gets its US measure "60 g (¼ cup)", taken from
+  `us_measure()`.
+- Round by the table; whole grams for setting agents. Yield = servings x portion (panna cotta 110-130 g).
 - Ratios per dish (panna cotta: gelatin 1.1-1.4%, validator range 1.0-1.45%; chocolate 0.8-1.0% with `set_note`;
   bloom water 5x; sugar 8-11%, validator range 4-11.5%); gelatin powder / sheet conversions in a tip on card 01.
 - Cover time badge: hands-on minutes + waiting time.
-Gate: `python tools/validate.py content/<dish>.json` shows 0 FAIL, and every WARN is read and accepted.
+Gate: `python tools/validate.py content/<dish>.json` shows 0 FAIL; every WARN fixed or listed in the content file's
+`accepted_warnings` with its reason (precheck fails any other warning).
 
 ## Section 4 - Method and Quick Tips -> `references/4_method.md`
-- Exactly 5 steps, up to about 100 characters each, imperative, real order, temperature or cue in every heating
-  step, a time for every wait, the same wording for the same action on every card.
+- Exactly 5 steps, up to about 110 characters each, imperative, real order, temperature or cue in every heating
+  step, a time for every wait (the sauce step ENDS with "cool N minutes"), the same wording for the same action on
+  every card; liquids into caramel are "steaming" and go in "slowly".
 - Set-dessert skeleton: bloom -> heat base -> off the heat, dissolve, strain -> pour into N moulds, chill -> sauce.
 - Quick Tips: exactly 3, up to about 80 characters: one success tip, one ingredient tip, one finish tip; no tip
-  repeated across cards; none contradicts the steps or photo.
+  repeated across cards; none contradicts the steps or the photo; name the component a tip means.
 Gate: a beginner could follow it without guessing; safety points present; `errors.py checklist method tips` ticked.
 
 ## Section 5 - Imagery -> `references/5_imagery.md`
 - House style is locked (`jobs/house_style.py`): cream seamless background, 35-degree view, gold-rim coupe plate,
   the dish's serving form, sauce pool, small garnish; cover = whole dessert, no spoon, no bite.
-- Shot list: master (card 01) 1792 x 896 x 3 seeds; covers 1440 x 1152 x 4 seeds; cards 02-N edited from the
-  retouched clean base (Qwen-Image-Edit-2511 + Lightning, 8 steps; one batched job, 2-3 seeds each) so the whole post
-  matches and no specks carry over (E62, E79).
-- Write each photo plan **from the recipe** (dessert colour and texture, sauce, garnish); follow the prompt lessons.
-- QA every image (form, plate, background, colour, garnish, no extra objects, no specks unless vanilla); redo with a
-  new seed; send Albert the set and cover options; save the approved set to `assets/<dish>/`.
-- Run: `python jobs/launch.py launch TAG jobs/studio_job.py 900 a100-large SPEC.json` (about $0.20).
-Gate: `python tools/photo_check.py base <base image>` said BASE PASS before the edit run; every garnish checked at
-2x against its card (`errors.py checklist imagery`); Albert has approved the set and picked the cover.
+- Order of jobs (`jobs/spec_<dish>.py`; one batched job each, timeout always set):
+  1. `--masters-only`: master (card 01) 1792 x 896 x 3 seeds + covers 1440 x 1152 x 4 seeds -> Albert picks.
+  2. `--clean-only --from <MASTER>` (upload the master PNG with the spec): the clean base.
+  3. Retouch its specks: `tools/retouch.py ... --auto --log assets/<dish>/RETOUCH.json`; then
+     `python tools/photo_check.py base results/00_clean_r.png` must say BASE PASS (E62).
+  4. `--from-image 00_clean_r --seeds 0,1,2`: every flavour from the retouched base (Qwen-Image-Edit-2511 +
+     Lightning 8 steps; about 14 s an edit, 3 min model load - put every retake and wording variant in one job).
+- Write each photo plan from the recipe; use the tested wording in 5.5 (size garnish against the top, "smooth all
+  over", "lying flat"; no negations, no camera words, "dollop" not "spoonful").
+- Pick at 2x: garnish identity, count, size, dusting only on top, nothing stray (E60-E68). After two failed retakes,
+  change the garnish or the card's words to match a good photo - never leave them disagreeing.
+- Record every pick in `assets/<dish>/SOURCES.md` (job, image, base, retouch); specs stay in `jobs/`.
+Gate: BASE PASS before the edit run; every garnish checked at 2x against its card (`errors.py checklist imagery`);
+Albert has approved the set and picked the cover.
 
 ## Section 6 - Content file, check, render -> `references/6_content_file.md`
-- Fill `content/<dish>.json` (copy `content/pannacotta.json`), then `python tools/us_measures.py fill` it.
-- `python tools/validate.py content/<dish>.json` -> fix every FAIL.
+- Fill `content/<dish>.json` (copy `content/pannacotta.json`), then `python tools/us_measures.py fill` it (it writes
+  only when something changed - never run writing commands while a review is running, E128).
+- `python tools/validate.py content/<dish>.json` -> fix every FAIL; fix or accept every WARN.
+- `python tools/photo_check.py post content/<dish>.json` -> look at `slides/<dish>/speck_candidates.jpg`.
 - `python render.py content/<dish>.json` -> 12 slides at 1080 x 1440 (theme A) + contact sheet; fix any
   "STILL OVERFLOWS" by shortening text, not by shrinking the design; look at every slide.
-- Upload the slides and the caption files (caption.txt, alt_text.txt, POSTING.md) to Hugging Face `recipe/posts/<dish>/`.
 
 ## Section 7 - Test and independent review (every post, mandatory) -> `references/7_review.md`
-- `python -m pytest -q tests/` and `python tools/precheck.py content/<dish>.json` -> must end `PRECHECK PASS`.
-- Then a **fresh agent with no shared context** (Agent tool, general-purpose, not a fork) reviews the post with
-  `review/INDEPENDENT_REVIEW.md`: it opens every slide and cross-checks slides <-> content <-> photos <-> rules
-  (completeness, ingredients vs method vs photo, quantities and US conversions, food safety, house rules).
-- Report saved as `reviews/<dish>_<date>.md`. Fix every BLOCKER and MAJOR, re-run, re-review until PASS.
-- The reviewer tags every finding with its error id from `skill/errors.yaml`, or NEW.
-- **Update protocol (after every round, before fixing):** `python tools/errors.py ingest reviews/<file>.md` adds each
-  tagged finding to its error's `seen`; classify every NEW one by hand (new entry with a prevent rule); where a script
-  can catch it, add a validate.py rule + a test and set `check: auto`; then `python tools/errors.py md` and `check`.
-- Any new kind of fault found: add a test and a validate.py rule so it is caught automatically next time.
-- After any change to a passed post, run a short confirmation review (round N+1) before it goes to Albert.
-- Photo findings: retake from the (retouched) clean base with a reworded prompt, or change the card's words to
-  match a good photo (both are fine; the card and the photo must agree). Look at the clean base at 2x for specks
-  before any edit run. MINOR photo polish may be accepted with Albert; say so in the report.
-- Panna cotta: round 1 found 24 issues, round 2 15, round 3 12, round 4 PASS with 10 minor, round 5 PASS with 1 minor; `reviews/` keeps every report as the worked example.
+- `python -m pytest -q tests/` and `python tools/precheck.py content/<dish>.json` -> must end `PRECHECK PASS`
+  (precheck also checks the caption pack once it exists).
+- Then a **fresh agent with no shared context** (Agent tool, general-purpose, never a fork) reviews the post with the
+  saved prompt `review/prompts/full_review.md` (round 1 and every re-review after a FAIL) or
+  `review/prompts/confirmation_review.md` (after any change to a passed post; list every change precisely). It
+  follows `review/INDEPENDENT_REVIEW.md` (sections A-F) and writes `reviews/<dish>_<date>[_rN].md`.
+- While it runs, prepare the delivery files; do not change the post under review.
+- **Update protocol (after every round, before fixing):** `python tools/errors.py ingest reviews/<file>.md` files each
+  tagged finding; classify every NEW one in `skill/errors.yaml` (a prevent rule; a validate/caption rule + a test
+  tagged with its id where a script can see it); `python tools/errors.py md` and `check`; tests green.
+- Fix every BLOCKER and MAJOR and the cheap MINORs, re-run, re-review. Stop on PASS (golden rule 9).
+- After a big process change, or before a new dish: a cold-start audit with `review/prompts/handover_audit.md`.
+- Panna cotta history: slides 24 -> 15 -> 12 -> 10 -> 1 -> 0 findings (PASS from round 4); caption pack 8 -> 4 -> 3
+  -> 1 (PASS from round 8). `python tools/errors.py metrics` shows it; the goal is a first-round PASS.
 Gate: precheck PASS + independent review PASS, both saved in the repo.
 
 ## Section 8 - Caption, hashtags, alt text, allergens -> `references/8_caption.md`
-- Write `content/<dish>_caption.json`: hook (names the dish, under 125 characters), intro, 3-4 tips that match the
-  cards, a save-and-send line, one question, an AI note, 5 hashtags, alt text for every slide (up to 100 characters).
-- The flavour list and the allergen line are generated from the cards by `tools/caption.py` - never typed.
-- `python tools/caption.py check ...` then `python tools/precheck.py content/<dish>.json` (it checks the caption and
-  writes `caption.txt`, `alt_text.txt`, `POSTING.md`).
-Gate: 0 FAIL; `errors.py checklist caption` ticked; the independent review's section F passed.
+- Write `content/<dish>_caption.json`: hook (names the dish, under 125 characters), one-line intro, 3-4 tips written
+  from the cards' own steps and tips (keep their alternatives and hedges, E108), a save-AND-send line, one question,
+  "Photos are AI-generated.", 5 hashtags (dish, dish + recipe kind, dessert kind, method, cuisine), and alt text for
+  every slide (up to 100 characters, written from the photo at 2x; cards end "Recipe card."; the cover gives its time).
+- Generated by `tools/caption.py` - never typed: the flavour list, the allergen line (UK FSA 14 + gelatin "not
+  vegetarian" + caffeine incl. dark chocolate + alcohol), `alt_text.txt` and `POSTING.md` in pick order.
+- A new ingredient: check its allergens come out right (`caption.allergens`), and add a rule + test if not.
+- `python tools/caption.py check ...` then `python tools/precheck.py content/<dish>.json` (writes `caption.txt`,
+  `alt_text.txt`, `POSTING.md` into `slides/<dish>/`).
+Gate: 0 FAIL, 0 unaccepted WARN; `errors.py checklist caption` ticked; the review's section F passed.
 
 ## Section 9 - Deliver and record
-- Only after Section 7 passes: send Albert the contact sheet, the cover and one card, the review verdict, and all
-  slides as files when he wants to post.
-- Remind him: Instagram's AI label ON when posting.
-- Commit content, dish brief, assets and docs; push. New decision -> DECISIONS.md; new lesson -> the reference file
-  it belongs to; status -> HANDOVER.md.
+- Only after Section 7 passes. Upload to Hugging Face `recipe/posts/<dish>/`: the slides, contact sheet,
+  precheck.json, caption.txt, alt_text.txt, POSTING.md (`allow_patterns` with `*.txt`, `*.md`).
+- Send Albert, as file cards: the 12 slide PNGs (to save to his gallery), caption.txt, alt_text.txt, POSTING.md; and in
+  the message: the verdict in one line, the caption in a code block (easy to copy on a phone), and the short posting
+  steps - pick the slides by their printed titles in order (a tap also selects; tap again to unselect), check the 3:4
+  preview, alt text "Pick 1" into the 1st picture and so on, **AI label ON** before Share.
+- Ask for the post link; after 48 hours read saves, shares (sends) and reach.
+- Commit content, caption, dish brief, assets and docs; push. New decision -> DECISIONS.md; new request ->
+  `docs/ALBERT_REQUESTS.md`; new lesson -> its reference file + `docs/LEARNINGS.md`; status and backlog -> HANDOVER.md.
 
 ## Keep this skill current
-The repo copy (`skill/`) is the master. After each change Albert approves, update the section and its reference
-file, push, and send him the updated skill package so his account copy stays in step.
+The repo copy (`skill/`) is the master. After each change: update the section and its reference file,
+`python tools/errors.py md`, `python tools/prompts_doc.py`, tests green; then rebuild the package (WORKFLOW step 9:
+SKILL.md, references/, errors.yaml, dishes/, review/ incl. prompts, docs/ AGENTS + WORKFLOW + LEARNINGS +
+INSTAGRAM_RULES, zipped under `easy-recipes-post/`) and send it to Albert so his account copy stays in step.
+
+Version history: v0.7 (7 Dec 2026, evening) caption pack, delivery steps, review stop rule, photo job modes, retouch
+log, raw egg / alcohol rules; v0.6 error catalogue and hand-over for any agent; v0.5 independent review gate.

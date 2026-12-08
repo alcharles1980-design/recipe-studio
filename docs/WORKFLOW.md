@@ -136,7 +136,7 @@ from huggingface_hub import HfApi
 HfApi().upload_folder(folder_path='slides/<dish>', path_in_repo='recipe/posts/<dish>',
                       repo_id='Greattests/qrl-exp0070-job', repo_type='dataset', allow_patterns=['*.png', '*.json', '*.jpg', '*.txt', '*.md'])  # caption files too
 PY
-# skill package: zip skill/SKILL.md + skill/references + dishes/<dish>.md + review/ under easy-recipes-post/
+python tools/package_skill.py                                 # the skill package for Albert's account copy
 ```
 After any big change to the process (and before a new dish): a cold-start audit with
 `review/prompts/handover_audit.md`; fix its gaps; record the resolution at the end of the audit file.
