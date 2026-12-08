@@ -33,24 +33,27 @@ Egg: baked at 180 °C for 10+ minutes (cooked through). Raw dough: raw flour and
 Allergens: gluten, egg, milk on every card; peanuts (05), tree nuts (12 pecan, 14 hazelnut), soy in chocolate; gelatin in
 marshmallows (13, not vegetarian); speculoos spread and biscuits may contain soy.
 
-## Flavour table
+## Flavour table (as on the cards, 8 Dec 2026)
 | # | Cookie | Change to base | Garnish (photo) |
 |---|---|---|---|
-| 01 | Chocolate Chip | base | dark chocolate chunks beside + sea salt flakes on top |
-| 02 | Double Chocolate | 30 g cocoa for 30 g flour | snapped dark chocolate shards |
-| 03 | White Choc & Raspberry | white chocolate + freeze-dried raspberries | 2 fresh raspberries |
-| 04 | Oatmeal Raisin | oats for part of the flour, raisins, cinnamon | small pile of raisins |
-| 05 | Peanut Butter | peanut butter for part of the butter; fork criss-cross | halved roasted peanuts |
-| 06 | Snickerdoodle | no chocolate; rolled in cinnamon sugar | cinnamon stick |
-| 07 | Salted Caramel | caramel fudge pieces; sea salt flakes | sea salt + caramel shard |
-| 08 | Lemon Crinkle | caster sugar, lemon zest; rolled in icing sugar | lemon wedge |
-| 09 | Red Velvet | a little cocoa + red food colouring; white chocolate | white chocolate buttons |
-| 10 | Ginger Molasses | black treacle + ground ginger; rolled in sugar | crystallised ginger cubes |
-| 11 | Matcha White Choc | matcha for part of the flour; white chocolate | matcha dusting on the plate |
-| 12 | Cranberry Pecan | dried cranberries + pecans | 2 pecan halves |
-| 13 | S'mores | digestive crumbs, mini marshmallows, chocolate | 1 toasted marshmallow |
-| 14 | Hazelnut Chocolate | chocolate hazelnut spread swirled in, hazelnuts | whole hazelnuts beside and on top |
-| 15 | Speculoos | speculoos spread + crushed biscuits | 1 spiced biscuit |
+| 01 | Chocolate Chip | base; 150 g dark chocolate chips | kept chips beside + sea salt flakes on top |
+| 02 | Double Chocolate | 28 g cocoa for 30 g flour (170 g flour); dark chocolate chunks; no vanilla | bar chocolate snapped into shards |
+| 03 | White Choc Raspberry | white chocolate chunks + 14 g freeze-dried raspberries | 2 fresh raspberries |
+| 04 | Oatmeal Raisin | 90 g oats + 120 g flour, raisins, cinnamon; no vanilla | kept raisins beside |
+| 05 | Peanut Butter | 75 g butter + 120 g peanut butter, 180 g flour; fork pattern | halved roasted peanuts |
+| 06 | Snickerdoodle | caster sugar, 220 g flour, baking powder; cinnamon-sugar coat | cinnamon stick |
+| 07 | Salted Caramel | soft caramel sweets (100 g in, rest on top) | sea salt + a shard of hard caramel |
+| 08 | Lemon Crinkle | caster sugar, lemon zest, baking powder; icing-sugar coat | lemon wedge |
+| 09 | Red Velvet | 15 g cocoa, red gel colouring, white chocolate chips | kept white chips beside |
+| 10 | Ginger Molasses | 140 g dark brown sugar + 40 g black treacle, ground ginger; sugar coat | crystallised ginger cubes |
+| 11 | Matcha White Choc | caster sugar, 12 g matcha, baking powder; white chocolate | matcha dusting on the plate |
+| 12 | Cranberry Pecan | dried cranberries + chopped pecans | 2 whole pecan halves |
+| 13 | S'mores | milk chocolate, crushed digestives, mini marshmallows on top | 1-2 lightly toasted large marshmallows |
+| 14 | Hazelnut Chocolate | 75 g butter + 150 g spread (100 g in, rest swirled), 120 g brown sugar, chopped hazelnuts | whole hazelnuts beside and on top |
+| 15 | Speculoos | 75 g butter + 96 g spread, 120 g brown sugar, 8 crushed biscuits | a left-over biscuit beside |
+
+US brown-sugar cups are packed (213 g a cup). The caption also carries label notes: sulphites (dried fruit, crystallised
+ginger), carmine (red colouring), caramel sweets (soy, gelatin), speculoos (soy), marshmallows (gelatin).
 
 Every garnish is new to the render list: the first photo job (cookies_v1, 3 seeds each) is the 3-seed test (E01).
 

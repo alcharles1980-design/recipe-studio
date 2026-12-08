@@ -105,7 +105,7 @@ DENSITY = [
     ('vanilla extract', ('tsp', 4.2)),        # USDA FoodData Central: 1 tsp = 4.2 g
     # cookie post (8 Dec 2026): King Arthur ingredient weight chart unless marked USDA or label
     ('plain (all-purpose) flour', ('cup', 120)),  # King Arthur all-purpose flour: 1 cup = 120 g
-    ('light brown soft sugar', ('cup', 213)), ('dark brown soft sugar', ('cup', 213)),  # as brown sugar (cookie r1#1)
+    ('light brown soft sugar', ('cup', 213, 'packed')), ('dark brown soft sugar', ('cup', 213, 'packed')),  # brown sugar, packed (cookie r1#1, r2#6)
     ('baking powder', ('tsp', 4.0)),          # King Arthur baking powder: 1 tsp = 4 g
     ('bicarbonate of soda', ('tsp', 6.0)),    # King Arthur baking soda: 1 tsp = 6 g
     ('rolled oats', ('cup', 89)),             # King Arthur old-fashioned rolled oats: 1 cup = 89 g
@@ -246,7 +246,13 @@ def us_measure(name, uk):
             return (f'{lb} lb' + (f' {rest} oz' if rest else '')), abs(q - oz) / oz
         return f'{num(Fraction(q).limit_denominator(4))} oz', abs(q - oz) / oz
     tsp = g / rule[1] if rule[0] == 'tsp' else g / rule[1] * TSP_PER_CUP
-    return spoons(tsp)
+    us, err = spoons(tsp)
+    if len(rule) > 2 and 'cup' in us:     # brown sugar is measured packed (cookie r2#6)
+        tbsp = tsp / 3                    # '½ cup + 1 tbsp packed' overflows the column: a whole tbsp count fits
+        if '+' in us and abs(tbsp - round(tbsp)) < 0.15:
+            us = f'{round(tbsp)} tbsp'
+        us += f' {rule[2]}'
+    return us, err
 
 
 def fill(path):
