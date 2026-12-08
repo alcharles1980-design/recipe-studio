@@ -206,3 +206,19 @@ def test_biryani_allergen_notes():   # biryani r1#28: gluten source named; spice
                       'sauce': [['Crispy fried onions', '30 g', '½ cup']]}]}
     line = caption.allergen_line(c)
     assert 'gluten is in shop-bought crispy fried onions' in line and 'can contain mustard' in line
+
+
+def test_thai_curry_allergens():   # Thai curry post: fish sauce -> fish; soy sauce -> soy + gluten; pastes hide shrimp
+    c = {'recipes': [{'name': 'Tofu', 'short': 'Tofu', 'base': [['Firm tofu, cubed', '400 g', '14 oz'], ['Thai green curry paste', '60 g', '4 tbsp']],
+                      'sauce': [['Soy sauce', '30 g', '2 tbsp']]},
+                     {'name': 'Chicken', 'short': 'Chicken', 'base': [['Fish sauce', '30 g', '2 tbsp']], 'sauce': []}]}
+    line = caption.allergen_line(c)
+    assert 'fish (Chicken)' in line and 'soy (Tofu)' in line and 'gluten (Tofu)' in line
+    assert 'chocolate' not in line and 'shrimp paste' in line
+
+
+def test_names_dish_plural_and_order():   # E103/E105: "Thai Curries", "Thai green curry" name the dish
+    assert caption.names_dish('12 Thai Curries made easy', 'Thai Curry')
+    assert caption.names_dish('Thai green chicken curry with rice', 'Thai Curry')
+    assert not caption.names_dish('Green chicken curry with rice', 'Thai Curry')
+    assert caption.names_dish('10 Panna Cotta Variations', 'Panna Cotta')

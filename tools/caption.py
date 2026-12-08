@@ -47,7 +47,7 @@ ALLERGEN_RULES = [
     ('wafer', ['gluten']), ('shortbread', ['gluten', 'milk']), ('graham', ['gluten']), ('digestive', ['gluten']),
     ('praline', ['praline']),
     ('ladyfinger', ['gluten', 'eggs']), ('savoiardi', ['gluten', 'eggs']), ('breadcrumb', ['gluten']),
-    ('sesame', ['sesame']), ('tahini', ['sesame']), ('halva', ['sesame']), ('soy', ['soy']),
+    ('sesame', ['sesame']), ('tahini', ['sesame']), ('halva', ['sesame']), ('soy', ['soy_plain']),
     # savoury dishes (spaghetti post, 7 Dec 2026): pasta, hard cheeses (milk + animal rennet), fish and shellfish,
     # celery, mustard; pine nuts are a seed, not one of the 14, but named so nut-allergic readers can check
     ('spaghetti', ['gluten']), ('pasta', ['gluten']), ('linguine', ['gluten']), ('fettuccine', ['gluten']),
@@ -58,6 +58,9 @@ ALLERGEN_RULES = [
     ('gruyère', ['milk', 'rennet']), ('gruyere', ['milk', 'rennet']), ('emmental', ['milk', 'rennet']),
     ('feta', ['milk', 'rennet_often']),     # PDO feta: traditional rennet; many brands vegetarian (omelette r1#29)
     # biryani post (8 Dec 2026): white fish fillets; shop-bought crispy onions are usually coated in wheat flour
+    # Thai curry post (8 Dec 2026): fish sauce; soy sauce is usually wheat-brewed; tofu; pastes often hold shrimp paste
+    ('fish sauce', ['fish']), ('soy sauce', ['soy_sauce', 'gluten']), ('tofu', ['soy_plain']),
+    ('curry paste', ['curry_paste']),
     ('white fish', ['fish']), ('fish fillet', ['fish']), ('crispy fried onions', ['gluten', 'gluten_onions']), ('spice mix', ['spice_mix']),
     ('anchov', ['fish']), ('tuna', ['fish']), ('salmon', ['fish']), ('cod ', ['fish']),
     ('prawn', ['crustaceans']), ('shrimp', ['crustaceans']), ('crab', ['crustaceans']),
@@ -79,6 +82,16 @@ PLANT = ['coconut', 'almond', 'oat', 'soy', 'soya', 'rice', 'peanut', 'cashew', 
          'macadamia', 'cocoa', 'shea']
 PLANT_DAIRY_RE = re.compile(r'\b(' + '|'.join(PLANT) + r')\w*\s+(milk|cream|butter|yogh?urt|cheese)\b')
 
+
+
+def names_dish(text, dish):
+    """Every word of the dish name appears, plural allowed (curry -> curries; Thai curry post, 8 Dec 2026)."""
+    t = text.lower()
+    for w in dish.lower().split():
+        stem = w[:-1] if w.endswith('y') and len(w) > 3 else w
+        if not re.search(r'\b' + re.escape(stem), t):
+            return False
+    return True
 
 def load(path):
     cap = json.loads(Path(path).read_text())
@@ -154,6 +167,9 @@ def allergen_line(content):
             parts.append(f"{k} ({which(k)})")
     if 'soy' in a:
         parts.append(f"soy in most chocolate ({which('soy')})")
+    soy_names = [n for n in a.get('soy_sauce', []) + a.get('soy_plain', []) if n not in a.get('soy', [])]
+    if soy_names:
+        parts.append(f"soy ({', '.join(dict.fromkeys(soy_names))})")
     line = 'Allergens: ' + '; '.join(parts) + '.' if parts else 'Allergens: none of the 14 main allergens listed.'
     if 'gelatin' in a:
         line += ' Contains gelatin, so not vegetarian.' if len(a['gelatin']) == n else \
@@ -165,6 +181,8 @@ def allergen_line(content):
                 f"animal rennet (not vegetarian): {which('rennet')}."
     if 'gluten_onions' in a and a['gluten_onions'] == a.get('gluten'):   # biryani r1#28: name the gluten source
         line += ' The gluten is in shop-bought crispy fried onions: check their label if you avoid gluten.'
+    if 'curry_paste' in a:
+        line += ' Thai curry pastes often contain shrimp paste (crustaceans) and some contain fish: check the label.'
     if 'spice_mix' in a:
         line += ' Shop-bought spice mixes can contain mustard or celery: check the label.'
     if 'rennet_often' in a:
@@ -205,7 +223,7 @@ def check(cap, content):
         fails.append(f'E104 caption {len(text)} characters (max {CAPTION_MAX})')
     if len(cap['hook']) > HOOK_MAX:
         fails.append(f"E105 hook {len(cap['hook'])} characters - only about {HOOK_MAX} show before 'more'")
-    if dish not in cap['hook'].lower():
+    if not names_dish(cap['hook'], dish):
         fails.append(f"E105 hook does not name the dish '{content['dish']}' (people search for it)")
     for t in cap.get('tips', []):              # E160: the same pregnancy rule as the cards (tools/validate.py)
         low = t.lower()
@@ -233,7 +251,7 @@ def check(cap, content):
             continue
         if len(a) > ALT_MAX:
             fails.append(f'E103 alt text for {s} is {len(a)} characters (keep to {ALT_MAX})')
-        if dish not in a.lower():
+        if not names_dish(a, dish):
             fails.append(f"E103 alt text for {s} does not name the dish ('{content['dish']}')")
     for k in alt:
         if k not in names:

@@ -1,0 +1,39 @@
+{
+ "content": "content/thaicurry.json",
+ "hook": "12 Thai Curries 🍛 From green chicken to khao soi, all made easy with shop-bought paste.",
+ "intro": "Swipe for all 12 recipe cards, with UK and US measures side by side. Each recipe serves 4.",
+ "flavours_heading": "The curries:",
+ "tips_heading": "How to get it right:",
+ "tips": [
+  "Fry the paste in the oil for 2 minutes, until fragrant: that is where the flavour comes from.",
+  "Pastes vary: Mae Ploy is much hotter than most supermarket pastes, so start with 1 tbsp of it.",
+  "Check the meat: no pink left in chicken or pork, prawns pink and opaque, braised beef tender.",
+  "Many curry pastes contain shrimp: for the pumpkin and tofu curries, choose a vegetarian one."
+ ],
+ "save": "Save this for later, and send it to the friend who always orders the green curry.",
+ "question": "Which curry are you making first? Tell me in the comments 👇",
+ "ai_note": "Photos are AI-generated.",
+ "hashtags": [
+  "#thaicurry",
+  "#thaicurryrecipe",
+  "#thaifood",
+  "#greencurry",
+  "#easydinner"
+ ],
+ "alt_text": {
+  "01_cover.png": "Cover: 12 Thai Curries, easy, 25 min–1½ h. Thai green chicken curry with rice and basil.",
+  "02_greenchicken.png": "Thai green chicken curry with beans beside a dome of jasmine rice, basil, chilli. Recipe card.",
+  "03_redbeef.png": "Thai red beef curry with steak and red pepper beside jasmine rice, coriander on top. Recipe card.",
+  "04_massaman.png": "Thai massaman beef curry with potato and chopped peanuts beside jasmine rice. Recipe card.",
+  "05_panang.png": "Thai panang beef curry with a coconut milk swirl and Thai basil beside rice. Recipe card.",
+  "06_yellowchicken.png": "Thai yellow chicken curry with potato, onion and crispy shallots beside rice. Recipe card.",
+  "07_redduck.png": "Thai red duck curry with duck, pineapple, tomatoes and Thai basil beside rice. Recipe card.",
+  "08_greenprawn.png": "Thai green prawn curry with king prawns, green beans and lime beside rice. Recipe card.",
+  "09_redprawn.png": "Thai red prawn and pineapple curry with chilli and coriander beside rice. Recipe card.",
+  "10_jungle.png": "Thai jungle pork curry with beans, baby corn and green peppercorns beside rice. Recipe card.",
+  "11_pumpkin.png": "Thai red pumpkin curry with soft pumpkin and toasted seeds beside jasmine rice. Recipe card.",
+  "12_greentofu.png": "Thai green tofu and vegetable curry with broccoli, baby corn and spring onion. Recipe card.",
+  "13_khaosoi.png": "Khao soi, Thai curry noodle soup, with a chicken drumstick, crispy noodles, lime. Recipe card.",
+  "14_closing.png": "All 12 Thai curries in a grid. Which one will you make first? Save and share this post."
+ }
+}

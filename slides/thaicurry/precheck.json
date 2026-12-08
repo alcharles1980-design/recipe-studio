@@ -1,0 +1,26 @@
+{
+ "verdict": "PASS",
+ "content": "content/thaicurry.json",
+ "content_sha256": "b3f4145d8e0340d66798bc2c99b9051be641bedcf5febe4d3e74984fb268820a",
+ "caption": "content/thaicurry_caption.json",
+ "caption_sha256": "23cf4aa08eb572a94207cf0957c437c8e061cea18cac80ae4cc5d831c6da586d",
+ "checked_at": "2026-12-08T21:39:00+00:00",
+ "slides": [
+  "01_cover.png",
+  "02_greenchicken.png",
+  "03_redbeef.png",
+  "04_massaman.png",
+  "05_panang.png",
+  "06_yellowchicken.png",
+  "07_redduck.png",
+  "08_greenprawn.png",
+  "09_redprawn.png",
+  "10_jungle.png",
+  "11_pumpkin.png",
+  "12_greentofu.png",
+  "13_khaosoi.png",
+  "14_closing.png"
+ ],
+ "fails": [],
+ "warnings": []
+}
