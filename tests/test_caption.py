@@ -192,3 +192,10 @@ def test_feta_rennet_note():   # omelette r1#29: feta is often made with animal 
     c = {'recipes': [{'name': 'Spinach', 'short': 'Spinach', 'base': [['Large eggs', '3', '3']], 'sauce': [['Feta, crumbled', '40 g', '¼ cup']]}]}
     line = caption.allergen_line(c)
     assert 'Feta is often made with animal rennet too; vegetarians check the label: every recipe.' in line
+
+
+def test_biryani_allergens():   # biryani post: white fish -> fish; shop-bought crispy onions -> gluten
+    c = {'recipes': [{'name': 'Fish', 'short': 'Fish', 'base': [['Firm white fish fillets', '500 g', '1 lb 2 oz']],
+                      'sauce': [['Crispy fried onions', '30 g', '½ cup']]}]}
+    a = caption.allergens(c)
+    assert a['fish'] == ['Fish'] and a['gluten'] == ['Fish']

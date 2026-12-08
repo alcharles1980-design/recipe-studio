@@ -1,0 +1,39 @@
+{
+ "content": "content/biryani.json",
+ "hook": "12 Biryani Variations 🍛 From chicken to Kolkata-style, all layered and steamed on the hob.",
+ "intro": "Swipe for all 12 recipe cards, with UK and US measures side by side. Each recipe serves 4.",
+ "flavours_heading": "The biryanis:",
+ "tips_heading": "How to get it right:",
+ "tips": [
+  "Boil the rice for just 5 minutes, then drain it: it finishes cooking in the steam.",
+  "Steam on low with the lid on, then rest 10 minutes before you fold the layers.",
+  "Cook the curry before the rice goes on: no pink left in the chicken or kofta, lamb and beef tender.",
+  "Leftovers: chill within an hour, eat within a day and reheat once, until steaming hot."
+ ],
+ "save": "Save this for later, and send it to the friend who always orders the biryani.",
+ "question": "Which biryani are you making first? Tell me in the comments 👇",
+ "ai_note": "Photos are AI-generated.",
+ "hashtags": [
+  "#biryani",
+  "#biryanirecipe",
+  "#indianfood",
+  "#ricerecipes",
+  "#easydinner"
+ ],
+ "alt_text": {
+  "01_cover.png": "Cover: 12 Biryani Variations, easy, 1–2¼ h. Chicken biryani with coriander on a gold-rimmed plate.",
+  "02_chicken.png": "Chicken biryani: saffron and white rice with spiced chicken, coriander on top. Recipe card.",
+  "03_lamb.png": "Lamb biryani with tender lamb chunks and crispy onions, mint on top. Recipe card.",
+  "04_kofta.png": "Kofta biryani with browned lamb meatballs, peas and green chilli slices on top. Recipe card.",
+  "05_prawn.png": "Prawn biryani with pink king prawns and crispy onions, a lemon wedge on the side. Recipe card.",
+  "06_fish.png": "Fish biryani with a piece of white fish and bay leaves on top. Recipe card.",
+  "07_egg.png": "Egg biryani with 2 boiled egg halves and red onion rings on top. Recipe card.",
+  "08_paneer.png": "Paneer biryani with golden paneer cubes and toasted sliced almonds. Recipe card.",
+  "09_vegetable.png": "Vegetable biryani with carrot and peas, toasted cashews on top. Recipe card.",
+  "10_mushroom.png": "Mushroom biryani with golden mushrooms and spring onion on top. Recipe card.",
+  "11_chickpea.png": "Chickpea biryani with spiced chickpeas and pomegranate seeds on top. Recipe card.",
+  "12_kolkata.png": "Kolkata-style chicken biryani topped with half an egg and a golden potato. Recipe card.",
+  "13_beef.png": "Beef biryani with tender beef chunks and red chilli rings on top. Recipe card.",
+  "14_closing.png": "All 12 biryanis in a grid. Which one will you make first? Save and share this post."
+ }
+}

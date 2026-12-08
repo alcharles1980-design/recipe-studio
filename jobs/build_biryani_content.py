@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 
 PAN = 'In a 24 cm (9 in) lidded pan, '
-RICE = 'Boil the rice in 1.5 litres (6 cups) water with the rest of the salt, 5 minutes; drain and spread it over.'
+RICE = 'Boil the rice 5 minutes in 1.5 litres (6 cups) water with the rest of the salt; drain and spread on top.'
 STEAM = 'Drizzle with the rest of the ghee, add the onions; cover and steam on low 20 minutes, then rest 10.'
 YOG, PASTE, SPICE = ['Natural yogurt (full-fat)', '150 g', ''], ['Ginger-garlic paste', '30 g', ''], ['Biryani spice mix', '15 g', '']
 SALT = ['Fine salt', '18 g', '']
@@ -50,9 +50,9 @@ R = [
     card('03', '03_kofta.jpg', ('Kofta', 'Biryani'), 'Kofta', 'Little lamb meatballs and sweet peas in every spoonful.',
          [['Lamb mince', '500 g', ''], ['Frozen peas', '100 g', ''], YOG, PASTE, SPICE, SALT],
          [['Green chilli, sliced', '1', '1']],
-         ['Mix the mince, paste, half the spice mix and 1 tsp of the salt; roll into 20 small balls.',
-          PAN + 'brown the kofta in half the ghee; add the yogurt, peas and rest of the spice mix.',
-          RICE, 'Drizzle with the rest of the ghee, add the onions; cover and steam on low 25 minutes, until cooked through.',
+         ['Mix the mince, paste and 1 tsp of the salt; roll into 20 small balls.',
+          PAN + 'brown the kofta in half the ghee; add the yogurt, peas, spice mix.',
+          RICE, 'Drizzle with the rest of the ghee, add the onions; cover, steam on low 25 minutes, until cooked.',
           'Rest 10 minutes; fold gently and serve on 4 plates, topped with the chilli slices.'],
          ['Wet your hands to roll the kofta so the mince does not stick.',
           'Cut one kofta open before serving: no pink should be left inside.',
@@ -70,9 +70,9 @@ R = [
          [['Firm white fish fillets', '500 g', ''], TOMS('150 g'), YOG, PASTE, SPICE, SALT],
          [['Bay leaves', '3', '3']],
          [marinate('fish, in large chunks,', 15),
-          PAN + 'cook the tomatoes and bay leaves in half the ghee 5 minutes; lay the fish on top.',
+          PAN + 'cook the tomatoes and bay leaves in half the ghee 5 minutes; add the fish.',
           RICE,
-          'Drizzle with the rest of the ghee, add the onions; cover and steam on low 20 minutes, until the fish flakes.',
+          'Drizzle with the rest of the ghee, add the onions; cover, steam on low 20 minutes, until the fish flakes.',
           'Rest 10 minutes; fold gently and serve on 4 plates, topped with the bay leaves.'],
          ['Keep the fish in large chunks so it holds together in the steam.',
           'Cod loin, haddock or hake all work; skin on holds the pieces together.',
@@ -93,9 +93,9 @@ R = [
           PAN + 'cook the paneer mix and the peas in half the ghee for 5 minutes, stirring gently.', RICE, STEAM,
           serve('the toasted almonds')],
          ['Fry the paneer cubes golden first if you like them chewy.',
-          'Paneer is made with vegetarian rennet (check the label).',
+          'Paneer is set with acid, not rennet, so it suits vegetarians.',
           'Toast the almonds in a dry pan until just golden, 2-3 minutes.']),
-    card('08', '08_vegetable.jpg', ('Vegetable', 'Biryani'), 'Vegetable', 'Carrots, peas and beans with crunchy cashews.',
+    card('08', '08_vegetable.jpg', ('Vegetable', 'Biryani'), 'Vegetable', 'Carrots and peas with crunchy toasted cashews.',
          [['Frozen mixed vegetables', '500 g', ''], YOG, PASTE, SPICE, SALT],
          [['Cashews, toasted', '30 g', '']],
          ['Mix the yogurt, paste, spice mix and 1 tsp of the salt in a bowl.',
@@ -136,8 +136,8 @@ R = [
          [['Beef braising steak, diced', '500 g', ''], TOMS('200 g'), YOG, PASTE, SPICE, SALT],
          [['Red chilli, sliced', '1', '1']],
          [PAN + 'brown the beef in half the ghee; stir in the yogurt, paste and spice mix.',
-          'Add the tomatoes, 1 tsp of the salt and 400 ml (1⅔ cups) water; cover, simmer on low 1½ hours, until tender.',
-          RICE, STEAM, serve('the red chilli rings')],
+          'Add the tomatoes, 1 tsp of salt and 400 ml (1⅔ cups) water; cover, simmer on low 1½ hours, until tender.',
+          RICE, STEAM, serve('red chilli rings')],
          ['Braising steak (chuck) needs the full 1½ hours to turn tender.',
           'Spice mixes are often salted: taste before adding the rest of the salt.',
           'Leftovers: chill within an hour, eat within a day, reheat once until steaming hot.']),

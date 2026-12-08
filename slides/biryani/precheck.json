@@ -1,0 +1,26 @@
+{
+ "verdict": "PASS",
+ "content": "content/biryani.json",
+ "content_sha256": "d75960dabeaecaf7f2b373e96fe7e420b96c1eeea3dd86c7b284218a609aa6e8",
+ "caption": "content/biryani_caption.json",
+ "caption_sha256": "991b9ef359cb96bdd7d3979cb4d8ba0197284f0fd0e57c75a4a76ba255a877a0",
+ "checked_at": "2026-12-08T07:35:14+00:00",
+ "slides": [
+  "01_cover.png",
+  "02_chicken.png",
+  "03_lamb.png",
+  "04_kofta.png",
+  "05_prawn.png",
+  "06_fish.png",
+  "07_egg.png",
+  "08_paneer.png",
+  "09_vegetable.png",
+  "10_mushroom.png",
+  "11_chickpea.png",
+  "12_kolkata.png",
+  "13_beef.png",
+  "14_closing.png"
+ ],
+ "fails": [],
+ "warnings": []
+}

@@ -1,0 +1,41 @@
+Pick 1 - cover (12 Biryani) (01_cover.png)
+Cover: 12 Biryani Variations, easy, 1–2¼ h. Chicken biryani with coriander on a gold-rimmed plate.
+
+Pick 2 - card 01 Chicken Biryani (02_chicken.png)
+Chicken biryani: saffron and white rice with spiced chicken, coriander on top. Recipe card.
+
+Pick 3 - card 02 Lamb Biryani (03_lamb.png)
+Lamb biryani with tender lamb chunks and crispy onions, mint on top. Recipe card.
+
+Pick 4 - card 03 Kofta Biryani (04_kofta.png)
+Kofta biryani with browned lamb meatballs, peas and green chilli slices on top. Recipe card.
+
+Pick 5 - card 04 Prawn Biryani (05_prawn.png)
+Prawn biryani with pink king prawns and crispy onions, a lemon wedge on the side. Recipe card.
+
+Pick 6 - card 05 Fish Biryani (06_fish.png)
+Fish biryani with a piece of white fish and bay leaves on top. Recipe card.
+
+Pick 7 - card 06 Egg Biryani (07_egg.png)
+Egg biryani with 2 boiled egg halves and red onion rings on top. Recipe card.
+
+Pick 8 - card 07 Paneer Biryani (08_paneer.png)
+Paneer biryani with golden paneer cubes and toasted sliced almonds. Recipe card.
+
+Pick 9 - card 08 Vegetable Biryani (09_vegetable.png)
+Vegetable biryani with carrot and peas, toasted cashews on top. Recipe card.
+
+Pick 10 - card 09 Mushroom Biryani (10_mushroom.png)
+Mushroom biryani with golden mushrooms and spring onion on top. Recipe card.
+
+Pick 11 - card 10 Chickpea Biryani (11_chickpea.png)
+Chickpea biryani with spiced chickpeas and pomegranate seeds on top. Recipe card.
+
+Pick 12 - card 11 Kolkata-Style Chicken Biryani (12_kolkata.png)
+Kolkata-style chicken biryani topped with half an egg and a golden potato. Recipe card.
+
+Pick 13 - card 12 Beef Biryani (13_beef.png)
+Beef biryani with tender beef chunks and red chilli rings on top. Recipe card.
+
+Pick 14 - closing slide (14_closing.png)
+All 12 biryanis in a grid. Which one will you make first? Save and share this post.

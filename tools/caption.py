@@ -57,6 +57,8 @@ ALLERGEN_RULES = [
     # omelette post (8 Dec 2026): Gruyère and Emmental (AOP rules) are made with animal rennet too
     ('gruyère', ['milk', 'rennet']), ('gruyere', ['milk', 'rennet']), ('emmental', ['milk', 'rennet']),
     ('feta', ['milk', 'rennet_often']),     # PDO feta: traditional rennet; many brands vegetarian (omelette r1#29)
+    # biryani post (8 Dec 2026): white fish fillets; shop-bought crispy onions are usually coated in wheat flour
+    ('white fish', ['fish']), ('fish fillet', ['fish']), ('crispy fried onions', ['gluten']),
     ('anchov', ['fish']), ('tuna', ['fish']), ('salmon', ['fish']), ('cod ', ['fish']),
     ('prawn', ['crustaceans']), ('shrimp', ['crustaceans']), ('crab', ['crustaceans']),
     ('clam', ['molluscs']), ('mussel', ['molluscs']), ('squid', ['molluscs']),
