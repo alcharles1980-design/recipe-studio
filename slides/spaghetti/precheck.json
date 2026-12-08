@@ -1,10 +1,10 @@
 {
  "verdict": "PASS",
  "content": "content/spaghetti.json",
- "content_sha256": "6fed0968732a0c0332448902929d4a751445b54ba6bd2ad3324ab2520120488b",
+ "content_sha256": "be9751eb7d9375d8bbd1b266ff1c3b15a35f9c4e696b4e4340d128eefe64b9eb",
  "caption": "content/spaghetti_caption.json",
  "caption_sha256": "5d667c3caeb951dd1704e714fd971cb48e74617c16f40ce6cb65cd86fc7a6674",
- "checked_at": "2026-12-08T05:02:01+00:00",
+ "checked_at": "2026-12-08T05:03:36+00:00",
  "slides": [
   "01_cover.png",
   "02_marinara.png",
@@ -20,8 +20,5 @@
   "12_closing.png"
  ],
  "fails": [],
- "warnings": [
-  "render: 03_bolognese | shrunk box text x2: Method1Soften the onion and ca",
-  "render: 08_cacio | shrunk box text x1: Method1Toast the pepper in a l"
- ]
+ "warnings": []
 }

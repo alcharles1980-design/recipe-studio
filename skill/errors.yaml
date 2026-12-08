@@ -1240,3 +1240,14 @@
   check: review
   seen: [spaghetti r2#7]
   ref: 4_method.md 4.3
+- id: E154
+  stage: process
+  title: Shrunk slide text passed the gate
+  what: precheck printed "PASS, 2 warnings" for two method boxes the renderer had shrunk (bolognese, cacio e pepe) -
+    render warnings did not count as unaccepted warnings - and a piped command chain committed past it (E144 again).
+  prevent: precheck FAILs on any render warning not listed in accepted_warnings; read the gate's verdict line on its own.
+  check: tool
+  rule: shorten the text, or add it to
+  test: test_render_warning_fails_unless_accepted
+  seen: [build]
+  ref: 7_review.md 7.1

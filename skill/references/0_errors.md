@@ -47,7 +47,7 @@ It is how the skill learns: every review finding becomes a rule here, and where 
 
 Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - mousse: 4 rounds, first PASS in round 3; pannacotta: 10 rounds, first PASS in round 4; spaghetti: 2 rounds, first PASS in round 2.
 
-## Coverage: 126 errors; 62 caught by a script or tool (47 auto, 8 auto + look, 2 precheck, 5 tool); 41 only by looking; 23 working rules; 0 for the caption stage still to build.
+## Coverage: 127 errors; 63 caught by a script or tool (47 auto, 8 auto + look, 2 precheck, 6 tool); 41 only by looking; 23 working rules; 0 for the caption stage still to build.
 
 **Most frequent so far:** E61 The garnish reads as something else at 2x (23); E56 The tip cannot make the garnish in the photo (15); E113 Docs out of step with the card (10); E109 Posting steps say what, not how (8); E01 Garnish the image model cannot render (7); E10 Something on top is in no list line (7); E12 Two names for one ingredient on one card (7); E41 A warm or hot ingredient with no heating cue (7).
 
@@ -203,6 +203,7 @@ Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - m
 - [ ] **E138 The speck scan switched off by vanilla extract** (tool). Only vanilla bean, seeds, paste or pod skip the scan (`skips_scan`).
 - [ ] **E143 A new rule filed in the catalogue but not in its reference file** (look). After each review, the update protocol's last step puts every new prevent rule into the reference file its `ref` names (in the same commit), and the reviewer checks it.
 - [ ] **E144 A gate's failure hidden by a pipe** (look). Run a gate on its own line and read its verdict before the next command; in a chain, never pipe a gate's output (or use `set -o pipefail`). On pasta and other textured bases, judge the gate's candidates by eye and write the verdict in SOURCES.md.
+- [ ] **E154 Shrunk slide text passed the gate** (tool). precheck FAILs on any render warning not listed in accepted_warnings; read the gate's verdict line on its own.
 
 ## The catalogue
 
@@ -334,3 +335,4 @@ Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - m
 | E151 | method | A sauce that is never seasoned | The bolognese (45-minute ragù) and arrabbiata never said to salt the sauce; the only salt line was for the pasta water, so a cook following the card serves a flat sauce. | spaghetti r2#3 | MINOR | look | 4_method.md 4.3 |
 | E152 | method | An emulsion step with no heat or rescue cue | Cacio e pepe never said to add more pasta water if the cheese sauce tightens; aglio e olio took the pan off the heat and never put it back, though the oil and water only emulsify while tossed over heat. | spaghetti r2#4, spaghetti r2#6 | MINOR | look | 4_method.md 4.3 |
 | E153 | method | A fat split between batches with no split given | "Fry the mushrooms in the butter in 2 batches" - how much butter per batch, and when the first batch goes back, was left to the cook. | spaghetti r2#7 | MINOR | look | 4_method.md 4.3 |
+| E154 | process | Shrunk slide text passed the gate | precheck printed "PASS, 2 warnings" for two method boxes the renderer had shrunk (bolognese, cacio e pepe) - render warnings did not count as unaccepted warnings - and a piped command chain committed past it (E144 again). | build | build | tool: `shorten the text, or add it to` / test `test_render_warning_fails_unless_accepted` | 7_review.md 7.1 |

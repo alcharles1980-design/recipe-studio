@@ -152,7 +152,7 @@ def test_precheck_fails_an_unaccepted_warning():
     from precheck import unaccepted
     warns = ['content: card 02: gelatin 0.91% of base', 'content: card 05: tagline repeats the word', 'render: note']
     acc = [{'match': 'card 02: gelatin 0.91%', 'why': 'chocolate firms the set'}]
-    assert unaccepted(warns, acc) == ['content: card 05: tagline repeats the word']
+    assert unaccepted(warns, acc) == ['content: card 05: tagline repeats the word', 'render: note']   # E154: render too
 
 
 def test_fill_leaves_an_unchanged_file_alone(tmp_path):
@@ -213,3 +213,11 @@ def test_spaghetti_rules_check_the_pasta():   # E03: the spaghetti dish brief's 
     finally:
         Path(f.name).unlink()
     assert 'pasta 62 g a person' in out and 'pasta-water salt 40 g' in out and 'no weighed pasta line' in out
+
+
+def test_render_warning_fails_unless_accepted():   # E154
+    sys.path.insert(0, str(ROOT / 'tools'))
+    from precheck import unaccepted
+    w = ['render: 08_cacio | shrunk box text x1: Method']
+    assert unaccepted(w, []) == w
+    assert unaccepted(w, [{'match': '08_cacio | shrunk', 'why': 'test'}]) == []

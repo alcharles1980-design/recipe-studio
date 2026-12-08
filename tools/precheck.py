@@ -27,7 +27,7 @@ def unaccepted(warns, accepted):
     """Content warnings not covered by an entry of the content file's "accepted_warnings" (each entry: a text that
     appears in the warning, plus why it is fine). Catalogue E93: a warning nobody read must not pass."""
     keys = [a['match'] if isinstance(a, dict) else a for a in accepted]
-    return [w for w in warns if w.startswith(('content:', 'caption:')) and not any(k in w for k in keys)]
+    return [w for w in warns if w.startswith(('content:', 'caption:', 'render:')) and not any(k in w for k in keys)]
 
 
 def main(content_path):
@@ -56,6 +56,9 @@ def main(content_path):
     for line in log.splitlines()[1:]:
         (fails if 'STILL OVERFLOWS' in line else warns).append(f'render: {line.strip()}')
     want = len(c['recipes']) + 2
+    # E154: shrunk text is a warning nobody reads at a glance - it fails unless accepted (as content warnings do, E93)
+    for w in unaccepted([x for x in warns if x.startswith('render:')], c.get('accepted_warnings', [])):
+        fails.append(f'unaccepted warning (shorten the text, or add it to "accepted_warnings" with the reason): {w}')
     if len(files) != want:
         fails.append(f'render: {len(files)} slides, expected {want}')
     for f in files:
