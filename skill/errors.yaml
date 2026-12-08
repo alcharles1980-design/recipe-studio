@@ -75,7 +75,7 @@
   check: auto+review
   rule: "no garnish: no"
   seen: [pannacotta r1#1, pannacotta r1#3, pannacotta r1#4, pannacotta r1#19, pannacotta r3#5, pannacotta r1#6,
-    spaghetti r2#5]
+    spaghetti r2#5, omelette r1#14]
   ref: 2_ingredients.md 2.4
 - id: E11
   stage: ingredients
@@ -96,7 +96,7 @@
   check: auto+review
   rule: two names for one ingredient
   seen: [pannacotta r2#8, pannacotta r3#11, mousse r2#4, mousse r2#8, spaghetti r1#16, spaghetti r1#17,
-    spaghetti r1#20]
+    spaghetti r1#20, omelette r1#16]
   ref: 4_method.md 4.1
 - id: E13
   stage: ingredients
@@ -125,7 +125,7 @@
   what: Without fat %, cocoa %, bloom strength or "100%" paste the result changes from country to country.
   prevent: Add the bracket whenever it changes the result (2_ingredients 2.1), in the master name.
   check: review
-  seen: [pannacotta r1#16, spaghetti r1#12]
+  seen: [pannacotta r1#16, spaghetti r1#12, omelette r1#15]
   ref: 2_ingredients.md 2.1
 - id: E16
   stage: ingredients
@@ -282,7 +282,7 @@
   check: auto
   rule: raise KeyError
   test: test_unknown_ingredient_has_no_silent_conversion
-  seen: [build]
+  seen: [build, omelette r1#25]
   ref: 3_quantities.md 3.7
 
 # --------------------------------------------------------------------------------------------- method / safety
@@ -364,7 +364,7 @@
   what: '"Keep matcha under 85 °C" beside a step heating to 80-85 °C; "keeps its dome shape" when no dome is made.'
   prevent: Read each tip against the five steps before finishing a card.
   check: review
-  seen: [pannacotta r1#12, pannacotta r2#2, spaghetti r1#18, spaghetti r1#25]
+  seen: [pannacotta r1#12, pannacotta r2#2, spaghetti r1#18, spaghetti r1#25, omelette r1#17]
   ref: 4_method.md 4.4
 - id: E49
   stage: method
@@ -381,7 +381,7 @@
   prevent: Copy the standard skeleton (4_method 4.2) for steps 1-4.
   check: auto+review
   rule: (moulds/portions) to match
-  seen: [pannacotta r1#12, mousse r1#8, mousse r1#20, mousse r2#1, spaghetti r1#9, spaghetti r1#17]
+  seen: [pannacotta r1#12, mousse r1#8, mousse r1#20, mousse r2#1, spaghetti r1#9, spaghetti r1#17, omelette r1#18]
   ref: 4_method.md 4.2
 - id: E51
   stage: method
@@ -389,7 +389,7 @@
   what: '"Dome moulds" while every photo shows a flat-topped pudding shape; a cook buys the wrong moulds.'
   prevent: 'Describe moulds by size ("6 lightly oiled 120 ml (½ cup) moulds"), not shape; keep docs in step.'
   check: review
-  seen: [pannacotta r1#21, pannacotta r2#2, pannacotta r2#15]
+  seen: [pannacotta r1#21, pannacotta r2#2, pannacotta r2#15, omelette r1#11]
   ref: 4_method.md 4.2
 - id: E52
   stage: method
@@ -425,7 +425,7 @@
   prevent: Three tips, up to about 80 characters, each unique in the post.
   check: auto
   rule: same tip on cards
-  seen: [build, mousse r1#19, spaghetti r1#27]
+  seen: [build, mousse r1#19, spaghetti r1#27, omelette r1#21]
   ref: 4_method.md 4.4
 - id: E56
   stage: tips
@@ -437,7 +437,7 @@
   check: review
   seen: [pannacotta r1#4, pannacotta r2#1, pannacotta r3#1, pannacotta r4#2, mousse r1#1, mousse r1#7, mousse r1#9,
     mousse r1#14, mousse r1#17, mousse r2#2, mousse r2#3, spaghetti r1#4, spaghetti r1#6, spaghetti r1#14,
-    spaghetti r2#9]
+    spaghetti r2#9, omelette r1#5, omelette r1#6, omelette r1#7, omelette r1#8, omelette r1#9, omelette r1#10]
   ref: 4_method.md 4.4
 - id: E57
   stage: tips
@@ -475,7 +475,7 @@
   what: 5 beans in the photo, 3 in the tip.
   prevent: Put the count in the prompt in words ("exactly four ...") and count at 2x before accepting.
   check: review
-  seen: [pannacotta r1#2, mousse r1#13, spaghetti r1#4, spaghetti r1#24]
+  seen: [pannacotta r1#2, mousse r1#13, spaghetti r1#4, spaghetti r1#24, omelette r1#9]
   ref: 5_imagery.md 5.6
 - id: E61
   stage: imagery
@@ -495,11 +495,11 @@
   title: Specks carried from the base image
   what: Tiny dark specks on the base image appear in every flavour edited from it (found in 4 of 5 rounds).
   prevent: Before any edit run, python tools/photo_check.py base <base image> must say BASE PASS (retouch with OpenCV
-    inpaint first). After picking photos, python tools/photo_check.py post content/<dish>.json and look at the crops.
+    inpaint first). After picking photos, python tools/photo_check.py post content/<dish>.json and look at the crops. The cover is scanned too (photo_check post, COVER_BAND; omelette r1#4).
   check: tool
   rule: "BASE FAIL: retouch"
   test: test_three_specks_are_found_at_the_known_places
-  seen: [pannacotta r1#20, pannacotta r2#11, pannacotta r3#8, pannacotta r4#2, mousse r1#2, spaghetti r1#29]
+  seen: [pannacotta r1#20, pannacotta r2#11, pannacotta r3#8, pannacotta r4#2, mousse r1#2, spaghetti r1#29, omelette r1#4]
   ref: 5_imagery.md 5.5
 - id: E63
   stage: imagery
@@ -531,7 +531,7 @@
   what: Pale seed-like flecks on a caramel shard read as sesame or nut brittle.
   prevent: '"one clear, glassy amber caramel shard"; keep the caption''s allergen line exact (E100).'
   check: review
-  seen: [pannacotta r3#10, pannacotta r4#7, spaghetti r1#22, spaghetti r2#9]
+  seen: [pannacotta r3#10, pannacotta r4#7, spaghetti r1#22, spaghetti r2#9, omelette r1#8]
   ref: 5_imagery.md 5.6
 - id: E67
   stage: imagery
@@ -539,7 +539,7 @@
   what: A crumb on the tabletop, a spoon, a hand, a camera.
   prevent: Check the whole frame at 2x, not just the dessert; inpaint small crumbs.
   check: review
-  seen: [pannacotta r4#7, mousse r1#17]
+  seen: [pannacotta r4#7, mousse r1#17, omelette r1#9]
   ref: 5_imagery.md 5.6
 - id: E68
   stage: imagery
@@ -711,7 +711,7 @@
   prevent: Write the tagline last, from the final photo and list.
   check: auto+review
   rule: tagline repeats the word
-  seen: [pannacotta r4#10, mousse r1#5, mousse r1#6, spaghetti r1#18]
+  seen: [pannacotta r4#10, mousse r1#5, mousse r1#6, spaghetti r1#18, omelette r1#7, omelette r1#22]
   ref: 6_content_file.md
 - id: E96
   stage: copy
@@ -728,7 +728,7 @@
   prevent: Each tagline names its own flavour.
   check: auto
   rule: repeated
-  seen: [build]
+  seen: [build, omelette r1#22]
   ref: 6_content_file.md
 
 # -------------------------------------------------------------------------------------------------- caption
@@ -742,7 +742,7 @@
   check: auto
   rule: gelatin in the recipes but the caption
   test: test_allergen_line_is_built_from_the_cards
-  seen: [build, pannacotta r7#1, pannacotta r7#2]
+  seen: [build, pannacotta r7#1, pannacotta r7#2, omelette r1#29]
   ref: 8_caption.md
 - id: E101
   stage: caption
@@ -774,7 +774,8 @@
     card." on cards. Write it from the photo, cropped at 2x, not from the recipe.
   check: auto+review
   rule: no alt text for
-  seen: [build, pannacotta r7#5, pannacotta r7#7, pannacotta r8#4, pannacotta r9#2, mousse r1#13, spaghetti r1#31]
+  seen: [build, pannacotta r7#5, pannacotta r7#7, pannacotta r8#4, pannacotta r9#2, mousse r1#13, spaghetti r1#31,
+    omelette r1#30]
   ref: 8_caption.md
 - id: E104
   stage: caption
@@ -806,7 +807,7 @@
   prevent: Describe, don't claim; BANNED in tools/caption.py lists the words.
   check: auto
   rule: claim the post cannot back
-  seen: [build, spaghetti r1#21, spaghetti r2#12]
+  seen: [build, spaghetti r1#21, spaghetti r2#12, omelette r1#27, omelette r1#12]
   ref: 8_caption.md
 - id: E107
   stage: caption
@@ -828,7 +829,7 @@
   prevent: Write each caption tip from the card's own step or tip, keeping its alternatives and hedges ("can stop",
     "or simmer fresh purée first"); read it against the card and the photo before checking.
   check: review
-  seen: [pannacotta r7#3, mousse r1#15, spaghetti r1#32]
+  seen: [pannacotta r7#3, mousse r1#15, spaghetti r1#32, omelette r1#28]
   ref: 8_caption.md
 - id: E109
   stage: caption
@@ -842,7 +843,7 @@
   rule: check the preview is 3:4
   test: test_posting_steps_say_how
   seen: [pannacotta r7#6, pannacotta r8#1, pannacotta r8#2, pannacotta r8#3, pannacotta r9#1, pannacotta r9#2,
-    pannacotta r9#3, pannacotta r10#1]
+    pannacotta r9#3, pannacotta r10#1, omelette r1#3]
   ref: 8_caption.md
 
 # --------------------------------------------------------------------------------------------------- review
@@ -881,7 +882,7 @@
   prevent: Every card change updates dishes/<dish>.md in the same commit; grep the references for the old word.
   check: process
   seen: [pannacotta r2#15, mousse r1#22, mousse r2#11, mousse r3#4, mousse r4#1, mousse r4#3, mousse r4#4,
-    spaghetti r1#33, spaghetti r2#13, spaghetti r2#15, spaghetti r3#6, spaghetti r4#5]
+    spaghetti r1#33, spaghetti r2#13, spaghetti r2#15, spaghetti r3#6, spaghetti r4#5, omelette r1#23]
   ref: 7_review.md
 
 - id: E114
@@ -1070,7 +1071,7 @@
   prevent: An ingredient used in the base and on top is listed once with a section label that says both ("To season &
     finish"), or gets a line in each list.
   check: review
-  seen: [mousse r1#10]
+  seen: [mousse r1#10, omelette r1#17]
   ref: 2_ingredients.md 2.2
 - id: E137
   stage: caption
@@ -1082,7 +1083,7 @@
   check: auto
   rule: caption_name
   test: test_caption_name_is_used_in_the_flavour_list
-  seen: [mousse r1#21, mousse r2#10]
+  seen: [mousse r1#21, mousse r2#10, omelette r1#26]
   ref: 8_caption.md
 - id: E138
   stage: process
@@ -1179,7 +1180,7 @@
   prevent: Credit a method to the person or source in the dish brief; claims about a city's or region's tradition need a
     source in the brief, or they stay out of the card.
   check: review
-  seen: [spaghetti r1#7]
+  seen: [spaghetti r1#7, omelette r1#13]
   ref: 4_method.md 4.4
 - id: E147
   stage: layout
@@ -1205,7 +1206,7 @@
   prevent: Give the US name once for UK-only names (chestnut / cremini mushrooms, courgette / zucchini, aubergine /
     eggplant, coriander / cilantro, double cream / heavy cream) - in the line or a tip.
   check: review
-  seen: [spaghetti r1#26, spaghetti r2#8]
+  seen: [spaghetti r1#26, spaghetti r2#8, omelette r1#15]
   ref: 2_ingredients.md
 - id: E150
   stage: ingredients
@@ -1262,7 +1263,7 @@
     pot of boiling water.
   prevent: Every step that moves food names where it goes ("into the pan", "into the bowl").
   check: review
-  seen: [spaghetti r3#3, spaghetti r4#3]
+  seen: [spaghetti r3#3, spaghetti r4#3, omelette r1#19]
   ref: 4_method.md 4.3
 - id: E156
   stage: process
@@ -1308,3 +1309,36 @@
   check: process
   seen: [build]
   ref: 5_imagery.md 5.5
+- id: E160
+  stage: ingredients
+  title: Pregnancy advice that drops the source's condition
+  what: 'Omelette r1 - card 10 called rindless goat''s cheese "safe in pregnancy" (the NHS says so only if it is
+    pasteurised, and the cheese on top is never heated); card 06 credited the NHS with "use hot-smoked salmon", advice
+    the NHS page does not give (it says cold-smoked fish must be cooked until steaming hot; the FDA and CDC say the
+    same of refrigerated smoked seafood, hot-smoked included).'
+  prevent: Copy a safety source's condition word for word (pasteurised; until steaming hot) and attribute only what the
+    source says; check the US advice too when a card gives US measures.
+  check: tool
+  rule: pregnancy advice keeps the source's condition
+  test: test_caption_pregnancy_advice_keeps_the_condition
+  seen: [omelette r1#1, omelette r1#2]
+  ref: 2_ingredients.md
+- id: E161
+  stage: method
+  title: A frying step with no heat level or doneness cue
+  what: Omelette r1 - "fry the asparagus ... for 4 minutes" and "fry the ham, pepper and onion whites ... for 4
+    minutes" gave neither a heat level nor what done looks like.
+  prevent: Every frying step gives a heat level or a visible cue ("until tender", "until golden", "until soft").
+  check: review
+  seen: [omelette r1#20]
+  ref: 4_method.md 4.1
+- id: E162
+  stage: quantities
+  title: A filling above the dish brief's range
+  what: Omelette r1 - cards 07 and 11 held about 125 g and 140 g of filling against the brief's "60-100 g in all;
+    more will not fold".
+  prevent: Add up each card's filling against the brief's range before rendering; state in the brief whether cheese
+    counts in it.
+  check: review
+  seen: [omelette r1#24]
+  ref: 3_quantities.md

@@ -200,6 +200,8 @@ Edit bases used (each flavour photo is an edit of one of these):
 - `00_clean_r` (job `mousse_v5`)
 - `00_clean_r` (job `mousse_v7`)
 
+### omelette
+
 ### pannacotta
 
 **01_vanilla.jpg** - job `pannacotta_v2`, image `masters/01_vanilla_s7.png` - the master

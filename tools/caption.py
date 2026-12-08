@@ -56,6 +56,7 @@ ALLERGEN_RULES = [
     ('grana padano', ['milk', 'rennet']),
     # omelette post (8 Dec 2026): Gruyère and Emmental (AOP rules) are made with animal rennet too
     ('gruyère', ['milk', 'rennet']), ('gruyere', ['milk', 'rennet']), ('emmental', ['milk', 'rennet']),
+    ('feta', ['milk', 'rennet_often']),     # PDO feta: traditional rennet; many brands vegetarian (omelette r1#29)
     ('anchov', ['fish']), ('tuna', ['fish']), ('salmon', ['fish']), ('cod ', ['fish']),
     ('prawn', ['crustaceans']), ('shrimp', ['crustaceans']), ('crab', ['crustaceans']),
     ('clam', ['molluscs']), ('mussel', ['molluscs']), ('squid', ['molluscs']),
@@ -160,6 +161,8 @@ def allergen_line(content):
         verb = 'is' if len(names) == 1 else 'are'
         line += f" {' and '.join([', '.join(names[:-1]), names[-1]] if len(names) > 1 else names)} {verb} made with " \
                 f"animal rennet (not vegetarian): {which('rennet')}."
+    if 'rennet_often' in a:
+        line += f" Feta is often made with animal rennet too; vegetarians check the label: {which('rennet_often')}."
     if 'alcohol' in a:
         line += f" Alcohol: {which('alcohol')}."
     if 'caffeine' in a:
@@ -198,6 +201,12 @@ def check(cap, content):
         fails.append(f"E105 hook {len(cap['hook'])} characters - only about {HOOK_MAX} show before 'more'")
     if dish not in cap['hook'].lower():
         fails.append(f"E105 hook does not name the dish '{content['dish']}' (people search for it)")
+    for t in cap.get('tips', []):              # E160: the same pregnancy rule as the cards (tools/validate.py)
+        low = t.lower()
+        if 'pregnan' in low and 'cheese' in low and 'pasteuri' not in low:
+            fails.append(f'E160 pregnancy advice for a cheese must say pasteurised: {t[:60]!r}')
+        if 'pregnan' in low and re.search(r'smoked|salmon|cured|gravlax', low) and 'steaming' not in low:
+            fails.append(f'E160 pregnancy advice for smoked or cured fish must say heat until steaming hot: {t[:60]!r}')
     tags = re.findall(r'#\w+', text)
     if len(tags) > HASHTAG_MAX:
         fails.append(f'E102 {len(tags)} hashtags (Instagram allows {HASHTAG_MAX})')
@@ -262,7 +271,8 @@ def posting_md(cap, content):
              f"(\"{content['closing']['heading']}\"). If a square thumbnail hides the number, tap it to see it full size")
     return '\n'.join([
         f"# Posting checklist: {content['series']}", '',
-        'Post from the Instagram app: the official API cannot publish a 12-slide 3:4 carousel (max 10 items, 4:5).', '',
+        # slide counts come from the slides on disk, never typed (E109: the omelette post has 14, not 12)
+        f'Post from the Instagram app: the official API cannot publish a {len(names)}-slide 3:4 carousel (max 10 items, 4:5).', '',
         f"0. Save the {len(names)} slide PNGs to the phone's gallery (from the chat's file cards, or the "
         f"{HF_POSTS}/{slug}/, which also holds caption.txt, alt_text.txt and this file).",
         f"1. Tap + -> Post -> the select-multiple icon, then tap the slides in this order, going by what each one "
@@ -272,7 +282,7 @@ def posting_md(cap, content):
         '2. Caption: paste the whole of caption.txt (it already holds the 5 hashtags and the allergen line).',
         '3. Advanced settings (called "More options" in some app versions) -> Accessibility -> Write alt text. The '
         'screen shows your pictures in pick order: paste "Pick 1" text into the 1st (the cover), "Pick 2" into the 2nd '
-        '(card 01) ... "Pick 12" into the last (the closing slide). Paste only the text line under each "Pick" line, '
+        f'(card 01) ... "Pick {len(names)}" into the last (the closing slide). Paste only the text line under each "Pick" line, '
         'not the file name.',
         '4. **AI label: ON.** On the last screen before Share (or under Advanced settings / More options, depending on the app '
         'version) turn on the AI label ("Add AI label" / "Label as made with AI"). Check it is on before you tap '

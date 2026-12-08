@@ -1,10 +1,10 @@
 {
  "verdict": "PASS",
  "content": "content/omelette.json",
- "content_sha256": "7eae13f00b3f16f9ad8c2fa6d0d6701fafd3eb1b91d16c8e5ec5a39e89ed2665",
+ "content_sha256": "c5fc0ead84fa72f0ff4135dd2878b664e2c82e93a4372dedddbcb75bc64cb816",
  "caption": "content/omelette_caption.json",
- "caption_sha256": "59e51cc6ba541eab330b9d29e05aba20dbbb4ace97d130a302fbe439380fb42d",
- "checked_at": "2026-12-08T06:39:57+00:00",
+ "caption_sha256": "8ba8f7747adab1d0ccca6526fb1f6dd82c6d8201b9ed2b2b9e7c9a09da23dd90",
+ "checked_at": "2026-12-08T06:57:54+00:00",
  "slides": [
   "01_cover.png",
   "02_herb.png",

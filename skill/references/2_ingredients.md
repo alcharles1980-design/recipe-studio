@@ -52,6 +52,12 @@ and with the photo: everything used is listed, everything listed is used, and wh
 - **Low-fat and plant milks set softer**; adjust the setting agent or say "serve in glasses".
 - **Raw or lightly cooked egg** (tiramisu, mousse): pasteurised eggs, named in the line ("Egg yolks (large,
   pasteurised)"), or a step that cooks the egg mixture to 70 °C (158 °F). validate.py fails otherwise (E58).
+- **Cooked egg dishes** (omelettes, scrambles): a step that cooks the eggs "until just set, with no liquid egg left"
+  (the visible cue for 71 °C / 160 °F); validate.py accepts it as cooked (E58, D29).
+- **Pregnancy advice** keeps the source's exact condition (E160): soft cheese only "pasteurised" (and rindless for
+  goat's cheese, NHS); cold-smoked or cured fish "heated until steaming hot" (NHS; FDA and CDC say the same of
+  refrigerated smoked seafood, hot-smoked included). Never credit a source with advice it does not give. validate.py
+  and caption.py fail a pregnancy line that drops the condition.
 - **Alcohol** (Marsala, rum, liqueur): a tip with an alcohol-free swap; the caption says it contains alcohol
   (validate.py warns otherwise, E59). Caffeine (espresso, matcha) is also named in the caption (E100).
 - **New ingredient?** `tools/us_measures.py` raises on a name it does not know: add its density from King Arthur's

@@ -169,3 +169,26 @@ def test_rennet_line_names_the_cheeses():   # omelette post: Gruyere / Emmental 
     line = caption.allergen_line(c)
     assert 'Gruyère and Emmental are made with animal rennet (not vegetarian): Mushroom, Ham.' in line
     assert 'Parmesan' not in line
+
+
+def test_posting_steps_count_the_slides():   # E109, omelette r1#3: 14 slides, not a typed 12
+    c = json.loads((ROOT / 'content' / 'omelette.json').read_text())
+    md = caption.posting_md({}, c)
+    n = len(caption.slides(c))
+    assert n == 14
+    assert f'"Pick {n}" into the last' in md and f'{n}-slide' in md and '"Pick 12" into the last' not in md
+
+
+def test_caption_pregnancy_advice_keeps_the_condition():   # E160, omelette r1#1-2
+    c = json.loads((ROOT / 'content' / 'omelette.json').read_text())
+    cap = json.loads((ROOT / 'content' / 'omelette_caption.json').read_text())
+    bad = copy.deepcopy(cap)
+    bad['tips'][-1] = "Pregnant? Use hot-smoked salmon and a rindless goat's cheese (NHS advice)."
+    fails, _ = caption.check(bad, c)
+    assert any('E160' in f and 'pasteurised' in f for f in fails) and any('E160' in f and 'steaming' in f for f in fails)
+
+
+def test_feta_rennet_note():   # omelette r1#29: feta is often made with animal rennet (brand-dependent)
+    c = {'recipes': [{'name': 'Spinach', 'short': 'Spinach', 'base': [['Large eggs', '3', '3']], 'sauce': [['Feta, crumbled', '40 g', '¼ cup']]}]}
+    line = caption.allergen_line(c)
+    assert 'Feta is often made with animal rennet too; vegetarians check the label: every recipe.' in line

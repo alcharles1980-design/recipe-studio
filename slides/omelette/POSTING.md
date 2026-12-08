@@ -1,11 +1,11 @@
 # Posting checklist: 12 Omelette Variations
 
-Post from the Instagram app: the official API cannot publish a 12-slide 3:4 carousel (max 10 items, 4:5).
+Post from the Instagram app: the official API cannot publish a 14-slide 3:4 carousel (max 10 items, 4:5).
 
 0. Save the 14 slide PNGs to the phone's gallery (from the chat's file cards, or the Hugging Face dataset Greattests/qrl-exp0070-job, folder recipe/posts/omelette/, which also holds caption.txt, alt_text.txt and this file).
 1. Tap + -> Post -> the select-multiple icon, then tap the slides in this order, going by what each one shows (the picker shows pictures, not file names): the cover (big "12 Omelette"), then the recipe cards by the big number printed at the top of each - 01 French Herb Omelette; 02 Cheddar Omelette; 03 Ham & Cheese Omelette; 04 Mushroom & Gruyère; 05 Spinach & Feta Omelette; 06 Smoked Salmon & Dill; 07 Tomato, Mozzarella & Basil; 08 Masala Omelette; 09 Chorizo & Pepper Omelette; 10 Asparagus & Goat's Cheese; 11 Denver Omelette; 12 Bacon & Cheddar Omelette - then the closing slide ("Which one will you make first?"). If a square thumbnail hides the number, tap it to see it full size. Instagram numbers your picks 1-14. Before Next, check the preview is 3:4, not cropped (tap the expand icon if it shows 4:5 or square): a 4:5 crop cuts the header line and the @ handle.
 2. Caption: paste the whole of caption.txt (it already holds the 5 hashtags and the allergen line).
-3. Advanced settings (called "More options" in some app versions) -> Accessibility -> Write alt text. The screen shows your pictures in pick order: paste "Pick 1" text into the 1st (the cover), "Pick 2" into the 2nd (card 01) ... "Pick 12" into the last (the closing slide). Paste only the text line under each "Pick" line, not the file name.
+3. Advanced settings (called "More options" in some app versions) -> Accessibility -> Write alt text. The screen shows your pictures in pick order: paste "Pick 1" text into the 1st (the cover), "Pick 2" into the 2nd (card 01) ... "Pick 14" into the last (the closing slide). Paste only the text line under each "Pick" line, not the file name.
 4. **AI label: ON.** On the last screen before Share (or under Advanced settings / More options, depending on the app version) turn on the AI label ("Add AI label" / "Label as made with AI"). Check it is on before you tap Share - required for photorealistic AI images (E101).
 5. Optional: location; music only from Meta's Sound Collection (business accounts), kept quiet.
 6. Share. Then reply to early comments.

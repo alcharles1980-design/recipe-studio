@@ -22,6 +22,8 @@ import numpy as np
 ROOT = Path(__file__).resolve().parents[1]
 # the dessert's sides in the house framing (1792 x 896 card photos, 1440 x 1152 cover): fractions of height / width
 BAND = (0.42, 0.66, 0.36, 0.64)
+# the cover's dish (1440 x 1152): wider and higher in the frame; scanned too since omelette r1#4 (E62)
+COVER_BAND = (0.22, 0.72, 0.12, 0.88)
 
 
 def specks(img, band=BAND, thr=22):
@@ -119,6 +121,12 @@ def main(argv):
         found = specks(img)
         report[r['n']] = len(found)
         items += [(f"{r['n']} {x},{y}", img, (x, y)) for x, y, _, _ in found[:12]]
+    cov = c.get('cover', {}).get('photo')
+    if cov and (photos / cov).exists():
+        img = cv2.imread(str(photos / cov))
+        found = specks(img, band=COVER_BAND)
+        report['cover'] = len(found)
+        items += [(f'cover {x},{y}', img, (x, y)) for x, y, _, _ in found[:12]]
     out = ROOT / 'slides' / c['dish'].lower().replace(' ', '') / 'speck_candidates.jpg'
     out.parent.mkdir(parents=True, exist_ok=True)
     sheet = crop_sheet(items, out)

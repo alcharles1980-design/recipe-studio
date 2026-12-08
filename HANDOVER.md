@@ -61,6 +61,9 @@ Albert works from an Android phone, often by voice. Keep messages short, show co
    peas, marinara tomato as raw-looking cubes, arrabbiata and aglio chilli flakes as sharp red cubes. The weakest two:
    cacio e pepe and carbonara strands show no creamy / silky coat although their taglines promise one. The cover (s51)
    has black flecks on a marinara with no pepper. Accept them, or retake any? Asked 8 Dec 2026.
+8. **Omelette cover B7** (his pick, D31): at 2x it has small dark dots among the herb flecks (review r1#4).
+   The clearest were retouched (RETOUCH.json); a few remain and read as herbs at phone size. Keep B7 as is, or use
+   A51 / B51 (fewer dots), or retake? Default: B7 as retouched.
 
 ## 3. Next steps, in order
 

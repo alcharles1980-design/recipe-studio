@@ -204,11 +204,21 @@ def check(path):
         listed = ' '.join(x[0].lower() for x in base + sauce)
         for a, b in SYNONYMS:
             for x, y in ((a, b), (b, a)):
-                if x in listed and y in ' '.join(method + notes).lower():
+                said = ' '.join(method + notes).lower()
+                # a US gloss in brackets is E149's fix, not a second name: "coriander (cilantro)"
+                glossed = re.search(rf'{x} \((us: )?{y}\)|{y} \((us: )?{x}\)', said)
+                if x in listed and y in said and not glossed:
                     say('WARN', w, f"two names for one ingredient: list says '{x}', text says '{y}'")
         # rules added after the fifth review (7 Dec 2026)
         for s_ in method + notes:
             low = s_.lower()
+            # E160: pregnancy advice keeps the source's condition (NHS: cheese pasteurised; smoked or cured fish
+            # heated until steaming hot) - never a safety claim the source does not make
+            if 'pregnan' in low:
+                if 'cheese' in low and 'pasteuri' not in low:
+                    say('FAIL', w, f"pregnancy advice for a cheese must say pasteurised (E160): '{s_[:50]}...'")
+                if re.search(r'smoked|salmon|cured|gravlax', low) and 'steaming' not in low:
+                    say('FAIL', w, f"pregnancy advice for smoked or cured fish must say heat until steaming hot (E160): '{s_[:50]}...'")
             # a US amount written in a step or tip must be the one the tool gives for that ingredient
             for m in re.finditer(r'(\d+(?:\.\d+)?) g \(([^)]+)\)', s_):
                 cands = [x[0] for x in base + sauce if any(wd in low for wd in words(x[0]))]

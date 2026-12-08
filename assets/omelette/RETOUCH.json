@@ -140,27 +140,6 @@
   "radius": 4
  },
  {
-  "name": "10_asparagus",
-  "date": "2026-12-08",
-  "source": "results/omelette_fm/masters/10_asparagus_m_s51.png",
-  "out": "assets/omelette/10_asparagus.jpg (retouched PNG saved at quality 95)",
-  "spots": [
-   [
-    917,
-    374,
-    4
-   ],
-   [
-    903,
-    400,
-    4
-   ]
-  ],
-  "ellipses": [],
-  "despeckle": [],
-  "radius": 4
- },
- {
   "name": "11_denver",
   "date": "2026-12-08",
   "source": "results/omelette_fm/masters/11_denver_m_s51.png",
@@ -179,6 +158,81 @@
   ],
   "ellipses": [],
   "despeckle": [],
+  "radius": 4
+ },
+ {
+  "name": "10_asparagus",
+  "date": "2026-12-08",
+  "source": "results/omelette_fm/masters/10_asparagus_m_s51.png",
+  "out": "assets/omelette/10_asparagus.jpg (retouched PNG saved at quality 95)",
+  "spots": [
+   [
+    917,
+    374,
+    4
+   ],
+   [
+    903,
+    400,
+    4
+   ]
+  ],
+  "ellipses": [
+   [
+    860,
+    657,
+    22,
+    15
+   ]
+  ],
+  "despeckle": [],
+  "radius": 7
+ },
+ {
+  "name": "cover",
+  "date": "2026-12-08",
+  "source": "results/omelette_v2/covers/cover_b_s7.png",
+  "out": "assets/omelette/cover.jpg (retouched PNG saved at quality 95)",
+  "spots": [
+   [
+    510,
+    480,
+    4
+   ],
+   [
+    743,
+    666,
+    4
+   ],
+   [
+    922,
+    681,
+    4
+   ],
+   [
+    976,
+    726,
+    4
+   ],
+   [
+    865,
+    746,
+    4
+   ]
+  ],
+  "ellipses": [],
+  "despeckle": [
+   {
+    "box": [
+     380,
+     360,
+     1120,
+     820
+    ],
+    "thresh": 14,
+    "pixels": 9264
+   }
+  ],
   "radius": 4
  }
 ]

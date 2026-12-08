@@ -45,6 +45,8 @@ For every card, write the photo plan from the recipe, never the other way round:
   house-style phrase for "no", "not", "without" before the first job.
 - Omelettes: Z-Image draws the French rolled oval (one open end) for "folded in half into a half-moon" as well;
   show each filling at that open end ("... show from the open end of the omelette").
+- The cover is scanned for specks too (`photo_check.py post`, COVER_BAND; E62). Herb flecks hide dark dots from the
+  scan: look at the cover at 2x.
 - The keep line of an edit names the surface texture and the exact form (E159): an unnamed egg surface became a
   honeycomb mesh and 4 of 11 omelettes opened into half-moons. Pick at 2x for texture and shape, not only garnish.
 - No camera or lens hardware words (they put cameras in the picture).

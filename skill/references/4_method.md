@@ -16,6 +16,8 @@ Goal: a home cook can follow the five steps without guessing, and the three tips
 - **Every hot sauce cools for a stated time before it meets the panna cotta**, and the sauce step **ends** with that
   cooling, after the last thing goes in ("...whisk in the matcha; cool 10 minutes.", not "cool 5 minutes, whisk in the
   matcha."). validate.py warns when the cooling comes before the last addition.
+- **Every frying step gives a heat level or a visible cue** ("over a medium heat", "until tender", "until golden") and
+  says where the food goes after ("tip onto a plate", "drain on kitchen paper") (E161, E155).
 - **Every cooling has a time** ("cool 5 minutes", "cool 15 minutes"); **every warm ingredient has a heating cue**
   ("heat the cream until steaming"); **every flavouring is fully used** ("vanilla bean and scraped seeds").
 - **Every liquid that goes into hot caramel is hot** and the step says so ("slowly whisk in the espresso and cream,

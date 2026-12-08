@@ -1,14 +1,14 @@
 {
  "content": "content/omelette.json",
- "hook": "12 Omelette Variations 🍳 From a classic French herb to bacon & cheddar, each one ready in about 10 minutes.",
+ "hook": "12 Omelette Variations 🍳 From a classic French herb to bacon & cheddar, each one ready in 10–15 minutes.",
  "intro": "Swipe for all 12 recipe cards, with UK and US measures side by side. Each recipe is one 3-egg omelette for 1.",
  "flavours_heading": "The omelettes:",
  "tips_heading": "How to get it right:",
  "tips": [
   "Use a 20 cm (8 in) non-stick pan: it gives 3 eggs the right thickness to fold.",
   "Keep the heat medium-low and cook until just set, with no liquid egg left: soft, but cooked.",
-  "Cook mushrooms, spinach, peppers, chorizo, bacon and asparagus first; cover the pan for the last minute so the cheese melts.",
-  "Pregnant? Use hot-smoked salmon in the smoked salmon omelette, and a soft rindless goat's cheese (NHS advice)."
+  "Cook raw fillings first (mushrooms, spinach, peppers, onion, chorizo, bacon, asparagus); add cheese just before you fold so it melts in the fold.",
+  "Pregnant? Heat the smoked salmon in the pan until steaming hot first, and use a pasteurised, rindless goat's cheese (NHS advice)."
  ],
  "save": "Save this for later, and send it to the friend who makes breakfast.",
  "question": "Which filling is your favourite? Tell me in the comments 👇",
@@ -24,7 +24,7 @@
   "01_cover.png": "Cover: 12 Omelette Variations, easy, 10–15 min. French herb omelette topped with chives.",
   "02_herb.png": "French herb omelette flecked with green herbs, chopped chives on top. Recipe card.",
   "03_cheddar.png": "Cheddar omelette with melted cheese at the fold and grated cheddar on top. Recipe card.",
-  "04_hamcheese.png": "Ham and cheese omelette, ham and melted cheese in the fold, parsley on top. Recipe card.",
+  "04_hamcheese.png": "Ham and cheese omelette, ham strips and melted cheese in the fold, parsley on top. Recipe card.",
   "05_mushroom.png": "Mushroom and Gruyère omelette with 3 mushroom slices and thyme on top. Recipe card.",
   "06_spinach.png": "Spinach and feta omelette, spinach in the fold, crumbled feta on top. Recipe card.",
   "07_salmon.png": "Smoked salmon omelette, salmon in the fold, a curl of salmon and dill on top. Recipe card.",
@@ -32,7 +32,7 @@
   "09_masala.png": "Masala omelette flecked with onion and tomato, coriander and 2 chilli slices on top. Recipe card.",
   "10_chorizo.png": "Chorizo and pepper omelette with 2 chorizo slices on top and more in the fold. Recipe card.",
   "11_asparagus.png": "Asparagus and goat's cheese omelette, 2 crossed asparagus tips on top. Recipe card.",
-  "12_denver.png": "Denver omelette with ham, pepper and cheddar in the fold, spring onion on top. Recipe card.",
+  "12_denver.png": "Denver omelette with ham, spring onion and cheddar in the fold, spring onion on top. Recipe card.",
   "13_bacon.png": "Bacon and cheddar omelette, melted cheese in the fold, crisp bacon on top. Recipe card.",
   "14_closing.png": "All 12 omelettes in a grid. Which one will you make first? Save and share this post."
  }

@@ -8,7 +8,7 @@ Pick 3 - card 02 Cheddar Omelette (03_cheddar.png)
 Cheddar omelette with melted cheese at the fold and grated cheddar on top. Recipe card.
 
 Pick 4 - card 03 Ham & Cheese Omelette (04_hamcheese.png)
-Ham and cheese omelette, ham and melted cheese in the fold, parsley on top. Recipe card.
+Ham and cheese omelette, ham strips and melted cheese in the fold, parsley on top. Recipe card.
 
 Pick 5 - card 04 Mushroom & Gruyère (05_mushroom.png)
 Mushroom and Gruyère omelette with 3 mushroom slices and thyme on top. Recipe card.
@@ -32,7 +32,7 @@ Pick 11 - card 10 Asparagus & Goat's Cheese (11_asparagus.png)
 Asparagus and goat's cheese omelette, 2 crossed asparagus tips on top. Recipe card.
 
 Pick 12 - card 11 Denver Omelette (12_denver.png)
-Denver omelette with ham, pepper and cheddar in the fold, spring onion on top. Recipe card.
+Denver omelette with ham, spring onion and cheddar in the fold, spring onion on top. Recipe card.
 
 Pick 13 - card 12 Bacon & Cheddar Omelette (13_bacon.png)
 Bacon and cheddar omelette, melted cheese in the fold, crisp bacon on top. Recipe card.

@@ -49,7 +49,7 @@ DENSITY = [
     ('tomatoes', ('cup', 240)),               # USDA canned tomatoes: 1 cup = 240 g
     # omelette post (8 Dec 2026); sources: USDA FoodData Central household measures
     ('chives', ('tsp', 1.0)),                 # USDA chives, chopped: 1 tbsp = 3 g
-    ('tarragon', ('tsp', 1.0)),               # no USDA fresh entry; a light chopped herb, measured as chives
+    ('tarragon', ('tsp', 1.0)),               # no USDA or King Arthur fresh entry: measured as chives (USDA 1 tbsp = 3 g), a light chopped herb; 1 g is a pinch either way (omelette r1#25)
     ('parsley', ('cup', 60)),                 # USDA parsley, chopped: 1 cup = 60 g
     ('coriander', ('cup', 16)),               # USDA coriander leaves: 1/4 cup = 4 g
     ('turmeric', ('tsp', 3.0)),               # USDA ground turmeric: 1 tsp = 3 g

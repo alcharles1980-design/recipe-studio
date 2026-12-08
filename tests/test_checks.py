@@ -57,6 +57,10 @@ CATCHES = [
     ('E58', 'an egg dish cooked only "until set"',
      lambda c: (c['recipes'][0]['base'].append(['Large eggs', '3', '3']),
                 c['recipes'][0]['method'].__setitem__(3, 'Cook the eggs until set.')), 'raw egg'),
+    ('E160', 'a pregnancy cheese claim without pasteurised',
+     lambda c: c['recipes'][0]['notes'].__setitem__(0, "Rindless goat's cheese is safe in pregnancy."), 'must say pasteurised'),
+    ('E160', 'hot-smoked salmon as the pregnancy fix',
+     lambda c: c['recipes'][0]['notes'].__setitem__(0, 'Pregnant? Use hot-smoked salmon (NHS advice).'), 'steaming hot'),
     ('E58', 'raw egg', lambda c: (c['recipes'][0]['base'].__setitem__(3, ['Egg yolks (large)', '2', '2']),
                                   c['recipes'][0]['method'].__setitem__(2, 'Off the heat, whisk in the egg yolks and gelatin until dissolved. Strain.')), 'raw egg'),
     ('E130', 'a mousse card with nothing to set it', lambda c: (c.__setitem__('dish', 'Mousse'),
@@ -243,3 +247,15 @@ def test_no_liquid_egg_counts_as_cooked():   # E58 / D29: the visible doneness c
     finally:
         Path(f.name).unlink()
     assert 'raw egg' not in out
+
+
+def test_a_us_gloss_is_not_a_second_name():   # E149 vs E12: "coriander (cilantro)" gives the US name once
+    import json, subprocess, tempfile
+    c = json.loads((ROOT / 'content' / 'omelette.json').read_text())
+    with tempfile.NamedTemporaryFile('w', suffix='.json', dir=ROOT / 'content', delete=False) as f:
+        json.dump(c, f, ensure_ascii=False)
+    try:
+        out = subprocess.run([sys.executable, str(ROOT / 'tools' / 'validate.py'), f.name], capture_output=True, text=True).stdout
+    finally:
+        Path(f.name).unlink()
+    assert "text says 'cilantro'" not in out
