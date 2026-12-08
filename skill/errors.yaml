@@ -1011,8 +1011,9 @@
   stage: imagery
   title: A corrupted frame from the edit job
   what: Every seed-0 edit from the mousse glass base (9 of 9) came out with its whole background turned into blocky
-    colour noise; seeds 1 and 2 of the same job were clean.
-  prevent: Start edit seeds at 1 (--seeds 1,2,3). After every edit job run `python tools/photo_check.py edits
+    colour noise; seeds 1 and 2 of the same job were clean. Omelette edits (8 Dec 2026) - every seed-2 frame (11 of 11)
+    did the same from a different base, so the bad seed depends on the base image.
+  prevent: Start edit seeds at 1, and use 3 seeds so one bad seed still leaves two. After every edit job run `python tools/photo_check.py edits
     results/<tag>/edits` and never pick a frame it marks CORRUPTED; look at the whole frame, not only the garnish.
   check: tool
   rule: CORRUPTED
@@ -1295,3 +1296,15 @@
   test: test_us_measures
   seen: [build]
   ref: 3_quantities.md 3.1
+- id: E159
+  stage: imagery
+  title: An edit changes what the keep line did not name
+  what: 'Omelette edits v1: KEEP named the shape, size and fold but not the surface, so seeds 1 and 3 turned the soft
+    egg into a honeycomb mesh on all 11 flavours, and 4 of 11 opened the rolled oval into a half-moon to show the
+    filling - the set no longer matched the cover or each other.'
+  prevent: The keep line names the dish's surface texture and its exact form ("rolled oval with one open end",
+    "soft, smooth cooked-egg surface"); check every edit at 2x for texture and shape against the cover, not only the
+    garnish.
+  check: process
+  seen: [build]
+  ref: 5_imagery.md 5.5

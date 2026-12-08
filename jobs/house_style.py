@@ -89,8 +89,10 @@ OMELETTE_OVAL = ('a classic French omelette folded into a plump smooth oval with
                  'with melted butter; it lies in the centre of a wide shallow ivory porcelain coupe plate with a thin '
                  'gold rim, with clean ivory plate all around it')
 OMELETTE = OMELETTE_OVAL           # the model draws the French oval for either wording (v2, 8 Dec 2026); D27
-KEEP_OMELETTE = ('Keep everything else exactly the same: the same omelette shape, size, fold and colour, the same '
-                 'gold-rimmed plate, the same cream background, lighting, shadows, framing and camera angle. '
+# v1 edits (8 Dec 2026): unnamed texture became a honeycomb mesh and 4 of 11 opened into half-moons - name both (E159)
+KEEP_OMELETTE = ('Keep everything else exactly the same: the same rolled oval omelette with one open end, in the same size '
+                 'and position, with its soft, smooth cooked-egg surface, gentle creases and buttery sheen; the same '
+                 'gold-rimmed plate, cream background, lighting, shadows, framing and camera angle. '
                  'Hyper-realistic food photograph.')
 
 
