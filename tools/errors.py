@@ -285,11 +285,14 @@ def ingest(path):
     m = re.match(r'(.+?)_(\d{4}-\d{2}-\d{2})(?:_r(\d+))?$', f.stem)
     dish, rnd = m.group(1), int(m.group(3) or 1)
     text = YAML.read_text()
-    added, new_rows = [], []
+    added, new_rows, rows_seen = [], [], set()
     for line in f.read_text().splitlines():
+        if rows_seen and line.startswith('## '):   # E156: the findings table only - follow-up tables come later
+            break
         r = re.match(r'^\|\s*(\d+)\s*\|\s*(BLOCKER|MAJOR|MINOR)\s*\|\s*([^|]*?)\s*\|', line)
-        if not r:
+        if not r or int(r.group(1)) in rows_seen:
             continue
+        rows_seen.add(int(r.group(1)))
         n, ids = int(r.group(1)), re.findall(r'E\d+', r.group(3))
         if not ids:
             new_rows.append(line[:160])

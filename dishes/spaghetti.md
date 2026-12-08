@@ -48,7 +48,7 @@ sugar 0-3%; pasta-water salt 8-25 g. Fine salt: 18 g = 1 tbsp in 4 litres (0.45%
 | 05 | Carbonara | glossy pale gold, guanciale | crisp guanciale and ground pepper |
 | 06 | Alfredo | smooth ivory cream | chopped parsley |
 | 07 | Cacio e Pepe | creamy pale ivory, pepper specks | grated pecorino |
-| 08 | Basil Pesto | vivid green | toasted pine nuts and a basil leaf |
+| 08 | Basil Pesto | vivid green | toasted pine nuts and a small basil sprig |
 | 09 | Aglio e Olio | glossy golden oil, garlic | crisp garlic slices and chilli flakes |
 | 10 | Creamy Mushroom | pale beige cream, mushrooms | golden mushroom slices (a quarter kept) and 2 small thyme sprigs |
 

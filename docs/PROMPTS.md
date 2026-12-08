@@ -395,7 +395,7 @@ KEEP clause of this job:
 Keep everything else exactly the same: the same bowl, the same shape and size of the twirled spaghetti nest, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.
 ```
 
-**07_cacio.jpg** - job `spaghetti_v6`, image `edits/07_cacio_s3.png` - review r1 #2: finer pepper dots than v3-v5 (still round at 2x), pecorino mound; reads right at phone size
+**07_cacio.jpg** - job `spaghetti_v6`, image `edits/07_cacio_s3.png` - review r1 #2: finer pepper dots than v3-v5 (still round at 2x), rice-like pecorino, no creamy coat at 2x; reads right at phone size (q7)
 
 seed 3, edited from `00_clean_r`:
 
@@ -423,7 +423,7 @@ KEEP clause of this job:
 Keep everything else exactly the same: the same bowl, the same shape and size of the twirled spaghetti nest, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.
 ```
 
-**09_aglio.jpg** - job `spaghetti_v5`, image `edits/09_aglio_s2.png` - review r1 #22: crisp golden garlic chips
+**09_aglio.jpg** - job `spaghetti_v5`, image `edits/09_aglio_s2.png` - review r1 #22: golden garlic crisps; lacy discs with brown rims at 2x (accepted at phone size, q7)
 
 seed 2, edited from `00_clean_r`:
 

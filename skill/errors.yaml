@@ -488,7 +488,7 @@
   seen: [pannacotta r1#2, pannacotta r1#5, pannacotta r2#6, pannacotta r2#9, pannacotta r3#4, pannacotta r3#6,
     pannacotta r3#9, pannacotta r4#2, pannacotta r4#5, mousse r1#1, mousse r2#2, spaghetti r1#1, spaghetti r1#2,
     spaghetti r1#8, spaghetti r1#13, spaghetti r1#14, spaghetti r1#19, spaghetti r1#22, spaghetti r2#1,
-    spaghetti r2#2, spaghetti r2#9, spaghetti r2#10, spaghetti r2#11]
+    spaghetti r2#2, spaghetti r2#9, spaghetti r2#10, spaghetti r2#11, spaghetti r3#5]
   ref: 5_imagery.md 5.5
 - id: E62
   stage: imagery
@@ -880,7 +880,7 @@
   prevent: Every card change updates dishes/<dish>.md in the same commit; grep the references for the old word.
   check: process
   seen: [pannacotta r2#15, mousse r1#22, mousse r2#11, mousse r3#4, mousse r4#1, mousse r4#3, mousse r4#4,
-    spaghetti r1#33, spaghetti r2#13, spaghetti r2#15]
+    spaghetti r1#33, spaghetti r2#13, spaghetti r2#15, spaghetti r3#6]
   ref: 7_review.md
 
 - id: E114
@@ -903,7 +903,8 @@
   prevent: Every "ask Albert" or "accept with Albert" goes into HANDOVER "Open questions for Albert" the same day; his
     answer becomes a D-row and the question is closed.
   check: process
-  seen: [pannacotta r1#21, pannacotta r2#15, mousse r2#2, spaghetti r2#1, spaghetti r2#2, spaghetti r2#15]
+  seen: [pannacotta r1#21, pannacotta r2#15, mousse r2#2, spaghetti r2#1, spaghetti r2#2, spaghetti r2#15,
+    spaghetti r3#5]
   ref: HANDOVER.md
 # -------------------------------------------------------------------------------------------------- process
 - id: E120
@@ -1217,9 +1218,10 @@
   title: A sauce that is never seasoned
   what: The bolognese (45-minute ragù) and arrabbiata never said to salt the sauce; the only salt line was for the pasta
     water, so a cook following the card serves a flat sauce.
-  prevent: Every savoury sauce says when to season it ("and a pinch of the salt") in a step or a tip, from the listed salt.
+  prevent: Every cooked savoury sauce that gets no salt from cheese, cured meat or anchovy says "salt to taste" (from the
+    listed salt) in a step or tip; never only "a pinch" for a large pot of sauce.
   check: review
-  seen: [spaghetti r2#3]
+  seen: [spaghetti r2#3, spaghetti r3#1, spaghetti r3#4]
   ref: 4_method.md 4.3
 - id: E152
   stage: method
@@ -1228,7 +1230,7 @@
     heat and never put it back, though the oil and water only emulsify while tossed over heat.
   prevent: An emulsified pasta sauce gives its heat level for the toss and says to add pasta water as it tightens.
   check: review
-  seen: [spaghetti r2#4, spaghetti r2#6]
+  seen: [spaghetti r2#4, spaghetti r2#6, spaghetti r3#2]
   ref: 4_method.md 4.3
 - id: E153
   stage: method
@@ -1251,3 +1253,23 @@
   test: test_render_warning_fails_unless_accepted
   seen: [build]
   ref: 7_review.md 7.1
+- id: E155
+  stage: method
+  title: A step that moves food without saying where
+  what: Cacio e pepe step 3, "Tip in the spaghetti and 120 ml pasta water", named no pan, straight after a step about the
+    pot of boiling water.
+  prevent: Every step that moves food names where it goes ("into the pan", "into the bowl").
+  check: review
+  seen: [spaghetti r3#3]
+  ref: 4_method.md 4.3
+- id: E156
+  stage: process
+  title: Follow-up rows read as new findings
+  what: errors.py ingest read every severity row in a review, including the follow-up table of the previous round's
+    findings, so round 2 asked for 36 classifications instead of 4 (the counting parser already stopped at the table).
+  prevent: ingest reads the findings table only - it stops at the next "## " heading and skips repeated row numbers.
+  check: tool
+  rule: the findings table only
+  test: test_ingest_reads_the_findings_table_only
+  seen: [build]
+  ref: 7_review.md 7.2a

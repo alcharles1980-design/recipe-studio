@@ -7,6 +7,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
 import errors  # noqa: E402
+ROOT = Path(__file__).resolve().parents[1]
 
 
 def test_catalogue_is_complete_and_in_sync():
@@ -38,3 +39,16 @@ def test_prompts_doc_is_current():
     root = Path(__file__).resolve().parents[1]
     r = subprocess.run([sys.executable, 'tools/prompts_doc.py', '--check'], cwd=root, capture_output=True, text=True)
     assert r.returncode == 0, r.stdout + r.stderr
+
+
+def test_ingest_reads_the_findings_table_only(tmp_path, monkeypatch):   # E156
+    import importlib, shutil, sys
+    sys.path.insert(0, str(ROOT / 'tools'))
+    import errors
+    y = tmp_path / 'errors.yaml'; shutil.copy(errors.YAML, y)
+    monkeypatch.setattr(errors, 'YAML', y)
+    rev = tmp_path / 'demo_2026-12-08_r2.md'
+    rev.write_text('# Review\nVerdict: PASS\n\n| # | Severity | Error id |\n|---|---|---|\n'
+                   '| 1 | MINOR | NEW | x |\n\n## Follow-up\n| 1 | MINOR | NEW | old |\n| 2 | MAJOR | NEW | old |\n')
+    added, new_rows = errors.ingest(rev)
+    assert len(new_rows) == 1

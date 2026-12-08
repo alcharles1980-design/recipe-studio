@@ -40,6 +40,7 @@ python tools/precheck.py content/<dish>.json      # this post: content rules + a
   rule that would have prevented them (`prevent`), and an automatic check + test whenever a script can see it.
 - `python tools/errors.py md && python tools/errors.py check && python -m pytest -q tests/` must pass before commit.
 - `tests/test_errors_catalogue.py` fails if any finding in `reviews/` is unclassified, so nothing is lost.
+- `ingest` reads the findings table only; the follow-up table of the previous round's findings is not re-filed (E156).
 - A confirmation round is needed after any change to a passed post (E110).
 - Put every new prevent rule into the reference file its `ref` names, in the same commit (E143).
 - Run each gate on its own line and read its verdict before the next command; never pipe a gate's output in a chain

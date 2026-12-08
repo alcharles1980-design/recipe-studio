@@ -8,9 +8,9 @@
 | 04_puttanesca.jpg | spaghetti_v3 | edits/04_puttanesca_s3.png | 3 olives on top, capers |
 | 05_carbonara.jpg | spaghetti_v4 | edits/05_carbonara_s3.png | retake: crisp golden guanciale |
 | 06_alfredo.jpg | spaghetti_v3 | edits/06_alfredo_s2.png | chopped parsley; faint grey flecks reduced with a despeckle box (RETOUCH.json, review r1 #29) |
-| 07_cacio.jpg | spaghetti_v6 | edits/07_cacio_s3.png | review r1 #2: finer pepper dots than v3-v5 (still round at 2x), pecorino mound; reads right at phone size |
+| 07_cacio.jpg | spaghetti_v6 | edits/07_cacio_s3.png | review r1 #2: finer pepper dots than v3-v5 (still round at 2x), rice-like pecorino, no creamy coat at 2x; reads right at phone size (q7) |
 | 08_pesto.jpg | spaghetti_v5 | edits/08_pesto_s2.png | review r1 #19: slender golden toasted pine nuts, basil sprig |
-| 09_aglio.jpg | spaghetti_v5 | edits/09_aglio_s2.png | review r1 #22: crisp golden garlic chips |
+| 09_aglio.jpg | spaghetti_v5 | edits/09_aglio_s2.png | review r1 #22: golden garlic crisps; lacy discs with brown rims at 2x (accepted at phone size, q7) |
 | 10_mushroom.jpg | spaghetti_v4 | edits/10_mushroom_s2.png | retake: real thyme sprigs |
 | cover.jpg | spaghetti_v1 | covers/cover_s51.png | provisional pick (bowl fills the frame); Albert to confirm |
 
