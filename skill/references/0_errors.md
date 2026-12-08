@@ -30,6 +30,7 @@ It is how the skill learns: every review finding becomes a rule here, and where 
 |---|---|---|---|---|---|---|---|
 | mousse | 1 | 2026-12-07 | FAIL | 0 | 1 | 23 | 24 |
 | mousse | 2 | 2026-12-07 | FAIL | 0 | 1 | 10 | 11 |
+| mousse | 3 | 2026-12-07 | PASS | 0 | 0 | 5 | 5 |
 | pannacotta | 1 | 2026-12-07 | FAIL | 0 | 9 | 15 | 24 |
 | pannacotta | 2 | 2026-12-07 | FAIL | 0 | 1 | 14 | 15 |
 | pannacotta | 3 | 2026-12-07 | FAIL | 0 | 1 | 11 | 12 |
@@ -41,9 +42,9 @@ It is how the skill learns: every review finding becomes a rule here, and where 
 | pannacotta | 9 | 2026-12-07 | PASS | 0 | 0 | 3 | 3 |
 | pannacotta | 10 | 2026-12-07 | PASS | 0 | 0 | 1 | 1 |
 
-Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - mousse: 2 rounds, no PASS yet; pannacotta: 10 rounds, first PASS in round 4.
+Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - mousse: 3 rounds, first PASS in round 3; pannacotta: 10 rounds, first PASS in round 4.
 
-## Coverage: 114 errors; 61 caught by a script or tool (46 auto, 8 auto + look, 2 precheck, 5 tool); 30 only by looking; 23 working rules; 0 for the caption stage still to build.
+## Coverage: 116 errors; 61 caught by a script or tool (46 auto, 8 auto + look, 2 precheck, 5 tool); 32 only by looking; 23 working rules; 0 for the caption stage still to build.
 
 **Most frequent so far:** E56 The tip cannot make the garnish in the photo (11); E61 The garnish reads as something else at 2x (11); E109 Posting steps say what, not how (8); E10 Something on top is in no list line (6); E01 Garnish the image model cannot render (5); E103 Alt text missing, too long or wrong (5); E41 A warm or hot ingredient with no heating cue (5); E62 Specks carried from the base image (5).
 
@@ -107,6 +108,7 @@ Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - m
 - [ ] **E139 A whole stone fruit on top with no word on its stone** (auto). A whole cherry, olive, date, lychee, apricot or plum on top gets "(stone in)" in a tip, or is pitted; validate.py WARNs otherwise.
 - [ ] **E140 A base cooled for the fold with no "until just warm" cue** (auto). Every step that cools a heated base before it is folded into whipped cream ends "cool N minutes, until just warm"; size N for the hottest base (caramel 30 minutes). validate.py WARNs on a cooling step with no cue when a later step folds.
 - [ ] **E141 Liquid too cool to melt a rich ganache** (look). When chocolate weighs more than about 1.5 x the hot liquid, heat the liquid "until just simmering" and wait 2 minutes before stirring (gelatin-free cards only; with gelatin, dissolve it off the heat after).
+- [ ] **E142 A kept-back component with nowhere to wait** (look). Anything kept back for more than about 2 hours (a dairy sauce, caramel, whipped cream) says where it waits - "chill, covered" - in the step or a tip (4_method.md 4.3).
 
 ### Quick Tips (Section 4)
 - [ ] **E55 Not exactly 3 tips, too long, or repeated** (auto). Three tips, up to about 80 characters, each unique in the post.
@@ -187,6 +189,7 @@ Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - m
 - [ ] **E128 A tool rewrites a file with no change in its data** (auto). Tools write a file only when its data changed, in the file's own format; never run a writing command on the post while a review of it is running (read-only checks are fine).
 - [ ] **E129 A dollar sign before a digit in SKILL.md** (tool). Write amounts in SKILL.md as "one US dollar" or "USD 0.20"; a test fails on any dollar sign before a digit.
 - [ ] **E138 The speck scan switched off by vanilla extract** (tool). Only vanilla bean, seeds, paste or pod skip the scan (`skips_scan`).
+- [ ] **E143 A new rule filed in the catalogue but not in its reference file** (look). After each review, the update protocol's last step puts every new prevent rule into the reference file its `ref` names (in the same commit), and the reviewer checks it.
 
 ## The catalogue
 
@@ -255,7 +258,7 @@ Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - m
 | E77 | prompts | "Spoonful" adds a spoon | Covers must show no spoon (DECISIONS); "a spoonful of" drew one. | build | build | rule | 5_imagery.md 5.5 |
 | E78 | prompts | Chopped nuts come out as peas or candy | "chopped pistachios" gave peas, then glossy candy blocks. | build, pannacotta r3#9 | MINOR | rule | 5_imagery.md 5.5 |
 | E79 | prompts | Editing every flavour from the vanilla master | Vanilla seed specks and the vanilla garnish carry into every other flavour. | build, pannacotta r1#20, pannacotta r2#11 | MINOR | rule | 5_imagery.md 5.5 |
-| E80 | prompts | Unnatural colour | Neon greens and pinks look fake. | build, mousse r1#16, mousse r2#5 | MINOR | rule | 5_imagery.md 5.5 |
+| E80 | prompts | Unnatural colour | Neon greens and pinks look fake. | build, mousse r1#16, mousse r2#5, mousse r3#2 | MINOR | rule | 5_imagery.md 5.5 |
 | E85 | layout | Text overflows its box | Clipped text on a slide. | build | build | precheck: `STILL OVERFLOWS` | 6_content_file.md |
 | E86 | layout | A number and its unit split across lines | "80–85" on one line and "°C" on the next. | build, mousse r1#4 | MINOR | rule | README.md |
 | E87 | layout | Old-style numerals | Playfair's default old-style figures look uneven in quantities. | build | build | rule | README.md |
@@ -281,7 +284,7 @@ Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - m
 | E110 | review | A passed post changed without a confirmation review | Nothing may reach Albert unchecked (D15). | build | build | rule | 7_review.md |
 | E111 | review | A fix brings an old fault back | Giving the white chocolate its own line dropped the matcha dust line that round 1 had fixed. | pannacotta r3#5, mousse r2#4, mousse r2#5 | MINOR | rule | 7_review.md |
 | E112 | review | A review stopped without its report | An interrupted reviewer writes nothing; the gate is not met. | build | build | rule | 7_review.md |
-| E113 | review | Docs out of step with the card | The dish brief said 3 beans when the card said 4; a reference still said coconut flakes 60 g a cup. | pannacotta r2#15, mousse r1#22, mousse r2#11 | MINOR | rule | 7_review.md |
+| E113 | review | Docs out of step with the card | The dish brief said 3 beans when the card said 4; a reference still said coconut flakes 60 g a cup. | pannacotta r2#15, mousse r1#22, mousse r2#11, mousse r3#4 | MINOR | rule | 7_review.md |
 | E114 | review | Superseded advice left in the instructions | A doc still recommended peeler shavings, lime zest wisps and "no specks" after reviews proved them wrong; the next agent would repeat the mistake. | build | build | tool: `SUPERSEDED` / test `test_no_superseded_advice_in_the_instructions` | 7_review.md |
 | E115 | review | A question for Albert left unanswered in a report | Reviews twice said "ask Albert" (dome vs pudding shape; accepting photo polish) and no answer was recorded, so every new agent meets the same open point. | pannacotta r1#21, pannacotta r2#15, mousse r2#2 | MINOR | rule | HANDOVER.md |
 | E120 | process | A GPU job fails on a missing dependency | The first Hugging Face job failed on jinja2 < 3.1.6. | build | build | rule | README.md |
@@ -305,4 +308,6 @@ Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - m
 | E138 | process | The speck scan switched off by vanilla extract | photo_check skipped every card whose base named "vanilla", so vanilla extract (which leaves no specks) turned the scan off on the cookies card, the one with the dot problem. | mousse r1#23 | MINOR | tool: `vanilla (bean|seed|paste|pod)` / test `test_vanilla_extract_does_not_skip_the_scan` | 5_imagery.md 5.6 |
 | E139 | method | A whole stone fruit on top with no word on its stone | Every cherry on the cherry card was pitted except the fresh one on top, which keeps its stone; nothing said so. | mousse r1#24 | MINOR | auto: `keeps its stone` | 4_method.md |
 | E140 | method | A base cooled for the fold with no "until just warm" cue | The salted caramel base (near 100 °C when the gelatin went in) said only "cool 15 minutes"; still 50-65 °C, it melts and deflates the whipped cream it is folded into. | mousse r2#1 | MAJOR | auto: `add 'until just warm'` | 4_method.md |
-| E141 | method | Liquid too cool to melt a rich ganache | 100 g milk heated only "until steaming" poured over 175 g of 70% chocolate (1.75 x its weight) can leave unmelted bits; rich ganache needs liquid brought to a simmer. | mousse r2#7 | MINOR | look | 4_method.md |
+| E141 | method | Liquid too cool to melt a rich ganache | 100 g milk heated only "until steaming" poured over 175 g of 70% chocolate (1.75 x its weight) can leave unmelted bits; rich ganache needs liquid brought to a simmer. | mousse r2#7, mousse r3#1 | MINOR | look | 4_method.md |
+| E142 | method | A kept-back component with nowhere to wait | 3 tbsp of milk caramel kept back for the top waited about 4½ hours (the mousse's chill) with no word on where; on the counter that is past the 2-hour food-safety guidance. | mousse r3#3 | MINOR | look | 4_method.md 4.3 |
+| E143 | process | A new rule filed in the catalogue but not in its reference file | E139-E141 named 4_method.md as their reference, but the rules were never copied there, so an agent reading the reference file did not see them. | mousse r3#5 | MINOR | look | 7_review.md |

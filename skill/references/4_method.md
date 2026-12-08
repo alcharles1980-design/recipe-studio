@@ -34,6 +34,10 @@ Goal: a home cook can follow the five steps without guessing, and the three tips
 5. The sauce: "For the sauce, ..." (with its own cue or time).
 Unmoulding, storage and make-ahead go in the tips, not the steps.
 
+Folded desserts (mousse, `dishes/mousse.md`): bloom -> heat the milk / a third of the purée (or make the caramel)
+and dissolve or melt off the heat -> "cool N minutes, until just warm" -> whip the cream to soft peaks, fold in the
+base in two goes, fill 6 glasses of 180 ml (¾ cup), chill 4 hours -> the top layer and garnish.
+
 Other dish types get their own skeleton in `dishes/<dish>.md` (e.g. baked: prepare tin, make base, make filling,
 bake with time + doneness cue, cool/chill), still 5 steps.
 
@@ -46,6 +50,14 @@ bake with time + doneness cue, cool/chill), still 5 steps.
 - Raw egg: pasteurised eggs, or cook the egg mixture to 70 °C (158 °F) with a cue ("until it coats the back of a
   spoon") (validate.py fails without it, E58).
 - Alcohol: an alcohol-free swap in a tip (E59).
+- A base that is folded into whipped cream: the cooling step ends "until just warm" with a time sized for the hottest
+  base (caramel about 30 minutes) (validate.py warns without it, E140).
+- Chocolate melted by hot liquid: when the chocolate weighs more than about 1.5 x the liquid, heat the liquid "until
+  just simmering" and wait 2 minutes before stirring; with gelatin, stir it in off the heat (E141).
+- A whole stone fruit on top (cherry, olive, date, lychee, apricot, plum): "(stone in)" in a tip, or pit it
+  (validate.py warns without it, E139).
+- Anything kept back for later (caramel, sauce, cream): say where it waits - "chill, covered" - when the wait is longer
+  than about 2 hours (E142).
 
 ## 4.4 Quick Tips (the panel on every card)
 - **Exactly 3 tips**, each up to about **80 characters**, each true and actionable.

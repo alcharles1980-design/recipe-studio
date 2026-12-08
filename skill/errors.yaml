@@ -610,7 +610,7 @@
   what: Neon greens and pinks look fake.
   prevent: '"soft, muted, natural ... with a perfectly smooth, even, uniform colour".'
   check: process
-  seen: [build, mousse r1#16, mousse r2#5]
+  seen: [build, mousse r1#16, mousse r2#5, mousse r3#2]
   ref: 5_imagery.md 5.5
 
 # --------------------------------------------------------------------------------------------------- layout
@@ -872,7 +872,7 @@
   what: The dish brief said 3 beans when the card said 4; a reference still said coconut flakes 60 g a cup.
   prevent: Every card change updates dishes/<dish>.md in the same commit; grep the references for the old word.
   check: process
-  seen: [pannacotta r2#15, mousse r1#22, mousse r2#11]
+  seen: [pannacotta r2#15, mousse r1#22, mousse r2#11, mousse r3#4]
   ref: 7_review.md
 
 - id: E114
@@ -1114,5 +1114,25 @@
   prevent: When chocolate weighs more than about 1.5 x the hot liquid, heat the liquid "until just simmering" and wait
     2 minutes before stirring (gelatin-free cards only; with gelatin, dissolve it off the heat after).
   check: review
-  seen: [mousse r2#7]
+  seen: [mousse r2#7, mousse r3#1]
   ref: 4_method.md
+- id: E142
+  stage: method
+  title: A kept-back component with nowhere to wait
+  what: 3 tbsp of milk caramel kept back for the top waited about 4½ hours (the mousse's chill) with no word on where;
+    on the counter that is past the 2-hour food-safety guidance.
+  prevent: Anything kept back for more than about 2 hours (a dairy sauce, caramel, whipped cream) says where it waits -
+    "chill, covered" - in the step or a tip (4_method.md 4.3).
+  check: review
+  seen: [mousse r3#3]
+  ref: 4_method.md 4.3
+- id: E143
+  stage: process
+  title: A new rule filed in the catalogue but not in its reference file
+  what: E139-E141 named 4_method.md as their reference, but the rules were never copied there, so an agent reading the
+    reference file did not see them.
+  prevent: After each review, the update protocol's last step puts every new prevent rule into the reference file its
+    `ref` names (in the same commit), and the reviewer checks it.
+  check: review
+  seen: [mousse r3#5]
+  ref: 7_review.md
