@@ -80,6 +80,7 @@ bake with time + doneness cue, cool/chill), still 5 steps.
 - The same action takes the same time on every card (sliced garlic from cold oil, low heat: 4–5 minutes) (E50).
 
 ## 4.4 Quick Tips (the panel on every card)
+- A tip that adds an optional ingredient says how to prepare it and at which step it goes in (E167).
 - **Exactly 3 tips**, each up to about **80 characters**, each true and actionable.
 - One tip of each kind:
   1. **Success** - the one thing that makes this flavour work (technique, temperature, order).

@@ -383,7 +383,7 @@
   check: auto+review
   rule: (moulds/portions) to match
   seen: [pannacotta r1#12, mousse r1#8, mousse r1#20, mousse r2#1, spaghetti r1#9, spaghetti r1#17, omelette r1#18,
-    omelette r2#9, biryani r1#11]
+    omelette r2#9, biryani r1#11, biryani r2#1]
   ref: 4_method.md 4.2
 - id: E51
   stage: method
@@ -440,7 +440,8 @@
   seen: [pannacotta r1#4, pannacotta r2#1, pannacotta r3#1, pannacotta r4#2, mousse r1#1, mousse r1#7, mousse r1#9,
     mousse r1#14, mousse r1#17, mousse r2#2, mousse r2#3, spaghetti r1#4, spaghetti r1#6, spaghetti r1#14,
     spaghetti r2#9, omelette r1#5, omelette r1#6, omelette r1#7, omelette r1#8, omelette r1#9, omelette r1#10,
-    omelette r2#8, biryani r1#3, biryani r1#16, biryani r1#17, biryani r1#24]
+    omelette r2#8, biryani r1#3, biryani r1#16, biryani r1#17, biryani r1#24, biryani r2#4, biryani r2#8,
+    biryani r2#9]
   ref: 4_method.md 4.4
 - id: E57
   stage: tips
@@ -448,7 +449,7 @@
   what: '"keep a pinch back" in a tip about mixing the base, when the pinch comes from the sauce.'
   prevent: 'Name the component: "the sauce''s matcha", "the base''s cream".'
   check: review
-  seen: [pannacotta r4#3, mousse r2#6, spaghetti r1#13, spaghetti r1#16]
+  seen: [pannacotta r4#3, mousse r2#6, spaghetti r1#13, spaghetti r1#16, biryani r2#3]
   ref: 4_method.md 4.4
 
 - id: E58
@@ -479,7 +480,7 @@
   prevent: Put the count in the prompt in words ("exactly four ...") and count at 2x before accepting.
   check: review
   seen: [pannacotta r1#2, mousse r1#13, spaghetti r1#4, spaghetti r1#24, omelette r1#9, omelette r2#1, biryani r1#4,
-    biryani r1#19]
+    biryani r1#19, biryani r2#1]
   ref: 5_imagery.md 5.6
 - id: E61
   stage: imagery
@@ -716,7 +717,7 @@
   check: auto+review
   rule: tagline repeats the word
   seen: [pannacotta r4#10, mousse r1#5, mousse r1#6, spaghetti r1#18, omelette r1#7, omelette r1#22, biryani r1#3,
-    biryani r1#16, biryani r1#20, biryani r1#26]
+    biryani r1#16, biryani r1#20, biryani r1#26, biryani r2#4]
   ref: 6_content_file.md
 - id: E96
   stage: copy
@@ -780,7 +781,7 @@
   check: auto+review
   rule: no alt text for
   seen: [build, pannacotta r7#5, pannacotta r7#7, pannacotta r8#4, pannacotta r9#2, mousse r1#13, spaghetti r1#31,
-    omelette r1#30]
+    omelette r1#30, biryani r2#11]
   ref: 8_caption.md
 - id: E104
   stage: caption
@@ -888,7 +889,7 @@
   check: process
   seen: [pannacotta r2#15, mousse r1#22, mousse r2#11, mousse r3#4, mousse r4#1, mousse r4#3, mousse r4#4,
     spaghetti r1#33, spaghetti r2#13, spaghetti r2#15, spaghetti r3#6, spaghetti r4#5, omelette r1#23, omelette r2#5,
-    omelette r2#6, biryani r1#2, biryani r1#29]
+    omelette r2#6, biryani r1#2, biryani r1#29, biryani r2#12]
   ref: 7_review.md
 
 - id: E114
@@ -1203,7 +1204,7 @@
   what: Aglio e olio adds pasta water to hot oil and garlic, which spits, and the step did not say so.
   prevent: Any liquid going into hot oil or caramel says "off the heat" or "(it spits)" in the step.
   check: review
-  seen: [spaghetti r1#23, biryani r1#8]
+  seen: [spaghetti r1#23, biryani r1#8, biryani r2#6]
   ref: 4_method.md 4.3
 - id: E149
   stage: ingredients
@@ -1249,7 +1250,7 @@
   prevent: When a step works in batches, say how the fat is split ("half the butter each") and when the batches are
     combined ("return the rest").
   check: review
-  seen: [spaghetti r2#7, biryani r1#18]
+  seen: [spaghetti r2#7, biryani r1#18, biryani r2#5]
   ref: 4_method.md 4.3
 - id: E154
   stage: process
@@ -1380,3 +1381,31 @@
   check: review
   seen: [biryani r1#9]
   ref: 4_method.md 4.1
+- id: E166
+  stage: quantities
+  title: A whole spice in a quantity no recipe uses
+  what: Biryani r2 - 8 bay leaves (bought to put 2 on each plate) all simmer in the fish masala, where fish biryanis use
+    1-2; the garnish count drove the cooking amount.
+  prevent: Size a whole spice for its cooking job from the sources; if it also garnishes, add the garnish leaves at the
+    end (on the rice before steaming) rather than cooking them all.
+  check: review
+  seen: [biryani r2#2]
+  ref: 3_quantities.md
+- id: E167
+  stage: tips
+  title: An optional-extra tip with no how or when
+  what: Biryani r2 - "For saffron colour, drizzle a pinch of saffron in 2 tbsp warm milk over the rice" says neither
+    to soak it first nor at which step to add it.
+  prevent: A tip that adds an ingredient says how to prepare it and at which step it goes in ("soak...; drizzle on the
+    rice before steaming").
+  check: review
+  seen: [biryani r2#7]
+  ref: 4_method.md 4.4
+- id: E168
+  stage: layout
+  title: A hyphen in a number range
+  what: Biryani r2 - tips wrote "2-3 minutes" and "3-4 minutes"; rule 3.1 and every other post use an en dash ("2–3").
+  prevent: Number ranges always take an en dash ("2–3 minutes"), in steps, tips and the caption.
+  check: review
+  seen: [biryani r2#10]
+  ref: 3_quantities.md 3.1

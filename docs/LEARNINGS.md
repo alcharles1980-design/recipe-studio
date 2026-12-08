@@ -109,3 +109,11 @@ been used on a post.
 - White strays (a feta crumb on the plate) are invisible to the dark-speck check: look at the plate at 2x and use
   `retouch.py --ellipse`.
 - Whole omelette photos: masters 2 jobs + clean 2 + edits 2 + flavour masters 1, about $1.90 over 7 jobs, none above $0.63.
+
+## Biryani post (8 Dec 2026)
+- One Z-Image job drew all 12 flavours x 3 seeds + 4 covers in about 5 minutes ($0.25): per-flavour masters from the start
+  (the omelette lesson) - 11 of 12 right first time.
+- Minced meat will not render (E164): plan mince as kofta; ask Albert after the second failed job.
+- Shared steps in the content builder: one string change fixes all 12 cards, but a step over ~104 characters wraps to 3
+  lines and shrinks every method box - re-render after any change to a shared step.
+- Whole photos: biryani_v1 + keema retake + kofta, about $0.80.

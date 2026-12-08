@@ -17,6 +17,9 @@ Goal: every number on a card is right, realistic for a home kitchen, and in one 
 - Fractions only for whole items or sheets: `4½ gold-strength sheets`.
 - **Fillings** (omelettes, pies): add each card's filling against the dish brief's range before rendering, and say in
   the brief whether cheese counts in it (E162: two cards were 25-40% over and would not fold).
+- **Whole spices** (bay, cardamom, cloves) are sized for cooking from the sources; garnish leaves are extra and go on at
+  the end (E166: 8 bay leaves in one fish masala).
+- **Ranges** always take an en dash: "2–3 minutes", never "2-3" (E168).
 - **A new density key** (tools/us_measures.py) matches at the start of a word, specific names first; after adding
   one, check every earlier content file converts exactly as before (E158: "salt" once caught "Unsalted butter").
 - **Small spice amounts**: pick a UK figure that converts within 10% - `1.5 g` salt = ¼ tsp, `0.75 g` turmeric = ¼ tsp.
