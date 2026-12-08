@@ -4,6 +4,7 @@ Specks were found in 4 of the 5 panna cotta reviews. They start in the base imag
 so the hard gate is on that base; on finished photos the scan is an aid (dusted or vanilla toppings make it noisy).
 
   python tools/photo_check.py base IMG          # before any edit run: must report 0 specks (exit 1 otherwise)
+  python tools/photo_check.py edits results/<tag>/edits   # E131: flags frames with a corrupted (blocky) background
   python tools/photo_check.py post content/<dish>.json
         # every card photo: candidate specks on the dessert's sides, plus a crop sheet to look at
         # slides/<dish>/speck_candidates.jpg (cards whose base has vanilla are skipped: specks are expected there)
@@ -68,10 +69,31 @@ def crop_sheet(items, out, size=96, zoom=3):
     return out
 
 
+BG_NOISE_MAX = 10.0   # E131: a good frame's background varies by about 2-3 grey levels; a corrupted one by about 34
+
+
+def background_noise(img):
+    """Mean per-channel standard deviation of the top-left background patch (the seamless cream backdrop)."""
+    h, w = img.shape[:2]
+    patch = img[int(h * .02):int(h * .33), int(w * .01):int(w * .22)].astype(float)
+    return float(patch.std(axis=(0, 1)).mean())
+
+
 def main(argv):
-    if len(argv) < 2 or argv[0] not in ('base', 'post'):
+    if len(argv) < 2 or argv[0] not in ('base', 'post', 'edits'):
         print(__doc__)
         return 2
+    if argv[0] == 'edits':
+        bad = 0
+        for f in sorted(Path(argv[1]).glob('*.png')):
+            if f.stem.endswith('_specks'):
+                continue
+            n = background_noise(cv2.imread(str(f)))
+            flag = n > BG_NOISE_MAX
+            bad += flag
+            print(f"{f.name:32s} background noise {n:5.1f}" + ('   CORRUPTED - do not use' if flag else ''))
+        print(f'{bad} corrupted frame(s)' if bad else 'EDITS PASS: no corrupted frames')
+        return 1 if bad else 0
     if argv[0] == 'base':
         img = cv2.imread(argv[1])
         found = specks(img)

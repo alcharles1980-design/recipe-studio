@@ -1,0 +1,694 @@
+{
+  "dish": "Mousse",
+  "series": "10 Mousse Variations",
+  "serves": "Serves 6",
+  "photos": "assets/mousse",
+  "cover": {
+    "photo": "cover.jpg",
+    "number": "10",
+    "title": "Mousse",
+    "script": "Variations",
+    "subtitle": "Egg-free, from dark chocolate to cherry.",
+    "label": "Recipe Cards",
+    "meta": [
+      {
+        "icon": "hat",
+        "main": "Easy",
+        "sub": "Home recipes"
+      },
+      {
+        "icon": "clock",
+        "main": "25 min",
+        "sub": "+ 4 h to chill"
+      },
+      {
+        "icon": "cards",
+        "main": "10 Recipes",
+        "sub": "Full recipe cards"
+      }
+    ],
+    "swipe": "Swipe for the full recipe cards"
+  },
+  "recipes": [
+    {
+      "n": "01",
+      "photo": "01_darkchoc.jpg",
+      "title": [
+        "Dark Chocolate",
+        "Mousse"
+      ],
+      "short": "Dark Chocolate",
+      "tagline": "Rich and airy, made with just chocolate and cream.",
+      "base": [
+        [
+          "Heavy cream (35%)",
+          "300 g",
+          "1¼ cups"
+        ],
+        [
+          "Whole milk",
+          "100 g",
+          "⅓ cup + 1 tbsp"
+        ],
+        [
+          "Icing sugar",
+          "20 g",
+          "3 tbsp"
+        ],
+        [
+          "Dark chocolate (70%)",
+          "175 g",
+          "6¼ oz"
+        ]
+      ],
+      "sauce": [
+        [
+          "Heavy cream (35%)",
+          "90 g",
+          "¼ cup + 2 tbsp"
+        ],
+        [
+          "Dark chocolate (70%)",
+          "30 g",
+          "1 oz"
+        ]
+      ],
+      "sauce_label": "To finish",
+      "method": [
+        "Chop the chocolate finely into a heatproof bowl.",
+        "Heat the milk until steaming; pour it over the chocolate, wait 1 minute, then stir until smooth.",
+        "Cool 15 minutes, until just warm; meanwhile whip the cream and icing sugar to soft peaks.",
+        "Fold the chocolate into the cream in two goes. Fill 6 glasses of 180 ml (¾ cup); chill 4 hours.",
+        "To finish, whip the extra cream; top each glass with a small dollop and 2 chocolate shards."
+      ],
+      "notes": [
+        "Fold gently with a spatula so the mousse stays light and airy.",
+        "Too-hot chocolate melts the cream; too-cold chocolate sets in streaks.",
+        "For the top, spread melted chocolate thin on paper; chill 10 minutes, snap."
+      ],
+      "set_note": "dark chocolate sets this mousse, so no gelatin"
+    },
+    {
+      "n": "02",
+      "photo": "02_whitechoc.jpg",
+      "title": [
+        "White Chocolate",
+        "& Raspberry"
+      ],
+      "short": "White Chocolate",
+      "tagline": "Creamy white chocolate under a ruby raspberry coulis.",
+      "base": [
+        [
+          "Heavy cream (35%)",
+          "320 g",
+          "1⅓ cups"
+        ],
+        [
+          "Whole milk",
+          "80 g",
+          "⅓ cup"
+        ],
+        [
+          "White chocolate, chopped",
+          "150 g",
+          "5¼ oz"
+        ],
+        [
+          "Gelatin (200 bloom)",
+          "4 g",
+          "1½ tsp"
+        ],
+        [
+          "Cold water",
+          "20 g",
+          "1 tbsp + 1 tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Raspberries",
+          "150 g",
+          "1¼ cups"
+        ],
+        [
+          "Sugar",
+          "20 g",
+          "1½ tbsp"
+        ],
+        [
+          "Lemon juice",
+          "10 g",
+          "2 tsp"
+        ],
+        [
+          "Fresh raspberries, mint",
+          "to finish",
+          "to finish"
+        ]
+      ],
+      "sauce_label": "Coulis & garnish",
+      "method": [
+        "Bloom the gelatin in the cold water for 10 minutes.",
+        "Heat the milk until steaming; off the heat, stir in the gelatin, then pour it over the chocolate.",
+        "Stir until smooth; cool 15 minutes, until just warm but still pourable.",
+        "Whip the cream to soft peaks; fold in the chocolate. Fill 6 glasses of 180 ml (¾ cup); chill 4 hours.",
+        "For the coulis, simmer the berries, sugar and lemon 3 minutes; sieve and cool 15 minutes."
+      ],
+      "notes": [
+        "Gelatin: 4 g (1½ tsp) powder = 2 gold sheets (soak, squeeze, skip the water).",
+        "Use white chocolate with cocoa butter; candy melts will not set as well.",
+        "Spoon a thin layer of coulis on each set mousse; top with 2 raspberries."
+      ]
+    },
+    {
+      "n": "03",
+      "photo": "03_caramel.jpg",
+      "title": [
+        "Salted Caramel",
+        "Mousse"
+      ],
+      "short": "Salted Caramel",
+      "tagline": "Silky caramel cream with a pinch of sea salt.",
+      "base": [
+        [
+          "Heavy cream (35%)",
+          "300 g",
+          "1¼ cups"
+        ],
+        [
+          "Whole milk",
+          "150 g",
+          "½ cup + 2 tbsp"
+        ],
+        [
+          "Sugar",
+          "90 g",
+          "⅓ cup + 2 tbsp"
+        ],
+        [
+          "Butter",
+          "20 g",
+          "1½ tbsp"
+        ],
+        [
+          "Gelatin (200 bloom)",
+          "5 g",
+          "1½ tsp"
+        ],
+        [
+          "Cold water",
+          "25 g",
+          "1 tbsp + 2 tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Flaky sea salt",
+          "2 g",
+          "¾ tsp"
+        ]
+      ],
+      "sauce_label": "To finish",
+      "method": [
+        "Bloom the gelatin in the cold water for 10 minutes.",
+        "Cook the sugar to amber; slowly whisk in the steaming milk, then the butter and half the salt.",
+        "Keep 3 tbsp caramel back for the top. Stir the gelatin into the rest; cool 15 minutes.",
+        "Whip the cream to soft peaks; fold in the caramel. Fill 6 glasses of 180 ml (¾ cup); chill 4 hours.",
+        "To finish, spoon the kept-back caramel over each mousse; add a brittle shard and the rest of the salt."
+      ],
+      "notes": [
+        "The caramel spits when the milk goes in: pour slowly and stand back.",
+        "Before the milk goes in, drip a little caramel on paper; snap for the top.",
+        "If the kept-back caramel is too thick to spoon, warm it for 10 seconds."
+      ]
+    },
+    {
+      "n": "04",
+      "photo": "04_cookies.jpg",
+      "title": [
+        "Cookies & Cream",
+        "Mousse"
+      ],
+      "short": "Cookies & Cream",
+      "tagline": "Vanilla cream full of crunchy chocolate cookie crumbs.",
+      "base": [
+        [
+          "Heavy cream (35%)",
+          "300 g",
+          "1¼ cups"
+        ],
+        [
+          "Mascarpone",
+          "150 g",
+          "⅔ cup"
+        ],
+        [
+          "Icing sugar",
+          "50 g",
+          "¼ cup + 3 tbsp"
+        ],
+        [
+          "Vanilla extract",
+          "5 g",
+          "1 tsp"
+        ],
+        [
+          "Choc sandwich cookies",
+          "90 g",
+          "3¼ oz"
+        ]
+      ],
+      "sauce": [
+        [
+          "Choc sandwich cookies",
+          "6",
+          "6"
+        ]
+      ],
+      "sauce_label": "To finish",
+      "method": [
+        "Crush the cookies (about 8) to fine crumbs in a bag with a rolling pin; keep 2 tbsp back.",
+        "Beat the mascarpone, icing sugar and vanilla until smooth.",
+        "Whip the cream to soft peaks; fold it into the mascarpone in two goes.",
+        "Fold in the crumbs briefly. Fill 6 glasses of 180 ml (¾ cup); chill 4 hours.",
+        "To finish, scatter the kept-back crumbs on top; push a whole cookie into each glass."
+      ],
+      "notes": [
+        "Keep the mascarpone and cream cold until needed: they whip best cold.",
+        "Fold the crumbs in briefly so the mousse stays white, flecked dark.",
+        "Push the cookies in on top just before serving so they stay crisp."
+      ],
+      "set_note": "mascarpone holds this mousse, so no gelatin"
+    },
+    {
+      "n": "05",
+      "photo": "05_strawberry.jpg",
+      "title": [
+        "Strawberry",
+        "Mousse"
+      ],
+      "short": "Strawberry",
+      "tagline": "Light and fresh, made with ripe strawberries.",
+      "base": [
+        [
+          "Heavy cream (35%)",
+          "250 g",
+          "1 cup"
+        ],
+        [
+          "Strawberries, hulled",
+          "300 g",
+          "2 cups"
+        ],
+        [
+          "Icing sugar",
+          "60 g",
+          "½ cup"
+        ],
+        [
+          "Lemon juice",
+          "15 g",
+          "1 tbsp"
+        ],
+        [
+          "Gelatin (200 bloom)",
+          "6 g",
+          "2 tsp"
+        ],
+        [
+          "Cold water",
+          "30 g",
+          "2 tbsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Fresh strawberries, mint",
+          "to finish",
+          "to finish"
+        ]
+      ],
+      "sauce_label": "To finish",
+      "method": [
+        "Bloom the gelatin in the cold water for 10 minutes.",
+        "Blend the strawberries, icing sugar and lemon juice until smooth.",
+        "Heat a third of the purée until steaming; off the heat, stir in the gelatin, then the rest; cool 10 minutes.",
+        "Whip the cream to soft peaks; fold in the purée in two goes. Fill 6 glasses of 180 ml (¾ cup); chill 4 hours.",
+        "To finish, top each glass with half a strawberry and a small mint leaf."
+      ],
+      "notes": [
+        "Ripe, deep red strawberries give the best colour and flavour.",
+        "Fold, do not stir: stirring knocks the air out of the cream.",
+        "Halve the strawberries just before serving so they stay fresh."
+      ]
+    },
+    {
+      "n": "06",
+      "photo": "06_lemon.jpg",
+      "title": [
+        "Lemon",
+        "Mousse"
+      ],
+      "short": "Lemon",
+      "tagline": "Sharp, sunny lemon in a cloud of cream.",
+      "base": [
+        [
+          "Heavy cream (35%)",
+          "240 g",
+          "1 cup"
+        ],
+        [
+          "Condensed milk (sweetened)",
+          "397 g",
+          "1⅓ cups"
+        ],
+        [
+          "Lemon juice",
+          "120 g",
+          "½ cup + 2 tsp"
+        ],
+        [
+          "Grated lemon zest",
+          "2 lemons",
+          "2 lemons"
+        ]
+      ],
+      "sauce": [
+        [
+          "Heavy cream (35%)",
+          "90 g",
+          "¼ cup + 2 tbsp"
+        ],
+        [
+          "Lemon, thinly sliced",
+          "to finish",
+          "to finish"
+        ]
+      ],
+      "sauce_label": "To finish",
+      "method": [
+        "Zest 2 lemons, then juice 3 lemons and weigh out the juice.",
+        "Whisk the condensed milk, lemon juice and zest for 1 minute, until it thickens.",
+        "Whip the cream to soft peaks.",
+        "Fold the cream into the lemon in two goes. Fill 6 glasses of 180 ml (¾ cup); chill 4 hours.",
+        "To finish, whip the extra cream; top each glass with a small dollop and a half-moon lemon slice."
+      ],
+      "notes": [
+        "The lemon juice thickens the condensed milk, so no gelatin is needed.",
+        "Zest only the yellow skin, not the bitter white pith.",
+        "Slice the lemon thinly and halve each slice just before serving."
+      ],
+      "set_note": "condensed milk and lemon juice thicken this mousse, so no gelatin"
+    },
+    {
+      "n": "07",
+      "photo": "07_mango.jpg",
+      "title": [
+        "Mango",
+        "Mousse"
+      ],
+      "short": "Mango",
+      "tagline": "Tropical mango folded into soft whipped cream.",
+      "base": [
+        [
+          "Heavy cream (35%)",
+          "250 g",
+          "1 cup"
+        ],
+        [
+          "Mango purée (tinned)",
+          "300 g",
+          "1¼ cups"
+        ],
+        [
+          "Icing sugar",
+          "30 g",
+          "¼ cup"
+        ],
+        [
+          "Lime juice",
+          "15 g",
+          "1 tbsp"
+        ],
+        [
+          "Gelatin (200 bloom)",
+          "6 g",
+          "2 tsp"
+        ],
+        [
+          "Cold water",
+          "30 g",
+          "2 tbsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Mango purée (tinned)",
+          "90 g",
+          "⅓ cup + 1 tsp"
+        ],
+        [
+          "Fresh mango, mint",
+          "to finish",
+          "to finish"
+        ]
+      ],
+      "sauce_label": "Topping & garnish",
+      "method": [
+        "Bloom the gelatin in the cold water for 10 minutes.",
+        "Heat a third of the mango purée with the icing sugar until steaming.",
+        "Off the heat, stir in the gelatin, then the rest of the purée and the lime juice; cool 10 minutes.",
+        "Whip the cream to soft peaks; fold in the mango in two goes. Fill 6 glasses of 180 ml (¾ cup); chill 4 hours.",
+        "To finish, spoon a thin layer of purée on each set mousse; add 3 mango cubes and a mint leaf."
+      ],
+      "notes": [
+        "Raw mango stops gelatin setting: use tinned purée, or simmer fresh purée first.",
+        "Weigh the purée for the mousse and for the top separately before you start.",
+        "Dice the fresh mango just before serving so the cubes stay neat."
+      ]
+    },
+    {
+      "n": "08",
+      "photo": "08_blueberry.jpg",
+      "title": [
+        "Blueberry",
+        "Mousse"
+      ],
+      "short": "Blueberry",
+      "tagline": "Soft lilac cream with a glossy blueberry compote.",
+      "base": [
+        [
+          "Heavy cream (35%)",
+          "250 g",
+          "1 cup"
+        ],
+        [
+          "Blueberry purée, sieved",
+          "300 g",
+          "1¼ cups"
+        ],
+        [
+          "Icing sugar",
+          "50 g",
+          "¼ cup + 3 tbsp"
+        ],
+        [
+          "Lemon juice",
+          "15 g",
+          "1 tbsp"
+        ],
+        [
+          "Gelatin (200 bloom)",
+          "6 g",
+          "2 tsp"
+        ],
+        [
+          "Cold water",
+          "30 g",
+          "2 tbsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Blueberries",
+          "120 g",
+          "¾ cup"
+        ],
+        [
+          "Sugar",
+          "20 g",
+          "1½ tbsp"
+        ],
+        [
+          "Lemon juice",
+          "10 g",
+          "2 tsp"
+        ],
+        [
+          "Fresh blueberries, mint",
+          "to finish",
+          "to finish"
+        ]
+      ],
+      "sauce_label": "Compote & garnish",
+      "method": [
+        "Bloom the gelatin in the cold water for 10 minutes.",
+        "Heat a third of the purée with the icing sugar and lemon juice until steaming.",
+        "Off the heat, stir in the gelatin, then the rest of the purée; cool 10 minutes.",
+        "Whip the cream to soft peaks; fold in the purée in two goes. Fill 6 glasses of 180 ml (¾ cup); chill 4 hours.",
+        "For the compote, simmer the berries, sugar and lemon 5 minutes, until some burst; cool 20 minutes."
+      ],
+      "notes": [
+        "Blend 390 g (2½ cups) blueberries, fresh or frozen; sieve for the purée.",
+        "Spoon the cool compote on each set mousse; add a few berries and a mint leaf.",
+        "Wild blueberries give the deepest lilac colour."
+      ]
+    },
+    {
+      "n": "09",
+      "photo": "09_pistachio.jpg",
+      "title": [
+        "Pistachio",
+        "Mousse"
+      ],
+      "short": "Pistachio",
+      "tagline": "Nutty, mellow pistachio in an airy cream.",
+      "base": [
+        [
+          "Heavy cream (35%)",
+          "300 g",
+          "1¼ cups"
+        ],
+        [
+          "Whole milk",
+          "100 g",
+          "⅓ cup + 1 tbsp"
+        ],
+        [
+          "Pistachio paste (100%)",
+          "80 g",
+          "¼ cup"
+        ],
+        [
+          "White chocolate, chopped",
+          "80 g",
+          "2¾ oz"
+        ],
+        [
+          "Gelatin (200 bloom)",
+          "4 g",
+          "1½ tsp"
+        ],
+        [
+          "Cold water",
+          "20 g",
+          "1 tbsp + 1 tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Pistachios, halved",
+          "30 g",
+          "¼ cup"
+        ]
+      ],
+      "sauce_label": "To finish",
+      "method": [
+        "Bloom the gelatin in the cold water for 10 minutes.",
+        "Heat the milk until steaming; off the heat, stir in the gelatin, then pour it over the chocolate and paste.",
+        "Whisk until smooth; cool 15 minutes, until just warm but still pourable.",
+        "Whip the cream to soft peaks; fold in the pistachio mix. Fill 6 glasses of 180 ml (¾ cup); chill 4 hours.",
+        "To finish, halve the pistachios with a sharp knife; pile a few on top of each glass."
+      ],
+      "notes": [
+        "Use pure, unsweetened pistachio paste; the white chocolate sweetens it.",
+        "Roasted, unsalted pistachios taste best on top.",
+        "Pistachio paste settles in the jar, so stir it well before weighing."
+      ]
+    },
+    {
+      "n": "10",
+      "photo": "10_cherry.jpg",
+      "title": [
+        "Cherry",
+        "Mousse"
+      ],
+      "short": "Cherry",
+      "tagline": "Sweet cherry cream under a deep red compote.",
+      "base": [
+        [
+          "Heavy cream (35%)",
+          "250 g",
+          "1 cup"
+        ],
+        [
+          "Cherry purée, sieved",
+          "300 g",
+          "1¼ cups"
+        ],
+        [
+          "Icing sugar",
+          "50 g",
+          "¼ cup + 3 tbsp"
+        ],
+        [
+          "Lemon juice",
+          "15 g",
+          "1 tbsp"
+        ],
+        [
+          "Gelatin (200 bloom)",
+          "6 g",
+          "2 tsp"
+        ],
+        [
+          "Cold water",
+          "30 g",
+          "2 tbsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Cherries, pitted",
+          "120 g",
+          "¾ cup"
+        ],
+        [
+          "Sugar",
+          "20 g",
+          "1½ tbsp"
+        ],
+        [
+          "Lemon juice",
+          "10 g",
+          "2 tsp"
+        ],
+        [
+          "Fresh cherries, stems on",
+          "to finish",
+          "to finish"
+        ]
+      ],
+      "sauce_label": "Compote & garnish",
+      "method": [
+        "Bloom the gelatin in the cold water for 10 minutes.",
+        "Heat a third of the purée with the icing sugar and lemon juice until steaming.",
+        "Off the heat, stir in the gelatin, then the rest of the purée; cool 10 minutes.",
+        "Whip the cream to soft peaks; fold in the purée in two goes. Fill 6 glasses of 180 ml (¾ cup); chill 4 hours.",
+        "For the compote, simmer the cherries, sugar and lemon 5 minutes, until soft; cool 20 minutes."
+      ],
+      "notes": [
+        "Blend 380 g (2½ cups) pitted cherries, fresh or frozen; sieve for the purée.",
+        "Spoon the cool compote on each set mousse; top with one cherry on its stem.",
+        "Pit the cherries over a bowl and add the juice to the compote."
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Which one will you make first?",
+    "save": "Save this post for later",
+    "follow": "for more easy recipes, made simple.",
+    "share": "Share it with someone who loves dessert."
+  },
+  "accepted_warnings": []
+}

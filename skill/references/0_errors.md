@@ -41,7 +41,7 @@ It is how the skill learns: every review finding becomes a rule here, and where 
 
 Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - pannacotta: 10 rounds, first PASS in round 4.
 
-## Coverage: 103 errors; 55 caught by a script or tool (42 auto, 8 auto + look, 2 precheck, 3 tool); 25 only by looking; 23 working rules; 0 for the caption stage still to build.
+## Coverage: 107 errors; 56 caught by a script or tool (42 auto, 8 auto + look, 2 precheck, 4 tool); 28 only by looking; 23 working rules; 0 for the caption stage still to build.
 
 **Most frequent so far:** E61 The garnish reads as something else at 2x (9); E109 Posting steps say what, not how (8); E10 Something on top is in no list line (6); E01 Garnish the image model cannot render (5); E103 Alt text missing, too long or wrong (4); E56 The tip cannot make the garnish in the photo (4); E62 Specks carried from the base image (4); E68 Dusting runs down the sides (4).
 
@@ -118,6 +118,10 @@ Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - p
 - [ ] **E68 Dusting runs down the sides** (look). No wording tried has given a clean sifted dusting (v4, v6, v7: crust and dots down the sides). Plan garnishes without a dusting where you can; if the card needs one, accept a light texture at phone size and say so in the report, or retouch the sides. Wording that came closest: "a very light, thin, sifted dusting on the flat top surface only, the sides smooth and clean".
 - [ ] **E69 Tall garnish clipped on the closing slide** (look). Look at the closing slide after every photo change; keep garnish low.
 - [ ] **E70 Photo source not recorded** (rule). Every photo copied into assets/ gets a row in assets/<dish>/SOURCES.md (job tag, image, base, retouch) and its spec JSON stays in jobs/.
+- [ ] **E131 A corrupted frame from the edit job** (tool). Start edit seeds at 1 (--seeds 1,2,3). After every edit job run `python tools/photo_check.py edits results/<tag>/edits` and never pick a frame it marks CORRUPTED; look at the whole frame, not only the garnish.
+- [ ] **E132 Dots in the mousse that read as seeds** (look). Describe the mousse as "smooth and creamy against the glass like softly whipped cream, with a perfectly even colour"; check the sides of every glass at 2x for dots; strawberry seeds only if the card leaves them in.
+- [ ] **E133 Nuts in their shells when the card says kernels** (look). Say "shelled pistachio kernels, out of their shells and cut in half lengthwise" (or "roughly chopped ... kernels", the panna cotta wording); count shells at 2x.
+- [ ] **E134 A garnish that copies a brand's design** (look). Describe branded-looking foods plainly: "two plain, smooth, flat dark chocolate wafers and a white cream filling"; check every packaged-food garnish at 2x for logos, embossing or lettering; the card says "choc sandwich cookies", never a brand.
 
 ### Photos: writing the prompts (Section 5)
 - [ ] **E75 Negations backfire** (rule). Say only what you want; leave out what you don't.
@@ -282,3 +286,7 @@ Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - p
 | E128 | process | A tool rewrites a file with no change in its data | us_measures.py fill rewrote content/pannacotta.json with different indentation while a reviewer was checking its sha256 against precheck; the data was identical but the hash was not. | build | build | auto: `never rewrite an unchanged file` / test `test_fill_leaves_an_unchanged_file_alone` | docs/WORKFLOW.md |
 | E129 | process | A dollar sign before a digit in SKILL.md | The skill tool replaces "$1", "$2" ... with the words the user typed; "GPU runs up to $1 go ahead" was shown as "up to post: go ahead" when Albert asked for the mousse post. | build | build | tool: `SKILL_DOLLAR` / test `test_skill_md_has_no_dollar_digit` | skill/SKILL.md |
 | E130 | quantities | A card with nothing to set it | A mousse (or any set dessert) card whose gelatin line was dropped, with no other setting agent named, never sets in the glass. | build | build | auto: `nothing sets this card` | 3_quantities.md 3.4 |
+| E131 | imagery | A corrupted frame from the edit job | Every seed-0 edit from the mousse glass base (9 of 9) came out with its whole background turned into blocky colour noise; seeds 1 and 2 of the same job were clean. | build | build | tool: `CORRUPTED` / test `test_corrupted_background_is_flagged_and_a_clean_one_passes` | 5_imagery.md 5.5 |
+| E132 | imagery | Dots in the mousse that read as seeds | "Fine velvety texture" and "perfectly even colour" gave dark dots all over the mousse against the glass on 7 of 9 flavours; they read as seeds or chia, which the sieved recipes do not have. | build | build | look | 5_imagery.md 5.5 |
+| E133 | imagery | Nuts in their shells when the card says kernels | "Halved natural roasted pistachio kernels" gave whole pistachios in their shells (3 of 3 seeds); the card says halve the shelled nuts. | build | build | look | 5_imagery.md 5.5a |
+| E134 | imagery | A garnish that copies a brand's design | "Chocolate sandwich cookie" gave a cookie with a famous brand's embossed pattern; a brand's product design must not appear in the photos (and the card names no brand). | build | build | look | 5_imagery.md 5.5a |

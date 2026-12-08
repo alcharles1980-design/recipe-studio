@@ -1,0 +1,18 @@
+{
+ "edits": {
+  "from": "01_darkchoc_s23",
+  "keep": "Keep everything else exactly the same: the same glass, its size and its fill level, the same gold-rimmed plate, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.",
+  "items": [
+   {
+    "name": "00_clean_s0",
+    "prompt": "Change only the mousse and its top: make the mousse a plain, airy, uniform ivory-white with a perfectly even colour, and remove everything on top so the top surface is bare and smooth. Keep the glass and its fill level exactly as they are.",
+    "seed": 0
+   },
+   {
+    "name": "00_clean_s1",
+    "prompt": "Change only the mousse and its top: make the mousse a plain, airy, uniform ivory-white with a perfectly even colour, and remove everything on top so the top surface is bare and smooth. Keep the glass and its fill level exactly as they are.",
+    "seed": 1
+   }
+  ]
+ }
+}

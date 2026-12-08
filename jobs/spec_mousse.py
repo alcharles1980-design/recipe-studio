@@ -17,28 +17,28 @@ D_GARNISH = ('one small, neat dollop of softly whipped cream in the centre and t
 COVER_EXTRA = 'The dessert is whole and untouched, with no spoon or cutlery anywhere in the frame.'
 
 FLAVOURS = [  # name, mousse look, top layer, garnish
-    ('02_whitechoc', 'an airy white chocolate mousse in a soft, even ivory white with a fine velvety texture',
+    ('02_whitechoc', 'an airy white chocolate mousse in a soft ivory white, smooth and creamy against the glass like softly whipped cream, with a perfectly even colour',
      'A thin, even layer of glossy ruby-red raspberry coulis covers the top of the mousse.',
      'two fresh raspberries and one tiny mint leaf.'),
-    ('03_caramel', 'an airy salted caramel mousse in a soft, even caramel beige with a fine velvety texture',
+    ('03_caramel', 'an airy salted caramel mousse in a soft caramel beige, smooth and creamy against the glass like softly whipped cream, with a perfectly even colour',
      'A thin, even layer of glossy amber caramel sauce covers the top of the mousse.',
      'one thin shard of golden caramel brittle standing at an angle and a few flakes of sea salt.'),
-    ('04_cookies', 'an airy cookies and cream mousse, creamy white evenly flecked with fine dark chocolate cookie crumbs',
+    ('04_cookies', 'an airy cookies and cream mousse, smooth creamy white lightly flecked with small, irregular dark cookie crumbs, flat to the rim',
      'A light, even sprinkle of fine dark chocolate cookie crumbs covers the top.',  # NEW
-     'one small round dark chocolate sandwich cookie with a white cream filling, standing upright, half pushed into the mousse.'),
-    ('05_strawberry', 'an airy strawberry mousse in a soft, natural strawberry pink with a perfectly even colour',
+     'one small round chocolate sandwich cookie with two plain, smooth, flat dark chocolate wafers and a white cream filling, standing upright, half pushed into the mousse.'),
+    ('05_strawberry', 'an airy strawberry mousse in a soft, natural strawberry pink, smooth and creamy against the glass like softly whipped cream, with a perfectly even colour',
      '', 'one fresh strawberry cut in half, cut side facing the camera, and one tiny mint leaf.'),
     ('06_lemon', 'an airy lemon mousse in a soft, pale lemon yellow with a perfectly even colour', '',
      'one small, neat dollop of softly whipped cream and one thin half-moon slice of fresh lemon.'),  # NEW
-    ('07_mango', 'an airy mango mousse in a soft pastel mango yellow with a perfectly even colour',
+    ('07_mango', 'an airy mango mousse in a soft pastel mango yellow, paler than the purée on top, smooth and creamy against the glass like softly whipped cream, with a perfectly even colour',
      'A thin, even layer of glossy bright orange mango purée covers the top of the mousse.',
      'three small neat cubes of fresh mango and one tiny mint leaf.'),
-    ('08_blueberry', 'an airy blueberry mousse in a soft, natural lilac-purple with a perfectly even colour',
+    ('08_blueberry', 'an airy blueberry mousse in a soft, natural lilac-purple, smooth and creamy against the glass like softly whipped cream, with a perfectly even colour',
      'A thin layer of glossy dark purple blueberry compote with a few whole berries covers the top.',
      'a few fresh blueberries and one tiny mint leaf.'),
-    ('09_pistachio', 'an airy pistachio mousse in a soft, muted, natural pistachio green with a perfectly even colour', '',
-     'a small scatter of halved natural roasted pistachio kernels, matte and unglazed, with thin purple-brown skin on some.'),
-    ('10_cherry', 'an airy cherry mousse in a soft, natural rosy cherry pink with a perfectly even colour',
+    ('09_pistachio', 'an airy pistachio mousse in a soft, muted, natural pistachio green, smooth and creamy against the glass like softly whipped cream, with a perfectly even colour', '',
+     'a small scatter of shelled pistachio kernels, out of their shells and cut in half lengthwise: natural roasted, matte, unglazed, dull green with thin papery purple-brown skin on some.'),
+    ('10_cherry', 'an airy cherry mousse in a soft, natural rosy cherry pink, smooth and creamy against the glass like softly whipped cream, with a perfectly even colour',
      'A thin layer of glossy deep red cherry compote covers the top of the mousse.',
      'one fresh dark red cherry with its stem.'),  # NEW
 ]

@@ -6,7 +6,7 @@ import cv2
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
-from photo_check import specks  # noqa: E402
+from photo_check import BG_NOISE_MAX, background_noise, specks  # noqa: E402
 
 
 def smooth_base(h=896, w=1792):
@@ -48,3 +48,15 @@ def test_retouch_removes_specks_and_reports_spots():
         cv2.circle(img, (x, y), 2, (40, 40, 40), -1)
     out, used, _ = retouch(img, [(764, 411, 4), (1100, 449, 4)])
     assert specks(out) == [] and len(used) == 2
+
+
+
+
+def test_corrupted_background_is_flagged_and_a_clean_one_passes():   # E131
+    clean = smooth_base()
+    assert background_noise(clean) < BG_NOISE_MAX
+    rng = np.random.default_rng(0)
+    blocks = rng.integers(120, 255, (56, 112, 3), dtype=np.uint8)     # 16-px colour blocks, like the seed-0 edits
+    noisy = clean.copy()
+    noisy[:] = cv2.resize(blocks, (clean.shape[1], clean.shape[0]), interpolation=cv2.INTER_NEAREST)
+    assert background_noise(noisy) > BG_NOISE_MAX

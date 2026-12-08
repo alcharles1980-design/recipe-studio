@@ -996,3 +996,46 @@
   rule: nothing sets this card
   seen: [build]
   ref: 3_quantities.md 3.4
+- id: E131
+  stage: imagery
+  title: A corrupted frame from the edit job
+  what: Every seed-0 edit from the mousse glass base (9 of 9) came out with its whole background turned into blocky
+    colour noise; seeds 1 and 2 of the same job were clean.
+  prevent: Start edit seeds at 1 (--seeds 1,2,3). After every edit job run `python tools/photo_check.py edits
+    results/<tag>/edits` and never pick a frame it marks CORRUPTED; look at the whole frame, not only the garnish.
+  check: tool
+  rule: CORRUPTED
+  test: test_corrupted_background_is_flagged_and_a_clean_one_passes
+  seen: [build]
+  ref: 5_imagery.md 5.5
+- id: E132
+  stage: imagery
+  title: Dots in the mousse that read as seeds
+  what: '"Fine velvety texture" and "perfectly even colour" gave dark dots all over the mousse against the glass on 7 of
+    9 flavours; they read as seeds or chia, which the sieved recipes do not have.'
+  prevent: 'Describe the mousse as "smooth and creamy against the glass like softly whipped cream, with a perfectly even
+    colour"; check the sides of every glass at 2x for dots; strawberry seeds only if the card leaves them in.'
+  check: review
+  seen: [build]
+  ref: 5_imagery.md 5.5
+- id: E133
+  stage: imagery
+  title: Nuts in their shells when the card says kernels
+  what: '"Halved natural roasted pistachio kernels" gave whole pistachios in their shells (3 of 3 seeds); the card says
+    halve the shelled nuts.'
+  prevent: 'Say "shelled pistachio kernels, out of their shells and cut in half lengthwise" (or "roughly chopped ...
+    kernels", the panna cotta wording); count shells at 2x.'
+  check: review
+  seen: [build]
+  ref: 5_imagery.md 5.5a
+- id: E134
+  stage: imagery
+  title: A garnish that copies a brand's design
+  what: '"Chocolate sandwich cookie" gave a cookie with a famous brand''s embossed pattern; a brand''s product design
+    must not appear in the photos (and the card names no brand).'
+  prevent: 'Describe branded-looking foods plainly: "two plain, smooth, flat dark chocolate wafers and a white cream
+    filling"; check every packaged-food garnish at 2x for logos, embossing or lettering; the card says "choc sandwich
+    cookies", never a brand.'
+  check: review
+  seen: [build]
+  ref: 5_imagery.md 5.5a

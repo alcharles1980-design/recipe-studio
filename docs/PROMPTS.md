@@ -49,6 +49,24 @@ Lightning 8-step LoRA, true_cfg_scale 1.0). Sizes: card 1792 x 896, cover 1440 x
 
 ## 2. Published photos: the exact prompt behind each one
 
+### mousse
+
+**cover.jpg** - job `mousse_v1`, image `covers/cover_s23.png` - Albert's pick, 7 Dec 2026 20:22 ET ("Cover s23")
+
+seed 23, 1440 x 1152:
+
+```
+Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the dessert, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A dessert: an airy, light dark chocolate mousse in a deep, even cocoa brown with a fine, soft, velvety texture and a smooth, gently swirled top, served in a small, clear, straight-sided glass tumbler about 8 cm tall and 7 cm wide, filled to about 1.5 cm below the rim, standing in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim; the plate is otherwise empty. The mousse is visible through the glass, smooth against the sides. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: one small, neat dollop of softly whipped cream in the centre and two small, thin, flat, angular snapped dark chocolate shards leaning on it. The dessert is whole and untouched, with no spoon or cutlery anywhere in the frame. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.
+```
+
+**01_darkchoc.jpg** - job `mousse_v1`, image `masters/01_darkchoc_s23.png` - the master; tiny air pockets against the glass are real mousse texture, kept
+
+seed 23, 1792 x 896:
+
+```
+Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the dessert, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A dessert: an airy, light dark chocolate mousse in a deep, even cocoa brown with a fine, soft, velvety texture and a smooth, gently swirled top, served in a small, clear, straight-sided glass tumbler about 8 cm tall and 7 cm wide, filled to about 1.5 cm below the rim, standing in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim; the plate is otherwise empty. The mousse is visible through the glass, smooth against the sides. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: one small, neat dollop of softly whipped cream in the centre and two small, thin, flat, angular snapped dark chocolate shards leaning on it. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.
+```
+
 ### pannacotta
 
 **01_vanilla.jpg** - job `pannacotta_v2`, image `masters/01_vanilla_s7.png` - the master

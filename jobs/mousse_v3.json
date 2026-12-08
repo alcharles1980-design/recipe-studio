@@ -1,0 +1,143 @@
+{
+ "edits": {
+  "from": "00_clean_r",
+  "keep": "Keep everything else exactly the same: the same glass, its size and its fill level, the same gold-rimmed plate, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.",
+  "items": [
+   {
+    "name": "02_whitechoc_s0",
+    "prompt": "Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy white chocolate mousse in a soft, even ivory white with a fine velvety texture. A thin, even layer of glossy ruby-red raspberry coulis covers the top of the mousse. Replace everything on top with two fresh raspberries and one tiny mint leaf.",
+    "seed": 0
+   },
+   {
+    "name": "02_whitechoc_s1",
+    "prompt": "Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy white chocolate mousse in a soft, even ivory white with a fine velvety texture. A thin, even layer of glossy ruby-red raspberry coulis covers the top of the mousse. Replace everything on top with two fresh raspberries and one tiny mint leaf.",
+    "seed": 1
+   },
+   {
+    "name": "02_whitechoc_s2",
+    "prompt": "Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy white chocolate mousse in a soft, even ivory white with a fine velvety texture. A thin, even layer of glossy ruby-red raspberry coulis covers the top of the mousse. Replace everything on top with two fresh raspberries and one tiny mint leaf.",
+    "seed": 2
+   },
+   {
+    "name": "03_caramel_s0",
+    "prompt": "Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy salted caramel mousse in a soft, even caramel beige with a fine velvety texture. A thin, even layer of glossy amber caramel sauce covers the top of the mousse. Replace everything on top with one thin shard of golden caramel brittle standing at an angle and a few flakes of sea salt.",
+    "seed": 0
+   },
+   {
+    "name": "03_caramel_s1",
+    "prompt": "Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy salted caramel mousse in a soft, even caramel beige with a fine velvety texture. A thin, even layer of glossy amber caramel sauce covers the top of the mousse. Replace everything on top with one thin shard of golden caramel brittle standing at an angle and a few flakes of sea salt.",
+    "seed": 1
+   },
+   {
+    "name": "03_caramel_s2",
+    "prompt": "Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy salted caramel mousse in a soft, even caramel beige with a fine velvety texture. A thin, even layer of glossy amber caramel sauce covers the top of the mousse. Replace everything on top with one thin shard of golden caramel brittle standing at an angle and a few flakes of sea salt.",
+    "seed": 2
+   },
+   {
+    "name": "04_cookies_s0",
+    "prompt": "Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy cookies and cream mousse, creamy white evenly flecked with fine dark chocolate cookie crumbs. A light, even sprinkle of fine dark chocolate cookie crumbs covers the top. Replace everything on top with one small round dark chocolate sandwich cookie with a white cream filling, standing upright, half pushed into the mousse.",
+    "seed": 0
+   },
+   {
+    "name": "04_cookies_s1",
+    "prompt": "Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy cookies and cream mousse, creamy white evenly flecked with fine dark chocolate cookie crumbs. A light, even sprinkle of fine dark chocolate cookie crumbs covers the top. Replace everything on top with one small round dark chocolate sandwich cookie with a white cream filling, standing upright, half pushed into the mousse.",
+    "seed": 1
+   },
+   {
+    "name": "04_cookies_s2",
+    "prompt": "Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy cookies and cream mousse, creamy white evenly flecked with fine dark chocolate cookie crumbs. A light, even sprinkle of fine dark chocolate cookie crumbs covers the top. Replace everything on top with one small round dark chocolate sandwich cookie with a white cream filling, standing upright, half pushed into the mousse.",
+    "seed": 2
+   },
+   {
+    "name": "05_strawberry_s0",
+    "prompt": "Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy strawberry mousse in a soft, natural strawberry pink with a perfectly even colour. Replace everything on top with one fresh strawberry cut in half, cut side facing the camera, and one tiny mint leaf.",
+    "seed": 0
+   },
+   {
+    "name": "05_strawberry_s1",
+    "prompt": "Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy strawberry mousse in a soft, natural strawberry pink with a perfectly even colour. Replace everything on top with one fresh strawberry cut in half, cut side facing the camera, and one tiny mint leaf.",
+    "seed": 1
+   },
+   {
+    "name": "05_strawberry_s2",
+    "prompt": "Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy strawberry mousse in a soft, natural strawberry pink with a perfectly even colour. Replace everything on top with one fresh strawberry cut in half, cut side facing the camera, and one tiny mint leaf.",
+    "seed": 2
+   },
+   {
+    "name": "06_lemon_s0",
+    "prompt": "Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy lemon mousse in a soft, pale lemon yellow with a perfectly even colour. Replace everything on top with one small, neat dollop of softly whipped cream and one thin half-moon slice of fresh lemon.",
+    "seed": 0
+   },
+   {
+    "name": "06_lemon_s1",
+    "prompt": "Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy lemon mousse in a soft, pale lemon yellow with a perfectly even colour. Replace everything on top with one small, neat dollop of softly whipped cream and one thin half-moon slice of fresh lemon.",
+    "seed": 1
+   },
+   {
+    "name": "06_lemon_s2",
+    "prompt": "Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy lemon mousse in a soft, pale lemon yellow with a perfectly even colour. Replace everything on top with one small, neat dollop of softly whipped cream and one thin half-moon slice of fresh lemon.",
+    "seed": 2
+   },
+   {
+    "name": "07_mango_s0",
+    "prompt": "Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy mango mousse in a soft pastel mango yellow with a perfectly even colour. A thin, even layer of glossy bright orange mango pur\u00e9e covers the top of the mousse. Replace everything on top with three small neat cubes of fresh mango and one tiny mint leaf.",
+    "seed": 0
+   },
+   {
+    "name": "07_mango_s1",
+    "prompt": "Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy mango mousse in a soft pastel mango yellow with a perfectly even colour. A thin, even layer of glossy bright orange mango pur\u00e9e covers the top of the mousse. Replace everything on top with three small neat cubes of fresh mango and one tiny mint leaf.",
+    "seed": 1
+   },
+   {
+    "name": "07_mango_s2",
+    "prompt": "Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy mango mousse in a soft pastel mango yellow with a perfectly even colour. A thin, even layer of glossy bright orange mango pur\u00e9e covers the top of the mousse. Replace everything on top with three small neat cubes of fresh mango and one tiny mint leaf.",
+    "seed": 2
+   },
+   {
+    "name": "08_blueberry_s0",
+    "prompt": "Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy blueberry mousse in a soft, natural lilac-purple with a perfectly even colour. A thin layer of glossy dark purple blueberry compote with a few whole berries covers the top. Replace everything on top with a few fresh blueberries and one tiny mint leaf.",
+    "seed": 0
+   },
+   {
+    "name": "08_blueberry_s1",
+    "prompt": "Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy blueberry mousse in a soft, natural lilac-purple with a perfectly even colour. A thin layer of glossy dark purple blueberry compote with a few whole berries covers the top. Replace everything on top with a few fresh blueberries and one tiny mint leaf.",
+    "seed": 1
+   },
+   {
+    "name": "08_blueberry_s2",
+    "prompt": "Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy blueberry mousse in a soft, natural lilac-purple with a perfectly even colour. A thin layer of glossy dark purple blueberry compote with a few whole berries covers the top. Replace everything on top with a few fresh blueberries and one tiny mint leaf.",
+    "seed": 2
+   },
+   {
+    "name": "09_pistachio_s0",
+    "prompt": "Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy pistachio mousse in a soft, muted, natural pistachio green with a perfectly even colour. Replace everything on top with a small scatter of halved natural roasted pistachio kernels, matte and unglazed, with thin purple-brown skin on some.",
+    "seed": 0
+   },
+   {
+    "name": "09_pistachio_s1",
+    "prompt": "Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy pistachio mousse in a soft, muted, natural pistachio green with a perfectly even colour. Replace everything on top with a small scatter of halved natural roasted pistachio kernels, matte and unglazed, with thin purple-brown skin on some.",
+    "seed": 1
+   },
+   {
+    "name": "09_pistachio_s2",
+    "prompt": "Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy pistachio mousse in a soft, muted, natural pistachio green with a perfectly even colour. Replace everything on top with a small scatter of halved natural roasted pistachio kernels, matte and unglazed, with thin purple-brown skin on some.",
+    "seed": 2
+   },
+   {
+    "name": "10_cherry_s0",
+    "prompt": "Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy cherry mousse in a soft, natural rosy cherry pink with a perfectly even colour. A thin layer of glossy deep red cherry compote covers the top of the mousse. Replace everything on top with one fresh dark red cherry with its stem.",
+    "seed": 0
+   },
+   {
+    "name": "10_cherry_s1",
+    "prompt": "Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy cherry mousse in a soft, natural rosy cherry pink with a perfectly even colour. A thin layer of glossy deep red cherry compote covers the top of the mousse. Replace everything on top with one fresh dark red cherry with its stem.",
+    "seed": 1
+   },
+   {
+    "name": "10_cherry_s2",
+    "prompt": "Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy cherry mousse in a soft, natural rosy cherry pink with a perfectly even colour. A thin layer of glossy deep red cherry compote covers the top of the mousse. Replace everything on top with one fresh dark red cherry with its stem.",
+    "seed": 2
+   }
+  ]
+ }
+}

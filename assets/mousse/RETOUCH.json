@@ -1,0 +1,17 @@
+[
+ {
+  "name": "00_clean_r.png",
+  "date": "2026-12-07",
+  "source": "results/mousse_v2/edits/00_clean_s0.png",
+  "out": "results/mousse_v2/00_clean_r.png",
+  "spots": [
+   [
+    1082,
+    571,
+    4
+   ]
+  ],
+  "ellipses": [],
+  "radius": 4
+ }
+]

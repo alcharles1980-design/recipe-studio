@@ -32,6 +32,10 @@ DENSITY = [
     ('cream of tartar', ('tsp', 3.0)),
     ('cream cheese', ('cup', 227)),
     ('mascarpone', ('cup', 227)),
+    ('vanilla extract', ('tsp', 4.2)),        # USDA FoodData Central: 1 tsp = 4.2 g
+    ('sandwich cookies', ('oz',)),            # weighed, crushed: oz (about 11 g a cookie)
+    ('strawberries', ('cup', 152)),           # USDA: 1 cup halves = 152 g
+    ('cherries', ('cup', 154)),               # USDA: 1 cup sweet cherries, pitted = 154 g
     ('buttermilk', ('cup', 245)),
     ('condensed milk', ('cup', 306)),
     ('evaporated milk', ('cup', 252)),
