@@ -37,6 +37,10 @@ Review images for each step are in `docs/review/`.
 | D30 | 8 Dec 2026 00:49 | **Spelling "Omelette"** (UK, house style); one 3-egg omelette per card, serves 1 | Albert wrote "omelets"; asked, chose UK |
 | D31 | 8 Dec 2026 01:15 | **Omelette cover: B7** (job omelette_v2, `cover_b_s7`: French oval, whole, chives on top) | Albert picked from A51 / A7 / B51 / B7; the French oval fold stands (he did not ask for a half-moon) |
 | D32 | 8 Dec 2026 02:02 | **Omelette cover B7 kept as retouched** ("Keep as is"): the few dark dots left among the herb flecks stay | Review r1#4 asked; the clearest dots were already retouched (RETOUCH.json) |
+| D33 | 8 Dec 2026 02:12 | **Biryani post: a neat mound on the gold-rim plate**, saffron-and-white rice with the meat or veg showing, small garnish on top; same background, angle and light | Albert picked from mound / pasta bowl / moulded dome |
+| D34 | 8 Dec 2026 02:12 | **12 biryanis**: Chicken, Lamb, Keema (lamb mince), Prawn, Fish, Egg, Paneer, Vegetable, Mushroom, Chickpea, Kolkata-style chicken with potato, Beef | "These 10 + 2 more (12)" |
+| D35 | 8 Dec 2026 02:12 | **Method: layered and steamed on the hob** - part-cooked rice layered over the curry, covered and steamed on low | Chosen over one-pot: white and saffron layers |
+| D36 | 8 Dec 2026 02:12 | **Serves 4**, 300 g (1½ cups) basmati per card | Albert |
 
 ## Defaults chosen by Claude, not yet confirmed by Albert
 

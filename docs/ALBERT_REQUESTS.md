@@ -55,3 +55,4 @@ what he is aiming for. Add each new request at the end.
     variations" (the 10 proposed plus Denver and Bacon & Cheddar); just set; "Omelette" (D27-D30).
 26. 01:15 ET (8 Dec): "B7" - the omelette cover (D31).
 27. 02:02 ET (8 Dec): "Keep as is" - the omelette cover B7 as retouched (D32).
+28. 02:12 ET (8 Dec): "Okay, for the next one now, let's do Biryani's." Answers: mound on the gold-rim plate; the 10 proposed + Kolkata-style chicken and Beef (12); layered, steamed on the hob; serves 4 (D33-D36).
