@@ -1,8 +1,8 @@
 Pick 1 - cover (12 Thai Curries) (01_cover.png)
-Cover: 12 Thai Curries, easy, 25 min–1½ h. Thai green chicken curry with rice and basil.
+Cover: 12 Thai Curries, easy, 25 min–1½ h. Thai green chicken curry with aubergine and rice.
 
 Pick 2 - card 01 Green Chicken Curry (02_greenchicken.png)
-Thai green chicken curry with beans beside a dome of jasmine rice, basil, chilli. Recipe card.
+Thai green chicken curry with aubergine, beans, basil and chilli beside jasmine rice. Recipe card.
 
 Pick 3 - card 02 Red Beef Curry (03_redbeef.png)
 Thai red beef curry with steak and red pepper beside jasmine rice, coriander on top. Recipe card.
@@ -17,16 +17,16 @@ Pick 6 - card 05 Yellow Chicken Curry (06_yellowchicken.png)
 Thai yellow chicken curry with potato, onion and crispy shallots beside rice. Recipe card.
 
 Pick 7 - card 06 Red Duck Curry (07_redduck.png)
-Thai red duck curry with duck, pineapple, tomatoes and Thai basil beside rice. Recipe card.
+Thai red duck curry with duck, pineapple, tomatoes, grapes and Thai basil beside rice. Recipe card.
 
 Pick 8 - card 07 Green Prawn Curry (08_greenprawn.png)
 Thai green prawn curry with king prawns, green beans and lime beside rice. Recipe card.
 
 Pick 9 - card 08 Red Prawn & Pineapple (09_redprawn.png)
-Thai red prawn and pineapple curry with chilli and coriander beside rice. Recipe card.
+Thai red prawn and pineapple curry with whole king prawns, chilli and coriander. Recipe card.
 
 Pick 10 - card 09 Jungle Pork Curry (10_jungle.png)
-Thai jungle pork curry with beans, baby corn and green peppercorns beside rice. Recipe card.
+Thai jungle pork curry in a thin broth with beans, baby corn and green peppercorns. Recipe card.
 
 Pick 11 - card 10 Red Pumpkin Curry (11_pumpkin.png)
 Thai red pumpkin curry with soft pumpkin and toasted seeds beside jasmine rice. Recipe card.
@@ -35,7 +35,7 @@ Pick 12 - card 11 Green Tofu & Veg Curry (12_greentofu.png)
 Thai green tofu and vegetable curry with broccoli, baby corn and spring onion. Recipe card.
 
 Pick 13 - card 12 Khao Soi Chicken Noodles (13_khaosoi.png)
-Khao soi, Thai curry noodle soup, with a chicken drumstick, crispy noodles, lime. Recipe card.
+Khao soi, Thai curry noodle soup, with a chicken drumstick, crispy noodles and lime. Recipe card.
 
 Pick 14 - closing slide (14_closing.png)
 All 12 Thai curries in a grid. Which one will you make first? Save and share this post.

@@ -470,6 +470,104 @@ Edit bases used (each flavour photo is an edit of one of these):
 - `00_clean_r` (job `spaghetti_v5`)
 - `00_clean_r` (job `spaghetti_v6`)
 
+### thaicurry
+
+**cover.jpg** - job `thaicurry_v1`, image `cover_s7` - provisional until Albert picks (S23 / S51 / S7 / S88)
+
+seed 7, 1440 x 1152:
+
+```
+Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A Thai dish: a Thai green chicken curry in a glossy pale green coconut sauce, in a wide, shallow ivory porcelain pasta bowl with a broad flat rim edged with a thin gold line, standing alone on the table; a neat, smooth dome of fluffy white jasmine rice sits to one side of the bowl, and the curry fills the rest of the bowl around it, the bowl's rim clean. Pieces of tender chicken, round green Thai aubergine slices and green beans show in the sauce. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: a few fresh Thai basil leaves and two thin slices of red chilli on the curry. The dish is whole and untouched, with no fork, spoon or cutlery anywhere in the frame. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the bowl, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the bowl. Elegant, calm, minimal catalogue style.
+```
+
+**01_greenchicken.jpg** - job `thaicurry_v1`, image `01_greenchicken_s23` - prompt asks for aubergine slices: listed on the card
+
+seed 23, 1792 x 896:
+
+```
+Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A Thai dish: a Thai green chicken curry in a glossy pale green coconut sauce, in a wide, shallow ivory porcelain pasta bowl with a broad flat rim edged with a thin gold line, standing alone on the table; a neat, smooth dome of fluffy white jasmine rice sits to one side of the bowl, and the curry fills the rest of the bowl around it, the bowl's rim clean. Pieces of tender chicken, round green Thai aubergine slices and green beans show in the sauce. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: a few fresh Thai basil leaves and two thin slices of red chilli on the curry. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the bowl, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the bowl. Elegant, calm, minimal catalogue style.
+```
+
+**02_redbeef.jpg** - job `thaicurry_v1`, image `02_redbeef_s23`
+
+seed 23, 1792 x 896:
+
+```
+Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A Thai dish: a Thai red beef curry in a glossy orange-red coconut sauce, in a wide, shallow ivory porcelain pasta bowl with a broad flat rim edged with a thin gold line, standing alone on the table; a neat, smooth dome of fluffy white jasmine rice sits to one side of the bowl, and the curry fills the rest of the bowl around it, the bowl's rim clean. Thin slices of tender beef and strips of red pepper show in the sauce. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: a few small fresh coriander leaves on the curry. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the bowl, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the bowl. Elegant, calm, minimal catalogue style.
+```
+
+**03_massaman.jpg** - job `thaicurry_v1`, image `03_massaman_s23` - peanuts show as halves; card says chopped (minor)
+
+seed 23, 1792 x 896:
+
+```
+Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A Thai dish: a Thai massaman beef curry in a rich glossy reddish-brown coconut sauce, in a wide, shallow ivory porcelain pasta bowl with a broad flat rim edged with a thin gold line, standing alone on the table; a neat, smooth dome of fluffy white jasmine rice sits to one side of the bowl, and the curry fills the rest of the bowl around it, the bowl's rim clean. Chunks of tender beef and golden potato chunks show in the sauce. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: a small scatter of roasted peanuts on the curry. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the bowl, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the bowl. Elegant, calm, minimal catalogue style.
+```
+
+**04_panang.jpg** - job `thaicurry_retake1`, image `04_panang_r_s7` - retake: Thai basil (round 1's leaf read as a lime leaf)
+
+seed 7, 1792 x 896:
+
+```
+Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A Thai dish: a Thai panang beef curry in a thick glossy deep orange-red coconut sauce, in a wide, shallow ivory porcelain pasta bowl with a broad flat rim edged with a thin gold line, standing alone on the table; a neat, smooth dome of fluffy white jasmine rice sits to one side of the bowl, and the curry fills the rest of the bowl around it, the bowl's rim clean. Thin slices of tender beef show in the thick sauce, with a swirl of white coconut cream on top. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: a few small fresh Thai basil leaves on the curry. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the bowl, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the bowl. Elegant, calm, minimal catalogue style.
+```
+
+**05_yellowchicken.jpg** - job `thaicurry_v1`, image `05_yellowchicken_s23`
+
+seed 23, 1792 x 896:
+
+```
+Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A Thai dish: a Thai yellow chicken curry in a glossy golden-yellow coconut sauce, in a wide, shallow ivory porcelain pasta bowl with a broad flat rim edged with a thin gold line, standing alone on the table; a neat, smooth dome of fluffy white jasmine rice sits to one side of the bowl, and the curry fills the rest of the bowl around it, the bowl's rim clean. Pieces of tender chicken, potato chunks and onion petals show in the sauce. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: a few crispy fried shallots on the curry. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the bowl, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the bowl. Elegant, calm, minimal catalogue style.
+```
+
+**06_redduck.jpg** - job `thaicurry_v1`, image `06_redduck_s23` - red grapes show: listed on the card
+
+seed 23, 1792 x 896:
+
+```
+Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A Thai dish: a Thai red duck curry in a glossy orange-red coconut sauce, in a wide, shallow ivory porcelain pasta bowl with a broad flat rim edged with a thin gold line, standing alone on the table; a neat, smooth dome of fluffy white jasmine rice sits to one side of the bowl, and the curry fills the rest of the bowl around it, the bowl's rim clean. Slices of duck breast with a thin rim of fat, pineapple chunks, cherry tomatoes and red grapes show in the sauce. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: two small sprigs of Thai basil on the curry. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the bowl, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the bowl. Elegant, calm, minimal catalogue style.
+```
+
+**07_greenprawn.jpg** - job `thaicurry_v1`, image `07_greenprawn_s23`
+
+seed 23, 1792 x 896:
+
+```
+Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A Thai dish: a Thai green prawn curry in a glossy pale green coconut sauce, in a wide, shallow ivory porcelain pasta bowl with a broad flat rim edged with a thin gold line, standing alone on the table; a neat, smooth dome of fluffy white jasmine rice sits to one side of the bowl, and the curry fills the rest of the bowl around it, the bowl's rim clean. Plump pink king prawns and green beans show in the sauce. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: one lime wedge resting on the rim of the curry. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the bowl, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the bowl. Elegant, calm, minimal catalogue style.
+```
+
+**08_redprawn.jpg** - job `thaicurry_v1`, image `08_redprawn_s23` - head-on prawns; the retake gave head-on on all 4 seeds, so the card lists whole prawns
+
+seed 23, 1792 x 896:
+
+```
+Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A Thai dish: a Thai red prawn and pineapple curry in a glossy orange-red coconut sauce, in a wide, shallow ivory porcelain pasta bowl with a broad flat rim edged with a thin gold line, standing alone on the table; a neat, smooth dome of fluffy white jasmine rice sits to one side of the bowl, and the curry fills the rest of the bowl around it, the bowl's rim clean. Plump pink king prawns and golden pineapple chunks show in the sauce. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: two thin round slices of red chilli and a few coriander leaves on the curry. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the bowl, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the bowl. Elegant, calm, minimal catalogue style.
+```
+
+**09_jungle.jpg** - job `thaicurry_v1`, image `09_jungle_s23` - a few carrot strips show (minor)
+
+seed 23, 1792 x 896:
+
+```
+Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A Thai dish: a Thai jungle curry with pork in a thin, clear, reddish broth with no coconut milk, in a wide, shallow ivory porcelain pasta bowl with a broad flat rim edged with a thin gold line, standing alone on the table; a neat, smooth dome of fluffy white jasmine rice sits to one side of the bowl, and the curry fills the rest of the bowl around it, the bowl's rim clean. Slices of pork, green beans, baby corn and bamboo shoots show in the broth. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: a few fresh green peppercorns on the stem on the curry. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the bowl, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the bowl. Elegant, calm, minimal catalogue style.
+```
+
+**10_pumpkin.jpg** - job `thaicurry_v1`, image `10_pumpkin_s23`
+
+seed 23, 1792 x 896:
+
+```
+Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A Thai dish: a Thai red pumpkin curry in a glossy orange-red coconut sauce, in a wide, shallow ivory porcelain pasta bowl with a broad flat rim edged with a thin gold line, standing alone on the table; a neat, smooth dome of fluffy white jasmine rice sits to one side of the bowl, and the curry fills the rest of the bowl around it, the bowl's rim clean. Chunks of soft orange pumpkin show in the sauce. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: a small scatter of toasted pumpkin seeds on the curry. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the bowl, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the bowl. Elegant, calm, minimal catalogue style.
+```
+
+**11_greentofu.jpg** - job `thaicurry_v1`, image `11_greentofu_s23`
+
+seed 23, 1792 x 896:
+
+```
+Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A Thai dish: a Thai green tofu and vegetable curry in a glossy pale green coconut sauce, in a wide, shallow ivory porcelain pasta bowl with a broad flat rim edged with a thin gold line, standing alone on the table; a neat, smooth dome of fluffy white jasmine rice sits to one side of the bowl, and the curry fills the rest of the bowl around it, the bowl's rim clean. Golden cubes of fried tofu, broccoli florets and baby corn show in the sauce. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: a few thin slices of spring onion on the curry. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the bowl, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the bowl. Elegant, calm, minimal catalogue style.
+```
+
 ### Clean-base prompt for mousse (`jobs/spec_mousse.py`: turns the master into a plain base)
 
 ```

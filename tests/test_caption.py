@@ -222,3 +222,17 @@ def test_names_dish_plural_and_order():   # E103/E105: "Thai Curries", "Thai gre
     assert caption.names_dish('Thai green chicken curry with rice', 'Thai Curry')
     assert not caption.names_dish('Green chicken curry with rice', 'Thai Curry')
     assert caption.names_dish('10 Panna Cotta Variations', 'Panna Cotta')
+
+
+def test_panang_paste_peanut_note():   # review r1: panang pastes usually contain peanuts
+    c = {'recipes': [{'name': 'Panang', 'short': 'Panang', 'base': [['Thai panang curry paste', '60 g', '4 tbsp']], 'sauce': []}]}
+    assert 'Panang paste often contains peanuts (Panang)' in caption.allergen_line(c)
+
+
+def test_e171_rice_safety_line():   # E171: cooked rice on a card needs the leftover-rice line in the caption tips
+    import copy, json
+    content = json.load(open('content/thaicurry.json'))
+    cap = json.load(open('content/thaicurry_caption.json'))
+    assert not [f for f in caption.check(cap, content)[0] if 'E171' in f]
+    cap = copy.deepcopy(cap); cap['tips'] = [t for t in cap['tips'] if 'reheat' not in t]
+    assert [f for f in caption.check(cap, content)[0] if 'E171' in f]

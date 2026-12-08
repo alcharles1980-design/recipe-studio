@@ -246,7 +246,7 @@ def check(path):
                         say('WARN', w, f"{m.group(1)} g of {m.group(2)} gives about {gets:.0f} g sieved purée "
                             f"(yield {FRUIT_YIELD[fruit]:.0%}); the card needs {line[1]}")
         # catalogue E58: raw or lightly cooked egg (salmonella) - pasteurised eggs, or cook the egg mixture to 70 °C
-        egg_lines = [x[0] for x in base + sauce if re.search(r'\begg', x[0].lower()) and 'noodle' not in x[0].lower()]
+        egg_lines = [x[0] for x in base + sauce if re.search(r'\beggs?\b|\begg (white|yolk)', x[0].lower()) and 'noodle' not in x[0].lower()]
         if egg_lines and not all('pasteuri' in n.lower() for n in egg_lines):
             cooked = any(re.search(r'egg|yolk|custard', st.lower()) and any(int(t) >= 70 for t in re.findall(r'(\d{2,3})\s*°C', st))
                          for st in method)
@@ -277,6 +277,20 @@ def check(path):
         for x in base + sauce:
             if 'purée' in x[0].lower() and 'sieved' in x[0].lower() and not re.search(r'\bblend \d+', ' '.join(method + notes).lower()):
                 say('WARN', w, f"'{x[0]}': no step or tip says how much fruit to blend for it ('Blend N g (US) ...')")
+        # catalogue E169: a vegan / plant-based claim the list cannot back (Thai curry r1#6)
+        claim_text = ' '.join([r.get('tagline', '')] + notes).lower()
+        if re.search(r'plant-based|\bvegan\b', claim_text):
+            bad = [x[0] for x in base + sauce if re.search(r'fish sauce|shrimp|prawn|anchov|honey|egg\b|butter|cream|milk', x[0].lower())
+                   and not re.search(r'coconut|vegan|plant|oat|soy', x[0].lower())]
+            bad += [x[0] for x in base + sauce if 'paste' in x[0].lower() and 'vegan' not in x[0].lower()]
+            if bad:
+                say('FAIL', w, f"says vegan / plant-based but these lines are not: {bad}")
+        # catalogue E172: a time claim in a tagline (Thai curry r1#10) - times live on the cover badge and in the steps
+        if re.search(r'\d+\s*(min|minutes|hours?|h)\b', r.get('tagline', '').lower()):
+            say('FAIL', w, f"tagline gives a time: {r.get('tagline')!r} (times go on the cover badge and in the steps)")
+        # catalogue E173: 'kaffir' is a slur in South Africa - makrut lime leaves (Thai curry r1#14)
+        if re.search(r'kaffir', json.dumps(r, ensure_ascii=False).lower()):
+            say('FAIL', w, "say 'makrut lime' rather than 'kaffir lime'")
         # catalogue E95: a tagline repeats a content word (r4 #10)
         tw = [t for t in re.findall(r"[a-zé]+", r.get('tagline', '').lower()) if len(t) > 4]
         for t in sorted({t for t in tw if tw.count(t) > 1}):

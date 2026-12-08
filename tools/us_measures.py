@@ -48,7 +48,8 @@ DENSITY = [
     ('peanuts', ('cup', 146)),                # USDA peanuts, dry-roasted: 1 cup = 146 g
     ('pineapple', ('cup', 165)),              # USDA pineapple chunks: 1 cup = 165 g
     ('pumpkin seeds', ('cup', 129)),          # USDA pumpkin seeds, hulled: 1 cup = 129 g
-    ('broccoli', ('cup', 91)),                # USDA broccoli, chopped: 1 cup = 91 g
+    ('broccoli', ('cup', 91)),
+    ('aubergine', ('cup', 82)),               # USDA eggplant, raw, 1" cubes: 1 cup = 82 g                # USDA broccoli, chopped: 1 cup = 91 g
     ('bamboo shoots', ('cup', 131)),          # USDA bamboo shoots, canned, drained: 1 cup = 131 g
     ('duck', ('oz',)), ('pork', ('oz',)), ('tofu', ('oz',)), ('pumpkin', ('oz',)), ('baby corn', ('oz',)),
     # biryani post (8 Dec 2026); specific names first. Sources: USDA FoodData Central household measures (branded

@@ -75,7 +75,7 @@
   check: auto+review
   rule: "no garnish: no"
   seen: [pannacotta r1#1, pannacotta r1#3, pannacotta r1#4, pannacotta r1#19, pannacotta r3#5, pannacotta r1#6,
-    spaghetti r2#5, omelette r1#14, biryani r1#3]
+    spaghetti r2#5, omelette r1#14, biryani r1#3, thaicurry r1#1, thaicurry r1#2, thaicurry r1#17]
   ref: 2_ingredients.md 2.4
 - id: E11
   stage: ingredients
@@ -108,7 +108,8 @@
     ("White chocolate, chopped" fits).
   check: auto+review
   rule: "but its list line does not say ', sieved'"
-  seen: [pannacotta r1#17, pannacotta r2#3, pannacotta r3#12, mousse r1#12, omelette r2#3, biryani r1#14]
+  seen: [pannacotta r1#17, pannacotta r2#3, pannacotta r3#12, mousse r1#12, omelette r2#3, biryani r1#14,
+    thaicurry r1#24]
   ref: 2_ingredients.md 2.1
 - id: E14
   stage: ingredients
@@ -365,7 +366,7 @@
   prevent: Read each tip against the five steps before finishing a card.
   check: review
   seen: [pannacotta r1#12, pannacotta r2#2, spaghetti r1#18, spaghetti r1#25, omelette r1#17, omelette r2#2,
-    biryani r1#2, biryani r1#5]
+    biryani r1#2, biryani r1#5, thaicurry r1#4, thaicurry r1#20]
   ref: 4_method.md 4.4
 - id: E49
   stage: method
@@ -493,7 +494,8 @@
   seen: [pannacotta r1#2, pannacotta r1#5, pannacotta r2#6, pannacotta r2#9, pannacotta r3#4, pannacotta r3#6,
     pannacotta r3#9, pannacotta r4#2, pannacotta r4#5, mousse r1#1, mousse r2#2, spaghetti r1#1, spaghetti r1#2,
     spaghetti r1#8, spaghetti r1#13, spaghetti r1#14, spaghetti r1#19, spaghetti r1#22, spaghetti r2#1,
-    spaghetti r2#2, spaghetti r2#9, spaghetti r2#10, spaghetti r2#11, spaghetti r3#5, biryani r1#23]
+    spaghetti r2#2, spaghetti r2#9, spaghetti r2#10, spaghetti r2#11, spaghetti r3#5, biryani r1#23, thaicurry r1#3,
+    thaicurry r1#4, thaicurry r1#15, thaicurry r1#16]
   ref: 5_imagery.md 5.5
 - id: E62
   stage: imagery
@@ -572,7 +574,7 @@
   prevent: Every photo copied into assets/ gets a row in assets/<dish>/SOURCES.md (job tag, image, base, retouch) and
     its spec JSON stays in jobs/.
   check: process
-  seen: [build, mousse r1#2]
+  seen: [build, mousse r1#2, thaicurry r1#13]
   ref: 5_imagery.md 5.7
 
 # -------------------------------------------------------------------------------------------------- prompts
@@ -717,7 +719,7 @@
   check: auto+review
   rule: tagline repeats the word
   seen: [pannacotta r4#10, mousse r1#5, mousse r1#6, spaghetti r1#18, omelette r1#7, omelette r1#22, biryani r1#3,
-    biryani r1#16, biryani r1#20, biryani r1#26, biryani r2#4]
+    biryani r1#16, biryani r1#20, biryani r1#26, biryani r2#4, thaicurry r1#5]
   ref: 6_content_file.md
 - id: E96
   stage: copy
@@ -748,7 +750,7 @@
   check: auto
   rule: gelatin in the recipes but the caption
   test: test_allergen_line_is_built_from_the_cards
-  seen: [build, pannacotta r7#1, pannacotta r7#2, omelette r1#29, omelette r2#7, biryani r1#28]
+  seen: [build, pannacotta r7#1, pannacotta r7#2, omelette r1#29, omelette r2#7, biryani r1#28, thaicurry r1#5]
   ref: 8_caption.md
 - id: E101
   stage: caption
@@ -781,7 +783,7 @@
   check: auto+review
   rule: no alt text for
   seen: [build, pannacotta r7#5, pannacotta r7#7, pannacotta r8#4, pannacotta r9#2, mousse r1#13, spaghetti r1#31,
-    omelette r1#30, biryani r2#11]
+    omelette r1#30, biryani r2#11, thaicurry r1#28]
   ref: 8_caption.md
 - id: E104
   stage: caption
@@ -889,7 +891,7 @@
   check: process
   seen: [pannacotta r2#15, mousse r1#22, mousse r2#11, mousse r3#4, mousse r4#1, mousse r4#3, mousse r4#4,
     spaghetti r1#33, spaghetti r2#13, spaghetti r2#15, spaghetti r3#6, spaghetti r4#5, omelette r1#23, omelette r2#5,
-    omelette r2#6, biryani r1#2, biryani r1#29, biryani r2#12]
+    omelette r2#6, biryani r1#2, biryani r1#29, biryani r2#12, thaicurry r1#4, thaicurry r1#12]
   ref: 7_review.md
 
 - id: E114
@@ -1078,7 +1080,7 @@
   prevent: An ingredient used in the base and on top is listed once with a section label that says both ("To season &
     finish"), or gets a line in each list.
   check: review
-  seen: [mousse r1#10, omelette r1#17, biryani r1#4]
+  seen: [mousse r1#10, omelette r1#17, biryani r1#4, thaicurry r1#9]
   ref: 2_ingredients.md 2.2
 - id: E137
   stage: caption
@@ -1111,7 +1113,7 @@
     validate.py WARNs otherwise.
   check: auto
   rule: keeps its stone
-  seen: [mousse r1#24]
+  seen: [mousse r1#24, thaicurry r1#18]
   ref: 4_method.md
 - id: E140
   stage: method
@@ -1204,7 +1206,7 @@
   what: Aglio e olio adds pasta water to hot oil and garlic, which spits, and the step did not say so.
   prevent: Any liquid going into hot oil or caramel says "off the heat" or "(it spits)" in the step.
   check: review
-  seen: [spaghetti r1#23, biryani r1#8, biryani r2#6]
+  seen: [spaghetti r1#23, biryani r1#8, biryani r2#6, thaicurry r1#11]
   ref: 4_method.md 4.3
 - id: E149
   stage: ingredients
@@ -1213,7 +1215,7 @@
   prevent: Give the US name once for UK-only names (chestnut / cremini mushrooms, courgette / zucchini, aubergine /
     eggplant, coriander / cilantro, double cream / heavy cream) - in the line or a tip.
   check: review
-  seen: [spaghetti r1#26, spaghetti r2#8, omelette r1#15, biryani r1#15]
+  seen: [spaghetti r1#26, spaghetti r2#8, omelette r1#15, biryani r1#15, thaicurry r1#23]
   ref: 2_ingredients.md
 - id: E150
   stage: ingredients
@@ -1270,7 +1272,7 @@
     pot of boiling water.
   prevent: Every step that moves food names where it goes ("into the pan", "into the bowl").
   check: review
-  seen: [spaghetti r3#3, spaghetti r4#3, omelette r1#19]
+  seen: [spaghetti r3#3, spaghetti r4#3, omelette r1#19, thaicurry r1#11, thaicurry r1#19]
   ref: 4_method.md 4.3
 - id: E156
   stage: process
@@ -1337,7 +1339,7 @@
     minutes" gave neither a heat level nor what done looks like.
   prevent: Every frying step gives a heat level or a visible cue ("until tender", "until golden", "until soft").
   check: review
-  seen: [omelette r1#20, biryani r1#7, biryani r1#6]
+  seen: [omelette r1#20, biryani r1#7, biryani r1#6, thaicurry r1#11]
   ref: 4_method.md 4.1
 - id: E162
   stage: quantities
@@ -1399,7 +1401,7 @@
   prevent: A tip that adds an ingredient says how to prepare it and at which step it goes in ("soak...; drizzle on the
     rice before steaming").
   check: review
-  seen: [biryani r2#7]
+  seen: [biryani r2#7, thaicurry r1#18]
   ref: 4_method.md 4.4
 - id: E168
   stage: layout
@@ -1409,3 +1411,101 @@
   check: review
   seen: [biryani r2#10]
   ref: 3_quantities.md 3.1
+- id: E169
+  stage: ingredients
+  title: A vegan or plant-based claim the list cannot back
+  what: Thai curry r1 - the tofu card said "all plant-based" and the pumpkin tip said "vegetarian", but both listed an
+    ordinary curry paste (most contain shrimp paste).
+  prevent: A card that claims vegan or plant-based lists every risky item in its vegan form ("Vegan green curry
+    paste"), and the cards and caption use one word for it.
+  check: auto
+  rule: "says vegan / plant-based but these lines are not"
+  test: test_e169_e172_e173_thai_curry_rules
+  seen: [thaicurry r1#6]
+  ref: 2_ingredients.md
+- id: E170
+  stage: method
+  title: A browning step after the paste, so the paste burns
+  what: Thai curry r1 - the tofu card fried the paste for 2 minutes, then fried the tofu in it for 4 more; the paste
+    burns and the tofu does not colour.
+  prevent: Anything that must brown (tofu, meat to sear) fries first and is lifted out; the paste fries 2 minutes, then
+    the liquid goes in.
+  check: review
+  seen: [thaicurry r1#7]
+  ref: 4_method.md
+- id: E171
+  stage: caption
+  title: Cooked rice with no leftover-rice line
+  what: Thai curry r1 - every card serves rice, but the caption had no line on cooling and reheating leftovers (rule 4.3
+    and the dish brief require it).
+  prevent: When any card cooks rice, one caption tip says to cool and chill leftovers within 1 hour, eat within a day and
+    reheat once until steaming hot.
+  check: auto
+  rule: "cooked rice on the cards: add a leftover-rice tip"
+  test: test_e171_rice_safety_line
+  seen: [thaicurry r1#8]
+  ref: 8_caption.md
+- id: E172
+  stage: layout
+  title: A time claim in a tagline
+  what: Thai curry r1 - "ready in 20 minutes" on a card whose rice alone takes 22 minutes; the cover badge said 25 min.
+  prevent: Taglines describe taste and texture, never time; times go on the cover badge and in the steps.
+  check: auto
+  rule: "tagline gives a time"
+  test: test_e169_e172_e173_thai_curry_rules
+  seen: [thaicurry r1#10]
+  ref: 6_content_file.md
+- id: E173
+  stage: ingredients
+  title: An ingredient name that is a slur somewhere
+  what: Thai curry r1 - "kaffir lime leaves"; the word is a racial slur in South Africa.
+  prevent: Say "makrut lime leaves" (UK and US shops use it); check any regional ingredient name for an offensive sense.
+  check: auto
+  rule: "say 'makrut lime' rather than 'kaffir lime'"
+  test: test_e169_e172_e173_thai_curry_rules
+  seen: [thaicurry r1#14]
+  ref: 2_ingredients.md
+- id: E174
+  stage: tips
+  title: Two tips make the same point
+  what: Thai curry r1 - the red beef card had two tips ending "so it stays tender" and no finish tip.
+  prevent: The three tips cover success, ingredient and finish (rule 4.4); no two give the same reason.
+  check: review
+  seen: [thaicurry r1#21]
+  ref: 4_method.md 4.4
+- id: E175
+  stage: tips
+  title: A brand name on a card or in the caption
+  what: Thai curry r1 - "Mae Ploy is much hotter" named a brand.
+  prevent: Describe the product generically ("some Thai brands are much hotter"); a brand only with Albert's OK.
+  check: review
+  seen: [thaicurry r1#22]
+  ref: 2_ingredients.md 2.1
+- id: E176
+  stage: quantities
+  title: A gram figure that converts with a fiddly tail
+  what: Thai curry r1 - vegetable oil 15 g came out as "1 tbsp + ¼ tsp".
+  prevent: Pick the gram figure that converts to a clean US measure (14 g oil = 1 tbsp) unless the exact amount
+    matters (setting agents, salt).
+  check: review
+  seen: [thaicurry r1#25]
+  ref: 3_quantities.md 3.7
+- id: E177
+  stage: ingredients
+  title: Cooking water only in the steps
+  what: Thai curry r1 - the rice water and the massaman water are given in the steps (with US measures) but in no list.
+  prevent: Accepted house pattern - water for cooking rice or loosening a braise is given in the step with its US
+    measure; list it only when it is part of a recipe's formula (bloom water, a brine).
+  check: review
+  seen: [thaicurry r1#26]
+  ref: 2_ingredients.md 2.4
+- id: E178
+  stage: caption
+  title: One card named three ways
+  what: Thai curry r1 - the caption list, the closing grid and the card titles used different names for the same curry
+    ("Red Prawn & Pineapple" / "Prawn & Pineapple" / "Red Prawn").
+  prevent: Each card has one short name, used in the closing grid, the caption list and the allergen line; set
+    caption_name only when the short name cannot fit the grid, and then use it everywhere.
+  check: review
+  seen: [thaicurry r1#27]
+  ref: 8_caption.md

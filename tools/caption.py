@@ -60,7 +60,7 @@ ALLERGEN_RULES = [
     # biryani post (8 Dec 2026): white fish fillets; shop-bought crispy onions are usually coated in wheat flour
     # Thai curry post (8 Dec 2026): fish sauce; soy sauce is usually wheat-brewed; tofu; pastes often hold shrimp paste
     ('fish sauce', ['fish']), ('soy sauce', ['soy_sauce', 'gluten']), ('tofu', ['soy_plain']),
-    ('curry paste', ['curry_paste']),
+    ('curry paste', ['curry_paste']), ('panang', ['panang']),
     ('white fish', ['fish']), ('fish fillet', ['fish']), ('crispy fried onions', ['gluten', 'gluten_onions']), ('spice mix', ['spice_mix']),
     ('anchov', ['fish']), ('tuna', ['fish']), ('salmon', ['fish']), ('cod ', ['fish']),
     ('prawn', ['crustaceans']), ('shrimp', ['crustaceans']), ('crab', ['crustaceans']),
@@ -181,6 +181,8 @@ def allergen_line(content):
                 f"animal rennet (not vegetarian): {which('rennet')}."
     if 'gluten_onions' in a and a['gluten_onions'] == a.get('gluten'):   # biryani r1#28: name the gluten source
         line += ' The gluten is in shop-bought crispy fried onions: check their label if you avoid gluten.'
+    if 'panang' in a:
+        line += f" Panang paste often contains peanuts ({', '.join(dict.fromkeys(a['panang']))}): check the label."
     if 'curry_paste' in a:
         line += ' Thai curry pastes often contain shrimp paste (crustaceans) and some contain fish: check the label.'
     if 'spice_mix' in a:
@@ -231,6 +233,12 @@ def check(cap, content):
             fails.append(f'E160 pregnancy advice for a cheese must say pasteurised: {t[:60]!r}')
         if 'pregnan' in low and re.search(r'smoked|salmon|cured|gravlax', low) and 'steaming' not in low:
             fails.append(f'E160 pregnancy advice for smoked or cured fish must say heat until steaming hot: {t[:60]!r}')
+    # E171: cooked rice on any card -> the caption carries the leftover-rice safety line (Thai curry r1#8, rule 4.3)
+    if any(re.search(r'\brice\b', x[0].lower()) and 'vinegar' not in x[0].lower() and 'paper' not in x[0].lower()
+           for r in content['recipes'] for x in r.get('base', []) + r.get('sauce', [])):
+        tips = ' '.join(cap.get('tips', [])).lower()
+        if not ('chill' in tips and 'reheat' in tips):
+            fails.append('E171 cooked rice on the cards: add a leftover-rice tip (chill within 1 hour, reheat once until steaming hot)')
     tags = re.findall(r'#\w+', text)
     if len(tags) > HASHTAG_MAX:
         fails.append(f'E102 {len(tags)} hashtags (Instagram allows {HASHTAG_MAX})')
