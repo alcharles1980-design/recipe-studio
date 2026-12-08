@@ -239,6 +239,7 @@ def test_e171_rice_safety_line():   # E171: cooked rice on a card needs the left
 
 
 def test_crispy_shallots_gluten():   # E179, Thai curry r2#1: crispy fried shallots are often floured
-    c = {'recipes': [{'name': 'Yellow', 'short': 'Yellow', 'base': [], 'sauce': [['Crispy fried shallots', '15 g', '½ cup']]}]}
+    c = {'recipes': [{'name': 'Yellow', 'short': 'Yellow', 'base': [], 'sauce': [['Crispy fried shallots', '15 g', '½ cup']]},
+                     {'name': 'Red', 'short': 'Red', 'base': [['Pumpkin, in chunks', '600 g', '4 cups']], 'sauce': []}]}
     line = caption.allergen_line(c)
     assert 'gluten (Yellow)' in line and 'wheat flour' in line
