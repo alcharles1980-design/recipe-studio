@@ -129,3 +129,17 @@ def curry_master_prompt(curry, showing, garnish, extra=''):
     """curry: e.g. 'a Thai green chicken curry: a glossy pale green coconut sauce'; showing: what sits in the sauce."""
     return (f'{CAMERA_FOOD} A Thai dish: {curry}, in {BOWL}; {RICE_DOME}. {showing} {PLATING} {garnish} {extra} '
             f'{BOWL_FORMAT}').replace('  ', ' ')
+
+
+# --- Serving form 7: cookies, a stack of three on the gold-rim plate (Albert, D44, 8 Dec 2026). Positive wording only (E75).
+COOKIE_STACK = ('served as a neat stack of three identical round cookies, each about 8 cm across and 1.5 cm thick, the top '
+                'two set slightly off-centre, in the centre of a wide shallow ivory porcelain coupe plate with a thin gold '
+                'rim, with clean ivory plate all around the stack; homemade drop cookies with golden-brown edges, soft '
+                'thick centres and a gently crackled top, every cookie whole')
+COOKIE_PLATING = 'Finished with Michelin-star restraint, small and precise, yet easy to copy at home:'
+
+
+def cookie_master_prompt(cookie, showing, garnish, extra=''):
+    """cookie: e.g. 'chewy chocolate chip cookies'; showing: what shows in the dough; garnish: on top or beside."""
+    return (f'{CAMERA} A baked treat: {cookie}, {COOKIE_STACK}. {showing} {COOKIE_PLATING} {garnish} {extra} '
+            f'{FORMAT}').replace('crisp focus on the dessert', 'crisp focus on the cookies').replace('  ', ' ')

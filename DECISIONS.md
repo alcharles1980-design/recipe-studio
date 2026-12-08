@@ -47,6 +47,9 @@ Review images for each step are in `docs/review/`.
 | D40 | 8 Dec 2026 16:09 | **Thai curry post: curry in the gold-rimmed shallow bowl with a neat dome of jasmine rice**, small garnish on top | Albert |
 | D41 | 8 Dec 2026 16:09 | **12 curries**: Green Chicken, Red Beef, Massaman Beef, Panang Beef, Yellow Chicken, Red Duck, Green Prawn, Red Prawn & Pineapple, Jungle Pork, Pumpkin Red, Green Tofu & Veg, Khao Soi | "These 12" |
 | D42 | 8 Dec 2026 16:09 | **Shop-bought curry paste**; **serves 4** (one 400 ml tin of coconut milk per curry) | Albert |
+| D44 | 8 Dec 2026 17:16 | Cookies photo look: **a stack of 3 cookies on the gold-rim plate** (cream background, house angle); cover = whole cookies, no bite | Albert |
+| D45 | 8 Dec 2026 17:16 | **15 cookies**: Chocolate Chip, Double Chocolate, White Choc & Raspberry, Oatmeal Raisin, Peanut Butter, Snickerdoodle, Salted Caramel, Lemon Crinkle, Red Velvet, Ginger Molasses, Matcha White Choc, Cranberry Pecan, S'mores, Hazelnut Chocolate, Speculoos (17 slides; the app allows 20) | Albert |
+| D46 | 8 Dec 2026 17:16 | **One chewy base dough** (card 01), the others change sugar, flour or add-ins; **makes 16** | Albert |
 
 ## Defaults chosen by Claude, not yet confirmed by Albert
 

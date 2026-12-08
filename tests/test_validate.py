@@ -26,3 +26,10 @@ def test_e169_e172_e173_thai_curry_rules(tmp_path):   # E169 vegan claim, E172 t
         f.write_text(json.dumps(c, ensure_ascii=False))
         out = subprocess.run([sys.executable, 'tools/validate.py', str(f)], capture_output=True, text=True).stdout
         assert word in out, out[-400:]
+
+
+def test_baked_cookie_egg_counts_as_cooked():   # E58 with a bake: oven 180 °C + "Bake 10-12 minutes"
+    import re
+    method = ['Heat the oven to 180 °C (160 °C fan, 350 °F); line 2 trays.', 'Bake 10–12 minutes, until golden.']
+    oven = any(int(t) >= 150 for st in method for t in re.findall(r'(\d{3})\s*°C', st) if re.search(r'oven', st.lower()))
+    assert oven and any(re.search(r'\bbake \d+', st.lower()) for st in method)

@@ -59,3 +59,4 @@ what he is aiming for. Add each new request at the end.
 29. 02:40 ET (8 Dec): card 03 "Kofta biryani" in place of Keema (D37); cover "S51" (D38).
 30. 03:05 ET (8 Dec): biryani saffron "optional" (D39).
 31. 16:09 ET (8 Dec): "Lets do thai curries next" - bowl + rice dome, these 12, shop-bought paste, serves 4 (D40-D42).
+32. 17:16 ET (8 Dec): "Lets do 15 cookies next" - stack of 3, the 15 proposed, one chewy base dough, makes 16 (D44-D46). D43 stays reserved for the Thai curry cover pick.

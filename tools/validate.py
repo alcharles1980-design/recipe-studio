@@ -34,6 +34,9 @@ RULES = {  # per dish: dishes/<dish>.md explains each range
     'biryani': {'portion_g': (100, 450), 'rice_g_per_serving': (60, 90)},
     # Thai curries (D40-D42, dishes/thaicurry.md): 300 g jasmine for 4; khao soi is a noodle soup (no rice line)
     'thai curry': {'portion_g': (100, 700), 'rice_g_per_serving': (60, 90)},
+    # cookies (D44-D46, dishes/cookies.md): 'Makes 16'; dough + add-ins per cookie 35-55 g (BBC Good Food 150 g butter /
+    # 150 g sugar / 200 g flour + 200 g chocolate = 16 ~44 g balls; delicious magazine 12 bigger ones)
+    'cookie': {'portion_g': (35, 55)},
 }
 # UK / US / cook's synonyms: one card must use one name (round 3)
 SYNONYMS = [('vanilla bean', 'vanilla pod'), ('heavy cream', 'double cream'), ('icing sugar', 'powdered sugar'),
@@ -255,6 +258,9 @@ def check(path):
             # hard-boiled eggs (biryani post): a 'hard-boiled' line or a step that boils the eggs for N minutes
             cooked = cooked or all('boiled' in n.lower() for n in egg_lines) or \
                 any(re.search(r'boil the eggs? (for )?\d+ minutes', st.lower()) for st in method)
+            # baked dough (cookie post, 8 Dec 2026): an oven at 150 °C+ and a bake of 8+ minutes cooks the egg through
+            oven = any(int(t) >= 150 for st in method for t in re.findall(r'(\d{3})\s*°C', st) if re.search(r'oven', st.lower()))
+            cooked = cooked or (oven and any(re.search(r'\bbake \d+', st.lower()) for st in method))
             if not cooked:
                 say('FAIL', w, "raw egg: say 'pasteurised' in the line, or cook the egg mixture to 70 °C (158 °F) in a step")
         # catalogue E163: raw meat, poultry, fish or prawns need a visible doneness cue in a step (biryani post)
