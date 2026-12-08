@@ -97,3 +97,15 @@ been used on a post.
 - When a photo keeps showing something true to a simpler recipe (skin flecks from unsieved berries, 4 mango cubes),
   change the card to match rather than retaking: cheaper, and the cook's job gets easier.
 - Whole mousse post photos: $0.08 + $0.10 + $0.40 + $0.35 + $0.15, about $1.10 over 5 jobs, none above $0.63.
+
+## Omelette post (8 Dec 2026)
+- For a dish whose surface texture matters (egg), one text-to-image master per flavour, all on the card-01 seed (51),
+  beat edits from a clean base: 33 Z-Image masters in one job (~6 min, about $0.25) gave the natural egg of card 01
+  and the same framing; the edit route took 3 jobs (~$1.10) and still left a honeycomb mesh at 2x (E159).
+- Read every house-style phrase for "no / not / without" before the first job: "with no browning" browned every master (E75).
+- Edit seeds: the corrupted seed depends on the base (seed 0 for the glass base, seed 2 for the omelette base); run 3 seeds.
+- `jobs/build_omelette_content.py` writes the content file from shared step strings, so the same action has the same
+  words on every card; edit it and re-run instead of hand-editing 12 cards.
+- White strays (a feta crumb on the plate) are invisible to the dark-speck check: look at the plate at 2x and use
+  `retouch.py --ellipse`.
+- Whole omelette photos: masters 2 jobs + clean 2 + edits 2 + flavour masters 1, about $1.90 over 7 jobs, none above $0.63.
