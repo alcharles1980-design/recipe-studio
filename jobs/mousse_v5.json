@@ -1,0 +1,38 @@
+{
+ "edits": {
+  "from": "00_clean_r",
+  "keep": "Keep everything else exactly the same: the same glass, its size and its fill level, the same gold-rimmed plate, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.",
+  "items": [
+   {
+    "name": "04_cookies_s1",
+    "prompt": "Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy cookies and cream mousse, creamy off-white with fine, irregular, crumbly bits of dark chocolate cookie of mixed sizes swirled unevenly through it, its top flat. A light, even sprinkle of fine dark chocolate cookie crumbs covers the top. Replace everything on top with one small round chocolate sandwich cookie with two plain, smooth, flat dark chocolate wafers and a white cream filling, standing upright, half pushed into the mousse.",
+    "seed": 1
+   },
+   {
+    "name": "04_cookies_s2",
+    "prompt": "Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy cookies and cream mousse, creamy off-white with fine, irregular, crumbly bits of dark chocolate cookie of mixed sizes swirled unevenly through it, its top flat. A light, even sprinkle of fine dark chocolate cookie crumbs covers the top. Replace everything on top with one small round chocolate sandwich cookie with two plain, smooth, flat dark chocolate wafers and a white cream filling, standing upright, half pushed into the mousse.",
+    "seed": 2
+   },
+   {
+    "name": "04_cookies_s3",
+    "prompt": "Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy cookies and cream mousse, creamy off-white with fine, irregular, crumbly bits of dark chocolate cookie of mixed sizes swirled unevenly through it, its top flat. A light, even sprinkle of fine dark chocolate cookie crumbs covers the top. Replace everything on top with one small round chocolate sandwich cookie with two plain, smooth, flat dark chocolate wafers and a white cream filling, standing upright, half pushed into the mousse.",
+    "seed": 3
+   },
+   {
+    "name": "09_pistachio_s1",
+    "prompt": "Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy pistachio mousse in a soft, muted, natural pistachio green, smooth and creamy against the glass like softly whipped cream, with a perfectly even colour. Replace everything on top with a small scatter of roughly chopped natural roasted pistachio kernels, about a teaspoon: matte, unglazed, irregular pieces with dull green and pale-yellow centres and thin papery purple-brown skin on some edges.",
+    "seed": 1
+   },
+   {
+    "name": "09_pistachio_s2",
+    "prompt": "Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy pistachio mousse in a soft, muted, natural pistachio green, smooth and creamy against the glass like softly whipped cream, with a perfectly even colour. Replace everything on top with a small scatter of roughly chopped natural roasted pistachio kernels, about a teaspoon: matte, unglazed, irregular pieces with dull green and pale-yellow centres and thin papery purple-brown skin on some edges.",
+    "seed": 2
+   },
+   {
+    "name": "09_pistachio_s3",
+    "prompt": "Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes an airy pistachio mousse in a soft, muted, natural pistachio green, smooth and creamy against the glass like softly whipped cream, with a perfectly even colour. Replace everything on top with a small scatter of roughly chopped natural roasted pistachio kernels, about a teaspoon: matte, unglazed, irregular pieces with dull green and pale-yellow centres and thin papery purple-brown skin on some edges.",
+    "seed": 3
+   }
+  ]
+ }
+}
