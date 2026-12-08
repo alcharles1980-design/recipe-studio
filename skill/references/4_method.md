@@ -48,6 +48,10 @@ Other dish types get their own skeleton in `dishes/<dish>.md` (e.g. baked: prepa
 bake with time + doneness cue, cool/chill), still 5 steps.
 
 ## 4.3 Safety and failure points that must be in the steps or tips
+- **Raw meat, poultry, fish or prawns**: a step gives a visible doneness cue - "until no pink is left", "until
+  tender", "pink and opaque", "flakes easily" (validate.py fails a card without one, E163).
+- **Rice dishes**: serve straight away; a tip or the caption says to chill leftovers within an hour, eat them
+  within a day and reheat once, until steaming hot (Food Standards Scotland, NHS).
 - Hot caramel: "slowly whisk in" every time, or a tip that it spits (validate.py fails without it).
 - Gelatin: never boil after it goes in.
 - Enzyme fruits: tinned or cooked (2_ingredients.md 2.5).

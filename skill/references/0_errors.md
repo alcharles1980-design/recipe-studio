@@ -51,7 +51,7 @@ It is how the skill learns: every review finding becomes a rule here, and where 
 
 Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - mousse: 4 rounds, first PASS in round 3; omelette: 2 rounds, first PASS in round 2; pannacotta: 10 rounds, first PASS in round 4; spaghetti: 4 rounds, first PASS in round 2.
 
-## Coverage: 135 errors; 66 caught by a script or tool (47 auto, 8 auto + look, 2 precheck, 9 tool); 45 only by looking; 24 working rules; 0 for the caption stage still to build.
+## Coverage: 136 errors; 67 caught by a script or tool (47 auto, 8 auto + look, 2 precheck, 10 tool); 45 only by looking; 24 working rules; 0 for the caption stage still to build.
 
 **Most frequent so far:** E61 The garnish reads as something else at 2x (24); E56 The tip cannot make the garnish in the photo (22); E113 Docs out of step with the card (15); E109 Posting steps say what, not how (9); E12 Two names for one ingredient on one card (9); E10 Something on top is in no list line (8); E50 The same action in different words (8); E01 Garnish the image model cannot render (7).
 
@@ -129,6 +129,7 @@ Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - m
 - [ ] **E155 A step that moves food without saying where** (look). Every step that moves food names where it goes ("into the pan", "into the bowl").
 - [ ] **E157 A doneness cue reduced to "it"** (look). When a step is shortened to fit, keep its visible end cue and drop other words instead.
 - [ ] **E161 A frying step with no heat level or doneness cue** (look). Every frying step gives a heat level or a visible cue ("until tender", "until golden", "until soft").
+- [ ] **E163 Raw meat, fish or prawns with no doneness cue** (tool). Every card with raw meat, poultry, fish or prawns gives a visible doneness cue in a step ("until no pink is left", "until tender", "pink and opaque", "flakes easily"); validate.py fails a card without one.
 
 ### Quick Tips (Section 4)
 - [ ] **E55 Not exactly 3 tips, too long, or repeated** (auto). Three tips, up to about 80 characters, each unique in the post.
@@ -356,3 +357,4 @@ Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - m
 | E160 | ingredients | Pregnancy advice that drops the source's condition | Omelette r1 - card 10 called rindless goat's cheese "safe in pregnancy" (the NHS says so only if it is pasteurised, and the cheese on top is never heated); card 06 credited the NHS with "use hot-smoked salmon", advice the NHS page does not give (it says cold-smoked fish must be cooked until steaming hot; the FDA and CDC say the same of refrigerated smoked seafood, hot-smoked included). | omelette r1#1, omelette r1#2 | BLOCKER | tool: `pregnancy advice keeps the source's condition` / test `test_caption_pregnancy_advice_keeps_the_condition` | 2_ingredients.md |
 | E161 | method | A frying step with no heat level or doneness cue | Omelette r1 - "fry the asparagus ... for 4 minutes" and "fry the ham, pepper and onion whites ... for 4 minutes" gave neither a heat level nor what done looks like. | omelette r1#20 | MINOR | look | 4_method.md 4.1 |
 | E162 | quantities | A filling above the dish brief's range | Omelette r1 - cards 07 and 11 held about 125 g and 140 g of filling against the brief's "60-100 g in all; more will not fold". | omelette r1#24 | MINOR | look | 3_quantities.md |
+| E163 | method | Raw meat, fish or prawns with no doneness cue | Planned in the biryani brief before any card - a layered biryani steams raw-marinated chicken, fish or prawns under the rice, so a reader needs a visible cue that the protein is cooked. | build | build | tool: `a step must give a doneness cue` / test `test_checker_catches` | 4_method.md 4.3 |

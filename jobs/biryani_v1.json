@@ -1,0 +1,286 @@
+{
+ "masters": [
+  {
+   "name": "01_chicken_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. An Indian rice dish: a chicken biryani, served as a neat, generous mound in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; the mound is fluffy separate long grains of basmati rice, a natural mix of white grains and golden saffron-yellow grains, with a light scatter of crispy golden-brown fried onions. Tender pieces of golden spiced chicken show between the rice grains. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: a few fresh coriander leaves. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "01_chicken_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. An Indian rice dish: a chicken biryani, served as a neat, generous mound in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; the mound is fluffy separate long grains of basmati rice, a natural mix of white grains and golden saffron-yellow grains, with a light scatter of crispy golden-brown fried onions. Tender pieces of golden spiced chicken show between the rice grains. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: a few fresh coriander leaves. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "01_chicken_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. An Indian rice dish: a chicken biryani, served as a neat, generous mound in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; the mound is fluffy separate long grains of basmati rice, a natural mix of white grains and golden saffron-yellow grains, with a light scatter of crispy golden-brown fried onions. Tender pieces of golden spiced chicken show between the rice grains. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: a few fresh coriander leaves. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "02_lamb_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. An Indian rice dish: a lamb biryani, served as a neat, generous mound in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; the mound is fluffy separate long grains of basmati rice, a natural mix of white grains and golden saffron-yellow grains, with a light scatter of crispy golden-brown fried onions. Tender chunks of dark spiced lamb show between the rice grains. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: a few small fresh mint leaves. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "02_lamb_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. An Indian rice dish: a lamb biryani, served as a neat, generous mound in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; the mound is fluffy separate long grains of basmati rice, a natural mix of white grains and golden saffron-yellow grains, with a light scatter of crispy golden-brown fried onions. Tender chunks of dark spiced lamb show between the rice grains. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: a few small fresh mint leaves. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "02_lamb_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. An Indian rice dish: a lamb biryani, served as a neat, generous mound in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; the mound is fluffy separate long grains of basmati rice, a natural mix of white grains and golden saffron-yellow grains, with a light scatter of crispy golden-brown fried onions. Tender chunks of dark spiced lamb show between the rice grains. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: a few small fresh mint leaves. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "03_keema_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. An Indian rice dish: a keema biryani, served as a neat, generous mound in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; the mound is fluffy separate long grains of basmati rice, a natural mix of white grains and golden saffron-yellow grains, with a light scatter of crispy golden-brown fried onions. Spiced browned lamb mince and bright green peas show between the rice grains. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: four thin round slices of fresh green chilli. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "03_keema_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. An Indian rice dish: a keema biryani, served as a neat, generous mound in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; the mound is fluffy separate long grains of basmati rice, a natural mix of white grains and golden saffron-yellow grains, with a light scatter of crispy golden-brown fried onions. Spiced browned lamb mince and bright green peas show between the rice grains. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: four thin round slices of fresh green chilli. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "03_keema_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. An Indian rice dish: a keema biryani, served as a neat, generous mound in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; the mound is fluffy separate long grains of basmati rice, a natural mix of white grains and golden saffron-yellow grains, with a light scatter of crispy golden-brown fried onions. Spiced browned lamb mince and bright green peas show between the rice grains. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: four thin round slices of fresh green chilli. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "04_prawn_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. An Indian rice dish: a prawn biryani, served as a neat, generous mound in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; the mound is fluffy separate long grains of basmati rice, a natural mix of white grains and golden saffron-yellow grains, with a light scatter of crispy golden-brown fried onions. Plump pink cooked king prawns show between the rice grains. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: one small lemon wedge resting at the side of the mound. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "04_prawn_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. An Indian rice dish: a prawn biryani, served as a neat, generous mound in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; the mound is fluffy separate long grains of basmati rice, a natural mix of white grains and golden saffron-yellow grains, with a light scatter of crispy golden-brown fried onions. Plump pink cooked king prawns show between the rice grains. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: one small lemon wedge resting at the side of the mound. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "04_prawn_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. An Indian rice dish: a prawn biryani, served as a neat, generous mound in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; the mound is fluffy separate long grains of basmati rice, a natural mix of white grains and golden saffron-yellow grains, with a light scatter of crispy golden-brown fried onions. Plump pink cooked king prawns show between the rice grains. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: one small lemon wedge resting at the side of the mound. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "05_fish_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. An Indian rice dish: a fish biryani, served as a neat, generous mound in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; the mound is fluffy separate long grains of basmati rice, a natural mix of white grains and golden saffron-yellow grains, with a light scatter of crispy golden-brown fried onions. Large tender flakes of white fish in golden spices show between the rice grains. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: a few crisp, glossy, dark green fried curry leaves. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "05_fish_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. An Indian rice dish: a fish biryani, served as a neat, generous mound in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; the mound is fluffy separate long grains of basmati rice, a natural mix of white grains and golden saffron-yellow grains, with a light scatter of crispy golden-brown fried onions. Large tender flakes of white fish in golden spices show between the rice grains. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: a few crisp, glossy, dark green fried curry leaves. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "05_fish_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. An Indian rice dish: a fish biryani, served as a neat, generous mound in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; the mound is fluffy separate long grains of basmati rice, a natural mix of white grains and golden saffron-yellow grains, with a light scatter of crispy golden-brown fried onions. Large tender flakes of white fish in golden spices show between the rice grains. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: a few crisp, glossy, dark green fried curry leaves. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "06_egg_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. An Indian rice dish: an egg biryani, served as a neat, generous mound in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; the mound is fluffy separate long grains of basmati rice, a natural mix of white grains and golden saffron-yellow grains, with a light scatter of crispy golden-brown fried onions. Two halved hard-boiled eggs with yellow yolks sit in the rice. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: a few thin rings of raw red onion. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "06_egg_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. An Indian rice dish: an egg biryani, served as a neat, generous mound in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; the mound is fluffy separate long grains of basmati rice, a natural mix of white grains and golden saffron-yellow grains, with a light scatter of crispy golden-brown fried onions. Two halved hard-boiled eggs with yellow yolks sit in the rice. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: a few thin rings of raw red onion. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "06_egg_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. An Indian rice dish: an egg biryani, served as a neat, generous mound in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; the mound is fluffy separate long grains of basmati rice, a natural mix of white grains and golden saffron-yellow grains, with a light scatter of crispy golden-brown fried onions. Two halved hard-boiled eggs with yellow yolks sit in the rice. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: a few thin rings of raw red onion. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "07_paneer_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. An Indian rice dish: a paneer biryani, served as a neat, generous mound in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; the mound is fluffy separate long grains of basmati rice, a natural mix of white grains and golden saffron-yellow grains, with a light scatter of crispy golden-brown fried onions. Golden cubes of paneer cheese show between the rice grains. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: a small scatter of toasted flaked almonds. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "07_paneer_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. An Indian rice dish: a paneer biryani, served as a neat, generous mound in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; the mound is fluffy separate long grains of basmati rice, a natural mix of white grains and golden saffron-yellow grains, with a light scatter of crispy golden-brown fried onions. Golden cubes of paneer cheese show between the rice grains. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: a small scatter of toasted flaked almonds. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "07_paneer_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. An Indian rice dish: a paneer biryani, served as a neat, generous mound in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; the mound is fluffy separate long grains of basmati rice, a natural mix of white grains and golden saffron-yellow grains, with a light scatter of crispy golden-brown fried onions. Golden cubes of paneer cheese show between the rice grains. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: a small scatter of toasted flaked almonds. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "08_vegetable_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. An Indian rice dish: a vegetable biryani, served as a neat, generous mound in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; the mound is fluffy separate long grains of basmati rice, a natural mix of white grains and golden saffron-yellow grains, with a light scatter of crispy golden-brown fried onions. Diced carrot, green peas and green beans show between the rice grains. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: a small scatter of whole golden toasted cashew nuts. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "08_vegetable_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. An Indian rice dish: a vegetable biryani, served as a neat, generous mound in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; the mound is fluffy separate long grains of basmati rice, a natural mix of white grains and golden saffron-yellow grains, with a light scatter of crispy golden-brown fried onions. Diced carrot, green peas and green beans show between the rice grains. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: a small scatter of whole golden toasted cashew nuts. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "08_vegetable_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. An Indian rice dish: a vegetable biryani, served as a neat, generous mound in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; the mound is fluffy separate long grains of basmati rice, a natural mix of white grains and golden saffron-yellow grains, with a light scatter of crispy golden-brown fried onions. Diced carrot, green peas and green beans show between the rice grains. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: a small scatter of whole golden toasted cashew nuts. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "09_mushroom_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. An Indian rice dish: a mushroom biryani, served as a neat, generous mound in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; the mound is fluffy separate long grains of basmati rice, a natural mix of white grains and golden saffron-yellow grains, with a light scatter of crispy golden-brown fried onions. Golden quartered chestnut mushrooms show between the rice grains. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: a small pinch of thinly sliced green spring onion. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "09_mushroom_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. An Indian rice dish: a mushroom biryani, served as a neat, generous mound in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; the mound is fluffy separate long grains of basmati rice, a natural mix of white grains and golden saffron-yellow grains, with a light scatter of crispy golden-brown fried onions. Golden quartered chestnut mushrooms show between the rice grains. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: a small pinch of thinly sliced green spring onion. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "09_mushroom_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. An Indian rice dish: a mushroom biryani, served as a neat, generous mound in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; the mound is fluffy separate long grains of basmati rice, a natural mix of white grains and golden saffron-yellow grains, with a light scatter of crispy golden-brown fried onions. Golden quartered chestnut mushrooms show between the rice grains. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: a small pinch of thinly sliced green spring onion. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "10_chickpea_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. An Indian rice dish: a chickpea biryani, served as a neat, generous mound in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; the mound is fluffy separate long grains of basmati rice, a natural mix of white grains and golden saffron-yellow grains, with a light scatter of crispy golden-brown fried onions. Golden spiced chickpeas show between the rice grains. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: a small scatter of glossy red pomegranate seeds. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "10_chickpea_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. An Indian rice dish: a chickpea biryani, served as a neat, generous mound in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; the mound is fluffy separate long grains of basmati rice, a natural mix of white grains and golden saffron-yellow grains, with a light scatter of crispy golden-brown fried onions. Golden spiced chickpeas show between the rice grains. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: a small scatter of glossy red pomegranate seeds. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "10_chickpea_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. An Indian rice dish: a chickpea biryani, served as a neat, generous mound in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; the mound is fluffy separate long grains of basmati rice, a natural mix of white grains and golden saffron-yellow grains, with a light scatter of crispy golden-brown fried onions. Golden spiced chickpeas show between the rice grains. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: a small scatter of glossy red pomegranate seeds. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "11_kolkata_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. An Indian rice dish: a Kolkata-style chicken biryani, served as a neat, generous mound in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; the mound is fluffy separate long grains of basmati rice, a natural mix of white grains and golden saffron-yellow grains, with a light scatter of crispy golden-brown fried onions. Pieces of spiced chicken show between the rice grains. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: one halved golden potato and one halved hard-boiled egg resting on top. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "11_kolkata_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. An Indian rice dish: a Kolkata-style chicken biryani, served as a neat, generous mound in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; the mound is fluffy separate long grains of basmati rice, a natural mix of white grains and golden saffron-yellow grains, with a light scatter of crispy golden-brown fried onions. Pieces of spiced chicken show between the rice grains. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: one halved golden potato and one halved hard-boiled egg resting on top. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "11_kolkata_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. An Indian rice dish: a Kolkata-style chicken biryani, served as a neat, generous mound in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; the mound is fluffy separate long grains of basmati rice, a natural mix of white grains and golden saffron-yellow grains, with a light scatter of crispy golden-brown fried onions. Pieces of spiced chicken show between the rice grains. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: one halved golden potato and one halved hard-boiled egg resting on top. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "12_beef_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. An Indian rice dish: a beef biryani, served as a neat, generous mound in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; the mound is fluffy separate long grains of basmati rice, a natural mix of white grains and golden saffron-yellow grains, with a light scatter of crispy golden-brown fried onions. Tender chunks of dark spiced beef show between the rice grains. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: four thin round slices of fresh red chilli. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "12_beef_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. An Indian rice dish: a beef biryani, served as a neat, generous mound in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; the mound is fluffy separate long grains of basmati rice, a natural mix of white grains and golden saffron-yellow grains, with a light scatter of crispy golden-brown fried onions. Tender chunks of dark spiced beef show between the rice grains. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: four thin round slices of fresh red chilli. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "12_beef_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. An Indian rice dish: a beef biryani, served as a neat, generous mound in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; the mound is fluffy separate long grains of basmati rice, a natural mix of white grains and golden saffron-yellow grains, with a light scatter of crispy golden-brown fried onions. Tender chunks of dark spiced beef show between the rice grains. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: four thin round slices of fresh red chilli. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  }
+ ],
+ "covers": [
+  {
+   "name": "cover_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. An Indian rice dish: a chicken biryani, served as a neat, generous mound in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; the mound is fluffy separate long grains of basmati rice, a natural mix of white grains and golden saffron-yellow grains, with a light scatter of crispy golden-brown fried onions. Tender pieces of golden spiced chicken show between the rice grains. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: a few fresh coriander leaves. The dish is whole and untouched, with no fork, spoon or cutlery anywhere in the frame. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1440,
+   "h": 1152,
+   "seed": 7
+  },
+  {
+   "name": "cover_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. An Indian rice dish: a chicken biryani, served as a neat, generous mound in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; the mound is fluffy separate long grains of basmati rice, a natural mix of white grains and golden saffron-yellow grains, with a light scatter of crispy golden-brown fried onions. Tender pieces of golden spiced chicken show between the rice grains. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: a few fresh coriander leaves. The dish is whole and untouched, with no fork, spoon or cutlery anywhere in the frame. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1440,
+   "h": 1152,
+   "seed": 23
+  },
+  {
+   "name": "cover_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. An Indian rice dish: a chicken biryani, served as a neat, generous mound in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; the mound is fluffy separate long grains of basmati rice, a natural mix of white grains and golden saffron-yellow grains, with a light scatter of crispy golden-brown fried onions. Tender pieces of golden spiced chicken show between the rice grains. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: a few fresh coriander leaves. The dish is whole and untouched, with no fork, spoon or cutlery anywhere in the frame. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1440,
+   "h": 1152,
+   "seed": 51
+  },
+  {
+   "name": "cover_s88",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. An Indian rice dish: a chicken biryani, served as a neat, generous mound in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; the mound is fluffy separate long grains of basmati rice, a natural mix of white grains and golden saffron-yellow grains, with a light scatter of crispy golden-brown fried onions. Tender pieces of golden spiced chicken show between the rice grains. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: a few fresh coriander leaves. The dish is whole and untouched, with no fork, spoon or cutlery anywhere in the frame. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1440,
+   "h": 1152,
+   "seed": 88
+  }
+ ]
+}

@@ -1344,3 +1344,15 @@
   check: review
   seen: [omelette r1#24]
   ref: 3_quantities.md
+- id: E163
+  stage: method
+  title: Raw meat, fish or prawns with no doneness cue
+  what: Planned in the biryani brief before any card - a layered biryani steams raw-marinated chicken, fish or prawns
+    under the rice, so a reader needs a visible cue that the protein is cooked.
+  prevent: Every card with raw meat, poultry, fish or prawns gives a visible doneness cue in a step ("until no pink is
+    left", "until tender", "pink and opaque", "flakes easily"); validate.py fails a card without one.
+  check: tool
+  rule: a step must give a doneness cue
+  test: test_checker_catches
+  seen: [build]
+  ref: 4_method.md 4.3

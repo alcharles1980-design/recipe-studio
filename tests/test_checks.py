@@ -61,6 +61,8 @@ CATCHES = [
      lambda c: c['recipes'][0]['notes'].__setitem__(0, "Rindless goat's cheese is safe in pregnancy."), 'must say pasteurised'),
     ('E160', 'hot-smoked salmon as the pregnancy fix',
      lambda c: c['recipes'][0]['notes'].__setitem__(0, 'Pregnant? Use hot-smoked salmon (NHS advice).'), 'steaming hot'),
+    ('E163', 'raw chicken with no doneness cue',
+     lambda c: c['recipes'][0]['base'].append(['Chicken thighs, boneless', '500 g', '1 lb 2 oz']), 'doneness cue'),
     ('E58', 'raw egg', lambda c: (c['recipes'][0]['base'].__setitem__(3, ['Egg yolks (large)', '2', '2']),
                                   c['recipes'][0]['method'].__setitem__(2, 'Off the heat, whisk in the egg yolks and gelatin until dissolved. Strain.')), 'raw egg'),
     ('E130', 'a mousse card with nothing to set it', lambda c: (c.__setitem__('dish', 'Mousse'),

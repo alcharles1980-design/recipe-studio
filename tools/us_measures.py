@@ -32,6 +32,19 @@ DENSITY = [
     ('cream of tartar', ('tsp', 3.0)),
     ('cream cheese', ('cup', 227)),
     ('mascarpone', ('cup', 227)),
+    # biryani post (8 Dec 2026); specific names first. Sources: USDA FoodData Central household measures (branded
+    # entries where USDA has no generic one)
+    ('fried onions', ('cup', 56)),            # USDA branded crispy fried onions: 2 tbsp = 7 g
+    ('tomatoes, chopped', ('cup', 180)),      # USDA tomatoes, chopped: 1 cup = 180 g
+    ('mushrooms, quartered', ('oz',)),        # whole pieces: weighed
+    ('yogurt', ('cup', 245)), ('yoghurt', ('cup', 245)),   # USDA plain whole-milk yogurt: 1 cup = 245 g
+    ('basmati', ('cup', 185)),                # USDA long-grain white rice, raw: 1 cup = 185 g
+    ('ginger-garlic paste', ('tsp', 5.0)),    # USDA branded ginger garlic paste: 1 tsp = 5 g
+    ('spice mix', ('tsp', 2.0)),              # USDA curry powder: 1 tsp = 2.0 g (biryani / garam masala blends)
+    ('peas', ('cup', 134)),                   # USDA green peas, frozen: 1 cup = 134 g
+    ('chickpeas', ('cup', 164)),              # USDA chickpeas, canned, drained: 1 cup = 164 g
+    ('mixed vegetables', ('cup', 135)),       # USDA mixed vegetables, frozen: 1 cup = 135 g
+    ('chicken', ('oz',)), ('lamb', ('oz',)), ('beef', ('oz',)), ('prawns', ('oz',)), ('fish', ('oz',)), ('paneer', ('oz',)),
     # savoury (spaghetti post, 7 Dec 2026); sources: USDA FoodData Central household measures, King Arthur chart
     ('olive oil', ('cup', 216)),              # USDA: 1 tbsp = 13.5 g
     ('fine salt', ('tsp', 6.0)),              # USDA table salt: 1 tsp = 6 g

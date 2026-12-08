@@ -29,6 +29,9 @@ RULES = {  # per dish: dishes/<dish>.md explains each range
     # omelettes (D27-D30, dishes/omelette.md): one omelette per card; eggs 2-3 a person; the base list is the egg mix
     # (eggs, butter, salt, herbs), so its grams are small; the filling is in the second list
     'omelette': {'portion_g': (5, 400), 'eggs_per_serving': (2, 3)},
+    # biryani (D33-D36, dishes/biryani.md): 300 g basmati for 4 = 75 g a person (sources 60-90 g); the base list is
+    # the curry (protein, yogurt, paste, spice mix, salt), so its grams per person are wide
+    'biryani': {'portion_g': (100, 450), 'rice_g_per_serving': (60, 90)},
 }
 # UK / US / cook's synonyms: one card must use one name (round 3)
 SYNONYMS = [('vanilla bean', 'vanilla pod'), ('heavy cream', 'double cream'), ('icing sugar', 'powdered sugar'),
@@ -249,6 +252,11 @@ def check(path):
             cooked = cooked or any(re.search(r'no (visible )?liquid egg', st.lower()) for st in method)
             if not cooked:
                 say('FAIL', w, "raw egg: say 'pasteurised' in the line, or cook the egg mixture to 70 °C (158 °F) in a step")
+        # catalogue E163: raw meat, poultry, fish or prawns need a visible doneness cue in a step (biryani post)
+        raw = [x[0] for x in base + sauce if re.search(r'chicken|lamb|beef|pork|mince|prawn|shrimp|fish|cod|salmon fillet', x[0].lower())
+               and not re.search(r'stock|smoked|cooked|sauce', x[0].lower())]
+        if raw and not any(re.search(r'no pink|until (just )?(cooked|tender|opaque|pink and opaque)|flakes|°C', st.lower()) for st in method):
+            say('FAIL', w, f"raw {', '.join(raw)}: a step must give a doneness cue ('no pink left', 'until tender', 'opaque', 'flakes') (E163)")
         # catalogue E59: alcohol - an alcohol-free swap in a tip, and a caption note (E100)
         alc = [x[0] for x in base + sauce if has_alcohol(x[0])]
         if alc and not any(re.search(r'alcohol-free|leave (it|them) out|non-alcoholic|instead of the', t.lower()) for t in notes):
@@ -337,6 +345,13 @@ def check(path):
                     say('FAIL', w, 'no weighed pasta line (e.g. "Spaghetti 400 g")')
                 elif not lo <= pasta / serves <= hi:
                     say('WARN', w, f'pasta {pasta / serves:.0f} g a person (range {lo}-{hi} g)')
+            if rules.get('rice_g_per_serving') and serves:
+                rice = next((grams(q) for n, q in base2 + sauce2 if re.search(r'\brice\b', n.lower())), None)
+                lo, hi = rules['rice_g_per_serving']
+                if not rice:
+                    say('FAIL', w, 'no weighed rice line (e.g. "Basmati rice 300 g")')
+                elif not lo <= rice / serves <= hi:
+                    say('WARN', w, f'rice {rice / serves:.0f} g a person (range {lo}-{hi} g)')
             if rules.get('eggs_per_serving') and serves:
                 eggs = sum(int(q) for n, q in base2 + sauce2 if re.search(r'\beggs?\b', n.lower()) and q.strip().isdigit())
                 lo, hi = rules['eggs_per_serving']
@@ -352,7 +367,7 @@ def check(path):
             if gel:
                 out['OK'][-1] += f", gelatin {100 * gel / total:.2f}%, sugar {100 * (sugar or 0) / total:.1f}%"
         # one serving (an omelette): the dish itself is the portion, so there is nothing to divide
-        if serves and serves > 1 and not any(re.search(rf'\b{serves}\b[^.]*?(mould|ramekin|glass|portion|serving|cup|bowl)', s) for s in method):
+        if serves and serves > 1 and not any(re.search(rf'\b{serves}\b[^.]*?(mould|ramekin|glass|portion|serving|cup|bowl|plate)', s) for s in method):
             say('WARN', w, f'method never says {serves} (moulds/portions) to match "{c["serves"]}"')
     cores = {}
     for r in c['recipes']:

@@ -105,3 +105,15 @@ def omelette_master_prompt(omelette, filling, garnish, extra='', form=None):
 def omelette_edit_prompt(omelette_look, filling, garnish):
     return (f'Change only the omelette\'s filling, its colour flecks and its garnish. The omelette becomes {omelette_look}. '
             f'{filling} Replace everything on top with {garnish}').replace('  ', ' ')
+
+
+# --- Serving form 5: biryani, a neat mound on the gold-rim plate (Albert, D33, 8 Dec 2026). Positive wording only (E75).
+BIRYANI = ('served as a neat, generous mound in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, '
+           'with clean ivory plate all around it; the mound is fluffy separate long grains of basmati rice, a natural mix '
+           'of white grains and golden saffron-yellow grains, with a light scatter of crispy golden-brown fried onions')
+
+
+def biryani_master_prompt(dish, showing, garnish, extra=''):
+    """dish: e.g. 'a chicken biryani'; showing: what can be seen in the rice; garnish: what sits on top."""
+    return (f'{CAMERA_FOOD} An Indian rice dish: {dish}, {BIRYANI}. {showing} {PLATING} {garnish} {extra} '
+            f'{FORMAT}').replace('  ', ' ')

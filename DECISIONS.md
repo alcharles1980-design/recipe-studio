@@ -40,7 +40,7 @@ Review images for each step are in `docs/review/`.
 | D33 | 8 Dec 2026 02:12 | **Biryani post: a neat mound on the gold-rim plate**, saffron-and-white rice with the meat or veg showing, small garnish on top; same background, angle and light | Albert picked from mound / pasta bowl / moulded dome |
 | D34 | 8 Dec 2026 02:12 | **12 biryanis**: Chicken, Lamb, Keema (lamb mince), Prawn, Fish, Egg, Paneer, Vegetable, Mushroom, Chickpea, Kolkata-style chicken with potato, Beef | "These 10 + 2 more (12)" |
 | D35 | 8 Dec 2026 02:12 | **Method: layered and steamed on the hob** - part-cooked rice layered over the curry, covered and steamed on low | Chosen over one-pot: white and saffron layers |
-| D36 | 8 Dec 2026 02:12 | **Serves 4**, 300 g (1½ cups) basmati per card | Albert |
+| D36 | 8 Dec 2026 02:12 | **Serves 4**, 300 g (1⅔ cups) basmati per card | Albert |
 
 ## Defaults chosen by Claude, not yet confirmed by Albert
 
