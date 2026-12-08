@@ -21,6 +21,8 @@ SUPERSEDED = {
     'edited from the master': 'flavours are edited from the retouched clean base (E79, E62)',
     'For curls, run a peeler': 'peeler curls never rendered (E01, E56)',
 }
+# E129: the skill tool replaces "$1", "$2" ... in SKILL.md with the user's words - no dollar sign before a digit there
+SKILL_DOLLAR = r'\$\d'
 # where an old phrase is still right: the locked house-style prompts name Albert's plating "dome" (D4-D6); only he
 # changes them
 ALLOWED = {'dome mould': ['jobs/house_style.py', 'jobs/spec_pannacotta.py']}

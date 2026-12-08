@@ -44,3 +44,7 @@ what he is aiming for. Add each new request at the end.
     report of 7 Dec 2026, delivered in the chat; its key facts are in docs/INSTAGRAM_RULES.md and docs/LEARNINGS.md.)
 19. 17:50 ET: "Is our first panna cotta post ready?" - slides yes, caption pack not yet.
 20. 18:24 ET: "Yes" - write the caption pack now, keeping the coconut photo as it is (D18, D19).
+21. 19:59 ET: "Is our skill updated? If it's not, go ahead and update it fully with the latest learnings, rules and
+    optimizations." - v0.7 built and sent.
+22. 20:05 ET: "Let's work on the next post, different types of mousses." Answers: glasses on the gold-rim plate; "Let's
+    make a without eggs version"; the 10 proposed flavours (D20-D22).

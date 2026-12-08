@@ -24,6 +24,9 @@ Review images for each step are in `docs/review/`.
 | D17 | 7 Dec 2026 04:52 | **Every prompt and instruction saved in the repo so any AI agent, tool or system can pick the work up at its current stage; keep learning faster and better ways** | `AGENTS.md`, `docs/PROMPTS.md` (generated), `docs/WORKFLOW.md`, `docs/LEARNINGS.md`, `docs/ALBERT_REQUESTS.md`, `review/prompts/` |
 | D18 | 7 Dec 2026 18:24 | **Keep the coconut photo (card 05) as it is** | Answers open question 3 for the coconut; the other accepted polish (matcha dust, bean size, shard flecks) stands as reviewed |
 | D19 | 7 Dec 2026 17:50-18:24 | **Caption pack for panna cotta before the next dish** | Section 8 built: `content/pannacotta_caption.json`, `tools/caption.py`, `skill/references/8_caption.md` |
+| D20 | 7 Dec 2026 20:05 | **Mousse post: served in small glasses on the gold-rim plate**, same cream background, angle and light | Answers HANDOVER open question 1 for mousse; other non-dome dishes still ask |
+| D21 | 7 Dec 2026 20:05 | **Mousse without eggs** (whipped cream, set by chocolate or gelatin) | No raw-egg risk (E58) |
+| D22 | 7 Dec 2026 20:05 | **Mousse flavours**: Dark Chocolate, White Chocolate & Raspberry, Salted Caramel, Cookies & Cream, Strawberry, Lemon, Mango, Blueberry, Pistachio, Cherry | Card 01 = Dark Chocolate |
 
 ## Defaults chosen by Claude, not yet confirmed by Albert
 

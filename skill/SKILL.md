@@ -17,7 +17,8 @@ The first post (10 Panna Cotta Variations) is the worked example for every step.
 2. **The recipe and the photo agree.** What is in the photo is in the ingredient list and the tips, and the reverse.
 3. **Decided things stay decided.** DECISIONS.md (house photo style, dome on gold-rim plate, no spoon on covers,
    theme A fonts, Quick Tips, cover badges, UK + US measures) changes only when Albert asks.
-4. **Spend.** GPU runs up to $1 go ahead; above that, state the cost and wait for his yes. Every job has a timeout.
+4. **Spend.** GPU runs up to one US dollar go ahead; above that, state the cost and wait for his yes. Every job has
+   a timeout. (Never write a dollar sign before a digit in this file: the skill tool replaces it with the user's words.)
 5. **Phone-first reporting.** Start each message with one line naming the chat's objective and the current task;
    standout first, short lines, contact sheets.
 6. **Nothing reaches Albert unchecked.** Tests + precheck PASS AND an independent fresh-agent review PASS (Section 7).

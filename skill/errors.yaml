@@ -974,3 +974,14 @@
   test: test_fill_leaves_an_unchanged_file_alone
   seen: [build]
   ref: docs/WORKFLOW.md
+- id: E129
+  stage: process
+  title: A dollar sign before a digit in SKILL.md
+  what: 'The skill tool replaces "$1", "$2" ... with the words the user typed; "GPU runs up to $1 go ahead" was shown
+    as "up to post: go ahead" when Albert asked for the mousse post.'
+  prevent: Write amounts in SKILL.md as "one US dollar" or "USD 0.20"; a test fails on any dollar sign before a digit.
+  check: tool
+  rule: SKILL_DOLLAR
+  test: test_skill_md_has_no_dollar_digit
+  seen: [build]
+  ref: skill/SKILL.md

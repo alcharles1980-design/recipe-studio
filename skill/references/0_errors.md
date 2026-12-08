@@ -41,7 +41,7 @@ It is how the skill learns: every review finding becomes a rule here, and where 
 
 Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - pannacotta: 10 rounds, first PASS in round 4.
 
-## Coverage: 101 errors; 53 caught by a script or tool (41 auto, 8 auto + look, 2 precheck, 2 tool); 25 only by looking; 23 working rules; 0 for the caption stage still to build.
+## Coverage: 102 errors; 54 caught by a script or tool (41 auto, 8 auto + look, 2 precheck, 3 tool); 25 only by looking; 23 working rules; 0 for the caption stage still to build.
 
 **Most frequent so far:** E61 The garnish reads as something else at 2x (9); E109 Posting steps say what, not how (8); E10 Something on top is in no list line (6); E01 Garnish the image model cannot render (5); E103 Alt text missing, too long or wrong (4); E56 The tip cannot make the garnish in the photo (4); E62 Specks carried from the base image (4); E68 Dusting runs down the sides (4).
 
@@ -172,6 +172,7 @@ Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - p
 - [ ] **E126 A key printed or committed** (rule). Keys come only from the lab key handoff into files; scripts read them; nothing prints them.
 - [ ] **E127 A Python dict key used twice** (rule). Distinct keys; a test renders every theme.
 - [ ] **E128 A tool rewrites a file with no change in its data** (auto). Tools write a file only when its data changed, in the file's own format; never run a writing command on the post while a review of it is running (read-only checks are fine).
+- [ ] **E129 A dollar sign before a digit in SKILL.md** (tool). Write amounts in SKILL.md as "one US dollar" or "USD 0.20"; a test fails on any dollar sign before a digit.
 
 ## The catalogue
 
@@ -278,3 +279,4 @@ Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - p
 | E126 | process | A key printed or committed | Security rule - never. | build | build | rule | CLAUDE.md |
 | E127 | process | A Python dict key used twice | The theme table's second "label" key silently replaced the theme's name. | build | build | rule | render.py |
 | E128 | process | A tool rewrites a file with no change in its data | us_measures.py fill rewrote content/pannacotta.json with different indentation while a reviewer was checking its sha256 against precheck; the data was identical but the hash was not. | build | build | auto: `never rewrite an unchanged file` / test `test_fill_leaves_an_unchanged_file_alone` | docs/WORKFLOW.md |
+| E129 | process | A dollar sign before a digit in SKILL.md | The skill tool replaces "$1", "$2" ... with the words the user typed; "GPU runs up to $1 go ahead" was shown as "up to post: go ahead" when Albert asked for the mousse post. | build | build | tool: `SKILL_DOLLAR` / test `test_skill_md_has_no_dollar_digit` | skill/SKILL.md |

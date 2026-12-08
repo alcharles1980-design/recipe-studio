@@ -39,6 +39,7 @@ Albert works from an Android phone, often by voice. Keep messages short, show co
    lock "smooth dome ... in a pool of sauce" and `jobs/house_style.py` KEEP says "the same smooth dome shape". Keep the
    angle, background and gold-rim plate for every dish, and let each dish choose its serving form (square slice, glass)
    and whether there is a sauce? Needed before spending on a second dish.
+   **Mousse: answered 7 Dec 20:05 - small glasses on the gold-rim plate (D20).** Other non-dome dishes: ask again.
 2. **Panna cotta shape word**: the photos show a flat-topped pudding (dariole) shape; the cards now say "6 lightly oiled
    120 ml (½ cup) moulds" with no shape word. OK, or should the cards name a shape?
 3. **Accepted photo polish on panna cotta** (all fine at phone size, reviewers flag them at 2-4x): coconut texture, matcha

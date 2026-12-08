@@ -25,3 +25,10 @@ def test_skill_package_has_every_reference_skill_md_points_to(tmp_path):
         assert f'easy-recipes-post/references/{ref}' in names, ref
     for doc in ('docs/WORKFLOW.md', 'docs/LEARNINGS.md', 'docs/AGENTS.md', 'review/prompts/full_review.md', 'errors.yaml'):
         assert f'easy-recipes-post/{doc}' in names, doc
+
+
+def test_skill_md_has_no_dollar_digit():
+    """E129: the skill tool replaces "$1", "$2" ... with the user's words."""
+    import re
+    skill = (Path(__file__).resolve().parents[1] / 'skill' / 'SKILL.md').read_text()
+    assert not re.search(superseded.SKILL_DOLLAR, skill), re.findall(r'.{20}\$\d.{20}', skill)
