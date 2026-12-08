@@ -22,7 +22,7 @@ The first post (10 Panna Cotta Variations) is the worked example for every step.
 5. **Phone-first reporting.** Start each message with one line naming the chat's objective and the current task;
    standout first, short lines, contact sheets.
 6. **Nothing reaches Albert unchecked.** Tests + precheck PASS AND an independent fresh-agent review PASS (Section 7).
-7. **Never make the same mistake twice.** `references/0_errors.md` (generated from `errors.yaml`: 116 errors, every
+7. **Never make the same mistake twice.** `references/0_errors.md` (generated from `errors.yaml`: 130 errors, every
    review finding filed) lists every mistake so far with the rule that prevents it. Read it before starting; tick each
    stage's list as you go; after every review, file what was learned (Section 7). Faster ways: `docs/LEARNINGS.md`.
 8. **Generate, don't type.** US measures (`us_measures.py fill`), the caption's flavour list and allergen line

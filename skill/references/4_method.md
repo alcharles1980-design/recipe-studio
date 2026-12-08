@@ -64,7 +64,9 @@ bake with time + doneness cue, cool/chill), still 5 steps.
   waits - "chill, covered" (E142). Fruit coulis, compotes and purées (high-acid) are exempt.
 
 - Liquid into hot oil or caramel: "off the heat" or "(it spits)" in the step (E148).
-- Every cooked savoury sauce that gets no salt from cheese, cured meat or anchovy says "salt to taste" (E151). An emulsified pasta sauce gives its heat
+- Every cooked savoury sauce that gets no salt from cheese, cured meat or anchovy says "salt to taste", never only "a
+  pinch" for a large pot; oil sauces seasoned only by salted pasta water say so in a tip (E151). When a step is shortened
+  to fit, keep its visible end cue (E157). An emulsified pasta sauce gives its heat
   for the toss and says to add pasta water as it tightens (E152). Batches: say how the fat is split and when they are
   combined (E153). Every step that moves food says where it goes ("into the pan") (E155).
 - The same action takes the same time on every card (sliced garlic from cold oil, low heat: 4–5 minutes) (E50).

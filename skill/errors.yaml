@@ -880,7 +880,7 @@
   prevent: Every card change updates dishes/<dish>.md in the same commit; grep the references for the old word.
   check: process
   seen: [pannacotta r2#15, mousse r1#22, mousse r2#11, mousse r3#4, mousse r4#1, mousse r4#3, mousse r4#4,
-    spaghetti r1#33, spaghetti r2#13, spaghetti r2#15, spaghetti r3#6]
+    spaghetti r1#33, spaghetti r2#13, spaghetti r2#15, spaghetti r3#6, spaghetti r4#5]
   ref: 7_review.md
 
 - id: E114
@@ -1145,7 +1145,7 @@
   prevent: After each review, the update protocol's last step puts every new prevent rule into the reference file its
     `ref` names (in the same commit), and the reviewer checks it.
   check: review
-  seen: [mousse r3#5, spaghetti r1#34, spaghetti r2#14]
+  seen: [mousse r3#5, spaghetti r1#34, spaghetti r2#14, spaghetti r4#2]
   ref: 7_review.md
 - id: E144
   stage: process
@@ -1221,7 +1221,7 @@
   prevent: Every cooked savoury sauce that gets no salt from cheese, cured meat or anchovy says "salt to taste" (from the
     listed salt) in a step or tip; never only "a pinch" for a large pot of sauce.
   check: review
-  seen: [spaghetti r2#3, spaghetti r3#1, spaghetti r3#4]
+  seen: [spaghetti r2#3, spaghetti r3#1, spaghetti r3#4, spaghetti r4#1, spaghetti r4#2]
   ref: 4_method.md 4.3
 - id: E152
   stage: method
@@ -1260,7 +1260,7 @@
     pot of boiling water.
   prevent: Every step that moves food names where it goes ("into the pan", "into the bowl").
   check: review
-  seen: [spaghetti r3#3]
+  seen: [spaghetti r3#3, spaghetti r4#3]
   ref: 4_method.md 4.3
 - id: E156
   stage: process
@@ -1273,3 +1273,12 @@
   test: test_ingest_reads_the_findings_table_only
   seen: [build]
   ref: 7_review.md 7.2a
+- id: E157
+  stage: method
+  title: A doneness cue reduced to "it"
+  what: Shortened to fit the method box, aglio e olio's toss ended "until it clings" - an unclear pronoun in place of the
+    visible cue the other cards use ("until glossy").
+  prevent: When a step is shortened to fit, keep its visible end cue and drop other words instead.
+  check: review
+  seen: [spaghetti r4#4]
+  ref: 4_method.md 4.1
