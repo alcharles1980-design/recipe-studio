@@ -1,0 +1,173 @@
+{
+ "edits": {
+  "from": "00_clean_r",
+  "keep": "Keep everything else exactly the same: the same omelette shape, size, fold and colour, the same gold-rimmed plate, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.",
+  "items": [
+   {
+    "name": "02_cheddar_s1",
+    "prompt": "Change only the omelette's filling, its colour flecks and its garnish. The omelette becomes a cheddar cheese omelette, plain pale lemon-yellow. Melted golden cheddar cheese oozes gently from the open edge of the fold. Replace everything on top with a small, light pile of finely grated cheddar cheese.",
+    "seed": 1
+   },
+   {
+    "name": "02_cheddar_s2",
+    "prompt": "Change only the omelette's filling, its colour flecks and its garnish. The omelette becomes a cheddar cheese omelette, plain pale lemon-yellow. Melted golden cheddar cheese oozes gently from the open edge of the fold. Replace everything on top with a small, light pile of finely grated cheddar cheese.",
+    "seed": 2
+   },
+   {
+    "name": "02_cheddar_s3",
+    "prompt": "Change only the omelette's filling, its colour flecks and its garnish. The omelette becomes a cheddar cheese omelette, plain pale lemon-yellow. Melted golden cheddar cheese oozes gently from the open edge of the fold. Replace everything on top with a small, light pile of finely grated cheddar cheese.",
+    "seed": 3
+   },
+   {
+    "name": "03_hamcheese_s1",
+    "prompt": "Change only the omelette's filling, its colour flecks and its garnish. The omelette becomes a ham and cheese omelette, plain pale lemon-yellow. Small pieces of pink cooked ham and a little melted cheese show from the open end of the omelette. Replace everything on top with one small sprig of fresh flat-leaf parsley.",
+    "seed": 1
+   },
+   {
+    "name": "03_hamcheese_s2",
+    "prompt": "Change only the omelette's filling, its colour flecks and its garnish. The omelette becomes a ham and cheese omelette, plain pale lemon-yellow. Small pieces of pink cooked ham and a little melted cheese show from the open end of the omelette. Replace everything on top with one small sprig of fresh flat-leaf parsley.",
+    "seed": 2
+   },
+   {
+    "name": "03_hamcheese_s3",
+    "prompt": "Change only the omelette's filling, its colour flecks and its garnish. The omelette becomes a ham and cheese omelette, plain pale lemon-yellow. Small pieces of pink cooked ham and a little melted cheese show from the open end of the omelette. Replace everything on top with one small sprig of fresh flat-leaf parsley.",
+    "seed": 3
+   },
+   {
+    "name": "04_mushroom_s1",
+    "prompt": "Change only the omelette's filling, its colour flecks and its garnish. The omelette becomes a mushroom and Gruy\u00e8re omelette, plain pale lemon-yellow. Golden saut\u00e9ed sliced mushrooms and melted Gruy\u00e8re cheese show from the open end of the omelette. Replace everything on top with three golden saut\u00e9ed mushroom slices and one small sprig of fresh thyme with tiny, round, soft green leaves.",
+    "seed": 1
+   },
+   {
+    "name": "04_mushroom_s2",
+    "prompt": "Change only the omelette's filling, its colour flecks and its garnish. The omelette becomes a mushroom and Gruy\u00e8re omelette, plain pale lemon-yellow. Golden saut\u00e9ed sliced mushrooms and melted Gruy\u00e8re cheese show from the open end of the omelette. Replace everything on top with three golden saut\u00e9ed mushroom slices and one small sprig of fresh thyme with tiny, round, soft green leaves.",
+    "seed": 2
+   },
+   {
+    "name": "04_mushroom_s3",
+    "prompt": "Change only the omelette's filling, its colour flecks and its garnish. The omelette becomes a mushroom and Gruy\u00e8re omelette, plain pale lemon-yellow. Golden saut\u00e9ed sliced mushrooms and melted Gruy\u00e8re cheese show from the open end of the omelette. Replace everything on top with three golden saut\u00e9ed mushroom slices and one small sprig of fresh thyme with tiny, round, soft green leaves.",
+    "seed": 3
+   },
+   {
+    "name": "05_spinach_s1",
+    "prompt": "Change only the omelette's filling, its colour flecks and its garnish. The omelette becomes a spinach and feta omelette, plain pale lemon-yellow. Dark green wilted spinach and small white crumbs of feta cheese show from the open end of the omelette. Replace everything on top with a small scatter of crumbled white feta cheese.",
+    "seed": 1
+   },
+   {
+    "name": "05_spinach_s2",
+    "prompt": "Change only the omelette's filling, its colour flecks and its garnish. The omelette becomes a spinach and feta omelette, plain pale lemon-yellow. Dark green wilted spinach and small white crumbs of feta cheese show from the open end of the omelette. Replace everything on top with a small scatter of crumbled white feta cheese.",
+    "seed": 2
+   },
+   {
+    "name": "05_spinach_s3",
+    "prompt": "Change only the omelette's filling, its colour flecks and its garnish. The omelette becomes a spinach and feta omelette, plain pale lemon-yellow. Dark green wilted spinach and small white crumbs of feta cheese show from the open end of the omelette. Replace everything on top with a small scatter of crumbled white feta cheese.",
+    "seed": 3
+   },
+   {
+    "name": "06_salmon_s1",
+    "prompt": "Change only the omelette's filling, its colour flecks and its garnish. The omelette becomes a smoked salmon and dill omelette, plain pale lemon-yellow. Soft pink ribbons of smoked salmon and a little white cream cheese show from the open end of the omelette. Replace everything on top with one loose curl of pink smoked salmon and one small feathery sprig of fresh dill.",
+    "seed": 1
+   },
+   {
+    "name": "06_salmon_s2",
+    "prompt": "Change only the omelette's filling, its colour flecks and its garnish. The omelette becomes a smoked salmon and dill omelette, plain pale lemon-yellow. Soft pink ribbons of smoked salmon and a little white cream cheese show from the open end of the omelette. Replace everything on top with one loose curl of pink smoked salmon and one small feathery sprig of fresh dill.",
+    "seed": 2
+   },
+   {
+    "name": "06_salmon_s3",
+    "prompt": "Change only the omelette's filling, its colour flecks and its garnish. The omelette becomes a smoked salmon and dill omelette, plain pale lemon-yellow. Soft pink ribbons of smoked salmon and a little white cream cheese show from the open end of the omelette. Replace everything on top with one loose curl of pink smoked salmon and one small feathery sprig of fresh dill.",
+    "seed": 3
+   },
+   {
+    "name": "07_caprese_s1",
+    "prompt": "Change only the omelette's filling, its colour flecks and its garnish. The omelette becomes a tomato, mozzarella and basil omelette, plain pale lemon-yellow. Halved red cherry tomatoes and soft melted white mozzarella show from the open end of the omelette. Replace everything on top with one halved red cherry tomato and one small fresh basil leaf.",
+    "seed": 1
+   },
+   {
+    "name": "07_caprese_s2",
+    "prompt": "Change only the omelette's filling, its colour flecks and its garnish. The omelette becomes a tomato, mozzarella and basil omelette, plain pale lemon-yellow. Halved red cherry tomatoes and soft melted white mozzarella show from the open end of the omelette. Replace everything on top with one halved red cherry tomato and one small fresh basil leaf.",
+    "seed": 2
+   },
+   {
+    "name": "07_caprese_s3",
+    "prompt": "Change only the omelette's filling, its colour flecks and its garnish. The omelette becomes a tomato, mozzarella and basil omelette, plain pale lemon-yellow. Halved red cherry tomatoes and soft melted white mozzarella show from the open end of the omelette. Replace everything on top with one halved red cherry tomato and one small fresh basil leaf.",
+    "seed": 3
+   },
+   {
+    "name": "08_masala_s1",
+    "prompt": "Change only the omelette's filling, its colour flecks and its garnish. The omelette becomes an Indian masala omelette, pale lemon-yellow, flecked all through with finely chopped red onion, tomato, green chilli and green coriander. Replace everything on top with a few fresh coriander leaves and three thin round slices of green chilli.",
+    "seed": 1
+   },
+   {
+    "name": "08_masala_s2",
+    "prompt": "Change only the omelette's filling, its colour flecks and its garnish. The omelette becomes an Indian masala omelette, pale lemon-yellow, flecked all through with finely chopped red onion, tomato, green chilli and green coriander. Replace everything on top with a few fresh coriander leaves and three thin round slices of green chilli.",
+    "seed": 2
+   },
+   {
+    "name": "08_masala_s3",
+    "prompt": "Change only the omelette's filling, its colour flecks and its garnish. The omelette becomes an Indian masala omelette, pale lemon-yellow, flecked all through with finely chopped red onion, tomato, green chilli and green coriander. Replace everything on top with a few fresh coriander leaves and three thin round slices of green chilli.",
+    "seed": 3
+   },
+   {
+    "name": "09_chorizo_s1",
+    "prompt": "Change only the omelette's filling, its colour flecks and its garnish. The omelette becomes a chorizo and red pepper omelette, plain pale lemon-yellow. Round slices of red-orange chorizo and soft strips of red pepper show from the open end of the omelette. Replace everything on top with two thin, round, crisp slices of chorizo.",
+    "seed": 1
+   },
+   {
+    "name": "09_chorizo_s2",
+    "prompt": "Change only the omelette's filling, its colour flecks and its garnish. The omelette becomes a chorizo and red pepper omelette, plain pale lemon-yellow. Round slices of red-orange chorizo and soft strips of red pepper show from the open end of the omelette. Replace everything on top with two thin, round, crisp slices of chorizo.",
+    "seed": 2
+   },
+   {
+    "name": "09_chorizo_s3",
+    "prompt": "Change only the omelette's filling, its colour flecks and its garnish. The omelette becomes a chorizo and red pepper omelette, plain pale lemon-yellow. Round slices of red-orange chorizo and soft strips of red pepper show from the open end of the omelette. Replace everything on top with two thin, round, crisp slices of chorizo.",
+    "seed": 3
+   },
+   {
+    "name": "10_asparagus_s1",
+    "prompt": "Change only the omelette's filling, its colour flecks and its garnish. The omelette becomes an asparagus and goat's cheese omelette, plain pale lemon-yellow. Bright green asparagus tips and soft white goat's cheese show from the open end of the omelette. Replace everything on top with two short, bright green asparagus tips lying side by side and a few small crumbs of white goat's cheese.",
+    "seed": 1
+   },
+   {
+    "name": "10_asparagus_s2",
+    "prompt": "Change only the omelette's filling, its colour flecks and its garnish. The omelette becomes an asparagus and goat's cheese omelette, plain pale lemon-yellow. Bright green asparagus tips and soft white goat's cheese show from the open end of the omelette. Replace everything on top with two short, bright green asparagus tips lying side by side and a few small crumbs of white goat's cheese.",
+    "seed": 2
+   },
+   {
+    "name": "10_asparagus_s3",
+    "prompt": "Change only the omelette's filling, its colour flecks and its garnish. The omelette becomes an asparagus and goat's cheese omelette, plain pale lemon-yellow. Bright green asparagus tips and soft white goat's cheese show from the open end of the omelette. Replace everything on top with two short, bright green asparagus tips lying side by side and a few small crumbs of white goat's cheese.",
+    "seed": 3
+   },
+   {
+    "name": "11_denver_s1",
+    "prompt": "Change only the omelette's filling, its colour flecks and its garnish. The omelette becomes a Denver omelette, plain pale lemon-yellow. Small diced pink ham, green pepper, spring onion and melted cheddar show from the open end of the omelette. Replace everything on top with a small pinch of thinly sliced green spring onion.",
+    "seed": 1
+   },
+   {
+    "name": "11_denver_s2",
+    "prompt": "Change only the omelette's filling, its colour flecks and its garnish. The omelette becomes a Denver omelette, plain pale lemon-yellow. Small diced pink ham, green pepper, spring onion and melted cheddar show from the open end of the omelette. Replace everything on top with a small pinch of thinly sliced green spring onion.",
+    "seed": 2
+   },
+   {
+    "name": "11_denver_s3",
+    "prompt": "Change only the omelette's filling, its colour flecks and its garnish. The omelette becomes a Denver omelette, plain pale lemon-yellow. Small diced pink ham, green pepper, spring onion and melted cheddar show from the open end of the omelette. Replace everything on top with a small pinch of thinly sliced green spring onion.",
+    "seed": 3
+   },
+   {
+    "name": "12_bacon_s1",
+    "prompt": "Change only the omelette's filling, its colour flecks and its garnish. The omelette becomes a bacon and cheddar omelette, plain pale lemon-yellow. Crisp pieces of bacon and melted golden cheddar show from the open end of the omelette. Replace everything on top with a small scatter of crisp crumbled bacon.",
+    "seed": 1
+   },
+   {
+    "name": "12_bacon_s2",
+    "prompt": "Change only the omelette's filling, its colour flecks and its garnish. The omelette becomes a bacon and cheddar omelette, plain pale lemon-yellow. Crisp pieces of bacon and melted golden cheddar show from the open end of the omelette. Replace everything on top with a small scatter of crisp crumbled bacon.",
+    "seed": 2
+   },
+   {
+    "name": "12_bacon_s3",
+    "prompt": "Change only the omelette's filling, its colour flecks and its garnish. The omelette becomes a bacon and cheddar omelette, plain pale lemon-yellow. Crisp pieces of bacon and melted golden cheddar show from the open end of the omelette. Replace everything on top with a small scatter of crisp crumbled bacon.",
+    "seed": 3
+   }
+  ]
+ }
+}

@@ -11,10 +11,12 @@ Fillings that need cooking (mushrooms, spinach, peppers, onion, chorizo, bacon, 
 pan and set aside; cheese goes on just before the fold so it melts in the fold.
 
 ## Serving form for the photos (D27)
-`jobs/house_style.py` OMELETTE: a plump half-moon, folded in half, smooth, pale golden-yellow with no browning, glossy
-with butter, in the centre of the wide ivory coupe plate with the thin gold rim; the filling peeks out of the open edge;
-one small garnish on top. Same cream background, high three-quarter view and light as every post. Cover: the French Herb
-omelette, whole, no cutlery (house rule).
+`jobs/house_style.py` OMELETTE (= OMELETTE_OVAL): a classic French omelette folded into a plump oval, satiny, an even pale
+lemon-yellow, glossy with butter, in the centre of the wide ivory coupe plate with the thin gold rim; each filling shows
+at its open end; one small garnish on top. Same cream background, high three-quarter view and light as every post.
+Z-Image draws this oval for the half-moon wording too (v2, 8 Dec 2026), so the post uses it (Albert told; his call).
+Masters: job omelette_v2, pick 01_herb_a_s51. Clean base: omelette_clean2 00_clean_s2 (texture kept), retouched to
+assets/omelette/00_clean_r.png (BASE PASS). Cover: A51 provisional, Albert to pick.
 
 ## Card layout
 - Ingredients: "Omelette" (eggs, butter, salt; herbs or spice that go into the egg) and "Filling & garnish" (at most 4).

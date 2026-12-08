@@ -48,8 +48,13 @@ FLAVOURS = [  # name, the omelette, what shows at the open edge, garnish
      'Crisp pieces of bacon and melted golden cheddar show from the open end of the omelette.',
      'a small scatter of crisp crumbled bacon.'),
 ]
-CLEAN = ('Change only the omelette and its garnish: make it a plain omelette, smooth, satiny and an even pale '
-         'lemon-yellow all over, with a bare, smooth top. Keep its shape, size and fold, and the plate, exactly as they are.')
+# v1 clean ("smooth, satiny ... bare, smooth top") came out like plastic (8 Dec 2026): name the egg texture to keep.
+CLEAN = ("Change only the omelette's colour flecks and its garnish: remove every green herb fleck and the chopped "
+         "chives so the omelette is plain, an even pale lemon-yellow all over. Keep its real cooked-egg texture exactly "
+         "as it is: the soft ripples, small creases and folds, the buttery sheen and the open end, and the plate.")
+CLEAN_B = ("Remove the chopped chives on top and every green herb fleck in the omelette, leaving a plain omelette in an "
+           "even pale lemon-yellow. Keep everything else exactly as it is: the soft rippled texture of cooked egg, the "
+           "small creases, the buttery sheen, the open end and the plate.")
 
 spec = {
     'masters': [{'name': f'01_herb_s{s}', 'prompt': omelette_master_prompt(HERB, H_FILL, H_GARNISH), 'w': CARD[0],
@@ -63,12 +68,13 @@ spec = {
 if __name__ == '__main__':
     master = sys.argv[sys.argv.index('--from') + 1] if '--from' in sys.argv else spec['edits']['from']
     only = sys.argv[sys.argv.index('--only') + 1].split(',') if '--only' in sys.argv else None
-    seeds = [int(x) for x in sys.argv[sys.argv.index('--seeds') + 1].split(',')] if '--seeds' in sys.argv else [0]
+    seeds = [int(x) for x in sys.argv[sys.argv.index('--seeds') + 1].split(',')] if '--seeds' in sys.argv else [1, 2, 3]   # seed 0 avoided (E131)
     if '--masters-only' in sys.argv:
         spec = {k: spec[k] for k in ('masters', 'covers')}
     elif '--clean-only' in sys.argv:
         spec = {'edits': {'from': master, 'keep': KEEP_OMELETTE,
-                          'items': [{'name': f'00_clean_s{sd}', 'prompt': CLEAN, 'seed': sd} for sd in (0, 1)]}}
+                          'items': [{'name': f'00_clean_s{sd}', 'prompt': CLEAN, 'seed': sd} for sd in (1, 2, 3)]
+                          + [{'name': f'00_cleanb_s{sd}', 'prompt': CLEAN_B, 'seed': sd} for sd in (1, 2)]}}
     elif '--from-image' in sys.argv:
         name = sys.argv[sys.argv.index('--from-image') + 1]
         spec = {'edits': {'from': name, 'keep': KEEP_OMELETTE,

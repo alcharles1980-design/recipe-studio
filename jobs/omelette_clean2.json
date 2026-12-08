@@ -1,0 +1,33 @@
+{
+ "edits": {
+  "from": "01_herb_a_s51",
+  "keep": "Keep everything else exactly the same: the same omelette shape, size, fold and colour, the same gold-rimmed plate, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.",
+  "items": [
+   {
+    "name": "00_clean_s1",
+    "prompt": "Change only the omelette's colour flecks and its garnish: remove every green herb fleck and the chopped chives so the omelette is plain, an even pale lemon-yellow all over. Keep its real cooked-egg texture exactly as it is: the soft ripples, small creases and folds, the buttery sheen and the open end, and the plate.",
+    "seed": 1
+   },
+   {
+    "name": "00_clean_s2",
+    "prompt": "Change only the omelette's colour flecks and its garnish: remove every green herb fleck and the chopped chives so the omelette is plain, an even pale lemon-yellow all over. Keep its real cooked-egg texture exactly as it is: the soft ripples, small creases and folds, the buttery sheen and the open end, and the plate.",
+    "seed": 2
+   },
+   {
+    "name": "00_clean_s3",
+    "prompt": "Change only the omelette's colour flecks and its garnish: remove every green herb fleck and the chopped chives so the omelette is plain, an even pale lemon-yellow all over. Keep its real cooked-egg texture exactly as it is: the soft ripples, small creases and folds, the buttery sheen and the open end, and the plate.",
+    "seed": 3
+   },
+   {
+    "name": "00_cleanb_s1",
+    "prompt": "Remove the chopped chives on top and every green herb fleck in the omelette, leaving a plain omelette in an even pale lemon-yellow. Keep everything else exactly as it is: the soft rippled texture of cooked egg, the small creases, the buttery sheen, the open end and the plate.",
+    "seed": 1
+   },
+   {
+    "name": "00_cleanb_s2",
+    "prompt": "Remove the chopped chives on top and every green herb fleck in the omelette, leaving a plain omelette in an even pale lemon-yellow. Keep everything else exactly as it is: the soft rippled texture of cooked egg, the small creases, the buttery sheen, the open end and the plate.",
+    "seed": 2
+   }
+  ]
+ }
+}

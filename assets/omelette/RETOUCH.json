@@ -1,0 +1,34 @@
+[
+ {
+  "name": "00_clean_r",
+  "date": "2026-12-08",
+  "source": "results/omelette_clean2/edits/00_clean_s2.png",
+  "out": "assets/omelette/00_clean_r.png",
+  "spots": [
+   [
+    878,
+    586,
+    4
+   ],
+   [
+    846,
+    576,
+    4
+   ]
+  ],
+  "ellipses": [],
+  "despeckle": [
+   {
+    "box": [
+     820,
+     540,
+     920,
+     620
+    ],
+    "thresh": 8,
+    "pixels": 253
+   }
+  ],
+  "radius": 4
+ }
+]
