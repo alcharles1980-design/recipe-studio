@@ -478,7 +478,7 @@ Then retouch it (`tools/retouch.py`, spots logged in assets/<dish>/RETOUCH.json)
 ### Clean-base prompt for omelette (`jobs/spec_omelette.py`: turns the master into a plain base)
 
 ```
-Change only the omelette and its garnish: make it a plain omelette, smooth, even pale golden-yellow with no herbs, flecks or filling, and nothing on top. Keep its shape, size and fold, and the plate, exactly as they are.
+Change only the omelette and its garnish: make it a plain omelette, smooth, satiny and an even pale lemon-yellow all over, with a bare, smooth top. Keep its shape, size and fold, and the plate, exactly as they are.
 ```
 
 Then retouch it (`tools/retouch.py`, spots logged in assets/<dish>/RETOUCH.json) until

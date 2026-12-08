@@ -47,6 +47,24 @@ DENSITY = [
     ('capers', ('cup', 136)),                 # USDA capers, canned: 1 tbsp = 8.6 g
     ('mushrooms', ('cup', 70)),               # USDA sliced raw mushrooms: 1 cup = 70 g
     ('tomatoes', ('cup', 240)),               # USDA canned tomatoes: 1 cup = 240 g
+    # omelette post (8 Dec 2026); sources: USDA FoodData Central household measures
+    ('chives', ('tsp', 1.0)),                 # USDA chives, chopped: 1 tbsp = 3 g
+    ('tarragon', ('tsp', 1.0)),               # no USDA fresh entry; a light chopped herb, measured as chives
+    ('parsley', ('cup', 60)),                 # USDA parsley, chopped: 1 cup = 60 g
+    ('coriander', ('cup', 16)),               # USDA coriander leaves: 1/4 cup = 4 g
+    ('turmeric', ('tsp', 3.0)),               # USDA ground turmeric: 1 tsp = 3 g
+    ('ghee', ('cup', 205)),                   # USDA ghee: 1 tbsp = 12.8 g
+    ('cheddar', ('cup', 113)),                # USDA cheddar, shredded: 1 cup = 113 g
+    ('gruyère', ('cup', 108)), ('gruyere', ('cup', 108)),   # USDA gruyère, shredded: 1 cup = 108 g
+    ('emmental', ('cup', 108)),               # USDA Swiss, shredded: 1 cup = 108 g
+    ('feta', ('cup', 150)),                   # USDA feta, crumbled: 1 cup = 150 g
+    ('mozzarella', ('oz',)), ("goat's cheese", ('oz',)), ('smoked salmon', ('oz',)), ('chorizo', ('oz',)),
+    ('cooked ham', ('cup', 140)),             # USDA ham, chopped: 1 cup = 140 g
+    ('spinach', ('cup', 30)),                 # USDA spinach, raw: 1 cup = 30 g
+    ('onion', ('cup', 160)),                  # USDA onion, chopped: 1 cup = 160 g
+    ('tomato, deseeded', ('cup', 180)),       # USDA tomato, chopped: 1 cup = 180 g
+    ('pepper, in strips', ('cup', 92)),       # USDA sweet pepper, sliced: 1 cup = 92 g
+    ('pepper, diced', ('cup', 149)),          # USDA sweet pepper, chopped: 1 cup = 149 g
     ('mince', ('oz',)), ('guanciale', ('oz',)), ('pancetta', ('oz',)), ('spaghetti', ('oz',)),
     ('vanilla extract', ('tsp', 4.2)),        # USDA FoodData Central: 1 tsp = 4.2 g
     ('sandwich cookies', ('oz',)),            # weighed, crushed: oz (about 11 g a cookie)
@@ -156,7 +174,8 @@ def us_measure(name, uk):
         return uk, 0.0
     g = float(m.group(1))
     low = name.lower()
-    rule = next((r for k, r in DENSITY if k in low), 'missing')
+    # E158: density keys match at a word start - 'salt' must not match 'unsalted butter' (omelette post, 8 Dec 2026)
+    rule = next((r for k, r in DENSITY if re.search(r'(?<![a-z])' + re.escape(k), low)), 'missing')
     if rule == 'missing':
         raise KeyError(f'no US density for "{name}": add it to DENSITY with a source')
     if rule is None:

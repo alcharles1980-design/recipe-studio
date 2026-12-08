@@ -1,0 +1,18 @@
+{
+ "edits": {
+  "from": "01_herb_a_s51",
+  "keep": "Keep everything else exactly the same: the same omelette shape, size, fold and colour, the same gold-rimmed plate, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.",
+  "items": [
+   {
+    "name": "00_clean_s0",
+    "prompt": "Change only the omelette and its garnish: make it a plain omelette, smooth, satiny and an even pale lemon-yellow all over, with a bare, smooth top. Keep its shape, size and fold, and the plate, exactly as they are.",
+    "seed": 0
+   },
+   {
+    "name": "00_clean_s1",
+    "prompt": "Change only the omelette and its garnish: make it a plain omelette, smooth, satiny and an even pale lemon-yellow all over, with a bare, smooth top. Keep its shape, size and fold, and the plate, exactly as they are.",
+    "seed": 1
+   }
+  ]
+ }
+}

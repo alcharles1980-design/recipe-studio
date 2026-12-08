@@ -54,6 +54,8 @@ ALLERGEN_RULES = [
     ('penne', ['gluten']), ('noodle', ['gluten']),
     ('parmesan', ['milk', 'rennet']), ('parmigiano', ['milk', 'rennet']), ('pecorino', ['milk', 'rennet']),
     ('grana padano', ['milk', 'rennet']),
+    # omelette post (8 Dec 2026): Gruyère and Emmental (AOP rules) are made with animal rennet too
+    ('gruyère', ['milk', 'rennet']), ('gruyere', ['milk', 'rennet']), ('emmental', ['milk', 'rennet']),
     ('anchov', ['fish']), ('tuna', ['fish']), ('salmon', ['fish']), ('cod ', ['fish']),
     ('prawn', ['crustaceans']), ('shrimp', ['crustaceans']), ('crab', ['crustaceans']),
     ('clam', ['molluscs']), ('mussel', ['molluscs']), ('squid', ['molluscs']),
@@ -116,6 +118,20 @@ def allergens(content):
     return out
 
 
+RENNET_NAMES = [('parmesan', 'Parmesan'), ('parmigiano', 'Parmesan'), ('pecorino', 'pecorino'),
+                ('grana padano', 'Grana Padano'), ('gruyère', 'Gruyère'), ('gruyere', 'Gruyère'), ('emmental', 'Emmental')]
+
+
+def rennet_cheeses(content):
+    """The animal-rennet cheeses on the cards, by name, in a fixed order (the caption names them, not a stock phrase)."""
+    text = ' '.join(x[0].lower() for r in content['recipes'] for x in r.get('base', []) + r.get('sauce', []))
+    out = []
+    for key, name in RENNET_NAMES:
+        if key in text and name not in out:
+            out.append(name)
+    return out
+
+
 def allergen_line(content):
     """The caption's allergen paragraph, written from the cards (never by hand)."""
     a = allergens(content)
@@ -140,7 +156,10 @@ def allergen_line(content):
         line += ' Contains gelatin, so not vegetarian.' if len(a['gelatin']) == n else \
             f" Gelatin in {which('gelatin')} (not vegetarian)."
     if 'rennet' in a:
-        line += f" Parmesan and pecorino are made with animal rennet (not vegetarian): {which('rennet')}."
+        names = rennet_cheeses(content)
+        verb = 'is' if len(names) == 1 else 'are'
+        line += f" {' and '.join([', '.join(names[:-1]), names[-1]] if len(names) > 1 else names)} {verb} made with " \
+                f"animal rennet (not vegetarian): {which('rennet')}."
     if 'alcohol' in a:
         line += f" Alcohol: {which('alcohol')}."
     if 'caffeine' in a:

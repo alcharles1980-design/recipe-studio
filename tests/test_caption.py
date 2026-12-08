@@ -160,3 +160,12 @@ def test_savoury_allergens():   # spaghetti post: pasta, hard cheese + rennet, f
     assert second in a['rennet'] and second in a['milk'] and second in a['pine nuts']
     line = caption.allergen_line(c)
     assert 'animal rennet (not vegetarian)' in line and 'fish (' in line and 'pine nuts (' in line
+
+
+def test_rennet_line_names_the_cheeses():   # omelette post: Gruyere / Emmental named, not a stock phrase
+    c = {'recipes': [{'name': 'Mushroom', 'short': 'Mushroom', 'base': [['Large eggs', '3', '3']], 'sauce': [['Gruyère, grated', '30 g', '⅓ cup']]},
+                     {'name': 'Ham', 'short': 'Ham', 'base': [['Large eggs', '3', '3']], 'sauce': [['Emmental, grated', '30 g', '⅓ cup']]},
+                     {'name': 'Plain', 'short': 'Plain', 'base': [['Large eggs', '3', '3']], 'sauce': []}]}
+    line = caption.allergen_line(c)
+    assert 'Gruyère and Emmental are made with animal rennet (not vegetarian): Mushroom, Ham.' in line
+    assert 'Parmesan' not in line

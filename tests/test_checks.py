@@ -131,6 +131,11 @@ def test_checker_warns(eid, fault, change, expect, tmp_path):
     ('Espresso, hot', '60 g', '¼ cup'),
     ('Vanilla bean, split', '1', '1'),
     ('Lime zest', 'to finish', 'to finish'),
+    # E158: a density key matches at the start of a word - 'salt' must not catch 'Unsalted butter'
+    ('Unsalted butter', '10 g', '2 tsp'),
+    ('Unsalted butter', '15 g', '1 tbsp'),
+    ('Fine salt', '1.5 g', '¼ tsp'),
+    ('Ground turmeric', '0.75 g', '¼ tsp'),
 ])
 def test_us_measures(name, uk, us):
     assert us_measures.us_measure(name, uk)[0] == us

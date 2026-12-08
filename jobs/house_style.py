@@ -79,17 +79,24 @@ def pasta_edit_prompt(pasta_look, garnish):
 
 # --- Serving form 4: a folded omelette on the gold-rim plate (Albert, D27, 8 Dec 2026 00:49 - the omelette post).
 # Same plate, background, angle and light as the desserts; savoury, so the camera line says "the food".
-OMELETTE = ('folded in half into a neat, plump half-moon, smooth and tender, pale golden-yellow with no browning, glossy '
-            'with butter, lying in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim; the '
-            'plate is otherwise empty')
+# Positive wording only (E: negations get drawn - "no browning" gave brown patches, v1 8 Dec 2026).
+OMELETTE_HALFMOON = ('one large round omelette folded once in half into a plump half-moon lying flat, with one long '
+                     'straight folded edge and one smoothly curved edge; its top is satiny, smooth and an even pale '
+                     'lemon-yellow all over, softly glossy with melted butter; it lies in the centre of a wide shallow '
+                     'ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it')
+OMELETTE_OVAL = ('a classic French omelette folded into a plump smooth oval with gently tapered, closed rounded ends and '
+                 'the seam underneath; its top is satiny, smooth and an even pale lemon-yellow all over, softly glossy '
+                 'with melted butter; it lies in the centre of a wide shallow ivory porcelain coupe plate with a thin '
+                 'gold rim, with clean ivory plate all around it')
+OMELETTE = OMELETTE_OVAL           # the model draws the French oval for either wording (v2, 8 Dec 2026); D27
 KEEP_OMELETTE = ('Keep everything else exactly the same: the same omelette shape, size, fold and colour, the same '
                  'gold-rimmed plate, the same cream background, lighting, shadows, framing and camera angle. '
                  'Hyper-realistic food photograph.')
 
 
-def omelette_master_prompt(omelette, filling, garnish, extra=''):
+def omelette_master_prompt(omelette, filling, garnish, extra='', form=None):
     """omelette: e.g. 'a classic French herb omelette, flecked with fine green herbs'; filling: what shows at the edge."""
-    return (f'{CAMERA_FOOD} A breakfast dish: {omelette}, {OMELETTE}. {filling} {PLATING} {garnish} {extra} '
+    return (f'{CAMERA_FOOD} A breakfast dish: {omelette}, {form or OMELETTE}. {filling} {PLATING} {garnish} {extra} '
             f'{FORMAT}').replace('  ', ' ')
 
 

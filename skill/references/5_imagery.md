@@ -40,7 +40,11 @@ For every card, write the photo plan from the recipe, never the other way round:
 - **Cover extra**: "The dessert is whole and untouched, with no spoon or cutlery anywhere in the frame."
 
 ## 5.5 Prompt lessons (add new ones as they are learned)
-- Say what you want; leave out what you don't. Negations backfire ("not crossed" gave crossed vanilla pods).
+- Say what you want; leave out what you don't. Negations backfire ("not crossed" gave crossed vanilla pods; "with no
+  browning" gave brown patches on every omelette - say "an even pale lemon-yellow all over" instead). Read every new
+  house-style phrase for "no", "not", "without" before the first job.
+- Omelettes: Z-Image draws the French rolled oval (one open end) for "folded in half into a half-moon" as well;
+  show each filling at that open end ("... show from the open end of the omelette").
 - No camera or lens hardware words (they put cameras in the picture).
 - "A spoonful of ..." adds a spoon: say "a small dollop ... on top".
 - Chopped nuts: "roughly chopped ... irregular green and pale-yellow shards with a little skin" (else peas).

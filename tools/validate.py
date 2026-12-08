@@ -264,7 +264,8 @@ def check(path):
             if x[1] == 'to finish' and re.search(r'cherr|olive|\bdates?\b|lychee|apricot|plum', x[0].lower()) \
                     and 'pitted' not in x[0].lower() and not re.search(r'stone|pitted', ' '.join(method + notes).lower()):
                 say('WARN', w, f"'{x[0]}' on top keeps its stone: say so in a tip (stone in) or pit it (E139)")
-        if not any(x[1] == 'to finish' for x in sauce) and not any('top' in t.lower() for t in notes):
+        # a last step that says what goes on top also names the garnish (omelette post: 'top with the last pinch of cheddar')
+        if not any(x[1] == 'to finish' for x in sauce) and not any('top' in t.lower() for t in notes + method[-1:]):
             say('WARN', w, 'no garnish: no "to finish" line and no tip says what goes on top')
         base2 = [(x[0], x[1]) for x in base]
         sauce2 = [(x[0], x[1]) for x in sauce]
@@ -340,7 +341,8 @@ def check(path):
                 + (f", gelatin {100 * gel / total:.2f}%" if gel else ''))
             if gel:
                 out['OK'][-1] += f", gelatin {100 * gel / total:.2f}%, sugar {100 * (sugar or 0) / total:.1f}%"
-        if serves and not any(re.search(rf'\b{serves}\b[^.]*?(mould|ramekin|glass|portion|serving|cup|bowl)', s) for s in method):
+        # one serving (an omelette): the dish itself is the portion, so there is nothing to divide
+        if serves and serves > 1 and not any(re.search(rf'\b{serves}\b[^.]*?(mould|ramekin|glass|portion|serving|cup|bowl)', s) for s in method):
             say('WARN', w, f'method never says {serves} (moulds/portions) to match "{c["serves"]}"')
     cores = {}
     for r in c['recipes']:

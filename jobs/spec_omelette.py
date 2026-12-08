@@ -14,42 +14,42 @@ H_GARNISH = 'a small pinch of finely chopped fresh chives on top.'
 COVER_EXTRA = 'The omelette is whole and untouched, with no fork, knife or cutlery anywhere in the frame.'
 
 FLAVOURS = [  # name, the omelette, what shows at the open edge, garnish
-    ('02_cheddar', 'a cheddar cheese omelette, plain pale golden-yellow',
+    ('02_cheddar', 'a cheddar cheese omelette, plain pale lemon-yellow',
      'Melted golden cheddar cheese oozes gently from the open edge of the fold.',
      'a small, light pile of finely grated cheddar cheese.'),
-    ('03_hamcheese', 'a ham and cheese omelette, plain pale golden-yellow',
-     'Small pieces of pink cooked ham and a little melted cheese show at the open edge of the fold.',
+    ('03_hamcheese', 'a ham and cheese omelette, plain pale lemon-yellow',
+     'Small pieces of pink cooked ham and a little melted cheese show from the open end of the omelette.',
      'one small sprig of fresh flat-leaf parsley.'),
-    ('04_mushroom', 'a mushroom and Gruyère omelette, plain pale golden-yellow',
-     'Golden sautéed sliced mushrooms and melted Gruyère cheese show at the open edge of the fold.',
+    ('04_mushroom', 'a mushroom and Gruyère omelette, plain pale lemon-yellow',
+     'Golden sautéed sliced mushrooms and melted Gruyère cheese show from the open end of the omelette.',
      'three golden sautéed mushroom slices and one small sprig of fresh thyme with tiny, round, soft green leaves.'),
-    ('05_spinach', 'a spinach and feta omelette, plain pale golden-yellow',
-     'Dark green wilted spinach and small white crumbs of feta cheese show at the open edge of the fold.',
+    ('05_spinach', 'a spinach and feta omelette, plain pale lemon-yellow',
+     'Dark green wilted spinach and small white crumbs of feta cheese show from the open end of the omelette.',
      'a small scatter of crumbled white feta cheese.'),
-    ('06_salmon', 'a smoked salmon and dill omelette, plain pale golden-yellow',
-     'Soft pink ribbons of smoked salmon and a little white cream cheese show at the open edge of the fold.',
+    ('06_salmon', 'a smoked salmon and dill omelette, plain pale lemon-yellow',
+     'Soft pink ribbons of smoked salmon and a little white cream cheese show from the open end of the omelette.',
      'one loose curl of pink smoked salmon and one small feathery sprig of fresh dill.'),
-    ('07_caprese', 'a tomato, mozzarella and basil omelette, plain pale golden-yellow',
-     'Halved red cherry tomatoes and soft melted white mozzarella show at the open edge of the fold.',
+    ('07_caprese', 'a tomato, mozzarella and basil omelette, plain pale lemon-yellow',
+     'Halved red cherry tomatoes and soft melted white mozzarella show from the open end of the omelette.',
      'one halved red cherry tomato and one small fresh basil leaf.'),
-    ('08_masala', 'an Indian masala omelette, pale golden-yellow, flecked all through with finely chopped red onion, '
+    ('08_masala', 'an Indian masala omelette, pale lemon-yellow, flecked all through with finely chopped red onion, '
      'tomato, green chilli and green coriander', '',
      'a few fresh coriander leaves and three thin round slices of green chilli.'),
-    ('09_chorizo', 'a chorizo and red pepper omelette, plain pale golden-yellow',
-     'Round slices of red-orange chorizo and soft strips of red pepper show at the open edge of the fold.',
+    ('09_chorizo', 'a chorizo and red pepper omelette, plain pale lemon-yellow',
+     'Round slices of red-orange chorizo and soft strips of red pepper show from the open end of the omelette.',
      'two thin, round, crisp slices of chorizo.'),
-    ('10_asparagus', "an asparagus and goat's cheese omelette, plain pale golden-yellow",
-     "Bright green asparagus tips and soft white goat's cheese show at the open edge of the fold.",
+    ('10_asparagus', "an asparagus and goat's cheese omelette, plain pale lemon-yellow",
+     "Bright green asparagus tips and soft white goat's cheese show from the open end of the omelette.",
      "two short, bright green asparagus tips lying side by side and a few small crumbs of white goat's cheese."),
-    ('11_denver', 'a Denver omelette, plain pale golden-yellow',
-     'Small diced pink ham, green and red pepper, onion and melted cheddar show at the open edge of the fold.',
+    ('11_denver', 'a Denver omelette, plain pale lemon-yellow',
+     'Small diced pink ham, green pepper, spring onion and melted cheddar show from the open end of the omelette.',
      'a small pinch of thinly sliced green spring onion.'),
-    ('12_bacon', 'a bacon and cheddar omelette, plain pale golden-yellow',
-     'Crisp pieces of bacon and melted golden cheddar show at the open edge of the fold.',
+    ('12_bacon', 'a bacon and cheddar omelette, plain pale lemon-yellow',
+     'Crisp pieces of bacon and melted golden cheddar show from the open end of the omelette.',
      'a small scatter of crisp crumbled bacon.'),
 ]
-CLEAN = ('Change only the omelette and its garnish: make it a plain omelette, smooth, even pale golden-yellow with no '
-         'herbs, flecks or filling, and nothing on top. Keep its shape, size and fold, and the plate, exactly as they are.')
+CLEAN = ('Change only the omelette and its garnish: make it a plain omelette, smooth, satiny and an even pale '
+         'lemon-yellow all over, with a bare, smooth top. Keep its shape, size and fold, and the plate, exactly as they are.')
 
 spec = {
     'masters': [{'name': f'01_herb_s{s}', 'prompt': omelette_master_prompt(HERB, H_FILL, H_GARNISH), 'w': CARD[0],

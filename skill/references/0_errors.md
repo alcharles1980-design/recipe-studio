@@ -49,7 +49,7 @@ It is how the skill learns: every review finding becomes a rule here, and where 
 
 Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - mousse: 4 rounds, first PASS in round 3; pannacotta: 10 rounds, first PASS in round 4; spaghetti: 4 rounds, first PASS in round 2.
 
-## Coverage: 130 errors; 64 caught by a script or tool (47 auto, 8 auto + look, 2 precheck, 7 tool); 43 only by looking; 23 working rules; 0 for the caption stage still to build.
+## Coverage: 131 errors; 65 caught by a script or tool (47 auto, 8 auto + look, 2 precheck, 8 tool); 43 only by looking; 23 working rules; 0 for the caption stage still to build.
 
 **Most frequent so far:** E61 The garnish reads as something else at 2x (24); E56 The tip cannot make the garnish in the photo (15); E113 Docs out of step with the card (12); E109 Posting steps say what, not how (8); E01 Garnish the image model cannot render (7); E10 Something on top is in no list line (7); E115 A question for Albert left unanswered in a report (7); E12 Two names for one ingredient on one card (7).
 
@@ -94,6 +94,7 @@ Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - m
 - [ ] **E32 Unknown ingredient converted silently** (auto). us_measures.py raises on an unknown ingredient; add its density from a cited chart (USDA, King Arthur).
 - [ ] **E130 A card with nothing to set it** (auto). Every card of a set dessert has gelatin in its list, or a set_note naming what sets it (dark chocolate, mascarpone, condensed milk + lemon); RULES 'needs_set' makes validate.py FAIL otherwise.
 - [ ] **E135 A US measure far from its gram amount** (auto). The spoon steps include 1¼ and 1¾ tsp. Pick UK amounts that convert within 10% (extracts by the spoon - 4 g = 1 tsp vanilla); validate.py WARNs on any US measure more than 10% off.
+- [ ] **E158 A density key matched inside another word** (tool). Density keys match at the start of a word; a new key is checked against every earlier content file (their US column must not change).
 
 ### Method and food safety (Section 4)
 - [ ] **E40 Hot caramel with no spitting warning** (auto). Every caramel step says "slowly whisk in ..." or a tip warns it spits.
@@ -272,7 +273,7 @@ Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - m
 | E68 | imagery | Dusting runs down the sides | A sifted pinch shows as a thick crust over the top and dots down the sides. | pannacotta r1#3, pannacotta r2#10, pannacotta r3#6, pannacotta r4#4 | MAJOR | look | 5_imagery.md 5.5 |
 | E69 | imagery | Tall garnish clipped on the closing slide | The thumbnail crop cuts off a tall garnish. | pannacotta r1#24, mousse r1#18 | MINOR | look | 6_content_file.md |
 | E70 | imagery | Photo source not recorded | Nobody can reproduce or retake a photo whose job, seed and prompt are unknown. | build, mousse r1#2 | MINOR | rule | 5_imagery.md 5.7 |
-| E75 | prompts | Negations backfire | "not crossed" gave crossed vanilla pods; "no specks" can add specks. | build | build | rule | 5_imagery.md 5.5 |
+| E75 | prompts | Negations backfire | "not crossed" gave crossed vanilla pods; "no specks" can add specks; omelette v1 (8 Dec 2026): "with no browning" gave brown patches on every master - the house-style phrase was written with a negation in spite of this rule. | build | build | rule | 5_imagery.md 5.5 |
 | E76 | prompts | Camera words put cameras in the picture | Lens or camera names in a prompt drew cameras on the table. | build | build | rule | 5_imagery.md 5.5 |
 | E77 | prompts | "Spoonful" adds a spoon | Covers must show no spoon (DECISIONS); "a spoonful of" drew one. | build | build | rule | 5_imagery.md 5.5 |
 | E78 | prompts | Chopped nuts come out as peas or candy | "chopped pistachios" gave peas, then glossy candy blocks. | build, pannacotta r3#9 | MINOR | rule | 5_imagery.md 5.5 |
@@ -344,3 +345,4 @@ Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - m
 | E155 | method | A step that moves food without saying where | Cacio e pepe step 3, "Tip in the spaghetti and 120 ml pasta water", named no pan, straight after a step about the pot of boiling water. | spaghetti r3#3, spaghetti r4#3 | MINOR | look | 4_method.md 4.3 |
 | E156 | process | Follow-up rows read as new findings | errors.py ingest read every severity row in a review, including the follow-up table of the previous round's findings, so round 2 asked for 36 classifications instead of 4 (the counting parser already stopped at the table). | build | build | tool: `the findings table only` / test `test_ingest_reads_the_findings_table_only` | 7_review.md 7.2a |
 | E157 | method | A doneness cue reduced to "it" | Shortened to fit the method box, aglio e olio's toss ended "until it clings" - an unclear pronoun in place of the visible cue the other cards use ("until glossy"). | spaghetti r4#4 | MINOR | look | 4_method.md 4.1 |
+| E158 | quantities | A density key matched inside another word | us_measures matched density keys anywhere in the name, so "salt" caught "Unsalted butter": 10 g of butter came out as 1 tbsp + ¾ tsp (salt's density) instead of 2 tsp. Found on the omelette cards before any review. | build | build | tool: `density keys match at a word start` / test `test_us_measures` | 3_quantities.md 3.1 |

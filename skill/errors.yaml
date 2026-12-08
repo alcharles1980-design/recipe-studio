@@ -574,7 +574,8 @@
 - id: E75
   stage: prompts
   title: Negations backfire
-  what: '"not crossed" gave crossed vanilla pods; "no specks" can add specks.'
+  what: '"not crossed" gave crossed vanilla pods; "no specks" can add specks; omelette v1 (8 Dec 2026): "with no browning"
+    gave brown patches on every master - the house-style phrase was written with a negation in spite of this rule.'
   prevent: Say only what you want; leave out what you don't.
   check: process
   seen: [build]
@@ -1282,3 +1283,15 @@
   check: review
   seen: [spaghetti r4#4]
   ref: 4_method.md 4.1
+- id: E158
+  stage: quantities
+  title: A density key matched inside another word
+  what: 'us_measures matched density keys anywhere in the name, so "salt" caught "Unsalted butter": 10 g of butter came
+    out as 1 tbsp + ¾ tsp (salt''s density) instead of 2 tsp. Found on the omelette cards before any review.'
+  prevent: Density keys match at the start of a word; a new key is checked against every earlier content file (their US
+    column must not change).
+  check: tool
+  rule: density keys match at a word start
+  test: test_us_measures
+  seen: [build]
+  ref: 3_quantities.md 3.1
