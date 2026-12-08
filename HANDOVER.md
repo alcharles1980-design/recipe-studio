@@ -23,7 +23,7 @@ Albert works from an Android phone, often by voice. Keep messages short, show co
 | First post | **Done: independent review PASS** (rounds 24 -> 15 -> 12 -> 10 -> 1 -> 0 findings; round 6 confirmed the round-5 fix, 0 findings). Accepted photo polish: coconut texture at 2-4x, matcha dust texture, bean size about a quarter of the top, card 01 shard flecks | `slides/pannacotta/`, `reviews/`, HF `recipe/posts/pannacotta/` |
 | Caption, hashtags, alt text | **Done** (see caption pack below) | `tools/caption.py`, `skill/references/8_caption.md` |
 | **Post 2: egg-free mousse, 10 flavours** | **DONE 7 Dec 2026: review r3 PASS, confirmation r4 PASS (0/0/4, all doc drift, fixed); delivered to Albert; on Hugging Face `recipe/posts/mousse/`.** Rounds 24 -> 11 -> 5 -> 4 findings. Open: Albert's call on the card 04 crumb look (2a question 6). Photos 9 GPU jobs, about $1.80, none above $0.63 | `content/mousse.json`, `content/mousse_caption.json`, `slides/mousse/`, `assets/mousse/`, `dishes/mousse.md`, `jobs/spec_mousse.py`, `reviews/mousse_2026-12-07*.md` |
-| **Post 3: 10 spaghetti sauces** | **Built 7 Dec 2026 (22:55 ET on)**: D23-D26 (pasta bowl, 10 sauces, pasteurised eggs, serves 4); cards 0 FAIL 0 WARN; photos 4 GPU jobs (about $0.90, none above $0.63); caption pack; precheck PASS; **independent review round 1 next**; cover s51 provisional (Albert to pick) | `content/spaghetti.json`, `content/spaghetti_caption.json`, `slides/spaghetti/`, `assets/spaghetti/`, `dishes/spaghetti.md`, `jobs/spec_spaghetti.py` |
+| **Post 3: 10 spaghetti sauces** | **Review r2 PASS (0/0/15) 8 Dec 2026**; r1 24->... 34 -> 15 findings; r2 text minors fixed -> confirmation round 3; photo looks that pass at phone size but not at 2x are with Albert (2a question 7). Photos 7 GPU jobs, about $1.40, none above $0.63 | `content/spaghetti.json`, `content/spaghetti_caption.json`, `slides/spaghetti/`, `assets/spaghetti/`, `dishes/spaghetti.md`, `jobs/spec_spaghetti.py`, `reviews/spaghetti_*` |
 | Skill (dish -> post) | **v0.7 (7 Dec evening): pre-flight + sections 0-9 + reference files 0-8; caption pack, delivery, review stop rule; account copy sent to Albert as a package** | `skill/SKILL.md`, `skill/references/`, `dishes/`, `skill/easy-recipes-post.skill` |
 | Error catalogue (D16) | **Done: 116 errors, all 122 review findings classified (panna cotta + mousse rounds 1-4); every 'auto' / 'tool' entry proven by a test** | `skill/errors.yaml`, `skill/references/0_errors.md`, `tools/errors.py` |
 | Hand-over for any agent (D17) | **Done** | `AGENTS.md`, `docs/WORKFLOW.md`, `docs/PROMPTS.md` (generated), `docs/LEARNINGS.md`, `docs/ALBERT_REQUESTS.md`, `review/prompts/` |
@@ -54,6 +54,10 @@ Albert works from an Android phone, often by voice. Keep messages short, show co
 6. **Mousse card 04 crumb look** (review r2 #2, E61/E115): the crumb layer on top reads as crushed cookie at phone
    size but as round pellets (sprinkles) at 2x. Four photo attempts (v4-v8; folded crumbs always came out as polka
    dots; slab-like crumbs on the last try). Accept it as it is, or swap the garnish? Asked 7 Dec 2026.
+7. **Spaghetti: the cover, and photo looks that pass at phone size but not at 2x** (reviews r1, r2): cover s51 is
+   provisional (s7 / s23 / s88 the others). At 2x: bolognese mince as glossy beads, cacio e pepe pepper as round dots and
+   rice-like pecorino (4 attempts each), aglio garlic as lacy discs, carbonara guanciale pile, puttanesca capers like
+   peas, marinara and arrabbiata tomato as cubes. Accept them, or retake any? Asked 8 Dec 2026.
 
 ## 3. Next steps, in order
 

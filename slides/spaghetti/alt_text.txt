@@ -1,5 +1,5 @@
 Pick 1 - cover (10 Spaghetti) (01_cover.png)
-Cover: 10 Spaghetti Sauces, easy, 15–30 min (bolognese 1¼ h). Spaghetti marinara with basil.
+Cover: 10 Spaghetti Sauces, easy, 20–30 min (bolognese 1¼ h). Spaghetti marinara with basil.
 
 Pick 2 - card 01 Spaghetti Marinara (02_marinara.png)
 Spaghetti marinara in a gold-rimmed bowl, topped with tomato sauce and a basil sprig. Recipe card.
@@ -20,7 +20,7 @@ Pick 7 - card 06 Spaghetti Alfredo (07_alfredo.png)
 Spaghetti alfredo in a creamy parmesan sauce, topped with chopped parsley. Recipe card.
 
 Pick 8 - card 07 Spaghetti Cacio e Pepe (08_cacio.png)
-Spaghetti cacio e pepe, peppery and creamy, topped with grated pecorino. Recipe card.
+Spaghetti cacio e pepe flecked with black pepper, topped with grated pecorino. Recipe card.
 
 Pick 9 - card 08 Spaghetti Basil Pesto (09_pesto.png)
 Spaghetti in green basil pesto, topped with toasted pine nuts and basil. Recipe card.

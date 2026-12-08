@@ -95,6 +95,7 @@ For every card, write the photo plan from the recipe, never the other way round:
 | a sandwich cookie with "two plain, smooth, flat dark chocolate wafers" (no brand pattern; v4 s3) | |
 | thin layer of coulis / caramel / purée / compote on top of a glass (mousse, 3 of 3 each) | |
 | pasta in a gold-edged bowl: a twirled nest, basil sprig, 4 red chilli rings, 3 whole olives, chopped parsley, thyme sprigs "with tiny, round, soft green leaves" (spaghetti) | "fresh thyme leaves" - rosemary-like needles; "crisp guanciale cubes" - pale cheese-like cubes (say "golden-brown fried ... browned edges") |
+| toasted pine nuts "small, slender and teardrop-shaped, lightly golden-brown on their edges" (spaghetti v5 s2) | "thin, crisp, golden-brown fried garlic chips" - big lacy discs like frico (v5); ragù "smooth, slow-cooked, meat broken down" - glossy beads again (v6); cacio pepper "finely ground grey-black ... soft dusting" - still round dots (v6); capers - green peas |
 | guanciale "crisp, golden-brown fried pieces with browned edges" (spaghetti v4) | minced beef in ragù - round pellets like beans (twice); cracked pepper - poppy-seed dots (twice); a simmered tomato sauce - raw diced tomato cubes (E145) |
 Add every new garnish tried to this table with its result.
 

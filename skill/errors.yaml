@@ -32,7 +32,8 @@
     size" (rice-like at 2x, accepted twice) - pick it only if that is acceptable. For anything new, test it with 3 seeds
     before writing the card around it.
   check: review
-  seen: [pannacotta r1#4, pannacotta r1#5, pannacotta r2#1, pannacotta r2#9, pannacotta r2#12, spaghetti r1#34]
+  seen: [pannacotta r1#4, pannacotta r1#5, pannacotta r2#1, pannacotta r2#9, pannacotta r2#12, spaghetti r1#34,
+    spaghetti r2#14]
   ref: 5_imagery.md 5.5
 - id: E02
   stage: concept
@@ -73,7 +74,8 @@
     line's amount ("Matcha 5 g" + "keep a pinch of the sauce's matcha back").
   check: auto+review
   rule: "no garnish: no"
-  seen: [pannacotta r1#1, pannacotta r1#3, pannacotta r1#4, pannacotta r1#19, pannacotta r3#5, pannacotta r1#6]
+  seen: [pannacotta r1#1, pannacotta r1#3, pannacotta r1#4, pannacotta r1#19, pannacotta r3#5, pannacotta r1#6,
+    spaghetti r2#5]
   ref: 2_ingredients.md 2.4
 - id: E11
   stage: ingredients
@@ -300,7 +302,8 @@
   prevent: 'Every liquid that must be hot says how ("steaming"), in the step where it is used ("both steaming").'
   check: auto+review
   rule: heating cue
-  seen: [pannacotta r1#13, pannacotta r2#4, pannacotta r3#3, mousse r1#8, mousse r2#9, spaghetti r1#15]
+  seen: [pannacotta r1#13, pannacotta r2#4, pannacotta r3#3, mousse r1#8, mousse r2#9, spaghetti r1#15,
+    spaghetti r2#6]
   ref: 4_method.md 4.1
 - id: E42
   stage: method
@@ -345,7 +348,7 @@
   prevent: When a garnish comes from a component, the step or tip says when to set it aside, BEFORE the component
     changes ("Before adding the cream, spoon a little caramel onto baking paper").
   check: review
-  seen: [pannacotta r1#6]
+  seen: [pannacotta r1#6, spaghetti r2#5]
   ref: 4_method.md 4.1
 - id: E47
   stage: method
@@ -433,7 +436,8 @@
     fixed, retake the photo instead. Never leave them disagreeing.
   check: review
   seen: [pannacotta r1#4, pannacotta r2#1, pannacotta r3#1, pannacotta r4#2, mousse r1#1, mousse r1#7, mousse r1#9,
-    mousse r1#14, mousse r1#17, mousse r2#2, mousse r2#3, spaghetti r1#4, spaghetti r1#6, spaghetti r1#14]
+    mousse r1#14, mousse r1#17, mousse r2#2, mousse r2#3, spaghetti r1#4, spaghetti r1#6, spaghetti r1#14,
+    spaghetti r2#9]
   ref: 4_method.md 4.4
 - id: E57
   stage: tips
@@ -483,7 +487,8 @@
   check: review
   seen: [pannacotta r1#2, pannacotta r1#5, pannacotta r2#6, pannacotta r2#9, pannacotta r3#4, pannacotta r3#6,
     pannacotta r3#9, pannacotta r4#2, pannacotta r4#5, mousse r1#1, mousse r2#2, spaghetti r1#1, spaghetti r1#2,
-    spaghetti r1#8, spaghetti r1#13, spaghetti r1#14, spaghetti r1#19, spaghetti r1#22]
+    spaghetti r1#8, spaghetti r1#13, spaghetti r1#14, spaghetti r1#19, spaghetti r1#22, spaghetti r2#1,
+    spaghetti r2#2, spaghetti r2#9, spaghetti r2#10, spaghetti r2#11]
   ref: 5_imagery.md 5.5
 - id: E62
   stage: imagery
@@ -502,7 +507,7 @@
   what: Beans a third of the top's width read as truffles or eggs.
   prevent: 'Give size against the top: "each only about one fifth of the width of the top".'
   check: review
-  seen: [pannacotta r2#6, pannacotta r3#7, pannacotta r4#6]
+  seen: [pannacotta r2#6, pannacotta r3#7, pannacotta r4#6, spaghetti r2#9]
   ref: 5_imagery.md 5.5
 - id: E64
   stage: imagery
@@ -518,7 +523,7 @@
   what: A heaped mound when the list gives a few grams a portion.
   prevent: '"a small scatter, about a teaspoon" / "a few"; compare with the listed amount per portion.'
   check: review
-  seen: [pannacotta r1#23, spaghetti r1#13, spaghetti r1#24]
+  seen: [pannacotta r1#23, spaghetti r1#13, spaghetti r1#24, spaghetti r2#10, spaghetti r2#11]
   ref: 5_imagery.md 5.3
 - id: E66
   stage: imagery
@@ -526,7 +531,7 @@
   what: Pale seed-like flecks on a caramel shard read as sesame or nut brittle.
   prevent: '"one clear, glassy amber caramel shard"; keep the caption''s allergen line exact (E100).'
   check: review
-  seen: [pannacotta r3#10, pannacotta r4#7, spaghetti r1#22]
+  seen: [pannacotta r3#10, pannacotta r4#7, spaghetti r1#22, spaghetti r2#9]
   ref: 5_imagery.md 5.6
 - id: E67
   stage: imagery
@@ -800,7 +805,7 @@
   prevent: Describe, don't claim; BANNED in tools/caption.py lists the words.
   check: auto
   rule: claim the post cannot back
-  seen: [build, spaghetti r1#21]
+  seen: [build, spaghetti r1#21, spaghetti r2#12]
   ref: 8_caption.md
 - id: E107
   stage: caption
@@ -857,7 +862,7 @@
     touched AND its neighbours on that card (a removed or merged line is the usual regression); give the diff to the
     confirmation reviewer. validate.py alone cannot see a dropped garnish line.
   check: process
-  seen: [pannacotta r3#5, mousse r2#4, mousse r2#5]
+  seen: [pannacotta r3#5, mousse r2#4, mousse r2#5, spaghetti r2#3]
   ref: 7_review.md
 - id: E112
   stage: review
@@ -875,7 +880,7 @@
   prevent: Every card change updates dishes/<dish>.md in the same commit; grep the references for the old word.
   check: process
   seen: [pannacotta r2#15, mousse r1#22, mousse r2#11, mousse r3#4, mousse r4#1, mousse r4#3, mousse r4#4,
-    spaghetti r1#33]
+    spaghetti r1#33, spaghetti r2#13, spaghetti r2#15]
   ref: 7_review.md
 
 - id: E114
@@ -898,7 +903,7 @@
   prevent: Every "ask Albert" or "accept with Albert" goes into HANDOVER "Open questions for Albert" the same day; his
     answer becomes a D-row and the question is closed.
   check: process
-  seen: [pannacotta r1#21, pannacotta r2#15, mousse r2#2]
+  seen: [pannacotta r1#21, pannacotta r2#15, mousse r2#2, spaghetti r2#1, spaghetti r2#2, spaghetti r2#15]
   ref: HANDOVER.md
 # -------------------------------------------------------------------------------------------------- process
 - id: E120
@@ -1020,7 +1025,7 @@
   prevent: 'Describe the mousse as "smooth and creamy against the glass like softly whipped cream, with a perfectly even
     colour"; check the sides of every glass at 2x for dots; strawberry seeds only if the card leaves them in.'
   check: review
-  seen: [build, mousse r1#1, mousse r1#2, mousse r2#3, spaghetti r1#2]
+  seen: [build, mousse r1#1, mousse r1#2, mousse r2#3, spaghetti r1#2, spaghetti r2#1]
   ref: 5_imagery.md 5.5
 - id: E133
   stage: imagery
@@ -1139,7 +1144,7 @@
   prevent: After each review, the update protocol's last step puts every new prevent rule into the reference file its
     `ref` names (in the same commit), and the reviewer checks it.
   check: review
-  seen: [mousse r3#5, spaghetti r1#34]
+  seen: [mousse r3#5, spaghetti r1#34, spaghetti r2#14]
   ref: 7_review.md
 - id: E144
   stage: process
@@ -1161,7 +1166,7 @@
   prevent: 'Describe the cooked state: "a soft, broken-down, simmered tomato sauce"; check at 2x that sauces look cooked
     (no raw cubes) and that flecks match the listed herbs.'
   check: review
-  seen: [spaghetti r1#5]
+  seen: [spaghetti r1#5, spaghetti r2#11]
   ref: 5_imagery.md 5.5
 - id: E146
   stage: method
@@ -1180,7 +1185,7 @@
   prevent: Write "litres" in full; validate.py WARNs on a number followed by a lone "l".
   check: auto
   rule: write 'litres'
-  seen: [spaghetti r1#11]
+  seen: [spaghetti r1#11, spaghetti r2#13]
   ref: 6_content_file.md
 - id: E148
   stage: method
@@ -1197,7 +1202,7 @@
   prevent: Give the US name once for UK-only names (chestnut / cremini mushrooms, courgette / zucchini, aubergine /
     eggplant, coriander / cilantro, double cream / heavy cream) - in the line or a tip.
   check: review
-  seen: [spaghetti r1#26]
+  seen: [spaghetti r1#26, spaghetti r2#8]
   ref: 2_ingredients.md
 - id: E150
   stage: ingredients
@@ -1207,3 +1212,31 @@
   check: review
   seen: [spaghetti r1#28]
   ref: 2_ingredients.md 2.2
+- id: E151
+  stage: method
+  title: A sauce that is never seasoned
+  what: The bolognese (45-minute ragù) and arrabbiata never said to salt the sauce; the only salt line was for the pasta
+    water, so a cook following the card serves a flat sauce.
+  prevent: Every savoury sauce says when to season it ("and a pinch of the salt") in a step or a tip, from the listed salt.
+  check: review
+  seen: [spaghetti r2#3]
+  ref: 4_method.md 4.3
+- id: E152
+  stage: method
+  title: An emulsion step with no heat or rescue cue
+  what: Cacio e pepe never said to add more pasta water if the cheese sauce tightens; aglio e olio took the pan off the
+    heat and never put it back, though the oil and water only emulsify while tossed over heat.
+  prevent: An emulsified pasta sauce gives its heat level for the toss and says to add pasta water as it tightens.
+  check: review
+  seen: [spaghetti r2#4, spaghetti r2#6]
+  ref: 4_method.md 4.3
+- id: E153
+  stage: method
+  title: A fat split between batches with no split given
+  what: '"Fry the mushrooms in the butter in 2 batches" - how much butter per batch, and when the first batch goes back,
+    was left to the cook.'
+  prevent: When a step works in batches, say how the fat is split ("half the butter each") and when the batches are
+    combined ("return the rest").
+  check: review
+  seen: [spaghetti r2#7]
+  ref: 4_method.md 4.3

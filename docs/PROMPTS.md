@@ -395,7 +395,7 @@ KEEP clause of this job:
 Keep everything else exactly the same: the same bowl, the same shape and size of the twirled spaghetti nest, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.
 ```
 
-**07_cacio.jpg** - job `spaghetti_v6`, image `edits/07_cacio_s3.png` - review r1 #2: fine grey pepper dusting, fluffy pecorino
+**07_cacio.jpg** - job `spaghetti_v6`, image `edits/07_cacio_s3.png` - review r1 #2: finer pepper dots than v3-v5 (still round at 2x), pecorino mound; reads right at phone size
 
 seed 3, edited from `00_clean_r`:
 

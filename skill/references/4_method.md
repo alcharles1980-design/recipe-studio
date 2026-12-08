@@ -64,6 +64,9 @@ bake with time + doneness cue, cool/chill), still 5 steps.
   waits - "chill, covered" (E142). Fruit coulis, compotes and purées (high-acid) are exempt.
 
 - Liquid into hot oil or caramel: "off the heat" or "(it spits)" in the step (E148).
+- Every savoury sauce says when to season it from the listed salt (E151). An emulsified pasta sauce gives its heat
+  for the toss and says to add pasta water as it tightens (E152). Batches: say how the fat is split and when they are
+  combined (E153).
 - The same action takes the same time on every card (sliced garlic from cold oil, low heat: 4–5 minutes) (E50).
 
 ## 4.4 Quick Tips (the panel on every card)
