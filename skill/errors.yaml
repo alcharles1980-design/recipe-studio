@@ -366,7 +366,7 @@
   prevent: Read each tip against the five steps before finishing a card.
   check: review
   seen: [pannacotta r1#12, pannacotta r2#2, spaghetti r1#18, spaghetti r1#25, omelette r1#17, omelette r2#2,
-    biryani r1#2, biryani r1#5, thaicurry r1#4, thaicurry r1#20]
+    biryani r1#2, biryani r1#5, thaicurry r1#4, thaicurry r1#20, thaicurry r3#2]
   ref: 4_method.md 4.4
 - id: E49
   stage: method
@@ -392,7 +392,7 @@
   what: '"Dome moulds" while every photo shows a flat-topped pudding shape; a cook buys the wrong moulds.'
   prevent: 'Describe moulds by size ("6 lightly oiled 120 ml (½ cup) moulds"), not shape; keep docs in step.'
   check: review
-  seen: [pannacotta r1#21, pannacotta r2#2, pannacotta r2#15, omelette r1#11]
+  seen: [pannacotta r1#21, pannacotta r2#2, pannacotta r2#15, omelette r1#11, thaicurry r3#4]
   ref: 4_method.md 4.2
 - id: E52
   stage: method
@@ -495,7 +495,7 @@
     pannacotta r3#9, pannacotta r4#2, pannacotta r4#5, mousse r1#1, mousse r2#2, spaghetti r1#1, spaghetti r1#2,
     spaghetti r1#8, spaghetti r1#13, spaghetti r1#14, spaghetti r1#19, spaghetti r1#22, spaghetti r2#1,
     spaghetti r2#2, spaghetti r2#9, spaghetti r2#10, spaghetti r2#11, spaghetti r3#5, biryani r1#23, thaicurry r1#3,
-    thaicurry r1#4, thaicurry r1#15, thaicurry r1#16, thaicurry r2#14, thaicurry r2#12]
+    thaicurry r1#4, thaicurry r1#15, thaicurry r1#16, thaicurry r2#14, thaicurry r2#12, thaicurry r3#3]
   ref: 5_imagery.md 5.5
 - id: E62
   stage: imagery
@@ -719,7 +719,7 @@
   check: auto+review
   rule: tagline repeats the word
   seen: [pannacotta r4#10, mousse r1#5, mousse r1#6, spaghetti r1#18, omelette r1#7, omelette r1#22, biryani r1#3,
-    biryani r1#16, biryani r1#20, biryani r1#26, biryani r2#4, thaicurry r1#5]
+    biryani r1#16, biryani r1#20, biryani r1#26, biryani r2#4, thaicurry r1#5, thaicurry r3#4]
   ref: 6_content_file.md
 - id: E96
   stage: copy
@@ -750,7 +750,8 @@
   check: auto
   rule: gelatin in the recipes but the caption
   test: test_allergen_line_is_built_from_the_cards
-  seen: [build, pannacotta r7#1, pannacotta r7#2, omelette r1#29, omelette r2#7, biryani r1#28, thaicurry r1#5]
+  seen: [build, pannacotta r7#1, pannacotta r7#2, omelette r1#29, omelette r2#7, biryani r1#28, thaicurry r1#5,
+    thaicurry r3#1]
   ref: 8_caption.md
 - id: E101
   stage: caption
@@ -891,7 +892,8 @@
   check: process
   seen: [pannacotta r2#15, mousse r1#22, mousse r2#11, mousse r3#4, mousse r4#1, mousse r4#3, mousse r4#4,
     spaghetti r1#33, spaghetti r2#13, spaghetti r2#15, spaghetti r3#6, spaghetti r4#5, omelette r1#23, omelette r2#5,
-    omelette r2#6, biryani r1#2, biryani r1#29, biryani r2#12, thaicurry r1#4, thaicurry r1#12, thaicurry r2#16]
+    omelette r2#6, biryani r1#2, biryani r1#29, biryani r2#12, thaicurry r1#4, thaicurry r1#12, thaicurry r2#16,
+    thaicurry r3#6]
   ref: 7_review.md
 
 - id: E114
@@ -1472,7 +1474,7 @@
   what: Thai curry r1 - the red beef card had two tips ending "so it stays tender" and no finish tip.
   prevent: The three tips cover success, ingredient and finish (rule 4.4); no two give the same reason.
   check: review
-  seen: [thaicurry r1#21, thaicurry r2#8, thaicurry r2#9]
+  seen: [thaicurry r1#21, thaicurry r2#8, thaicurry r2#9, thaicurry r3#5]
   ref: 4_method.md 4.4
 - id: E175
   stage: tips
@@ -1520,7 +1522,7 @@
   check: auto
   rule: "crispy fried shallots are often coated in wheat flour"
   test: test_crispy_shallots_gluten
-  seen: [thaicurry r2#1, thaicurry r2#17]
+  seen: [thaicurry r2#1, thaicurry r2#17, thaicurry r3#1]
   ref: 8_caption.md
 - id: E180
   stage: method

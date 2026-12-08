@@ -243,3 +243,9 @@ def test_crispy_shallots_gluten():   # E179, Thai curry r2#1: crispy fried shall
                      {'name': 'Red', 'short': 'Red', 'base': [['Pumpkin, in chunks', '600 g', '4 cups']], 'sauce': []}]}
     line = caption.allergen_line(c)
     assert 'gluten (Yellow)' in line and 'wheat flour' in line
+
+
+def test_stock_celery_note():   # E179, Thai curry r3#1: shop-bought stock usually contains celery
+    c = {'recipes': [{'name': 'Jungle', 'short': 'Jungle', 'base': [['Chicken stock', '500 g', '2 cups']], 'sauce': []},
+                     {'name': 'Red', 'short': 'Red', 'base': [['Pumpkin, in chunks', '600 g', '4 cups']], 'sauce': []}]}
+    assert 'stock often contains celery (Jungle)' in caption.allergen_line(c)

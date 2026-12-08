@@ -47,5 +47,6 @@ and duck: until no pink is left; prawns: pink and opaque. Rice: serve straight a
 
 ## Allergens
 Fish (fish sauce) on 10 cards; crustaceans (prawns 07, 08; many pastes contain shrimp paste - the caption says check);
-soy (10, 11); peanuts (03); gluten and egg (12, egg noodles). Massaman and panang pastes can contain peanuts (the caption says check the label for panang).
-Cooked rice: the caption carries the leftover-rice line (chill within 1 hour, reheat once until steaming hot).
+soy (10, 11); peanuts (03); gluten and egg (12, egg noodles); gluten possible in shop-bought crispy fried shallots (05);
+celery possible in shop-bought chicken stock (09, 12). The caption also says panang and massaman pastes often contain
+peanuts. Cooked rice: the caption carries the leftover-rice line (chill within 1 hour, reheat once until steaming hot).

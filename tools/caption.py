@@ -61,7 +61,7 @@ ALLERGEN_RULES = [
     # Thai curry post (8 Dec 2026): fish sauce; soy sauce is usually wheat-brewed; tofu; pastes often hold shrimp paste
     ('fish sauce', ['fish']), ('soy sauce', ['soy_sauce', 'gluten']), ('tofu', ['soy_plain']),
     ('curry paste', ['curry_paste']), ('panang', ['panang']), ('massaman curry paste', ['massaman_paste']),
-    ('white fish', ['fish']), ('fish fillet', ['fish']), ('crispy fried onions', ['gluten', 'gluten_onions']), ('fried shallots', ['gluten', 'gluten_shallots']), ('spice mix', ['spice_mix']),
+    ('white fish', ['fish']), ('fish fillet', ['fish']), ('crispy fried onions', ['gluten', 'gluten_onions']), ('fried shallots', ['gluten', 'gluten_shallots']), (' stock', ['celery_stock']), ('spice mix', ['spice_mix']),
     ('anchov', ['fish']), ('tuna', ['fish']), ('salmon', ['fish']), ('cod ', ['fish']),
     ('prawn', ['crustaceans']), ('shrimp', ['crustaceans']), ('crab', ['crustaceans']),
     ('clam', ['molluscs']), ('mussel', ['molluscs']), ('squid', ['molluscs']),
@@ -181,6 +181,8 @@ def allergen_line(content):
                 f"animal rennet (not vegetarian): {which('rennet')}."
     if 'gluten_onions' in a and a['gluten_onions'] == a.get('gluten'):   # biryani r1#28: name the gluten source
         line += ' The gluten is in shop-bought crispy fried onions: check their label if you avoid gluten.'
+    if 'celery_stock' in a:   # Thai curry r3#1: shop-bought stock usually contains celery (UK 14)
+        line += f" Shop-bought stock often contains celery ({', '.join(dict.fromkeys(a['celery_stock']))}): check the label."
     if 'gluten_shallots' in a:   # Thai curry r2#1: shop-bought crispy shallots are often coated in wheat flour
         line += ' Shop-bought crispy fried shallots are often coated in wheat flour: check their label.'
     if 'panang' in a or 'massaman_paste' in a:   # r2#17: both pastes often contain peanuts
