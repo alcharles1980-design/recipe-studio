@@ -31,6 +31,10 @@ Review images for each step are in `docs/review/`.
 | D24 | 7 Dec 2026 22:55 | **Spaghetti sauces**: Marinara, Bolognese, Arrabbiata, Puttanesca, Carbonara, Alfredo, Cacio e Pepe, Basil Pesto, Aglio e Olio, Creamy Mushroom | Card 01 = Marinara |
 | D25 | 7 Dec 2026 22:55 | **Carbonara with pasteurised eggs** (classic method, the hot pasta sets the sauce) | Raw-egg rule E58 |
 | D26 | 7 Dec 2026 22:55 | **Spaghetti recipes serve 4** (400 g dry spaghetti) | Desserts stay at 6 |
+| D27 | 8 Dec 2026 00:49 | **Omelette post: folded French-style on the gold-rim plate**, a little filling showing at the edge, small garnish on top; same background, angle and light | Answers HANDOVER open question 1 for omelettes |
+| D28 | 8 Dec 2026 00:49 | **12 omelettes** (Albert: "make it 12 variations"): French Herb, Cheddar, Ham & Cheese, Mushroom & Gruyère, Spinach & Feta, Smoked Salmon & Dill, Tomato, Mozzarella & Basil, Masala, Chorizo & Pepper, Asparagus & Goat's Cheese, Denver, Bacon & Cheddar | First post with 12 cards (14 slides); the 10-per-post default does not bind |
+| D29 | 8 Dec 2026 00:49 | **Eggs just set** - soft but cooked, safe with ordinary eggs | Raw-egg rule E58 |
+| D30 | 8 Dec 2026 00:49 | **Spelling "Omelette"** (UK, house style); one 3-egg omelette per card, serves 1 | Albert wrote "omelets"; asked, chose UK |
 
 ## Defaults chosen by Claude, not yet confirmed by Albert
 

@@ -242,8 +242,12 @@ def cover(c, photo, bg):
 
 def closing(c, th, bg):
     cl = c['closing']
+    n = len(c['recipes'])                 # 10 cards: 2 rows of 5 (unchanged); 11-12 cards: 2 rows of 6 (omelette post, D28)
+    cols = 5 if n <= 10 else -(-n // 2)
+    gap = 18 if cols == 5 else 14
+    tw = 178 if cols == 5 else (964 - (cols - 1) * gap) // cols
     tiles = ''.join(
-        f"""<div style="width:178px;text-align:center"><div style="width:178px;height:178px;border-radius:16px;
+        f"""<div style="width:{tw}px;text-align:center"><div style="width:{tw}px;height:{tw}px;border-radius:16px;
         background:url('{th[r['n']].as_uri()}') center/cover"></div>
         <div class="num" style="font-size:{px(22, 'num')};margin-top:10px">{esc(r['n'])}</div>
         <div class="fit1" style="font-size:{px(19, 'body')};line-height:23px;white-space:nowrap">{esc(r['short'])}</div></div>"""
@@ -253,7 +257,7 @@ def closing(c, th, bg):
     return f"""
 <div class="abs kicker fit1" style="top:66px">{esc(c['series'])}</div>
 <div class="abs script fit1" style="top:118px;font-size:{px(58, 'script')};line-height:76px">{esc(cl['heading'])}</div>
-<div style="position:absolute;left:58px;top:250px;width:964px;display:flex;flex-wrap:wrap;gap:34px 18px">{tiles}</div>
+<div style="position:absolute;left:58px;top:250px;width:964px;display:flex;flex-wrap:wrap;gap:34px {gap}px">{tiles}</div>
 <div class="abs" style="top:860px;display:flex;justify-content:center"><div style="width:90px;height:1px;background:{BRAND['ink']};opacity:.55"></div></div>
 <div class="abs" style="top:930px;display:flex;justify-content:center;align-items:center;gap:22px">{bookmark}
   <span class="title" style="font-size:{px(44, 'display')}">{esc(cl['save'])}</span></div>

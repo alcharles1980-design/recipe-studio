@@ -475,6 +475,15 @@ Change only the mousse and its top: make the mousse a plain, airy, uniform ivory
 Then retouch it (`tools/retouch.py`, spots logged in assets/<dish>/RETOUCH.json) until
 `python tools/photo_check.py base` says BASE PASS (catalogue E62).
 
+### Clean-base prompt for omelette (`jobs/spec_omelette.py`: turns the master into a plain base)
+
+```
+Change only the omelette and its garnish: make it a plain omelette, smooth, even pale golden-yellow with no herbs, flecks or filling, and nothing on top. Keep its shape, size and fold, and the plate, exactly as they are.
+```
+
+Then retouch it (`tools/retouch.py`, spots logged in assets/<dish>/RETOUCH.json) until
+`python tools/photo_check.py base` says BASE PASS (catalogue E62).
+
 ### Clean-base prompt for pannacotta (`jobs/spec_pannacotta.py`: turns the master into a plain base)
 
 ```

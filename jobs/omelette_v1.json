@@ -1,0 +1,55 @@
+{
+ "masters": [
+  {
+   "name": "01_herb_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A breakfast dish: a classic French herb omelette, flecked all through with fine chopped green herbs, folded in half into a neat, plump half-moon, smooth and tender, pale golden-yellow with no browning, glossy with butter, lying in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim; the plate is otherwise empty. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: a small pinch of finely chopped fresh chives on top. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "01_herb_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A breakfast dish: a classic French herb omelette, flecked all through with fine chopped green herbs, folded in half into a neat, plump half-moon, smooth and tender, pale golden-yellow with no browning, glossy with butter, lying in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim; the plate is otherwise empty. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: a small pinch of finely chopped fresh chives on top. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "01_herb_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A breakfast dish: a classic French herb omelette, flecked all through with fine chopped green herbs, folded in half into a neat, plump half-moon, smooth and tender, pale golden-yellow with no browning, glossy with butter, lying in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim; the plate is otherwise empty. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: a small pinch of finely chopped fresh chives on top. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  }
+ ],
+ "covers": [
+  {
+   "name": "cover_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A breakfast dish: a classic French herb omelette, flecked all through with fine chopped green herbs, folded in half into a neat, plump half-moon, smooth and tender, pale golden-yellow with no browning, glossy with butter, lying in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim; the plate is otherwise empty. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: a small pinch of finely chopped fresh chives on top. The omelette is whole and untouched, with no fork, knife or cutlery anywhere in the frame. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1440,
+   "h": 1152,
+   "seed": 7
+  },
+  {
+   "name": "cover_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A breakfast dish: a classic French herb omelette, flecked all through with fine chopped green herbs, folded in half into a neat, plump half-moon, smooth and tender, pale golden-yellow with no browning, glossy with butter, lying in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim; the plate is otherwise empty. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: a small pinch of finely chopped fresh chives on top. The omelette is whole and untouched, with no fork, knife or cutlery anywhere in the frame. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1440,
+   "h": 1152,
+   "seed": 23
+  },
+  {
+   "name": "cover_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A breakfast dish: a classic French herb omelette, flecked all through with fine chopped green herbs, folded in half into a neat, plump half-moon, smooth and tender, pale golden-yellow with no browning, glossy with butter, lying in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim; the plate is otherwise empty. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: a small pinch of finely chopped fresh chives on top. The omelette is whole and untouched, with no fork, knife or cutlery anywhere in the frame. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1440,
+   "h": 1152,
+   "seed": 51
+  },
+  {
+   "name": "cover_s88",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A breakfast dish: a classic French herb omelette, flecked all through with fine chopped green herbs, folded in half into a neat, plump half-moon, smooth and tender, pale golden-yellow with no browning, glossy with butter, lying in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim; the plate is otherwise empty. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: a small pinch of finely chopped fresh chives on top. The omelette is whole and untouched, with no fork, knife or cutlery anywhere in the frame. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1440,
+   "h": 1152,
+   "seed": 88
+  }
+ ]
+}

@@ -54,6 +54,9 @@ CATCHES = [
                                           c['recipes'][0]['notes'].__setitem__(1, 'Snap the shards once set.')), 'caramel'),
     ('E17', 'seven base lines', lambda c: c['recipes'][0]['base'].append(['Salt', '1 g', '¼ tsp']), 'max 6'),
     ('E03', 'no ratio rules for the dish', lambda c: c.__setitem__('dish', 'Tiramisu'), 'no ratio rules'),
+    ('E58', 'an egg dish cooked only "until set"',
+     lambda c: (c['recipes'][0]['base'].append(['Large eggs', '3', '3']),
+                c['recipes'][0]['method'].__setitem__(3, 'Cook the eggs until set.')), 'raw egg'),
     ('E58', 'raw egg', lambda c: (c['recipes'][0]['base'].__setitem__(3, ['Egg yolks (large)', '2', '2']),
                                   c['recipes'][0]['method'].__setitem__(2, 'Off the heat, whisk in the egg yolks and gelatin until dissolved. Strain.')), 'raw egg'),
     ('E130', 'a mousse card with nothing to set it', lambda c: (c.__setitem__('dish', 'Mousse'),
@@ -221,3 +224,17 @@ def test_render_warning_fails_unless_accepted():   # E154
     w = ['render: 08_cacio | shrunk box text x1: Method']
     assert unaccepted(w, []) == w
     assert unaccepted(w, [{'match': '08_cacio | shrunk', 'why': 'test'}]) == []
+
+
+def test_no_liquid_egg_counts_as_cooked():   # E58 / D29: the visible doneness cue for omelettes
+    import json, subprocess, tempfile
+    c = json.loads((ROOT / 'content' / 'pannacotta.json').read_text())
+    c['recipes'][0]['base'].append(['Large eggs', '3', '3'])
+    c['recipes'][0]['method'][3] = 'Cook the eggs until just set, with no liquid egg left.'
+    with tempfile.NamedTemporaryFile('w', suffix='.json', dir=ROOT / 'content', delete=False) as f:
+        json.dump(c, f, ensure_ascii=False)
+    try:
+        out = subprocess.run([sys.executable, str(ROOT / 'tools' / 'validate.py'), f.name], capture_output=True, text=True).stdout
+    finally:
+        Path(f.name).unlink()
+    assert 'raw egg' not in out

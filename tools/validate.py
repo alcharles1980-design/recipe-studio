@@ -26,6 +26,9 @@ RULES = {  # per dish: dishes/<dish>.md explains each range
     # pasta water salt 0.25-0.6% of 3-4 l (cacio e pepe and carbonara use less: salty cheese and pork)
     'spaghetti': {'portion_g': (20, 300), 'sugar_pct': (0.0, 3.0), 'pasta_g_per_serving': (90, 110),
                   'salt_g': (8, 25)},
+    # omelettes (D27-D30, dishes/omelette.md): one omelette per card; eggs 2-3 a person; the base list is the egg mix
+    # (eggs, butter, salt, herbs), so its grams are small; the filling is in the second list
+    'omelette': {'portion_g': (5, 400), 'eggs_per_serving': (2, 3)},
 }
 # UK / US / cook's synonyms: one card must use one name (round 3)
 SYNONYMS = [('vanilla bean', 'vanilla pod'), ('heavy cream', 'double cream'), ('icing sugar', 'powdered sugar'),
@@ -232,6 +235,8 @@ def check(path):
         if egg_lines and not all('pasteuri' in n.lower() for n in egg_lines):
             cooked = any(re.search(r'egg|yolk|custard', st.lower()) and any(int(t) >= 70 for t in re.findall(r'(\d{2,3})\s*°C', st))
                          for st in method)
+            # omelettes and scrambles: the visible doneness cue for 71 °C / 160 °F (Egg Safety Center; D29)
+            cooked = cooked or any(re.search(r'no (visible )?liquid egg', st.lower()) for st in method)
             if not cooked:
                 say('FAIL', w, "raw egg: say 'pasteurised' in the line, or cook the egg mixture to 70 °C (158 °F) in a step")
         # catalogue E59: alcohol - an alcohol-free swap in a tip, and a caption note (E100)
@@ -321,6 +326,11 @@ def check(path):
                     say('FAIL', w, 'no weighed pasta line (e.g. "Spaghetti 400 g")')
                 elif not lo <= pasta / serves <= hi:
                     say('WARN', w, f'pasta {pasta / serves:.0f} g a person (range {lo}-{hi} g)')
+            if rules.get('eggs_per_serving') and serves:
+                eggs = sum(int(q) for n, q in base2 + sauce2 if re.search(r'\beggs?\b', n.lower()) and q.strip().isdigit())
+                lo, hi = rules['eggs_per_serving']
+                if not lo <= eggs / serves <= hi:
+                    say('WARN', w, f'{eggs / serves:g} eggs a person (range {lo}-{hi})')
             if rules.get('salt_g'):
                 salt = next((grams(q) for n, q in base2 + sauce2 if 'salt' in n.lower() and 'flaky' not in n.lower()), None)
                 lo, hi = rules['salt_g']

@@ -75,3 +75,24 @@ def pasta_master_prompt(pasta, garnish, extra=''):
 def pasta_edit_prompt(pasta_look, garnish):
     return (f'Change only the sauce on the spaghetti and the garnish. The spaghetti becomes {pasta_look}. '
             f'Replace everything on top with {garnish}').replace('  ', ' ')
+
+
+# --- Serving form 4: a folded omelette on the gold-rim plate (Albert, D27, 8 Dec 2026 00:49 - the omelette post).
+# Same plate, background, angle and light as the desserts; savoury, so the camera line says "the food".
+OMELETTE = ('folded in half into a neat, plump half-moon, smooth and tender, pale golden-yellow with no browning, glossy '
+            'with butter, lying in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim; the '
+            'plate is otherwise empty')
+KEEP_OMELETTE = ('Keep everything else exactly the same: the same omelette shape, size, fold and colour, the same '
+                 'gold-rimmed plate, the same cream background, lighting, shadows, framing and camera angle. '
+                 'Hyper-realistic food photograph.')
+
+
+def omelette_master_prompt(omelette, filling, garnish, extra=''):
+    """omelette: e.g. 'a classic French herb omelette, flecked with fine green herbs'; filling: what shows at the edge."""
+    return (f'{CAMERA_FOOD} A breakfast dish: {omelette}, {OMELETTE}. {filling} {PLATING} {garnish} {extra} '
+            f'{FORMAT}').replace('  ', ' ')
+
+
+def omelette_edit_prompt(omelette_look, filling, garnish):
+    return (f'Change only the omelette\'s filling, its colour flecks and its garnish. The omelette becomes {omelette_look}. '
+            f'{filling} Replace everything on top with {garnish}').replace('  ', ' ')

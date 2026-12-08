@@ -1,0 +1,79 @@
+"""Spec for the omelette post (D27-D30): 12 folded omelettes on the gold-rim plate, eggs just set.
+
+Modes as in spec_spaghetti.py: OUT.json --masters-only | --clean-only --from NAME | --from-image NAME [--only 02,03]
+[--seeds 1,2,3] (seed 0 is avoided, E131). Every garnish here is new to the render list: 3 seeds each.
+"""
+import json
+import sys
+from house_style import CARD, COVER, KEEP_OMELETTE, omelette_edit_prompt, omelette_master_prompt
+
+HERB = 'a classic French herb omelette, flecked all through with fine chopped green herbs'
+H_FILL = ''
+H_GARNISH = 'a small pinch of finely chopped fresh chives on top.'
+# House rule (Albert, 7 Dec 2026): covers show the whole dish - no fork, knife or bite taken.
+COVER_EXTRA = 'The omelette is whole and untouched, with no fork, knife or cutlery anywhere in the frame.'
+
+FLAVOURS = [  # name, the omelette, what shows at the open edge, garnish
+    ('02_cheddar', 'a cheddar cheese omelette, plain pale golden-yellow',
+     'Melted golden cheddar cheese oozes gently from the open edge of the fold.',
+     'a small, light pile of finely grated cheddar cheese.'),
+    ('03_hamcheese', 'a ham and cheese omelette, plain pale golden-yellow',
+     'Small pieces of pink cooked ham and a little melted cheese show at the open edge of the fold.',
+     'one small sprig of fresh flat-leaf parsley.'),
+    ('04_mushroom', 'a mushroom and Gruyère omelette, plain pale golden-yellow',
+     'Golden sautéed sliced mushrooms and melted Gruyère cheese show at the open edge of the fold.',
+     'three golden sautéed mushroom slices and one small sprig of fresh thyme with tiny, round, soft green leaves.'),
+    ('05_spinach', 'a spinach and feta omelette, plain pale golden-yellow',
+     'Dark green wilted spinach and small white crumbs of feta cheese show at the open edge of the fold.',
+     'a small scatter of crumbled white feta cheese.'),
+    ('06_salmon', 'a smoked salmon and dill omelette, plain pale golden-yellow',
+     'Soft pink ribbons of smoked salmon and a little white cream cheese show at the open edge of the fold.',
+     'one loose curl of pink smoked salmon and one small feathery sprig of fresh dill.'),
+    ('07_caprese', 'a tomato, mozzarella and basil omelette, plain pale golden-yellow',
+     'Halved red cherry tomatoes and soft melted white mozzarella show at the open edge of the fold.',
+     'one halved red cherry tomato and one small fresh basil leaf.'),
+    ('08_masala', 'an Indian masala omelette, pale golden-yellow, flecked all through with finely chopped red onion, '
+     'tomato, green chilli and green coriander', '',
+     'a few fresh coriander leaves and three thin round slices of green chilli.'),
+    ('09_chorizo', 'a chorizo and red pepper omelette, plain pale golden-yellow',
+     'Round slices of red-orange chorizo and soft strips of red pepper show at the open edge of the fold.',
+     'two thin, round, crisp slices of chorizo.'),
+    ('10_asparagus', "an asparagus and goat's cheese omelette, plain pale golden-yellow",
+     "Bright green asparagus tips and soft white goat's cheese show at the open edge of the fold.",
+     "two short, bright green asparagus tips lying side by side and a few small crumbs of white goat's cheese."),
+    ('11_denver', 'a Denver omelette, plain pale golden-yellow',
+     'Small diced pink ham, green and red pepper, onion and melted cheddar show at the open edge of the fold.',
+     'a small pinch of thinly sliced green spring onion.'),
+    ('12_bacon', 'a bacon and cheddar omelette, plain pale golden-yellow',
+     'Crisp pieces of bacon and melted golden cheddar show at the open edge of the fold.',
+     'a small scatter of crisp crumbled bacon.'),
+]
+CLEAN = ('Change only the omelette and its garnish: make it a plain omelette, smooth, even pale golden-yellow with no '
+         'herbs, flecks or filling, and nothing on top. Keep its shape, size and fold, and the plate, exactly as they are.')
+
+spec = {
+    'masters': [{'name': f'01_herb_s{s}', 'prompt': omelette_master_prompt(HERB, H_FILL, H_GARNISH), 'w': CARD[0],
+                 'h': CARD[1], 'seed': s} for s in (7, 23, 51)],
+    'covers': [{'name': f'cover_s{s}', 'prompt': omelette_master_prompt(HERB, H_FILL, H_GARNISH, COVER_EXTRA),
+                'w': COVER[0], 'h': COVER[1], 'seed': s} for s in (7, 23, 51, 88)],
+    'edits': {'from': '01_herb_s7', 'keep': KEEP_OMELETTE,
+              'items': [{'name': n, 'prompt': omelette_edit_prompt(o, f, g)} for n, o, f, g in FLAVOURS]},
+}
+
+if __name__ == '__main__':
+    master = sys.argv[sys.argv.index('--from') + 1] if '--from' in sys.argv else spec['edits']['from']
+    only = sys.argv[sys.argv.index('--only') + 1].split(',') if '--only' in sys.argv else None
+    seeds = [int(x) for x in sys.argv[sys.argv.index('--seeds') + 1].split(',')] if '--seeds' in sys.argv else [0]
+    if '--masters-only' in sys.argv:
+        spec = {k: spec[k] for k in ('masters', 'covers')}
+    elif '--clean-only' in sys.argv:
+        spec = {'edits': {'from': master, 'keep': KEEP_OMELETTE,
+                          'items': [{'name': f'00_clean_s{sd}', 'prompt': CLEAN, 'seed': sd} for sd in (0, 1)]}}
+    elif '--from-image' in sys.argv:
+        name = sys.argv[sys.argv.index('--from-image') + 1]
+        spec = {'edits': {'from': name, 'keep': KEEP_OMELETTE,
+                          'items': [dict(it, name=f"{it['name']}_s{sd}", seed=sd) for it in spec['edits']['items']
+                                    if not only or it['name'][:2] in only for sd in seeds]}}
+    json.dump(spec, open(sys.argv[1], 'w'), indent=1)
+    eds = spec.get('edits', {}).get('items', [])
+    print('masters', len(spec.get('masters', [])), 'covers', len(spec.get('covers', [])), 'edits', len(eds))

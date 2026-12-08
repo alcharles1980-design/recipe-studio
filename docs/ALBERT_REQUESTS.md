@@ -51,3 +51,5 @@ what he is aiming for. Add each new request at the end.
 23. 20:22 ET: "Cover s23" - the mousse cover (assets/mousse/SOURCES.md).
 24. 22:55 ET: "Okay, let's work on the next one, spaghetti sauces." Answers: a shallow pasta bowl; the 10 proposed sauces;
     pasteurised eggs for carbonara; serves 4 (D23-D26).
+25. 00:49 ET (8 Dec): "Okay, let's do the next one as omelets." Answers: folded on the plate; "Add 2 and 3 make it 12
+    variations" (the 10 proposed plus Denver and Bacon & Cheddar); just set; "Omelette" (D27-D30).
