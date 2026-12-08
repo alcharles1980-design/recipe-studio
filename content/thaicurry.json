@@ -1,0 +1,922 @@
+{
+  "dish": "Thai Curry",
+  "series": "12 Thai Curries",
+  "serves": "Serves 4",
+  "photos": "assets/thaicurry",
+  "cover": {
+    "photo": "cover.jpg",
+    "number": "12",
+    "title": "Thai Curries",
+    "script": "Made Easy",
+    "subtitle": "Green chicken to khao soi, with shop-bought paste.",
+    "label": "Recipe Cards",
+    "meta": [
+      {
+        "icon": "hat",
+        "main": "Easy",
+        "sub": "Home recipes"
+      },
+      {
+        "icon": "clock",
+        "main": "25 min–1½ h",
+        "sub": "Massaman longest"
+      },
+      {
+        "icon": "cards",
+        "main": "12 Recipes",
+        "sub": "Full recipe cards"
+      }
+    ],
+    "swipe": "Swipe for the full recipe cards"
+  },
+  "recipes": [
+    {
+      "n": "01",
+      "photo": "01_greenchicken.jpg",
+      "title": [
+        "Green Chicken",
+        "Curry"
+      ],
+      "short": "Green Chicken",
+      "tagline": "The classic: creamy, fragrant and gently hot.",
+      "base": [
+        [
+          "Chicken thigh chunks",
+          "500 g",
+          "1 lb 2 oz"
+        ],
+        [
+          "Thai green curry paste",
+          "60 g",
+          "¼ cup"
+        ],
+        [
+          "Coconut milk (full-fat)",
+          "400 g",
+          "1⅔ cups"
+        ],
+        [
+          "Fish sauce",
+          "30 g",
+          "1 tbsp + 2 tsp"
+        ],
+        [
+          "Soft light brown sugar",
+          "9 g",
+          "2 tsp"
+        ],
+        [
+          "Green beans, halved",
+          "150 g",
+          "1⅓ cups"
+        ]
+      ],
+      "sauce": [
+        [
+          "Jasmine rice",
+          "300 g",
+          "1⅔ cups"
+        ],
+        [
+          "Vegetable oil",
+          "15 g",
+          "1 tbsp + ¼ tsp"
+        ],
+        [
+          "Thai basil leaves",
+          "to finish",
+          "to finish"
+        ],
+        [
+          "Red chilli, sliced",
+          "1",
+          "1"
+        ]
+      ],
+      "sauce_label": "Rice & finish",
+      "method": [
+        "Rinse the rice; simmer it, covered, in 480 ml (2 cups) water on low 12 minutes, then rest 10 minutes.",
+        "In a large pan, fry the paste in the vegetable oil over a medium heat for 2 minutes, until fragrant.",
+        "Add the chicken and stir 2 minutes; pour in the coconut milk and bring to a simmer.",
+        "Add the beans; simmer 10 minutes, until no pink is left in the chicken.",
+        "Stir in the fish sauce and sugar; serve in 4 bowls with the rice, topped with Thai basil and chilli slices."
+      ],
+      "notes": [
+        "Fry the paste until it smells fragrant: that is where the flavour comes from.",
+        "Pastes vary: Mae Ploy is much hotter, so start with 1 tbsp of it.",
+        "No Thai basil? Use ordinary basil or a few mint leaves."
+      ]
+    },
+    {
+      "n": "02",
+      "photo": "02_redbeef.jpg",
+      "title": [
+        "Red Beef",
+        "Curry"
+      ],
+      "short": "Red Beef",
+      "tagline": "Tender strips of steak in a rich red coconut sauce.",
+      "base": [
+        [
+          "Sirloin steak, sliced",
+          "500 g",
+          "1 lb 2 oz"
+        ],
+        [
+          "Thai red curry paste",
+          "60 g",
+          "¼ cup"
+        ],
+        [
+          "Coconut milk (full-fat)",
+          "400 g",
+          "1⅔ cups"
+        ],
+        [
+          "Fish sauce",
+          "30 g",
+          "1 tbsp + 2 tsp"
+        ],
+        [
+          "Soft light brown sugar",
+          "9 g",
+          "2 tsp"
+        ],
+        [
+          "Red pepper, in strips",
+          "150 g",
+          "1⅔ cups"
+        ]
+      ],
+      "sauce": [
+        [
+          "Jasmine rice",
+          "300 g",
+          "1⅔ cups"
+        ],
+        [
+          "Vegetable oil",
+          "15 g",
+          "1 tbsp + ¼ tsp"
+        ],
+        [
+          "Fresh coriander",
+          "to finish",
+          "to finish"
+        ]
+      ],
+      "sauce_label": "Rice & finish",
+      "method": [
+        "Rinse the rice; simmer it, covered, in 480 ml (2 cups) water on low 12 minutes, then rest 10 minutes.",
+        "In a large pan, fry the paste in the vegetable oil over a medium heat for 2 minutes, until fragrant.",
+        "Pour in the coconut milk, add the pepper and simmer 5 minutes, until the pepper softens.",
+        "Add the beef; simmer 3–4 minutes, until it is no longer pink.",
+        "Stir in the fish sauce and sugar; serve in 4 bowls with the rice, topped with coriander (cilantro) leaves."
+      ],
+      "notes": [
+        "Slice the steak thinly across the grain so it stays tender.",
+        "Freeze the steak for 20 minutes first: it slices more thinly.",
+        "Add the beef last so it stays tender."
+      ]
+    },
+    {
+      "n": "03",
+      "photo": "03_massaman.jpg",
+      "title": [
+        "Massaman",
+        "Beef Curry"
+      ],
+      "short": "Massaman",
+      "tagline": "Slow-cooked beef and potatoes with roasted peanuts.",
+      "base": [
+        [
+          "Beef braising steak, diced",
+          "500 g",
+          "1 lb 2 oz"
+        ],
+        [
+          "Thai massaman curry paste",
+          "60 g",
+          "¼ cup"
+        ],
+        [
+          "Coconut milk (full-fat)",
+          "400 g",
+          "1⅔ cups"
+        ],
+        [
+          "Fish sauce",
+          "30 g",
+          "1 tbsp + 2 tsp"
+        ],
+        [
+          "Soft light brown sugar",
+          "9 g",
+          "2 tsp"
+        ],
+        [
+          "Waxy potatoes, in chunks",
+          "400 g",
+          "2⅔ cups"
+        ]
+      ],
+      "sauce": [
+        [
+          "Jasmine rice",
+          "300 g",
+          "1⅔ cups"
+        ],
+        [
+          "Vegetable oil",
+          "15 g",
+          "1 tbsp + ¼ tsp"
+        ],
+        [
+          "Roasted peanuts, chopped",
+          "40 g",
+          "¼ cup + 1 tsp"
+        ]
+      ],
+      "sauce_label": "Rice & finish",
+      "method": [
+        "In a large pan, fry the paste in the vegetable oil over a medium heat for 2 minutes, until fragrant.",
+        "Add the beef, coconut milk and 250 ml (1 cup) water; cover and simmer on low 1 hour.",
+        "Add the potatoes; simmer uncovered 25 minutes, until the beef and potatoes are tender.",
+        "Meanwhile, rinse the rice; simmer it, covered, in 480 ml (2 cups) water on low 12 minutes; rest 10.",
+        "Stir in the fish sauce and sugar; serve in 4 bowls with the rice, topped with the chopped peanuts."
+      ],
+      "notes": [
+        "Massaman is mild and slightly sweet: the gentlest curry here.",
+        "Braising steak (chuck) needs the full time to turn tender.",
+        "Toast the peanuts in a dry pan for extra crunch."
+      ]
+    },
+    {
+      "n": "04",
+      "photo": "04_panang.jpg",
+      "title": [
+        "Panang",
+        "Beef Curry"
+      ],
+      "short": "Panang",
+      "tagline": "Thick, nutty and rich, with fragrant lime leaves.",
+      "base": [
+        [
+          "Sirloin steak, sliced",
+          "500 g",
+          "1 lb 2 oz"
+        ],
+        [
+          "Thai panang curry paste",
+          "60 g",
+          "¼ cup"
+        ],
+        [
+          "Coconut milk (full-fat)",
+          "400 g",
+          "1⅔ cups"
+        ],
+        [
+          "Fish sauce",
+          "30 g",
+          "1 tbsp + 2 tsp"
+        ],
+        [
+          "Soft light brown sugar",
+          "9 g",
+          "2 tsp"
+        ],
+        [
+          "Kaffir lime leaves",
+          "4",
+          "4"
+        ]
+      ],
+      "sauce": [
+        [
+          "Jasmine rice",
+          "300 g",
+          "1⅔ cups"
+        ],
+        [
+          "Vegetable oil",
+          "15 g",
+          "1 tbsp + ¼ tsp"
+        ]
+      ],
+      "sauce_label": "Rice & finish",
+      "method": [
+        "Rinse the rice; simmer it, covered, in 480 ml (2 cups) water on low 12 minutes, then rest 10 minutes.",
+        "In a large pan, fry the paste in the vegetable oil over a medium heat for 2 minutes, until fragrant.",
+        "Add all but 2 tbsp of the coconut milk and 2 lime leaves, torn; simmer 5 minutes, until thick.",
+        "Add the steak; simmer 3–4 minutes, until it is no longer pink.",
+        "Stir in the fish sauce and sugar; serve in 4 bowls with the rice, swirled with the kept coconut milk."
+      ],
+      "notes": [
+        "Panang should be thick: simmer a little longer if it looks thin.",
+        "Lime leaves freeze well: keep a bag for next time.",
+        "Roll the other 2 lime leaves tightly and shred them very thinly for the top."
+      ]
+    },
+    {
+      "n": "05",
+      "photo": "05_yellowchicken.jpg",
+      "title": [
+        "Yellow Chicken",
+        "Curry"
+      ],
+      "short": "Yellow Chicken",
+      "tagline": "Mild and golden, with potato and onion.",
+      "base": [
+        [
+          "Chicken thigh chunks",
+          "500 g",
+          "1 lb 2 oz"
+        ],
+        [
+          "Thai yellow curry paste",
+          "60 g",
+          "¼ cup"
+        ],
+        [
+          "Coconut milk (full-fat)",
+          "400 g",
+          "1⅔ cups"
+        ],
+        [
+          "Fish sauce",
+          "30 g",
+          "1 tbsp + 2 tsp"
+        ],
+        [
+          "Soft light brown sugar",
+          "9 g",
+          "2 tsp"
+        ],
+        [
+          "Waxy potatoes, in chunks",
+          "300 g",
+          "2 cups"
+        ]
+      ],
+      "sauce": [
+        [
+          "Jasmine rice",
+          "300 g",
+          "1⅔ cups"
+        ],
+        [
+          "Vegetable oil",
+          "15 g",
+          "1 tbsp + ¼ tsp"
+        ],
+        [
+          "Onion, in wedges",
+          "1 medium",
+          "1 medium"
+        ],
+        [
+          "Crispy fried shallots",
+          "15 g",
+          "¼ cup + 1 tsp"
+        ]
+      ],
+      "sauce_label": "Rice & finish",
+      "method": [
+        "Rinse the rice; simmer it, covered, in 480 ml (2 cups) water on low 12 minutes, then rest 10 minutes.",
+        "In a large pan, fry the paste in the vegetable oil over a medium heat for 2 minutes, until fragrant.",
+        "Add the chicken, potatoes, onion and coconut milk; bring to a simmer.",
+        "Simmer 15 minutes, until the potatoes are tender and no pink is left in the chicken.",
+        "Stir in the fish sauce and sugar; serve in 4 bowls with the rice, topped with crispy shallots."
+      ],
+      "notes": [
+        "Cut the potatoes small so they cook in the same time as the chicken.",
+        "Yellow curry is the mildest paste after massaman: good for children.",
+        "Shop-bought crispy shallots keep for months in the cupboard."
+      ]
+    },
+    {
+      "n": "06",
+      "photo": "06_redduck.jpg",
+      "title": [
+        "Red Duck",
+        "Curry"
+      ],
+      "short": "Red Duck",
+      "tagline": "A Thai restaurant favourite with sweet pineapple.",
+      "base": [
+        [
+          "Duck breasts",
+          "2",
+          "2"
+        ],
+        [
+          "Thai red curry paste",
+          "60 g",
+          "¼ cup"
+        ],
+        [
+          "Coconut milk (full-fat)",
+          "400 g",
+          "1⅔ cups"
+        ],
+        [
+          "Fish sauce",
+          "30 g",
+          "1 tbsp + 2 tsp"
+        ],
+        [
+          "Soft light brown sugar",
+          "9 g",
+          "2 tsp"
+        ],
+        [
+          "Pineapple chunks",
+          "150 g",
+          "¾ cup + 3 tbsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Jasmine rice",
+          "300 g",
+          "1⅔ cups"
+        ],
+        [
+          "Cherry tomatoes",
+          "8",
+          "8"
+        ],
+        [
+          "Thai basil sprigs",
+          "to finish",
+          "to finish"
+        ]
+      ],
+      "sauce_label": "Rice & finish",
+      "method": [
+        "Rinse the rice; simmer it, covered, in 480 ml (2 cups) water on low 12 minutes, then rest 10 minutes.",
+        "Fry the duck, skin side down, in a large pan on a medium heat 6 minutes; slice thinly.",
+        "Pour off most of the duck fat; fry the paste in the pan for 2 minutes, until fragrant.",
+        "Add the coconut milk, duck, pineapple and tomatoes; simmer 5 minutes, until the duck is tender.",
+        "Stir in the fish sauce and sugar; serve in 4 bowls with the rice, topped with Thai basil sprigs."
+      ],
+      "notes": [
+        "Score the duck skin first so the fat melts out and the skin crisps.",
+        "Tinned pineapple works: drain it well.",
+        "Keep the duck fat for roast potatoes."
+      ]
+    },
+    {
+      "n": "07",
+      "photo": "07_greenprawn.jpg",
+      "title": [
+        "Green Prawn",
+        "Curry"
+      ],
+      "short": "Green Prawn",
+      "tagline": "Juicy king prawns in a fresh, zingy green curry.",
+      "base": [
+        [
+          "Raw king prawns, peeled",
+          "400 g",
+          "14 oz"
+        ],
+        [
+          "Thai green curry paste",
+          "60 g",
+          "¼ cup"
+        ],
+        [
+          "Coconut milk (full-fat)",
+          "400 g",
+          "1⅔ cups"
+        ],
+        [
+          "Fish sauce",
+          "30 g",
+          "1 tbsp + 2 tsp"
+        ],
+        [
+          "Soft light brown sugar",
+          "9 g",
+          "2 tsp"
+        ],
+        [
+          "Green beans, halved",
+          "150 g",
+          "1⅓ cups"
+        ]
+      ],
+      "sauce": [
+        [
+          "Jasmine rice",
+          "300 g",
+          "1⅔ cups"
+        ],
+        [
+          "Vegetable oil",
+          "15 g",
+          "1 tbsp + ¼ tsp"
+        ],
+        [
+          "Lime, cut into wedges",
+          "1 lime",
+          "1 lime"
+        ]
+      ],
+      "sauce_label": "Rice & finish",
+      "method": [
+        "Rinse the rice; simmer it, covered, in 480 ml (2 cups) water on low 12 minutes, then rest 10 minutes.",
+        "In a large pan, fry the paste in the vegetable oil over a medium heat for 2 minutes, until fragrant.",
+        "Pour in the coconut milk, add the beans and simmer 5 minutes.",
+        "Add the prawns; simmer 3 minutes, until pink and opaque.",
+        "Stir in the fish sauce and sugar; serve in 4 bowls with the rice, topped with a lime wedge."
+      ],
+      "notes": [
+        "Prawns toughen fast: take the pan off the heat as soon as they turn pink.",
+        "Frozen king prawns (US: jumbo shrimp) work: thaw them in the fridge.",
+        "Squeeze the lime over at the table for a fresh, sour lift."
+      ]
+    },
+    {
+      "n": "08",
+      "photo": "08_redprawn.jpg",
+      "title": [
+        "Red Prawn",
+        "& Pineapple"
+      ],
+      "short": "Prawn & Pineapple",
+      "tagline": "Sweet, sour and hot, ready in 20 minutes.",
+      "base": [
+        [
+          "Raw king prawns, peeled",
+          "400 g",
+          "14 oz"
+        ],
+        [
+          "Thai red curry paste",
+          "60 g",
+          "¼ cup"
+        ],
+        [
+          "Coconut milk (full-fat)",
+          "400 g",
+          "1⅔ cups"
+        ],
+        [
+          "Fish sauce",
+          "30 g",
+          "1 tbsp + 2 tsp"
+        ],
+        [
+          "Soft light brown sugar",
+          "9 g",
+          "2 tsp"
+        ],
+        [
+          "Pineapple chunks",
+          "200 g",
+          "1¼ cups"
+        ]
+      ],
+      "sauce": [
+        [
+          "Jasmine rice",
+          "300 g",
+          "1⅔ cups"
+        ],
+        [
+          "Vegetable oil",
+          "15 g",
+          "1 tbsp + ¼ tsp"
+        ],
+        [
+          "Red chilli, sliced",
+          "1",
+          "1"
+        ],
+        [
+          "Fresh coriander",
+          "to finish",
+          "to finish"
+        ]
+      ],
+      "sauce_label": "Rice & finish",
+      "method": [
+        "Rinse the rice; simmer it, covered, in 480 ml (2 cups) water on low 12 minutes, then rest 10 minutes.",
+        "In a large pan, fry the paste in the vegetable oil over a medium heat for 2 minutes, until fragrant.",
+        "Pour in the coconut milk, add the pineapple and simmer 5 minutes.",
+        "Add the prawns; simmer 3 minutes, until pink and opaque.",
+        "Stir in the fish sauce and sugar; serve in 4 bowls with the rice, topped with chilli slices and coriander."
+      ],
+      "notes": [
+        "Taste before serving: the pineapple adds sweetness, so you may need less sugar.",
+        "Fresh pineapple is brighter; tinned is fine, drained.",
+        "Leave the chilli seeds in for extra heat."
+      ],
+      "caption_name": "Red Prawn & Pineapple"
+    },
+    {
+      "n": "09",
+      "photo": "09_jungle.jpg",
+      "title": [
+        "Jungle",
+        "Pork Curry"
+      ],
+      "short": "Jungle Pork",
+      "tagline": "Fiery and brothy, made without coconut milk.",
+      "base": [
+        [
+          "Pork fillet, thinly sliced",
+          "500 g",
+          "1 lb 2 oz"
+        ],
+        [
+          "Thai red curry paste",
+          "60 g",
+          "¼ cup"
+        ],
+        [
+          "Chicken stock",
+          "500 g",
+          "2 cups"
+        ],
+        [
+          "Fish sauce",
+          "30 g",
+          "1 tbsp + 2 tsp"
+        ],
+        [
+          "Green beans, halved",
+          "100 g",
+          "¾ cup + 3 tbsp"
+        ],
+        [
+          "Baby corn, halved",
+          "100 g",
+          "3½ oz"
+        ]
+      ],
+      "sauce": [
+        [
+          "Jasmine rice",
+          "300 g",
+          "1⅔ cups"
+        ],
+        [
+          "Vegetable oil",
+          "15 g",
+          "1 tbsp + ¼ tsp"
+        ],
+        [
+          "Bamboo shoots, drained",
+          "100 g",
+          "¾ cup"
+        ],
+        [
+          "Green peppercorns (jar)",
+          "to finish",
+          "to finish"
+        ]
+      ],
+      "sauce_label": "Rice & finish",
+      "method": [
+        "Rinse the rice; simmer it, covered, in 480 ml (2 cups) water on low 12 minutes, then rest 10 minutes.",
+        "In a large pan, fry the paste in the vegetable oil over a medium heat for 2 minutes, until fragrant.",
+        "Add the stock, beans, baby corn and bamboo shoots; simmer 5 minutes.",
+        "Add the pork; simmer 5 minutes, until no pink is left.",
+        "Stir in the fish sauce; serve in 4 bowls with the rice, topped with green peppercorns."
+      ],
+      "notes": [
+        "Jungle curry is hot and has no coconut: add more stock to tame it.",
+        "Green peppercorns in brine are sold in jars; rinse them first.",
+        "Slice the pork thinly so it cooks quickly and stays tender."
+      ]
+    },
+    {
+      "n": "10",
+      "photo": "10_pumpkin.jpg",
+      "title": [
+        "Red Pumpkin",
+        "Curry"
+      ],
+      "short": "Pumpkin",
+      "tagline": "Sweet, velvety pumpkin in a warming red curry.",
+      "base": [
+        [
+          "Pumpkin, in chunks",
+          "600 g",
+          "1 lb 5 oz"
+        ],
+        [
+          "Thai red curry paste",
+          "60 g",
+          "¼ cup"
+        ],
+        [
+          "Coconut milk (full-fat)",
+          "400 g",
+          "1⅔ cups"
+        ],
+        [
+          "Soy sauce",
+          "30 g",
+          "2 tbsp"
+        ],
+        [
+          "Soft light brown sugar",
+          "9 g",
+          "2 tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Jasmine rice",
+          "300 g",
+          "1⅔ cups"
+        ],
+        [
+          "Vegetable oil",
+          "15 g",
+          "1 tbsp + ¼ tsp"
+        ],
+        [
+          "Pumpkin seeds, toasted",
+          "15 g",
+          "2 tbsp"
+        ]
+      ],
+      "sauce_label": "Rice & finish",
+      "method": [
+        "Rinse the rice; simmer it, covered, in 480 ml (2 cups) water on low 12 minutes, then rest 10 minutes.",
+        "In a large pan, fry the paste in the vegetable oil over a medium heat for 2 minutes, until fragrant.",
+        "Add the pumpkin and coconut milk; bring to a simmer.",
+        "Simmer 15 minutes, until the pumpkin is tender.",
+        "Stir in the soy sauce and sugar; serve in 4 bowls with the rice, topped with toasted pumpkin seeds."
+      ],
+      "notes": [
+        "Many red pastes contain shrimp: choose a vegetarian one if needed.",
+        "Butternut squash works the same way.",
+        "Toast the pumpkin seeds in a dry pan until they pop."
+      ]
+    },
+    {
+      "n": "11",
+      "photo": "11_greentofu.jpg",
+      "title": [
+        "Green Tofu",
+        "& Veg Curry"
+      ],
+      "short": "Tofu & Veg",
+      "tagline": "Golden tofu and crunchy vegetables, all plant-based.",
+      "base": [
+        [
+          "Firm tofu, cubed",
+          "400 g",
+          "14 oz"
+        ],
+        [
+          "Thai green curry paste",
+          "60 g",
+          "¼ cup"
+        ],
+        [
+          "Coconut milk (full-fat)",
+          "400 g",
+          "1⅔ cups"
+        ],
+        [
+          "Soy sauce",
+          "30 g",
+          "2 tbsp"
+        ],
+        [
+          "Soft light brown sugar",
+          "9 g",
+          "2 tsp"
+        ],
+        [
+          "Broccoli florets",
+          "200 g",
+          "2¼ cups"
+        ]
+      ],
+      "sauce": [
+        [
+          "Jasmine rice",
+          "300 g",
+          "1⅔ cups"
+        ],
+        [
+          "Vegetable oil",
+          "15 g",
+          "1 tbsp + ¼ tsp"
+        ],
+        [
+          "Baby corn, halved",
+          "100 g",
+          "3½ oz"
+        ],
+        [
+          "Spring onions, sliced",
+          "2",
+          "2"
+        ]
+      ],
+      "sauce_label": "Rice & finish",
+      "method": [
+        "Rinse the rice; simmer it, covered, in 480 ml (2 cups) water on low 12 minutes, then rest 10 minutes.",
+        "In a large pan, fry the paste in the vegetable oil over a medium heat for 2 minutes, until fragrant.",
+        "Add the tofu and fry 4 minutes, until golden.",
+        "Add the coconut milk, broccoli and baby corn; simmer 5 minutes, until just tender.",
+        "Stir in the soy sauce and sugar; serve in 4 bowls with the rice, topped with spring onion."
+      ],
+      "notes": [
+        "Press the tofu between kitchen paper for 10 minutes so it fries golden.",
+        "Many green pastes contain shrimp: choose a vegan one if needed.",
+        "Use the green part of the spring onion (scallion) for the top."
+      ],
+      "caption_name": "Green Tofu & Veg"
+    },
+    {
+      "n": "12",
+      "photo": "12_khaosoi.jpg",
+      "title": [
+        "Khao Soi",
+        "Chicken Noodles"
+      ],
+      "short": "Khao Soi",
+      "tagline": "Northern Thai curry noodle soup with crispy noodles.",
+      "base": [
+        [
+          "Chicken drumsticks",
+          "8",
+          "8"
+        ],
+        [
+          "Thai red curry paste",
+          "60 g",
+          "¼ cup"
+        ],
+        [
+          "Coconut milk (full-fat)",
+          "400 g",
+          "1⅔ cups"
+        ],
+        [
+          "Chicken stock",
+          "500 g",
+          "2 cups"
+        ],
+        [
+          "Fish sauce",
+          "30 g",
+          "1 tbsp + 2 tsp"
+        ],
+        [
+          "Soft light brown sugar",
+          "9 g",
+          "2 tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Dried egg noodles",
+          "250 g",
+          "8¾ oz"
+        ],
+        [
+          "Vegetable oil",
+          "60 g",
+          "¼ cup + 1 tsp"
+        ],
+        [
+          "Lime, cut into wedges",
+          "1 lime",
+          "1 lime"
+        ]
+      ],
+      "sauce_label": "Noodles & finish",
+      "method": [
+        "In a large pan, fry the paste in 1 tbsp of the vegetable oil over a medium heat 2 minutes, until fragrant.",
+        "Add the drumsticks, coconut milk and stock; cover and simmer 35 minutes, until no pink is left.",
+        "Cook the noodles as the packet says; drain. Fry a quarter of them in the rest of the oil until crisp.",
+        "Stir the fish sauce and sugar into the soup.",
+        "Share the soft noodles, soup and drumsticks between 4 bowls; top with crispy noodles and lime."
+      ],
+      "notes": [
+        "Check the drumsticks near the bone: no pink should be left.",
+        "Some cooks add 1 tsp curry powder with the paste for a warmer flavour.",
+        "Pickled mustard greens or shallots on the side are traditional."
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Which one will you make first?",
+    "save": "Save this post for later",
+    "follow": "for more easy recipes, made simple.",
+    "share": "Share it with someone who loves Thai food."
+  },
+  "accepted_warnings": []
+}

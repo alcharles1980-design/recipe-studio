@@ -32,6 +32,25 @@ DENSITY = [
     ('cream of tartar', ('tsp', 3.0)),
     ('cream cheese', ('cup', 227)),
     ('mascarpone', ('cup', 227)),
+    # Thai curry post (8 Dec 2026); specific names first. Sources: USDA FoodData Central household measures (branded
+    # entries where USDA has no generic one)
+    ('vegetable oil', ('tsp', 4.5)),          # USDA vegetable oil: 1 tbsp = 13.6 g
+    ('soy sauce', ('tsp', 5.3)),              # USDA soy sauce: 1 tbsp = 16 g
+    ('fried shallots', ('cup', 56)),          # as crispy fried onions (USDA branded: 2 tbsp = 7 g)
+    ('steak', ('oz',)),
+    ('curry paste', ('tsp', 5.0)),            # USDA branded Thai red curry paste: 1 tbsp = 15 g
+    ('fish sauce', ('tsp', 6.0)),             # USDA fish sauce: 1 tbsp = 18 g
+    ('jasmine', ('cup', 185)),                # USDA long-grain white rice, raw: 1 cup = 185 g
+    ('chicken stock', ('cup', 240)),          # USDA chicken broth: 1 cup = 240 g
+    ('egg noodles', ('oz',)),                 # dried nests: weighed
+    ('green beans', ('cup', 110)),            # USDA snap beans, 1/2 in pieces: 1 cup = 110 g
+    ('potatoes', ('cup', 150)),               # USDA potatoes, diced: 1 cup = 150 g
+    ('peanuts', ('cup', 146)),                # USDA peanuts, dry-roasted: 1 cup = 146 g
+    ('pineapple', ('cup', 165)),              # USDA pineapple chunks: 1 cup = 165 g
+    ('pumpkin seeds', ('cup', 129)),          # USDA pumpkin seeds, hulled: 1 cup = 129 g
+    ('broccoli', ('cup', 91)),                # USDA broccoli, chopped: 1 cup = 91 g
+    ('bamboo shoots', ('cup', 131)),          # USDA bamboo shoots, canned, drained: 1 cup = 131 g
+    ('duck', ('oz',)), ('pork', ('oz',)), ('tofu', ('oz',)), ('pumpkin', ('oz',)), ('baby corn', ('oz',)),
     # biryani post (8 Dec 2026); specific names first. Sources: USDA FoodData Central household measures (branded
     # entries where USDA has no generic one)
     ('flaked almonds', ('cup', 92)), ('sliced almonds', ('cup', 92)),   # USDA almonds, sliced: 1 cup = 92 g

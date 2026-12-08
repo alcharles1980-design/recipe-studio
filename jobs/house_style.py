@@ -117,3 +117,15 @@ def biryani_master_prompt(dish, showing, garnish, extra=''):
     """dish: e.g. 'a chicken biryani'; showing: what can be seen in the rice; garnish: what sits on top."""
     return (f'{CAMERA_FOOD} An Indian rice dish: {dish}, {BIRYANI}. {showing} {PLATING} {garnish} {extra} '
             f'{FORMAT}').replace('  ', ' ')
+
+
+# --- Serving form 6: Thai curry in the gold-rimmed pasta bowl with a jasmine rice dome (Albert, D40, 8 Dec 2026).
+# Positive wording only (E75).
+RICE_DOME = ('a neat, smooth dome of fluffy white jasmine rice sits to one side of the bowl, and the curry fills the rest of '
+             "the bowl around it, the bowl's rim clean")
+
+
+def curry_master_prompt(curry, showing, garnish, extra=''):
+    """curry: e.g. 'a Thai green chicken curry: a glossy pale green coconut sauce'; showing: what sits in the sauce."""
+    return (f'{CAMERA_FOOD} A Thai dish: {curry}, in {BOWL}; {RICE_DOME}. {showing} {PLATING} {garnish} {extra} '
+            f'{BOWL_FORMAT}').replace('  ', ' ')

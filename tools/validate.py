@@ -32,6 +32,8 @@ RULES = {  # per dish: dishes/<dish>.md explains each range
     # biryani (D33-D36, dishes/biryani.md): 300 g basmati for 4 = 75 g a person (sources 60-90 g); the base list is
     # the curry (protein, yogurt, paste, spice mix, salt), so its grams per person are wide
     'biryani': {'portion_g': (100, 450), 'rice_g_per_serving': (60, 90)},
+    # Thai curries (D40-D42, dishes/thaicurry.md): 300 g jasmine for 4; khao soi is a noodle soup (no rice line)
+    'thai curry': {'portion_g': (100, 700), 'rice_g_per_serving': (60, 90)},
 }
 # UK / US / cook's synonyms: one card must use one name (round 3)
 SYNONYMS = [('vanilla bean', 'vanilla pod'), ('heavy cream', 'double cream'), ('icing sugar', 'powdered sugar'),
@@ -244,7 +246,7 @@ def check(path):
                         say('WARN', w, f"{m.group(1)} g of {m.group(2)} gives about {gets:.0f} g sieved purée "
                             f"(yield {FRUIT_YIELD[fruit]:.0%}); the card needs {line[1]}")
         # catalogue E58: raw or lightly cooked egg (salmonella) - pasteurised eggs, or cook the egg mixture to 70 °C
-        egg_lines = [x[0] for x in base + sauce if re.search(r'\begg', x[0].lower())]
+        egg_lines = [x[0] for x in base + sauce if re.search(r'\begg', x[0].lower()) and 'noodle' not in x[0].lower()]
         if egg_lines and not all('pasteuri' in n.lower() for n in egg_lines):
             cooked = any(re.search(r'egg|yolk|custard', st.lower()) and any(int(t) >= 70 for t in re.findall(r'(\d{2,3})\s*°C', st))
                          for st in method)
@@ -259,7 +261,7 @@ def check(path):
         raw = [x[0] for x in base + sauce if re.search(r'chicken|lamb|beef|pork|mince|prawn|shrimp|fish|cod|salmon fillet', x[0].lower())
                and not re.search(r'stock|smoked|cooked|sauce', x[0].lower())]
         # a visible cue only - 'until cooked' is not one (biryani r1#1)
-        if raw and not any(re.search(r'no pink|until (just )?(tender|opaque|pink and opaque)|until (the )?\w+ (is|are) (tender|opaque)|flakes|°C',
+        if raw and not any(re.search(r'no pink|until (just )?(tender|opaque|pink and opaque)|no longer pink|until (the )?[\w ]+ (is|are) (tender|opaque)|flakes|°C',
                                      st.lower()) for st in method):
             say('FAIL', w, f"raw {', '.join(raw)}: a step must give a doneness cue ('no pink left', 'until tender', 'opaque', 'flakes') (E163)")
         # catalogue E59: alcohol - an alcohol-free swap in a tip, and a caption note (E100)
@@ -353,9 +355,10 @@ def check(path):
             if rules.get('rice_g_per_serving') and serves:
                 rice = next((grams(q) for n, q in base2 + sauce2 if re.search(r'\brice\b', n.lower())), None)
                 lo, hi = rules['rice_g_per_serving']
-                if not rice:
+                noodles = any('noodle' in n.lower() for n, q in base2 + sauce2)
+                if not rice and not noodles:          # a noodle soup (khao soi) has no rice line
                     say('FAIL', w, 'no weighed rice line (e.g. "Basmati rice 300 g")')
-                elif not lo <= rice / serves <= hi:
+                elif rice and not lo <= rice / serves <= hi:
                     say('WARN', w, f'rice {rice / serves:.0f} g a person (range {lo}-{hi} g)')
             if rules.get('eggs_per_serving') and serves:
                 eggs = sum(int(q) for n, q in base2 + sauce2 if re.search(r'\beggs?\b', n.lower()) and q.strip().isdigit())

@@ -58,3 +58,4 @@ what he is aiming for. Add each new request at the end.
 28. 02:12 ET (8 Dec): "Okay, for the next one now, let's do Biryani's." Answers: mound on the gold-rim plate; the 10 proposed + Kolkata-style chicken and Beef (12); layered, steamed on the hob; serves 4 (D33-D36).
 29. 02:40 ET (8 Dec): card 03 "Kofta biryani" in place of Keema (D37); cover "S51" (D38).
 30. 03:05 ET (8 Dec): biryani saffron "optional" (D39).
+31. 16:09 ET (8 Dec): "Lets do thai curries next" - bowl + rice dome, these 12, shop-bought paste, serves 4 (D40-D42).
