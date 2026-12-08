@@ -27,7 +27,7 @@ One Z-Image master per flavour on 3 seeds plus 4 covers (job thaicurry_v1).
 
 ## Food safety (E163)
 Chicken and pork: until no pink is left (drumsticks: near the bone); sirloin slices: until no longer pink; braised beef
-and duck: until tender; prawns: pink and opaque. Rice: serve straight away; chill leftovers within an hour (caption).
+and duck: until no pink is left; prawns: pink and opaque. Rice: serve straight away; chill leftovers within an hour (caption).
 
 ## Flavour table (D41)
 | # | Curry | Main + extra | Garnish |
@@ -37,7 +37,7 @@ and duck: until tender; prawns: pink and opaque. Rice: serve straight away; chil
 | 03 | Massaman Beef | braising beef, waxy potatoes | roasted peanuts |
 | 04 | Panang Beef | sirloin, lime leaves | coconut swirl + Thai basil (makrut lime leaves torn into the curry) |
 | 05 | Yellow Chicken | chicken thigh, potatoes, onion | crispy shallots |
-| 06 | Red Duck | 2 duck breasts, pineapple, cherry tomatoes, red grapes | Thai basil sprigs |
+| 06 | Red Duck | 2 duck breasts (simmer until no pink is left), pineapple, cherry tomatoes, red grapes | Thai basil sprigs |
 | 07 | Green Prawn | king prawns, green beans | lime wedge |
 | 08 | Red Prawn & Pineapple | whole (shell-on) king prawns, pineapple | red chilli + coriander |
 | 09 | Jungle Pork | pork fillet, beans, baby corn, bamboo (stock, no coconut) | green peppercorns |

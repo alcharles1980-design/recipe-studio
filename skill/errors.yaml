@@ -96,7 +96,7 @@
   check: auto+review
   rule: two names for one ingredient
   seen: [pannacotta r2#8, pannacotta r3#11, mousse r2#4, mousse r2#8, spaghetti r1#16, spaghetti r1#17,
-    spaghetti r1#20, omelette r1#16, omelette r2#2]
+    spaghetti r1#20, omelette r1#16, omelette r2#2, thaicurry r2#4]
   ref: 4_method.md 4.1
 - id: E13
   stage: ingredients
@@ -273,7 +273,7 @@
     6-8).'
   prevent: Every "about N fruit / shots / lemons" is checked against a source and the figure recorded in the dish brief.
   check: review
-  seen: [pannacotta r1#18, pannacotta r2#13, mousse r1#11, spaghetti r1#3]
+  seen: [pannacotta r1#18, pannacotta r2#13, mousse r1#11, spaghetti r1#3, thaicurry r2#10]
   ref: 3_quantities.md 3.2
 - id: E32
   stage: quantities
@@ -495,7 +495,7 @@
     pannacotta r3#9, pannacotta r4#2, pannacotta r4#5, mousse r1#1, mousse r2#2, spaghetti r1#1, spaghetti r1#2,
     spaghetti r1#8, spaghetti r1#13, spaghetti r1#14, spaghetti r1#19, spaghetti r1#22, spaghetti r2#1,
     spaghetti r2#2, spaghetti r2#9, spaghetti r2#10, spaghetti r2#11, spaghetti r3#5, biryani r1#23, thaicurry r1#3,
-    thaicurry r1#4, thaicurry r1#15, thaicurry r1#16]
+    thaicurry r1#4, thaicurry r1#15, thaicurry r1#16, thaicurry r2#14, thaicurry r2#12]
   ref: 5_imagery.md 5.5
 - id: E62
   stage: imagery
@@ -783,7 +783,7 @@
   check: auto+review
   rule: no alt text for
   seen: [build, pannacotta r7#5, pannacotta r7#7, pannacotta r8#4, pannacotta r9#2, mousse r1#13, spaghetti r1#31,
-    omelette r1#30, biryani r2#11, thaicurry r1#28]
+    omelette r1#30, biryani r2#11, thaicurry r1#28, thaicurry r2#15]
   ref: 8_caption.md
 - id: E104
   stage: caption
@@ -891,7 +891,7 @@
   check: process
   seen: [pannacotta r2#15, mousse r1#22, mousse r2#11, mousse r3#4, mousse r4#1, mousse r4#3, mousse r4#4,
     spaghetti r1#33, spaghetti r2#13, spaghetti r2#15, spaghetti r3#6, spaghetti r4#5, omelette r1#23, omelette r2#5,
-    omelette r2#6, biryani r1#2, biryani r1#29, biryani r2#12, thaicurry r1#4, thaicurry r1#12]
+    omelette r2#6, biryani r1#2, biryani r1#29, biryani r2#12, thaicurry r1#4, thaicurry r1#12, thaicurry r2#16]
   ref: 7_review.md
 
 - id: E114
@@ -1215,7 +1215,7 @@
   prevent: Give the US name once for UK-only names (chestnut / cremini mushrooms, courgette / zucchini, aubergine /
     eggplant, coriander / cilantro, double cream / heavy cream) - in the line or a tip.
   check: review
-  seen: [spaghetti r1#26, spaghetti r2#8, omelette r1#15, biryani r1#15, thaicurry r1#23]
+  seen: [spaghetti r1#26, spaghetti r2#8, omelette r1#15, biryani r1#15, thaicurry r1#23, thaicurry r2#7]
   ref: 2_ingredients.md
 - id: E150
   stage: ingredients
@@ -1223,7 +1223,7 @@
   what: Puttanesca, cacio e pepe and pesto listed ingredients in a different order from the steps that use them.
   prevent: Savoury lists follow the order of use in the method (dessert bases keep the fixed order of rule 2.2).
   check: review
-  seen: [spaghetti r1#28, biryani r1#13]
+  seen: [spaghetti r1#28, biryani r1#13, thaicurry r2#6]
   ref: 2_ingredients.md 2.2
 - id: E151
   stage: method
@@ -1272,7 +1272,8 @@
     pot of boiling water.
   prevent: Every step that moves food names where it goes ("into the pan", "into the bowl").
   check: review
-  seen: [spaghetti r3#3, spaghetti r4#3, omelette r1#19, thaicurry r1#11, thaicurry r1#19]
+  seen: [spaghetti r3#3, spaghetti r4#3, omelette r1#19, thaicurry r1#11, thaicurry r1#19, thaicurry r2#2,
+    thaicurry r2#3]
   ref: 4_method.md 4.3
 - id: E156
   stage: process
@@ -1339,7 +1340,7 @@
     minutes" gave neither a heat level nor what done looks like.
   prevent: Every frying step gives a heat level or a visible cue ("until tender", "until golden", "until soft").
   check: review
-  seen: [omelette r1#20, biryani r1#7, biryani r1#6, thaicurry r1#11]
+  seen: [omelette r1#20, biryani r1#7, biryani r1#6, thaicurry r1#11, thaicurry r2#2]
   ref: 4_method.md 4.1
 - id: E162
   stage: quantities
@@ -1471,7 +1472,7 @@
   what: Thai curry r1 - the red beef card had two tips ending "so it stays tender" and no finish tip.
   prevent: The three tips cover success, ingredient and finish (rule 4.4); no two give the same reason.
   check: review
-  seen: [thaicurry r1#21]
+  seen: [thaicurry r1#21, thaicurry r2#8, thaicurry r2#9]
   ref: 4_method.md 4.4
 - id: E175
   stage: tips
@@ -1509,3 +1510,41 @@
   check: review
   seen: [thaicurry r1#27]
   ref: 8_caption.md
+- id: E179
+  stage: caption
+  title: A shop-bought topping that hides an allergen
+  what: Thai curry r2 - crispy fried shallots (often floured) gave no gluten line for the yellow chicken curry; the
+    panang paste's peanuts had been missed the same way in round 1.
+  prevent: For every shop-bought topping or paste, check what the common brands contain (flour coating, peanuts,
+    shrimp) and give it an allergen rule in tools/caption.py with a label note.
+  check: auto
+  rule: "crispy fried shallots are often coated in wheat flour"
+  test: test_crispy_shallots_gluten
+  seen: [thaicurry r2#1, thaicurry r2#17]
+  ref: 8_caption.md
+- id: E180
+  stage: method
+  title: A time with no unit
+  what: Thai curry r2 - the massaman rice step ended "rest 10." with no unit, shortened to fit the line.
+  prevent: Every number in a step carries its unit; shorten other words, never the unit.
+  check: review
+  seen: [thaicurry r2#5]
+  ref: 4_method.md
+- id: E181
+  stage: layout
+  title: A tagline the method contradicts
+  what: Thai curry r2 - "crunchy vegetables" on a card whose step simmers the broccoli until tender.
+  prevent: Read the tagline against the steps; texture words describe what the method actually gives.
+  check: review
+  seen: [thaicurry r2#11]
+  ref: 6_content_file.md
+- id: E182
+  stage: imagery
+  title: A sauce colour the paste cannot give
+  what: Thai curry r2 - the khao soi soup is turmeric-yellow, but red paste with coconut milk cooks orange-red.
+    Accepted at phone size for this post.
+  prevent: The photo prompt names the sauce colour the card's paste gives (red paste -> orange-red), and the pick is
+    checked for it.
+  check: review
+  seen: [thaicurry r2#13]
+  ref: 5_imagery.md

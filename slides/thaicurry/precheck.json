@@ -1,10 +1,10 @@
 {
  "verdict": "PASS",
  "content": "content/thaicurry.json",
- "content_sha256": "5c5ed6d8a909b2a1d16447881e6e81d20645919fbe638c17899d0aa5fc6ca718",
+ "content_sha256": "6d876fbacc31edb954c6e54eabc4ec121bc11d241b246b45265395517ec4d2c9",
  "caption": "content/thaicurry_caption.json",
- "caption_sha256": "af6d45aa6791e14c28f85b8eb2ffe65041c659c42aa8c280b131f84a054006a6",
- "checked_at": "2026-12-08T21:49:42+00:00",
+ "caption_sha256": "e289012aa3602f243ac997e49d690f1d6c89c48955931125ccaa55ce5b948424",
+ "checked_at": "2026-12-08T21:56:24+00:00",
  "slides": [
   "01_cover.png",
   "02_greenchicken.png",
