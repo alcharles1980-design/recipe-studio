@@ -53,3 +53,4 @@ what he is aiming for. Add each new request at the end.
     pasteurised eggs for carbonara; serves 4 (D23-D26).
 25. 00:49 ET (8 Dec): "Okay, let's do the next one as omelets." Answers: folded on the plate; "Add 2 and 3 make it 12
     variations" (the 10 proposed plus Denver and Bacon & Cheddar); just set; "Omelette" (D27-D30).
+26. 01:15 ET (8 Dec): "B7" - the omelette cover (D31).

@@ -16,7 +16,7 @@ lemon-yellow, glossy with butter, in the centre of the wide ivory coupe plate wi
 at its open end; one small garnish on top. Same cream background, high three-quarter view and light as every post.
 Z-Image draws this oval for the half-moon wording too (v2, 8 Dec 2026), so the post uses it (Albert told; his call).
 Masters: job omelette_v2, pick 01_herb_a_s51. Clean base: omelette_clean2 00_clean_s2 (texture kept), retouched to
-assets/omelette/00_clean_r.png (BASE PASS). Cover: A51 provisional, Albert to pick.
+assets/omelette/00_clean_r.png (BASE PASS). Cover: B7 (Albert, 01:15, D31) -> assets/omelette/cover.jpg.
 
 ## Card layout
 - Ingredients: "Omelette" (eggs, butter, salt; herbs or spice that go into the egg) and "Filling & garnish" (at most 4).
