@@ -23,7 +23,7 @@ Pick 8 - card 07 Salted Caramel (08_saltedcaramel.png)
 Three salted caramel cookies, a caramel pool and salt on top, caramel beside. Recipe card.
 
 Pick 9 - card 08 Lemon Crinkle (09_lemoncrinkle.png)
-Three lemon crinkle cookies with white icing sugar cracks and a lemon slice. Recipe card.
+Three lemon crinkle cookies with white icing sugar cracks and a lemon wedge. Recipe card.
 
 Pick 10 - card 09 Red Velvet (10_redvelvet.png)
 Three deep red velvet cookies with white chocolate, white chips beside the stack. Recipe card.
@@ -41,7 +41,7 @@ Pick 14 - card 13 S'mores Cookies (14_smores.png)
 Three s'mores cookies with marshmallow and chocolate, marshmallows beside. Recipe card.
 
 Pick 15 - card 14 Hazelnut Chocolate (15_hazelnut.png)
-Three hazelnut chocolate cookies with a spread swirl on top, hazelnuts beside. Recipe card.
+Three hazelnut chocolate cookies with a spread swirl, hazelnuts beside and on top. Recipe card.
 
 Pick 16 - card 15 Speculoos Cookies (16_speculoos.png)
 Three speculoos cookies stacked on a plate with a spiced biscuit beside. Recipe card.

@@ -1,10 +1,10 @@
 {
  "verdict": "PASS",
  "content": "content/cookies.json",
- "content_sha256": "a9adf16c483f74bf2efcadb2c8e4f04839eade7aed88dd7e3ddb315e86de8cdb",
+ "content_sha256": "817d35d333f71a5cce6368c661adb139c05f90526123d837eb82a09d2ee037be",
  "caption": "content/cookies_caption.json",
- "caption_sha256": "3c6eec5b2b75f5a6276146ab824eb9720e709eb317683b4b84abbcb466a0abdf",
- "checked_at": "2026-12-08T22:49:44+00:00",
+ "caption_sha256": "44f279bf7934606c838f18a0ea819af9d6bf88c910071160cb035bdbf15fbb9f",
+ "checked_at": "2026-12-08T22:57:06+00:00",
  "slides": [
   "01_cover.png",
   "02_chocchip.png",

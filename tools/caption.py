@@ -60,7 +60,8 @@ ALLERGEN_RULES = [
     # biryani post (8 Dec 2026): white fish fillets; shop-bought crispy onions are usually coated in wheat flour
     # Thai curry post (8 Dec 2026): fish sauce; soy sauce is usually wheat-brewed; tofu; pastes often hold shrimp paste
     ('fish sauce', ['fish']), ('soy sauce', ['soy_sauce', 'gluten']), ('tofu', ['soy_plain']),
-    ('curry paste', ['curry_paste']), ('panang', ['panang']), ('speculoos', ['speculoos']), ('massaman curry paste', ['massaman_paste']),
+    ('curry paste', ['curry_paste']), ('panang', ['panang']), ('speculoos', ['speculoos']), ('raisin', ['sulphites_dried']), ('dried cranberr', ['sulphites_dried']),
+    ('crystallised ginger', ['sulphites_dried']), ('food colouring', ['carmine']), ('caramel sweets', ['caramel_sweets']), ('massaman curry paste', ['massaman_paste']),
     ('white fish', ['fish']), ('fish fillet', ['fish']), ('crispy fried onions', ['gluten', 'gluten_onions']), ('fried shallots', ['gluten', 'gluten_shallots']), (' stock', ['celery_stock']), ('spice mix', ['spice_mix']),
     ('anchov', ['fish']), ('tuna', ['fish']), ('salmon', ['fish']), ('cod ', ['fish']),
     ('prawn', ['crustaceans']), ('shrimp', ['crustaceans']), ('crab', ['crustaceans']),
@@ -183,6 +184,12 @@ def allergen_line(content):
         line += ' The gluten is in shop-bought crispy fried onions: check their label if you avoid gluten.'
     if 'celery_stock' in a:   # Thai curry r3#1: shop-bought stock usually contains celery (UK 14)
         line += f" Shop-bought stock often contains celery ({', '.join(dict.fromkeys(a['celery_stock']))}): check the label."
+    if 'sulphites_dried' in a:   # cookie r1#16: dried fruit and crystallised ginger are often sulphited
+        line += f" Dried fruit and crystallised ginger can contain sulphites ({', '.join(dict.fromkeys(a['sulphites_dried']))}): check the label."
+    if 'carmine' in a:
+        line += f" Some red food colourings use carmine (cochineal), which is not vegetarian ({', '.join(dict.fromkeys(a['carmine']))}): check the label."
+    if 'caramel_sweets' in a:
+        line += f" Caramel sweets can contain soy or gelatin ({', '.join(dict.fromkeys(a['caramel_sweets']))}): check the label."
     if 'speculoos' in a:   # cookie post: speculoos spread and biscuits often contain soy flour or soy lecithin
         line += f" Speculoos spread and biscuits can contain soy ({', '.join(dict.fromkeys(a['speculoos']))}): check the label."
     if 'gluten_shallots' in a:   # Thai curry r2#1: shop-bought crispy shallots are often coated in wheat flour

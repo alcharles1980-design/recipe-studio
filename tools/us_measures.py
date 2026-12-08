@@ -105,6 +105,8 @@ DENSITY = [
     ('vanilla extract', ('tsp', 4.2)),        # USDA FoodData Central: 1 tsp = 4.2 g
     # cookie post (8 Dec 2026): King Arthur ingredient weight chart unless marked USDA or label
     ('plain (all-purpose) flour', ('cup', 120)),  # King Arthur all-purpose flour: 1 cup = 120 g
+    ('light brown soft sugar', ('cup', 213)), ('dark brown soft sugar', ('cup', 213)),  # as brown sugar (cookie r1#1)
+    ('baking powder', ('tsp', 4.0)),          # King Arthur baking powder: 1 tsp = 4 g
     ('bicarbonate of soda', ('tsp', 6.0)),    # King Arthur baking soda: 1 tsp = 6 g
     ('rolled oats', ('cup', 89)),             # King Arthur old-fashioned rolled oats: 1 cup = 89 g
     ('raisins', ('cup', 149)),                # King Arthur raisins, packed: 1 cup = 149 g

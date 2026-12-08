@@ -263,3 +263,11 @@ def test_plural_dish_hashtag():   # E102: dish 'Cookies' accepts #cookierecipe
     content = json.load(open('content/cookies.json')); cap = json.load(open('content/cookies_caption.json'))
     fails, warns = caption.check(cap, content)[:2]
     assert not [w for w in warns if 'E102' in w]
+
+
+def test_cookie_label_notes():   # E179, cookie r1#16: sulphites, carmine, caramel sweets
+    c = {'recipes': [{'name': 'Oat', 'short': 'Oatmeal Raisin', 'base': [], 'sauce': [['Raisins', '112 g', '¾ cup']]},
+                     {'name': 'Red', 'short': 'Red Velvet', 'base': [], 'sauce': [['Red food colouring gel', '5 g', '1 tsp']]},
+                     {'name': 'Car', 'short': 'Salted Caramel', 'base': [], 'sauce': [['Soft caramel sweets', '150 g', '5¼ oz']]}]}
+    line = caption.allergen_line(c)
+    assert 'sulphites (Oatmeal Raisin)' in line and 'carmine' in line and 'Caramel sweets can contain soy or gelatin (Salted Caramel)' in line
