@@ -47,6 +47,8 @@ For every card, write the photo plan from the recipe, never the other way round:
   show each filling at that open end ("... show from the open end of the omelette").
 - The cover is scanned for specks too (`photo_check.py post`, COVER_BAND; E62). Herb flecks hide dark dots from the
   scan: look at the cover at 2x.
+- Minced meat does not render (bolognese beads; keema drawn as chunks on 7 seeds): plan mince as meatballs (kofta) or
+  a smooth sauce (E164).
 - The keep line of an edit names the surface texture and the exact form (E159): an unnamed egg surface became a
   honeycomb mesh and 4 of 11 omelettes opened into half-moons. Pick at 2x for texture and shape, not only garnish.
 - No camera or lens hardware words (they put cameras in the picture).

@@ -1356,3 +1356,13 @@
   test: test_checker_catches
   seen: [build]
   ref: 4_method.md 4.3
+- id: E164
+  stage: concept
+  title: A dish the image model cannot draw
+  what: 'Biryani post - "keema" (lamb mince) came out as chunks of meat on 7 seeds over 2 jobs, even worded "small, loose,
+    crumbly pieces of minced lamb"; spaghetti bolognese mince came out as beads before (spaghetti post).'
+  prevent: Minced meat does not render - plan mince dishes as meatballs (kofta) or a sauce, and test any loose, crumbly
+    food with 3 seeds before writing the card around it; after two failed jobs ask Albert for a swap.
+  check: process
+  seen: [build]
+  ref: 5_imagery.md 5.5

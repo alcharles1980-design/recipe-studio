@@ -1,0 +1,956 @@
+{
+  "dish": "Biryani",
+  "series": "12 Biryani Variations",
+  "serves": "Serves 4",
+  "photos": "assets/biryani",
+  "cover": {
+    "photo": "cover.jpg",
+    "number": "12",
+    "title": "Biryani",
+    "script": "Variations",
+    "subtitle": "From chicken to Kolkata-style, all on the hob.",
+    "label": "Recipe Cards",
+    "meta": [
+      {
+        "icon": "hat",
+        "main": "Easy",
+        "sub": "Home recipes"
+      },
+      {
+        "icon": "clock",
+        "main": "1–2¼ h",
+        "sub": "Beef longest"
+      },
+      {
+        "icon": "cards",
+        "main": "12 Recipes",
+        "sub": "Full recipe cards"
+      }
+    ],
+    "swipe": "Swipe for the full recipe cards"
+  },
+  "recipes": [
+    {
+      "n": "01",
+      "photo": "01_chicken.jpg",
+      "title": [
+        "Chicken",
+        "Biryani"
+      ],
+      "short": "Chicken",
+      "tagline": "Tender spiced chicken under fluffy saffron rice.",
+      "base": [
+        [
+          "Chicken thighs, boneless",
+          "500 g",
+          "1 lb 2 oz"
+        ],
+        [
+          "Green chillies, slit",
+          "2",
+          "2"
+        ],
+        [
+          "Natural yogurt (full-fat)",
+          "150 g",
+          "½ cup + 2 tbsp"
+        ],
+        [
+          "Ginger-garlic paste",
+          "30 g",
+          "2 tbsp"
+        ],
+        [
+          "Biryani spice mix",
+          "15 g",
+          "2½ tbsp"
+        ],
+        [
+          "Fine salt",
+          "18 g",
+          "1 tbsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Basmati rice",
+          "300 g",
+          "1⅔ cups"
+        ],
+        [
+          "Ghee",
+          "40 g",
+          "3 tbsp"
+        ],
+        [
+          "Crispy fried onions",
+          "30 g",
+          "½ cup + 2 tsp"
+        ],
+        [
+          "Fresh coriander",
+          "to finish",
+          "to finish"
+        ]
+      ],
+      "sauce_label": "Rice & finish",
+      "method": [
+        "Mix the chicken and chillies with the yogurt, paste, spice mix and 1 tsp of the salt; chill 30 minutes.",
+        "In a 24 cm (9 in) lidded pan, cook the chicken in half the ghee for 12 minutes, until no pink is left.",
+        "Boil the rice in 1.5 litres (6 cups) water with the rest of the salt, 5 minutes; drain and spread it over.",
+        "Drizzle with the rest of the ghee, add the onions; cover and steam on low 20 minutes, then rest 10.",
+        "Fold the layers gently and serve on 4 plates, topped with coriander leaves."
+      ],
+      "notes": [
+        "Rinse the rice until the water runs clear so the grains stay separate.",
+        "Thigh stays juicier than breast through the long steam.",
+        "For deeper colour, drizzle a pinch of saffron in 2 tbsp warm milk over the rice."
+      ]
+    },
+    {
+      "n": "02",
+      "photo": "02_lamb.jpg",
+      "title": [
+        "Lamb",
+        "Biryani"
+      ],
+      "short": "Lamb",
+      "tagline": "Slow-simmered lamb, soft enough to cut with a spoon.",
+      "base": [
+        [
+          "Lamb shoulder, diced",
+          "500 g",
+          "1 lb 2 oz"
+        ],
+        [
+          "Tomatoes, chopped",
+          "200 g",
+          "1 cup + 2 tbsp"
+        ],
+        [
+          "Natural yogurt (full-fat)",
+          "150 g",
+          "½ cup + 2 tbsp"
+        ],
+        [
+          "Ginger-garlic paste",
+          "30 g",
+          "2 tbsp"
+        ],
+        [
+          "Biryani spice mix",
+          "15 g",
+          "2½ tbsp"
+        ],
+        [
+          "Fine salt",
+          "18 g",
+          "1 tbsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Basmati rice",
+          "300 g",
+          "1⅔ cups"
+        ],
+        [
+          "Ghee",
+          "40 g",
+          "3 tbsp"
+        ],
+        [
+          "Crispy fried onions",
+          "30 g",
+          "½ cup + 2 tsp"
+        ],
+        [
+          "Fresh mint leaves",
+          "to finish",
+          "to finish"
+        ]
+      ],
+      "sauce_label": "Rice & finish",
+      "method": [
+        "In a 24 cm (9 in) lidded pan, brown the lamb in half the ghee; stir in the yogurt, paste and spice mix.",
+        "Add the tomatoes, 1 tsp of the salt and 250 ml (1 cup) water; cover and simmer on low 1 hour, until tender.",
+        "Boil the rice in 1.5 litres (6 cups) water with the rest of the salt, 5 minutes; drain and spread it over.",
+        "Drizzle with the rest of the ghee, add the onions; cover and steam on low 20 minutes, then rest 10.",
+        "Fold the layers gently and serve on 4 plates, topped with mint leaves."
+      ],
+      "notes": [
+        "Shoulder turns tender in an hour; leaner leg can take longer.",
+        "If the sauce is thin after an hour, simmer uncovered until thick.",
+        "Tear the mint over just before serving so it stays bright."
+      ]
+    },
+    {
+      "n": "03",
+      "photo": "03_kofta.jpg",
+      "title": [
+        "Kofta",
+        "Biryani"
+      ],
+      "short": "Kofta",
+      "tagline": "Little lamb meatballs and sweet peas in every spoonful.",
+      "base": [
+        [
+          "Lamb mince",
+          "500 g",
+          "1 lb 2 oz"
+        ],
+        [
+          "Frozen peas",
+          "100 g",
+          "¾ cup"
+        ],
+        [
+          "Natural yogurt (full-fat)",
+          "150 g",
+          "½ cup + 2 tbsp"
+        ],
+        [
+          "Ginger-garlic paste",
+          "30 g",
+          "2 tbsp"
+        ],
+        [
+          "Biryani spice mix",
+          "15 g",
+          "2½ tbsp"
+        ],
+        [
+          "Fine salt",
+          "18 g",
+          "1 tbsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Basmati rice",
+          "300 g",
+          "1⅔ cups"
+        ],
+        [
+          "Ghee",
+          "40 g",
+          "3 tbsp"
+        ],
+        [
+          "Crispy fried onions",
+          "30 g",
+          "½ cup + 2 tsp"
+        ],
+        [
+          "Green chilli, sliced",
+          "1",
+          "1"
+        ]
+      ],
+      "sauce_label": "Rice & finish",
+      "method": [
+        "Mix the mince, paste, half the spice mix and 1 tsp of the salt; roll into 20 small balls.",
+        "In a 24 cm (9 in) lidded pan, brown the kofta in half the ghee; add the yogurt, peas and rest of the spice mix.",
+        "Boil the rice in 1.5 litres (6 cups) water with the rest of the salt, 5 minutes; drain and spread it over.",
+        "Drizzle with the rest of the ghee, add the onions; cover and steam on low 25 minutes, until cooked through.",
+        "Rest 10 minutes; fold gently and serve on 4 plates, topped with the chilli slices."
+      ],
+      "notes": [
+        "Wet your hands to roll the kofta so the mince does not stick.",
+        "Cut one kofta open before serving: no pink should be left inside.",
+        "Seed the chilli for a milder topping."
+      ]
+    },
+    {
+      "n": "04",
+      "photo": "04_prawn.jpg",
+      "title": [
+        "Prawn",
+        "Biryani"
+      ],
+      "short": "Prawn",
+      "tagline": "Juicy king prawns in a light, tangy tomato masala.",
+      "base": [
+        [
+          "Raw king prawns, peeled",
+          "400 g",
+          "14 oz"
+        ],
+        [
+          "Tomatoes, chopped",
+          "150 g",
+          "⅔ cup + 3 tbsp"
+        ],
+        [
+          "Natural yogurt (full-fat)",
+          "150 g",
+          "½ cup + 2 tbsp"
+        ],
+        [
+          "Ginger-garlic paste",
+          "30 g",
+          "2 tbsp"
+        ],
+        [
+          "Biryani spice mix",
+          "15 g",
+          "2½ tbsp"
+        ],
+        [
+          "Fine salt",
+          "18 g",
+          "1 tbsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Basmati rice",
+          "300 g",
+          "1⅔ cups"
+        ],
+        [
+          "Ghee",
+          "40 g",
+          "3 tbsp"
+        ],
+        [
+          "Crispy fried onions",
+          "30 g",
+          "½ cup + 2 tsp"
+        ],
+        [
+          "Lemon, cut into wedges",
+          "1 lemon",
+          "1 lemon"
+        ]
+      ],
+      "sauce_label": "Rice & finish",
+      "method": [
+        "Mix the prawns with the yogurt, paste, spice mix and 1 tsp of the salt; chill 15 minutes.",
+        "In a 24 cm (9 in) lidded pan, cook the prawns and tomatoes in half the ghee, 3 minutes, until opaque.",
+        "Boil the rice in 1.5 litres (6 cups) water with the rest of the salt, 5 minutes; drain and spread it over.",
+        "Drizzle with the rest of the ghee, add the onions; cover and steam on low 20 minutes, then rest 10.",
+        "Fold the layers gently and serve on 4 plates, topped with a lemon wedge."
+      ],
+      "notes": [
+        "Prawns toughen quickly: take them off the heat once just pink.",
+        "Frozen prawns work: thaw them in the fridge and pat them dry.",
+        "Squeeze the lemon over at the table for a fresh lift."
+      ]
+    },
+    {
+      "n": "05",
+      "photo": "05_fish.jpg",
+      "title": [
+        "Fish",
+        "Biryani"
+      ],
+      "short": "Fish",
+      "tagline": "Flaky white fish steamed in a fragrant tomato masala.",
+      "base": [
+        [
+          "Firm white fish fillets",
+          "500 g",
+          "1 lb 2 oz"
+        ],
+        [
+          "Tomatoes, chopped",
+          "150 g",
+          "⅔ cup + 3 tbsp"
+        ],
+        [
+          "Natural yogurt (full-fat)",
+          "150 g",
+          "½ cup + 2 tbsp"
+        ],
+        [
+          "Ginger-garlic paste",
+          "30 g",
+          "2 tbsp"
+        ],
+        [
+          "Biryani spice mix",
+          "15 g",
+          "2½ tbsp"
+        ],
+        [
+          "Fine salt",
+          "18 g",
+          "1 tbsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Basmati rice",
+          "300 g",
+          "1⅔ cups"
+        ],
+        [
+          "Ghee",
+          "40 g",
+          "3 tbsp"
+        ],
+        [
+          "Crispy fried onions",
+          "30 g",
+          "½ cup + 2 tsp"
+        ],
+        [
+          "Bay leaves",
+          "3",
+          "3"
+        ]
+      ],
+      "sauce_label": "Rice & finish",
+      "method": [
+        "Mix the fish, in large chunks, with the yogurt, paste, spice mix and 1 tsp of the salt; chill 15 minutes.",
+        "In a 24 cm (9 in) lidded pan, cook the tomatoes and bay leaves in half the ghee 5 minutes; lay the fish on top.",
+        "Boil the rice in 1.5 litres (6 cups) water with the rest of the salt, 5 minutes; drain and spread it over.",
+        "Drizzle with the rest of the ghee, add the onions; cover and steam on low 20 minutes, until the fish flakes.",
+        "Rest 10 minutes; fold gently and serve on 4 plates, topped with the bay leaves."
+      ],
+      "notes": [
+        "Keep the fish in large chunks so it holds together in the steam.",
+        "Cod loin, haddock or hake all work; skin on holds the pieces together.",
+        "The bay leaves are for aroma: lift them off before eating."
+      ]
+    },
+    {
+      "n": "06",
+      "photo": "06_egg.jpg",
+      "title": [
+        "Egg",
+        "Biryani"
+      ],
+      "short": "Egg",
+      "tagline": "Golden eggs in a rich tomato masala, a family favourite.",
+      "base": [
+        [
+          "Large eggs",
+          "6",
+          "6"
+        ],
+        [
+          "Tomatoes, chopped",
+          "200 g",
+          "1 cup + 2 tbsp"
+        ],
+        [
+          "Natural yogurt (full-fat)",
+          "150 g",
+          "½ cup + 2 tbsp"
+        ],
+        [
+          "Ginger-garlic paste",
+          "30 g",
+          "2 tbsp"
+        ],
+        [
+          "Biryani spice mix",
+          "15 g",
+          "2½ tbsp"
+        ],
+        [
+          "Fine salt",
+          "18 g",
+          "1 tbsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Basmati rice",
+          "300 g",
+          "1⅔ cups"
+        ],
+        [
+          "Ghee",
+          "40 g",
+          "3 tbsp"
+        ],
+        [
+          "Crispy fried onions",
+          "30 g",
+          "½ cup + 2 tsp"
+        ],
+        [
+          "Red onion, in rings",
+          "1 small",
+          "1 small"
+        ]
+      ],
+      "sauce_label": "Rice & finish",
+      "method": [
+        "Boil the eggs 10 minutes, then peel under cold water; mix the yogurt, paste, spice mix and 1 tsp of salt.",
+        "In a 24 cm (9 in) lidded pan, cook the tomatoes in half the ghee 5 minutes; stir in the yogurt mix and the eggs.",
+        "Boil the rice in 1.5 litres (6 cups) water with the rest of the salt, 5 minutes; drain and spread it over.",
+        "Drizzle with the rest of the ghee, add the onions; cover and steam on low 20 minutes, then rest 10.",
+        "Fold the layers gently and serve on 4 plates, topped with 2 egg halves and onion rings."
+      ],
+      "notes": [
+        "Prick each peeled egg twice so the masala seeps in.",
+        "Use eggs a week old: they peel more cleanly than fresh ones.",
+        "Halve the eggs just before serving so the yolks show."
+      ]
+    },
+    {
+      "n": "07",
+      "photo": "07_paneer.jpg",
+      "title": [
+        "Paneer",
+        "Biryani"
+      ],
+      "short": "Paneer",
+      "tagline": "Golden paneer cubes and peas with toasted almonds.",
+      "base": [
+        [
+          "Paneer, cubed",
+          "400 g",
+          "14 oz"
+        ],
+        [
+          "Frozen peas",
+          "100 g",
+          "¾ cup"
+        ],
+        [
+          "Natural yogurt (full-fat)",
+          "150 g",
+          "½ cup + 2 tbsp"
+        ],
+        [
+          "Ginger-garlic paste",
+          "30 g",
+          "2 tbsp"
+        ],
+        [
+          "Biryani spice mix",
+          "15 g",
+          "2½ tbsp"
+        ],
+        [
+          "Fine salt",
+          "18 g",
+          "1 tbsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Basmati rice",
+          "300 g",
+          "1⅔ cups"
+        ],
+        [
+          "Ghee",
+          "40 g",
+          "3 tbsp"
+        ],
+        [
+          "Crispy fried onions",
+          "30 g",
+          "½ cup + 2 tsp"
+        ],
+        [
+          "Sliced almonds, toasted",
+          "15 g",
+          "2½ tbsp"
+        ]
+      ],
+      "sauce_label": "Rice & finish",
+      "method": [
+        "Mix the paneer with the yogurt, paste, spice mix and 1 tsp of the salt; chill 15 minutes.",
+        "In a 24 cm (9 in) lidded pan, cook the paneer mix and the peas in half the ghee for 5 minutes, stirring gently.",
+        "Boil the rice in 1.5 litres (6 cups) water with the rest of the salt, 5 minutes; drain and spread it over.",
+        "Drizzle with the rest of the ghee, add the onions; cover and steam on low 20 minutes, then rest 10.",
+        "Fold the layers gently and serve on 4 plates, topped with the toasted almonds."
+      ],
+      "notes": [
+        "Fry the paneer cubes golden first if you like them chewy.",
+        "Paneer is made with vegetarian rennet (check the label).",
+        "Toast the almonds in a dry pan until just golden, 2-3 minutes."
+      ]
+    },
+    {
+      "n": "08",
+      "photo": "08_vegetable.jpg",
+      "title": [
+        "Vegetable",
+        "Biryani"
+      ],
+      "short": "Vegetable",
+      "tagline": "Carrots, peas and beans with crunchy cashews.",
+      "base": [
+        [
+          "Frozen mixed vegetables",
+          "500 g",
+          "3⅔ cups"
+        ],
+        [
+          "Natural yogurt (full-fat)",
+          "150 g",
+          "½ cup + 2 tbsp"
+        ],
+        [
+          "Ginger-garlic paste",
+          "30 g",
+          "2 tbsp"
+        ],
+        [
+          "Biryani spice mix",
+          "15 g",
+          "2½ tbsp"
+        ],
+        [
+          "Fine salt",
+          "18 g",
+          "1 tbsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Basmati rice",
+          "300 g",
+          "1⅔ cups"
+        ],
+        [
+          "Ghee",
+          "40 g",
+          "3 tbsp"
+        ],
+        [
+          "Crispy fried onions",
+          "30 g",
+          "½ cup + 2 tsp"
+        ],
+        [
+          "Cashews, toasted",
+          "30 g",
+          "3½ tbsp"
+        ]
+      ],
+      "sauce_label": "Rice & finish",
+      "method": [
+        "Mix the yogurt, paste, spice mix and 1 tsp of the salt in a bowl.",
+        "In a 24 cm (9 in) lidded pan, cook the vegetables in half the ghee 5 minutes; stir in the yogurt mix.",
+        "Boil the rice in 1.5 litres (6 cups) water with the rest of the salt, 5 minutes; drain and spread it over.",
+        "Drizzle with the rest of the ghee, add the onions; cover and steam on low 20 minutes, then rest 10.",
+        "Fold the layers gently and serve on 4 plates, topped with the toasted cashews."
+      ],
+      "notes": [
+        "No need to thaw the vegetables; cook off their water before the yogurt.",
+        "Fresh carrots, beans and cauliflower work too, cut small.",
+        "Toast the cashews in a dry pan until golden, 3-4 minutes."
+      ]
+    },
+    {
+      "n": "09",
+      "photo": "09_mushroom.jpg",
+      "title": [
+        "Mushroom",
+        "Biryani"
+      ],
+      "short": "Mushroom",
+      "tagline": "Meaty golden mushrooms in a fragrant masala.",
+      "base": [
+        [
+          "Mushrooms, quartered",
+          "500 g",
+          "1 lb 2 oz"
+        ],
+        [
+          "Natural yogurt (full-fat)",
+          "150 g",
+          "½ cup + 2 tbsp"
+        ],
+        [
+          "Ginger-garlic paste",
+          "30 g",
+          "2 tbsp"
+        ],
+        [
+          "Biryani spice mix",
+          "15 g",
+          "2½ tbsp"
+        ],
+        [
+          "Fine salt",
+          "18 g",
+          "1 tbsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Basmati rice",
+          "300 g",
+          "1⅔ cups"
+        ],
+        [
+          "Ghee",
+          "40 g",
+          "3 tbsp"
+        ],
+        [
+          "Crispy fried onions",
+          "30 g",
+          "½ cup + 2 tsp"
+        ],
+        [
+          "Spring onion, sliced",
+          "1",
+          "1"
+        ]
+      ],
+      "sauce_label": "Rice & finish",
+      "method": [
+        "Mix the yogurt, paste, spice mix and 1 tsp of the salt in a bowl.",
+        "In a 24 cm (9 in) lidded pan, fry the mushrooms in half the ghee until golden; stir in the yogurt mix.",
+        "Boil the rice in 1.5 litres (6 cups) water with the rest of the salt, 5 minutes; drain and spread it over.",
+        "Drizzle with the rest of the ghee, add the onions; cover and steam on low 20 minutes, then rest 10.",
+        "Fold the layers gently and serve on 4 plates, topped with the spring onion."
+      ],
+      "notes": [
+        "Fry the mushrooms in two batches if the pan is crowded, so they brown.",
+        "Chestnut (cremini) or button mushrooms both work.",
+        "Use the green part of the spring onion (scallion) for the top."
+      ]
+    },
+    {
+      "n": "10",
+      "photo": "10_chickpea.jpg",
+      "title": [
+        "Chickpea",
+        "Biryani"
+      ],
+      "short": "Chickpea",
+      "tagline": "Hearty spiced chickpeas with jewel-bright pomegranate.",
+      "base": [
+        [
+          "Chickpeas, drained",
+          "480 g",
+          "3 cups"
+        ],
+        [
+          "Tomatoes, chopped",
+          "200 g",
+          "1 cup + 2 tbsp"
+        ],
+        [
+          "Natural yogurt (full-fat)",
+          "150 g",
+          "½ cup + 2 tbsp"
+        ],
+        [
+          "Ginger-garlic paste",
+          "30 g",
+          "2 tbsp"
+        ],
+        [
+          "Biryani spice mix",
+          "15 g",
+          "2½ tbsp"
+        ],
+        [
+          "Fine salt",
+          "18 g",
+          "1 tbsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Basmati rice",
+          "300 g",
+          "1⅔ cups"
+        ],
+        [
+          "Ghee",
+          "40 g",
+          "3 tbsp"
+        ],
+        [
+          "Crispy fried onions",
+          "30 g",
+          "½ cup + 2 tsp"
+        ],
+        [
+          "Pomegranate seeds",
+          "30 g",
+          "2 tbsp + 2 tsp"
+        ]
+      ],
+      "sauce_label": "Rice & finish",
+      "method": [
+        "Mix the yogurt, paste, spice mix and 1 tsp of the salt in a bowl.",
+        "In a 24 cm (9 in) lidded pan, cook the tomatoes in half the ghee 5 minutes; add the chickpeas and yogurt mix.",
+        "Boil the rice in 1.5 litres (6 cups) water with the rest of the salt, 5 minutes; drain and spread it over.",
+        "Drizzle with the rest of the ghee, add the onions; cover and steam on low 20 minutes, then rest 10.",
+        "Fold the layers gently and serve on 4 plates, topped with pomegranate seeds."
+      ],
+      "notes": [
+        "Two standard tins of chickpeas give about 480 g (3 cups) drained.",
+        "Rinse the tinned chickpeas well so the masala stays clean-tasting.",
+        "Add the pomegranate at the end so the seeds stay cold and crisp."
+      ]
+    },
+    {
+      "n": "11",
+      "photo": "11_kolkata.jpg",
+      "title": [
+        "Kolkata-Style",
+        "Chicken Biryani"
+      ],
+      "short": "Kolkata",
+      "tagline": "Mild and fragrant, with golden potato and egg.",
+      "base": [
+        [
+          "Chicken thighs, boneless",
+          "500 g",
+          "1 lb 2 oz"
+        ],
+        [
+          "Small potatoes, halved",
+          "4",
+          "4"
+        ],
+        [
+          "Natural yogurt (full-fat)",
+          "150 g",
+          "½ cup + 2 tbsp"
+        ],
+        [
+          "Ginger-garlic paste",
+          "30 g",
+          "2 tbsp"
+        ],
+        [
+          "Biryani spice mix",
+          "15 g",
+          "2½ tbsp"
+        ],
+        [
+          "Fine salt",
+          "18 g",
+          "1 tbsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Basmati rice",
+          "300 g",
+          "1⅔ cups"
+        ],
+        [
+          "Ghee",
+          "40 g",
+          "3 tbsp"
+        ],
+        [
+          "Crispy fried onions",
+          "30 g",
+          "½ cup + 2 tsp"
+        ],
+        [
+          "Large eggs, hard-boiled",
+          "2",
+          "2"
+        ]
+      ],
+      "sauce_label": "Rice & finish",
+      "method": [
+        "Mix the chicken and potatoes with the yogurt, paste, spice mix and 1 tsp of the salt; chill 30 minutes.",
+        "In a 24 cm (9 in) lidded pan, cook it all in half the ghee, covered, 20 minutes, until no pink is left.",
+        "Boil the rice in 1.5 litres (6 cups) water with the rest of the salt, 5 minutes; drain and spread it over.",
+        "Drizzle with the rest of the ghee, add the onions; cover and steam on low 20 minutes, then rest 10.",
+        "Fold gently and serve on 4 plates, each topped with half an egg and a potato half."
+      ],
+      "notes": [
+        "Choose waxy potatoes; they hold their shape through the steam.",
+        "Kolkata biryani is mild: use a little less spice mix if you like.",
+        "Boil the eggs 10 minutes and halve them just before serving."
+      ],
+      "caption_name": "Kolkata-Style Chicken"
+    },
+    {
+      "n": "12",
+      "photo": "12_beef.jpg",
+      "title": [
+        "Beef",
+        "Biryani"
+      ],
+      "short": "Beef",
+      "tagline": "Rich, slow-cooked beef with a fresh chilli kick.",
+      "base": [
+        [
+          "Beef braising steak, diced",
+          "500 g",
+          "1 lb 2 oz"
+        ],
+        [
+          "Tomatoes, chopped",
+          "200 g",
+          "1 cup + 2 tbsp"
+        ],
+        [
+          "Natural yogurt (full-fat)",
+          "150 g",
+          "½ cup + 2 tbsp"
+        ],
+        [
+          "Ginger-garlic paste",
+          "30 g",
+          "2 tbsp"
+        ],
+        [
+          "Biryani spice mix",
+          "15 g",
+          "2½ tbsp"
+        ],
+        [
+          "Fine salt",
+          "18 g",
+          "1 tbsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Basmati rice",
+          "300 g",
+          "1⅔ cups"
+        ],
+        [
+          "Ghee",
+          "40 g",
+          "3 tbsp"
+        ],
+        [
+          "Crispy fried onions",
+          "30 g",
+          "½ cup + 2 tsp"
+        ],
+        [
+          "Red chilli, sliced",
+          "1",
+          "1"
+        ]
+      ],
+      "sauce_label": "Rice & finish",
+      "method": [
+        "In a 24 cm (9 in) lidded pan, brown the beef in half the ghee; stir in the yogurt, paste and spice mix.",
+        "Add the tomatoes, 1 tsp of the salt and 400 ml (1⅔ cups) water; cover, simmer on low 1½ hours, until tender.",
+        "Boil the rice in 1.5 litres (6 cups) water with the rest of the salt, 5 minutes; drain and spread it over.",
+        "Drizzle with the rest of the ghee, add the onions; cover and steam on low 20 minutes, then rest 10.",
+        "Fold the layers gently and serve on 4 plates, topped with the red chilli rings."
+      ],
+      "notes": [
+        "Braising steak (chuck) needs the full 1½ hours to turn tender.",
+        "Spice mixes are often salted: taste before adding the rest of the salt.",
+        "Leftovers: chill within an hour, eat within a day, reheat once until steaming hot."
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Which one will you make first?",
+    "save": "Save this post for later",
+    "follow": "for more easy recipes, made simple.",
+    "share": "Share it with someone who loves biryani."
+  },
+  "accepted_warnings": []
+}

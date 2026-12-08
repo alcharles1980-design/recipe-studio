@@ -46,7 +46,7 @@ beef need about 1 hour and 1½ hours). Fish and prawns go in raw under the rice 
 |---|---|---|---|
 | 01 | Chicken | 500 g boneless chicken thighs, green chillies | coriander leaves |
 | 02 | Lamb | 500 g diced lamb shoulder, tomatoes | mint leaves |
-| 03 | Keema | 500 g lamb mince, frozen peas | 4 green chilli slices |
+| 03 | Kofta (was Keema, D37: the model drew chunks, never mince) | 500 g lamb mince rolled into 20 balls, frozen peas | green chilli slices |
 | 04 | Prawn | 400 g raw king prawns, tomatoes | a lemon wedge |
 | 05 | Fish | 500 g firm white fish, tomatoes | fried curry leaves |
 | 06 | Egg | 6 hard-boiled eggs, tomatoes | red onion rings |

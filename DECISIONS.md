@@ -41,6 +41,8 @@ Review images for each step are in `docs/review/`.
 | D34 | 8 Dec 2026 02:12 | **12 biryanis**: Chicken, Lamb, Keema (lamb mince), Prawn, Fish, Egg, Paneer, Vegetable, Mushroom, Chickpea, Kolkata-style chicken with potato, Beef | "These 10 + 2 more (12)" |
 | D35 | 8 Dec 2026 02:12 | **Method: layered and steamed on the hob** - part-cooked rice layered over the curry, covered and steamed on low | Chosen over one-pot: white and saffron layers |
 | D36 | 8 Dec 2026 02:12 | **Serves 4**, 300 g (1⅔ cups) basmati per card | Albert |
+| D37 | 8 Dec 2026 02:40 | **Card 03 Keema -> Kofta biryani** (lamb mince rolled into small meatballs) | The image model drew chunks, not mince, on 7 tries over 2 jobs; Albert chose Kofta |
+| D38 | 8 Dec 2026 02:40 | **Biryani cover: S51** (job biryani_v1, `cover_s51`) | Albert |
 
 ## Defaults chosen by Claude, not yet confirmed by Albert
 

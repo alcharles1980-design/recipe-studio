@@ -34,6 +34,9 @@ DENSITY = [
     ('mascarpone', ('cup', 227)),
     # biryani post (8 Dec 2026); specific names first. Sources: USDA FoodData Central household measures (branded
     # entries where USDA has no generic one)
+    ('flaked almonds', ('cup', 92)), ('sliced almonds', ('cup', 92)),   # USDA almonds, sliced: 1 cup = 92 g
+    ('cashews', ('cup', 137)),                # USDA cashews, whole: 1 cup = 137 g
+    ('pomegranate', ('cup', 174)),            # USDA pomegranate arils: 1 cup = 174 g
     ('fried onions', ('cup', 56)),            # USDA branded crispy fried onions: 2 tbsp = 7 g
     ('tomatoes, chopped', ('cup', 180)),      # USDA tomatoes, chopped: 1 cup = 180 g
     ('mushrooms, quartered', ('oz',)),        # whole pieces: weighed

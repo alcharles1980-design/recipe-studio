@@ -51,7 +51,7 @@ It is how the skill learns: every review finding becomes a rule here, and where 
 
 Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - mousse: 4 rounds, first PASS in round 3; omelette: 2 rounds, first PASS in round 2; pannacotta: 10 rounds, first PASS in round 4; spaghetti: 4 rounds, first PASS in round 2.
 
-## Coverage: 136 errors; 67 caught by a script or tool (47 auto, 8 auto + look, 2 precheck, 10 tool); 45 only by looking; 24 working rules; 0 for the caption stage still to build.
+## Coverage: 137 errors; 67 caught by a script or tool (47 auto, 8 auto + look, 2 precheck, 10 tool); 45 only by looking; 25 working rules; 0 for the caption stage still to build.
 
 **Most frequent so far:** E61 The garnish reads as something else at 2x (24); E56 The tip cannot make the garnish in the photo (22); E113 Docs out of step with the card (15); E109 Posting steps say what, not how (9); E12 Two names for one ingredient on one card (9); E10 Something on top is in no list line (8); E50 The same action in different words (8); E01 Garnish the image model cannot render (7).
 
@@ -63,6 +63,7 @@ Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - m
 - [ ] **E02 Raw enzyme fruit with gelatin** (auto). Use tinned or cooked fruit, say so in the list line ("Mango purée (tinned)") and explain it in a step or tip.
 - [ ] **E03 No ratio rules for a new dish** (auto). Write the dish brief (dishes/<dish>.md) with sourced ratio ranges and add them to RULES in tools/validate.py before writing any card.
 - [ ] **E04 Two cards share a flavour or garnish** (look). Plan all 10 flavours and garnishes in the dish brief table first; check the table for repeats.
+- [ ] **E164 A dish the image model cannot draw** (rule). Minced meat does not render - plan mince dishes as meatballs (kofta) or a sauce, and test any loose, crumbly food with 3 seeds before writing the card around it; after two failed jobs ask Albert for a swap.
 
 ### Ingredients (Section 2)
 - [ ] **E10 Something on top is in no list line** (auto + look). For every card, list everything visible on top and everything a tip puts on top. Each needs a line - an amount, or "to finish" with its count in a tip. A pinch kept back from another ingredient is counted in that line's amount ("Matcha 5 g" + "keep a pinch of the sauce's matcha back").
@@ -358,3 +359,4 @@ Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - m
 | E161 | method | A frying step with no heat level or doneness cue | Omelette r1 - "fry the asparagus ... for 4 minutes" and "fry the ham, pepper and onion whites ... for 4 minutes" gave neither a heat level nor what done looks like. | omelette r1#20 | MINOR | look | 4_method.md 4.1 |
 | E162 | quantities | A filling above the dish brief's range | Omelette r1 - cards 07 and 11 held about 125 g and 140 g of filling against the brief's "60-100 g in all; more will not fold". | omelette r1#24 | MINOR | look | 3_quantities.md |
 | E163 | method | Raw meat, fish or prawns with no doneness cue | Planned in the biryani brief before any card - a layered biryani steams raw-marinated chicken, fish or prawns under the rice, so a reader needs a visible cue that the protein is cooked. | build | build | tool: `a step must give a doneness cue` / test `test_checker_catches` | 4_method.md 4.3 |
+| E164 | concept | A dish the image model cannot draw | Biryani post - "keema" (lamb mince) came out as chunks of meat on 7 seeds over 2 jobs, even worded "small, loose, crumbly pieces of minced lamb"; spaghetti bolognese mince came out as beads before (spaghetti post). | build | build | rule | 5_imagery.md 5.5 |

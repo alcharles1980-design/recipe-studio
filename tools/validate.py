@@ -250,6 +250,9 @@ def check(path):
                          for st in method)
             # omelettes and scrambles: the visible doneness cue for 71 °C / 160 °F (Egg Safety Center; D29)
             cooked = cooked or any(re.search(r'no (visible )?liquid egg', st.lower()) for st in method)
+            # hard-boiled eggs (biryani post): a 'hard-boiled' line or a step that boils the eggs for N minutes
+            cooked = cooked or all('boiled' in n.lower() for n in egg_lines) or \
+                any(re.search(r'boil the eggs? (for )?\d+ minutes', st.lower()) for st in method)
             if not cooked:
                 say('FAIL', w, "raw egg: say 'pasteurised' in the line, or cook the egg mixture to 70 °C (158 °F) in a step")
         # catalogue E163: raw meat, poultry, fish or prawns need a visible doneness cue in a step (biryani post)
