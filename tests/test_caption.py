@@ -148,3 +148,15 @@ def test_caption_name_is_used_in_the_flavour_list():   # E137
     assert caption.flavour_list(c).splitlines()[0] == '1. Vanilla Bean & Salted Caramel'
     c['recipes'][1]['caption_name'] = 'Dark Chocolate & Sea Salt'          # a card the allergen line names (soy)
     assert 'Dark Chocolate & Sea Salt' in caption.allergen_line(c)
+
+
+def test_savoury_allergens():   # spaghetti post: pasta, hard cheese + rennet, fish, pine nuts
+    c = copy.deepcopy(CONTENT)
+    c['recipes'][0]['sauce'] = [['Spaghetti', '400 g', '14 oz'], ['Anchovy fillets, chopped', '6', '6']]
+    c['recipes'][1]['sauce'] = [['Parmesan, finely grated', '50 g', '½ cup'], ['Pine nuts', '30 g', '¼ cup']]
+    a = caption.allergens(c)
+    first, second = c['recipes'][0]['short'], c['recipes'][1]['short']
+    assert first in a['gluten'] and first in a['fish']
+    assert second in a['rennet'] and second in a['milk'] and second in a['pine nuts']
+    line = caption.allergen_line(c)
+    assert 'animal rennet (not vegetarian)' in line and 'fish (' in line and 'pine nuts (' in line

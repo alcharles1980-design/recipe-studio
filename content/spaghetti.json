@@ -1,0 +1,671 @@
+{
+  "dish": "Spaghetti",
+  "series": "10 Spaghetti Sauces",
+  "serves": "Serves 4",
+  "photos": "assets/spaghetti",
+  "cover": {
+    "photo": "cover.jpg",
+    "number": "10",
+    "title": "Spaghetti",
+    "script": "Sauces",
+    "subtitle": "From marinara to creamy mushroom.",
+    "label": "Recipe Cards",
+    "meta": [
+      {
+        "icon": "hat",
+        "main": "Easy",
+        "sub": "Home recipes"
+      },
+      {
+        "icon": "clock",
+        "main": "15–30 min",
+        "sub": "Bolognese 1¼ h"
+      },
+      {
+        "icon": "cards",
+        "main": "10 Recipes",
+        "sub": "Full recipe cards"
+      }
+    ],
+    "swipe": "Swipe for the full recipe cards"
+  },
+  "recipes": [
+    {
+      "n": "01",
+      "photo": "01_marinara.jpg",
+      "title": [
+        "Spaghetti",
+        "Marinara"
+      ],
+      "short": "Marinara",
+      "tagline": "Bright tomato, garlic and oregano, finished with basil.",
+      "base": [
+        [
+          "Olive oil (extra virgin)",
+          "40 g",
+          "3 tbsp"
+        ],
+        [
+          "Garlic cloves, sliced",
+          "3",
+          "3"
+        ],
+        [
+          "Plum tomatoes (tinned)",
+          "800 g",
+          "3⅓ cups"
+        ],
+        [
+          "Dried oregano",
+          "1 g",
+          "1 tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Spaghetti",
+          "400 g",
+          "14 oz"
+        ],
+        [
+          "Fine salt",
+          "18 g",
+          "1 tbsp"
+        ],
+        [
+          "Fresh basil leaves",
+          "to finish",
+          "to finish"
+        ]
+      ],
+      "sauce_label": "Pasta & finish",
+      "method": [
+        "Warm the olive oil and garlic over a low heat for 2–3 minutes, until the garlic is pale gold.",
+        "Add the tomatoes, crushed by hand, and the oregano; simmer 20 minutes, stirring now and then.",
+        "Boil the spaghetti in 4 l (4 qt) of water with the salt until al dente; save 250 ml (1 cup) of the water.",
+        "Toss the spaghetti in the sauce over a low heat for 1 minute, adding pasta water until glossy.",
+        "Divide between 4 bowls; top each with 3 torn basil leaves."
+      ],
+      "notes": [
+        "Crush the tomatoes by hand for a rustic sauce, or blend them for a smooth one.",
+        "Taste at the end; add a pinch of the salt to the sauce if it needs it.",
+        "Tear the basil just before serving so it stays bright green."
+      ]
+    },
+    {
+      "n": "02",
+      "photo": "02_bolognese.jpg",
+      "title": [
+        "Spaghetti",
+        "Bolognese"
+      ],
+      "short": "Bolognese",
+      "tagline": "Slow-simmered beef ragù with a touch of milk.",
+      "base": [
+        [
+          "Olive oil (extra virgin)",
+          "40 g",
+          "3 tbsp"
+        ],
+        [
+          "Onion, finely chopped",
+          "1",
+          "1"
+        ],
+        [
+          "Carrot, finely chopped",
+          "1",
+          "1"
+        ],
+        [
+          "Beef mince",
+          "500 g",
+          "1 lb 2 oz"
+        ],
+        [
+          "Whole milk",
+          "120 g",
+          "½ cup"
+        ],
+        [
+          "Chopped tomatoes (tinned)",
+          "400 g",
+          "1⅔ cups"
+        ]
+      ],
+      "sauce": [
+        [
+          "Spaghetti",
+          "400 g",
+          "14 oz"
+        ],
+        [
+          "Fine salt",
+          "18 g",
+          "1 tbsp"
+        ],
+        [
+          "Parmesan, shaved",
+          "to finish",
+          "to finish"
+        ]
+      ],
+      "sauce_label": "Pasta & finish",
+      "method": [
+        "Soften the onion and carrot in the olive oil over a medium heat for 8 minutes.",
+        "Add the mince; cook 8 minutes, breaking it up, until browned with no pink left.",
+        "Add the milk and simmer until almost gone, then the tomatoes; simmer gently 45 minutes.",
+        "Boil the spaghetti in 4 l (4 qt) of water with the salt until al dente; save 250 ml (1 cup) of the water.",
+        "Toss the spaghetti in the sauce with a splash of pasta water; serve in 4 bowls with parmesan shavings."
+      ],
+      "notes": [
+        "Milk before the tomatoes keeps the meat tender, the way they make it in Bologna.",
+        "Taste before serving; add a pinch of the salt to the sauce if it needs it.",
+        "Make it a day ahead if you can: the flavour deepens overnight in the fridge."
+      ]
+    },
+    {
+      "n": "03",
+      "photo": "03_arrabbiata.jpg",
+      "title": [
+        "Spaghetti",
+        "Arrabbiata"
+      ],
+      "short": "Arrabbiata",
+      "tagline": "Fiery tomato sauce with garlic and chilli.",
+      "base": [
+        [
+          "Olive oil (extra virgin)",
+          "40 g",
+          "3 tbsp"
+        ],
+        [
+          "Garlic cloves, sliced",
+          "3",
+          "3"
+        ],
+        [
+          "Dried chilli flakes",
+          "3 g",
+          "1¾ tsp"
+        ],
+        [
+          "Plum tomatoes (tinned)",
+          "800 g",
+          "3⅓ cups"
+        ]
+      ],
+      "sauce": [
+        [
+          "Spaghetti",
+          "400 g",
+          "14 oz"
+        ],
+        [
+          "Fine salt",
+          "18 g",
+          "1 tbsp"
+        ],
+        [
+          "Red chilli, thinly sliced",
+          "1",
+          "1"
+        ]
+      ],
+      "sauce_label": "Pasta & finish",
+      "method": [
+        "Warm the olive oil, garlic and chilli flakes over a low heat for 2 minutes, until the garlic is pale gold.",
+        "Add the tomatoes, crushed by hand; simmer 15 minutes, until thick.",
+        "Boil the spaghetti in 4 l (4 qt) of water with the salt until al dente; save 250 ml (1 cup) of the water.",
+        "Toss the spaghetti in the sauce over a low heat for 1 minute, adding pasta water until glossy.",
+        "Divide between 4 bowls; top each with 4 thin slices of fresh red chilli."
+      ],
+      "notes": [
+        "1¾ tsp chilli flakes gives real heat; halve it for a milder sauce.",
+        "Keep the heat low: browned garlic turns the sauce bitter.",
+        "Seed the fresh chilli for the top if you want less heat."
+      ]
+    },
+    {
+      "n": "04",
+      "photo": "04_puttanesca.jpg",
+      "title": [
+        "Spaghetti",
+        "Puttanesca"
+      ],
+      "short": "Puttanesca",
+      "tagline": "Punchy tomato with olives, capers and anchovy.",
+      "base": [
+        [
+          "Olive oil (extra virgin)",
+          "40 g",
+          "3 tbsp"
+        ],
+        [
+          "Garlic cloves, sliced",
+          "2",
+          "2"
+        ],
+        [
+          "Anchovy fillets, chopped",
+          "6",
+          "6"
+        ],
+        [
+          "Black olives, pitted",
+          "70 g",
+          "½ cup"
+        ],
+        [
+          "Capers, rinsed",
+          "25 g",
+          "3 tbsp"
+        ],
+        [
+          "Plum tomatoes (tinned)",
+          "800 g",
+          "3⅓ cups"
+        ]
+      ],
+      "sauce": [
+        [
+          "Spaghetti",
+          "400 g",
+          "14 oz"
+        ],
+        [
+          "Fine salt",
+          "18 g",
+          "1 tbsp"
+        ]
+      ],
+      "sauce_label": "Pasta & finish",
+      "method": [
+        "Warm the olive oil, garlic and anchovy fillets over a low heat for 3 minutes, until they melt.",
+        "Add the tomatoes, crushed, then the olives and capers (keep a few back); simmer 15 minutes.",
+        "Boil the spaghetti in 4 l (4 qt) of water with the salt until al dente; save 250 ml (1 cup) of the water.",
+        "Toss the spaghetti in the sauce over a low heat for 1 minute, adding pasta water until glossy.",
+        "Divide between 4 bowls; top each with 3 kept-back olives and a few capers."
+      ],
+      "notes": [
+        "Taste before salting the sauce: olives, capers and anchovies are salty.",
+        "Kalamata or Gaeta olives give the best flavour, in the sauce and on top.",
+        "Rinse the capers well if they come packed in salt."
+      ]
+    },
+    {
+      "n": "05",
+      "photo": "05_carbonara.jpg",
+      "title": [
+        "Spaghetti",
+        "Carbonara"
+      ],
+      "short": "Carbonara",
+      "tagline": "Silky egg and pecorino with crisp guanciale.",
+      "base": [
+        [
+          "Guanciale, diced",
+          "120 g",
+          "4¼ oz"
+        ],
+        [
+          "Eggs, pasteurised",
+          "2",
+          "2"
+        ],
+        [
+          "Egg yolks, pasteurised",
+          "3",
+          "3"
+        ],
+        [
+          "Pecorino, finely grated",
+          "50 g",
+          "½ cup"
+        ],
+        [
+          "Black pepper, ground",
+          "3 g",
+          "1¼ tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Spaghetti",
+          "400 g",
+          "14 oz"
+        ],
+        [
+          "Fine salt",
+          "10 g",
+          "1¾ tsp"
+        ]
+      ],
+      "sauce_label": "Pasta & finish",
+      "method": [
+        "Fry the guanciale in a dry pan over a medium heat for 8 minutes, until crisp; keep 2 tbsp back.",
+        "Whisk the eggs, yolks, pecorino and most of the pepper in a bowl.",
+        "Boil the spaghetti in 4 l (4 qt) of water with the salt until al dente; save 250 ml (1 cup) of the water.",
+        "Off the heat, toss the spaghetti in the guanciale pan, then the egg mix and a splash of water, until creamy.",
+        "Divide between 4 bowls; top with the kept-back guanciale and the rest of the pepper."
+      ],
+      "notes": [
+        "Pasteurised eggs keep it safe: the hot pasta only half-cooks the sauce.",
+        "Off the heat the eggs turn creamy; on the heat they scramble.",
+        "No guanciale? Pancetta or smoked bacon works, in the sauce and on top."
+      ]
+    },
+    {
+      "n": "06",
+      "photo": "06_alfredo.jpg",
+      "title": [
+        "Spaghetti",
+        "Alfredo"
+      ],
+      "short": "Alfredo",
+      "tagline": "Butter, cream and parmesan, rich and silky.",
+      "base": [
+        [
+          "Butter",
+          "60 g",
+          "¼ cup"
+        ],
+        [
+          "Heavy cream (35%)",
+          "250 g",
+          "1 cup"
+        ],
+        [
+          "Parmesan, finely grated",
+          "100 g",
+          "1 cup"
+        ]
+      ],
+      "sauce": [
+        [
+          "Spaghetti",
+          "400 g",
+          "14 oz"
+        ],
+        [
+          "Fine salt",
+          "18 g",
+          "1 tbsp"
+        ],
+        [
+          "Flat-leaf parsley, chopped",
+          "to finish",
+          "to finish"
+        ]
+      ],
+      "sauce_label": "Pasta & finish",
+      "method": [
+        "Melt the butter in the cream over a low heat; simmer gently 3 minutes, until slightly thick.",
+        "Boil the spaghetti in 4 l (4 qt) of water with the salt until al dente; save 250 ml (1 cup) of the water.",
+        "Off the heat, add the spaghetti to the cream and toss to coat.",
+        "Add the parmesan a handful at a time, tossing, with a splash of pasta water until glossy.",
+        "Divide between 4 bowls; top each with a pinch of chopped parsley."
+      ],
+      "notes": [
+        "Grate the parmesan finely so it melts smoothly into the cream.",
+        "Serve straight away: the sauce thickens as it stands.",
+        "Fettuccine is the classic pasta for Alfredo; spaghetti works just as well."
+      ]
+    },
+    {
+      "n": "07",
+      "photo": "07_cacio.jpg",
+      "title": [
+        "Spaghetti",
+        "Cacio e Pepe"
+      ],
+      "short": "Cacio e Pepe",
+      "tagline": "Toasted black pepper and creamy pecorino.",
+      "base": [
+        [
+          "Pecorino, finely grated",
+          "120 g",
+          "1¼ cups"
+        ],
+        [
+          "Black pepper, cracked",
+          "4 g",
+          "1¾ tsp"
+        ],
+        [
+          "Butter",
+          "30 g",
+          "2 tbsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Spaghetti",
+          "400 g",
+          "14 oz"
+        ],
+        [
+          "Fine salt",
+          "10 g",
+          "1¾ tsp"
+        ]
+      ],
+      "sauce_label": "Pasta & finish",
+      "method": [
+        "Boil the spaghetti in 3 l (3 qt) of water with the salt until al dente; save 250 ml (1 cup) of the water.",
+        "Toast most of the pepper in a dry pan for 1 minute; add the butter and 120 ml (½ cup) pasta water.",
+        "Mix most of the pecorino with 60 ml (¼ cup) of cooled pasta water to a smooth paste.",
+        "Off the heat, toss the spaghetti in the pan with the cheese paste until creamy.",
+        "Divide between 4 bowls; top with the rest of the pecorino and pepper."
+      ],
+      "notes": [
+        "Let the saved water cool for a few minutes: too hot and the cheese clumps.",
+        "Grate the pecorino finely, at room temperature; keep a little for the top.",
+        "Less cooking water makes it starchier, and the sauce creamier."
+      ]
+    },
+    {
+      "n": "08",
+      "photo": "08_pesto.jpg",
+      "title": [
+        "Spaghetti",
+        "Basil Pesto"
+      ],
+      "short": "Basil Pesto",
+      "tagline": "Fresh basil, pine nuts and cheese, no cooking needed.",
+      "base": [
+        [
+          "Basil leaves",
+          "50 g",
+          "2 cups"
+        ],
+        [
+          "Olive oil (extra virgin)",
+          "70 g",
+          "⅓ cup"
+        ],
+        [
+          "Parmesan, finely grated",
+          "50 g",
+          "½ cup"
+        ],
+        [
+          "Pecorino, finely grated",
+          "25 g",
+          "¼ cup"
+        ],
+        [
+          "Pine nuts",
+          "30 g",
+          "3½ tbsp"
+        ],
+        [
+          "Garlic clove",
+          "1",
+          "1"
+        ]
+      ],
+      "sauce": [
+        [
+          "Spaghetti",
+          "400 g",
+          "14 oz"
+        ],
+        [
+          "Fine salt",
+          "18 g",
+          "1 tbsp"
+        ],
+        [
+          "Pine nuts, toasted",
+          "20 g",
+          "2½ tbsp"
+        ]
+      ],
+      "sauce_label": "Pasta & finish",
+      "method": [
+        "Toast the 20 g (2½ tbsp) pine nuts for the top in a dry pan for 2–3 minutes, until golden.",
+        "Keep 4 small basil sprigs back; blend the garlic and pine nuts, then the basil and olive oil, until smooth.",
+        "Stir in the parmesan and pecorino.",
+        "Boil the spaghetti in 4 l (4 qt) of water with the salt until al dente; save 250 ml (1 cup) of the water.",
+        "Off the heat, toss the spaghetti with the pesto and a splash of water; top 4 bowls with pine nuts and basil."
+      ],
+      "notes": [
+        "Never cook the pesto: heat turns the basil dark and bitter.",
+        "Blend in short bursts so the basil stays cool and bright green.",
+        "Pine nuts for the top burn fast: stay by the pan and shake it often."
+      ]
+    },
+    {
+      "n": "09",
+      "photo": "09_aglio.jpg",
+      "title": [
+        "Spaghetti",
+        "Aglio e Olio"
+      ],
+      "short": "Aglio e Olio",
+      "tagline": "Golden garlic, olive oil and chilli in 15 minutes.",
+      "base": [
+        [
+          "Olive oil (extra virgin)",
+          "80 g",
+          "¼ cup + 2 tbsp"
+        ],
+        [
+          "Garlic cloves, sliced",
+          "6",
+          "6"
+        ],
+        [
+          "Dried chilli flakes",
+          "1 g",
+          "½ tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Spaghetti",
+          "400 g",
+          "14 oz"
+        ],
+        [
+          "Fine salt",
+          "18 g",
+          "1 tbsp"
+        ]
+      ],
+      "sauce_label": "Pasta & finish",
+      "method": [
+        "Boil the spaghetti in 4 l (4 qt) of water with the salt until al dente; save 250 ml (1 cup) of the water.",
+        "Meanwhile, warm the olive oil and thinly sliced garlic over a low heat for 4–5 minutes, until pale gold.",
+        "Lift out a spoonful of the garlic for the top; add the chilli and 120 ml (½ cup) of pasta water.",
+        "Toss the spaghetti in the pan for 1–2 minutes, until the sauce turns cloudy and clings.",
+        "Divide between 4 bowls; top each with the crisp garlic and a pinch of chilli flakes."
+      ],
+      "notes": [
+        "Start the garlic in cold oil over a low heat so it turns golden, not brown.",
+        "Toss hard: the oil and starchy water turn into the sauce.",
+        "Lift the garlic for the top out with a slotted spoon so it stays crisp."
+      ]
+    },
+    {
+      "n": "10",
+      "photo": "10_mushroom.jpg",
+      "title": [
+        "Spaghetti",
+        "Creamy Mushroom"
+      ],
+      "short": "Creamy Mushroom",
+      "tagline": "Golden mushrooms in a garlicky parmesan cream.",
+      "base": [
+        [
+          "Butter",
+          "30 g",
+          "2 tbsp"
+        ],
+        [
+          "Chestnut mushrooms, sliced",
+          "400 g",
+          "5¾ cups"
+        ],
+        [
+          "Garlic cloves, crushed",
+          "2",
+          "2"
+        ],
+        [
+          "Thyme leaves",
+          "2 g",
+          "2½ tsp"
+        ],
+        [
+          "Heavy cream (35%)",
+          "180 g",
+          "¾ cup"
+        ],
+        [
+          "Parmesan, finely grated",
+          "50 g",
+          "½ cup"
+        ]
+      ],
+      "sauce": [
+        [
+          "Spaghetti",
+          "400 g",
+          "14 oz"
+        ],
+        [
+          "Fine salt",
+          "18 g",
+          "1 tbsp"
+        ],
+        [
+          "Small thyme sprigs",
+          "to finish",
+          "to finish"
+        ]
+      ],
+      "sauce_label": "Pasta & finish",
+      "method": [
+        "Fry the mushrooms in the butter over a high heat for 6–8 minutes, until golden; keep a few back.",
+        "Add the garlic and thyme leaves for 1 minute; pour in the cream and simmer 3 minutes.",
+        "Boil the spaghetti in 4 l (4 qt) of water with the salt until al dente; save 250 ml (1 cup) of the water.",
+        "Off the heat, toss the spaghetti in the sauce with the parmesan and a splash of water until glossy.",
+        "Divide between 4 bowls; top each with the kept-back mushrooms and a small thyme sprig."
+      ],
+      "notes": [
+        "Fry the mushrooms in two batches so they brown instead of steaming.",
+        "Add a pinch of the salt to the mushrooms only once they are golden.",
+        "Chestnut mushrooms have more flavour than white ones, in the sauce and on top."
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Which one will you make first?",
+    "save": "Save this post for later",
+    "follow": "for more easy recipes, made simple.",
+    "share": "Share it with someone who loves pasta."
+  },
+  "accepted_warnings": []
+}

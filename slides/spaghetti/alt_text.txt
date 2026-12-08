@@ -1,0 +1,35 @@
+Pick 1 - cover (10 Spaghetti) (01_cover.png)
+Cover: 10 Spaghetti Sauces, easy, 15–30 min. Spaghetti marinara with basil in a gold-rimmed bowl.
+
+Pick 2 - card 01 Spaghetti Marinara (02_marinara.png)
+Spaghetti marinara in a gold-rimmed bowl, topped with tomato sauce and basil. Recipe card.
+
+Pick 3 - card 02 Spaghetti Bolognese (03_bolognese.png)
+Spaghetti bolognese with a rich beef ragù and parmesan shavings on top. Recipe card.
+
+Pick 4 - card 03 Spaghetti Arrabbiata (04_arrabbiata.png)
+Spaghetti arrabbiata in a deep red chilli sauce, topped with 4 slices of red chilli. Recipe card.
+
+Pick 5 - card 04 Spaghetti Puttanesca (05_puttanesca.png)
+Spaghetti puttanesca with black olives and capers in tomato sauce. Recipe card.
+
+Pick 6 - card 05 Spaghetti Carbonara (06_carbonara.png)
+Spaghetti carbonara with black pepper, topped with crisp golden guanciale. Recipe card.
+
+Pick 7 - card 06 Spaghetti Alfredo (07_alfredo.png)
+Spaghetti alfredo in a creamy parmesan sauce, topped with chopped parsley. Recipe card.
+
+Pick 8 - card 07 Spaghetti Cacio e Pepe (08_cacio.png)
+Spaghetti cacio e pepe, peppery and creamy, topped with grated pecorino. Recipe card.
+
+Pick 9 - card 08 Spaghetti Basil Pesto (09_pesto.png)
+Spaghetti in green basil pesto, topped with toasted pine nuts and basil. Recipe card.
+
+Pick 10 - card 09 Spaghetti Aglio e Olio (10_aglio.png)
+Spaghetti aglio e olio, glossy with olive oil, topped with garlic slices and chilli. Recipe card.
+
+Pick 11 - card 10 Spaghetti Creamy Mushroom (11_mushroom.png)
+Creamy mushroom spaghetti topped with golden mushroom slices and thyme. Recipe card.
+
+Pick 12 - closing slide (12_closing.png)
+All 10 spaghetti dishes in a grid. Which one will you make first? Save and share this post.

@@ -1,0 +1,24 @@
+{
+ "verdict": "PASS",
+ "content": "content/spaghetti.json",
+ "content_sha256": "f0bd678fa5e09a2e22b51ca447ca68288aa92ac98777ff5f304445d48aa0dd4b",
+ "caption": "content/spaghetti_caption.json",
+ "caption_sha256": "3d3d9485d25813116ea91f4ca18723dd02779a1f67711ab37e9ea90a7c874b4f",
+ "checked_at": "2026-12-08T04:27:57+00:00",
+ "slides": [
+  "01_cover.png",
+  "02_marinara.png",
+  "03_bolognese.png",
+  "04_arrabbiata.png",
+  "05_puttanesca.png",
+  "06_carbonara.png",
+  "07_alfredo.png",
+  "08_cacio.png",
+  "09_pesto.png",
+  "10_aglio.png",
+  "11_mushroom.png",
+  "12_closing.png"
+ ],
+ "fails": [],
+ "warnings": []
+}

@@ -1,0 +1,23 @@
+[
+ {
+  "name": "00_clean_r.png",
+  "date": "2026-12-07",
+  "source": "results/spaghetti_v2/edits/00_clean_s0.png",
+  "out": "results/spaghetti_v2/00_clean_r.png",
+  "spots": [
+   [
+    891,
+    506,
+    4
+   ],
+   [
+    1056,
+    569,
+    4
+   ]
+  ],
+  "ellipses": [],
+  "despeckle": [],
+  "radius": 4
+ }
+]

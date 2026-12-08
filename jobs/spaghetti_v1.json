@@ -1,0 +1,55 @@
+{
+ "masters": [
+  {
+   "name": "01_marinara_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A pasta dish: spaghetti marinara: al dente spaghetti tossed in a glossy, bright red tomato sauce with small soft pieces of tomato, a little sauce pooled at the base of the nest, served as a neat, generous twirled nest of spaghetti in the centre of the bowl, the sauce coating every strand, the bowl's rim clean, in a wide, shallow ivory porcelain pasta bowl with a broad flat rim edged with a thin gold line, standing alone on the table. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: three small fresh green basil leaves, torn, resting on top of the nest. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the bowl, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the bowl. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "01_marinara_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A pasta dish: spaghetti marinara: al dente spaghetti tossed in a glossy, bright red tomato sauce with small soft pieces of tomato, a little sauce pooled at the base of the nest, served as a neat, generous twirled nest of spaghetti in the centre of the bowl, the sauce coating every strand, the bowl's rim clean, in a wide, shallow ivory porcelain pasta bowl with a broad flat rim edged with a thin gold line, standing alone on the table. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: three small fresh green basil leaves, torn, resting on top of the nest. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the bowl, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the bowl. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "01_marinara_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A pasta dish: spaghetti marinara: al dente spaghetti tossed in a glossy, bright red tomato sauce with small soft pieces of tomato, a little sauce pooled at the base of the nest, served as a neat, generous twirled nest of spaghetti in the centre of the bowl, the sauce coating every strand, the bowl's rim clean, in a wide, shallow ivory porcelain pasta bowl with a broad flat rim edged with a thin gold line, standing alone on the table. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: three small fresh green basil leaves, torn, resting on top of the nest. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the bowl, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the bowl. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  }
+ ],
+ "covers": [
+  {
+   "name": "cover_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A pasta dish: spaghetti marinara: al dente spaghetti tossed in a glossy, bright red tomato sauce with small soft pieces of tomato, a little sauce pooled at the base of the nest, served as a neat, generous twirled nest of spaghetti in the centre of the bowl, the sauce coating every strand, the bowl's rim clean, in a wide, shallow ivory porcelain pasta bowl with a broad flat rim edged with a thin gold line, standing alone on the table. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: three small fresh green basil leaves, torn, resting on top of the nest. The dish is whole and untouched, with no fork, spoon or cutlery anywhere in the frame. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the bowl, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the bowl. Elegant, calm, minimal catalogue style.",
+   "w": 1440,
+   "h": 1152,
+   "seed": 7
+  },
+  {
+   "name": "cover_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A pasta dish: spaghetti marinara: al dente spaghetti tossed in a glossy, bright red tomato sauce with small soft pieces of tomato, a little sauce pooled at the base of the nest, served as a neat, generous twirled nest of spaghetti in the centre of the bowl, the sauce coating every strand, the bowl's rim clean, in a wide, shallow ivory porcelain pasta bowl with a broad flat rim edged with a thin gold line, standing alone on the table. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: three small fresh green basil leaves, torn, resting on top of the nest. The dish is whole and untouched, with no fork, spoon or cutlery anywhere in the frame. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the bowl, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the bowl. Elegant, calm, minimal catalogue style.",
+   "w": 1440,
+   "h": 1152,
+   "seed": 23
+  },
+  {
+   "name": "cover_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A pasta dish: spaghetti marinara: al dente spaghetti tossed in a glossy, bright red tomato sauce with small soft pieces of tomato, a little sauce pooled at the base of the nest, served as a neat, generous twirled nest of spaghetti in the centre of the bowl, the sauce coating every strand, the bowl's rim clean, in a wide, shallow ivory porcelain pasta bowl with a broad flat rim edged with a thin gold line, standing alone on the table. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: three small fresh green basil leaves, torn, resting on top of the nest. The dish is whole and untouched, with no fork, spoon or cutlery anywhere in the frame. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the bowl, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the bowl. Elegant, calm, minimal catalogue style.",
+   "w": 1440,
+   "h": 1152,
+   "seed": 51
+  },
+  {
+   "name": "cover_s88",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A pasta dish: spaghetti marinara: al dente spaghetti tossed in a glossy, bright red tomato sauce with small soft pieces of tomato, a little sauce pooled at the base of the nest, served as a neat, generous twirled nest of spaghetti in the centre of the bowl, the sauce coating every strand, the bowl's rim clean, in a wide, shallow ivory porcelain pasta bowl with a broad flat rim edged with a thin gold line, standing alone on the table. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: three small fresh green basil leaves, torn, resting on top of the nest. The dish is whole and untouched, with no fork, spoon or cutlery anywhere in the frame. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the bowl, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the bowl. Elegant, calm, minimal catalogue style.",
+   "w": 1440,
+   "h": 1152,
+   "seed": 88
+  }
+ ]
+}

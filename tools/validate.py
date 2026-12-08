@@ -21,6 +21,11 @@ RULES = {  # per dish: dishes/<dish>.md explains each range
     # chocolate, mascarpone or condensed milk + lemon have no gelatin and say so in set_note (dishes/mousse.md)
     'mousse': {'gelatin_pct': (0.5, 1.2), 'sugar_pct': (3.0, 16.0), 'portion_g': (90, 130), 'bloom_water_x': 5,
                'needs_set': True},
+    # spaghetti sauces (D23-D26, dishes/spaghetti.md): the base list is the sauce; the pasta is in the second list.
+    # portion = sauce per person (aglio e olio is mostly oil, bolognese is heavy); dry pasta 90-110 g a person;
+    # pasta water salt 0.25-0.6% of 3-4 l (cacio e pepe and carbonara use less: salty cheese and pork)
+    'spaghetti': {'portion_g': (20, 300), 'sugar_pct': (0.0, 3.0), 'pasta_g_per_serving': (90, 110),
+                  'salt_g': (8, 25)},
 }
 # UK / US / cook's synonyms: one card must use one name (round 3)
 SYNONYMS = [('vanilla bean', 'vanilla pod'), ('heavy cream', 'double cream'), ('icing sugar', 'powdered sugar'),
@@ -129,7 +134,7 @@ def check(path):
             else:
                 try:
                     want, err = us_measure(name, q)
-                    if err > 0.10:
+                    if round(err, 4) > 0.10:      # exactly 10% passes
                         say('WARN', w, f"US measure for {name} ({q} = {want}) is {err * 100:.0f}% off: "
                                        f"choose a UK amount that converts within 10%")
                     if want != item[2]:
@@ -305,11 +310,23 @@ def check(path):
                 lo, hi = rules['portion_g']
                 if not lo <= por <= hi:
                     say('WARN', w, f'portion {por:.0f} g (range {lo}-{hi} g)')
+            if rules.get('pasta_g_per_serving') and serves:
+                pasta = next((grams(q) for n, q in base2 + sauce2 if re.search(r'spaghetti|linguine|pasta', n.lower())), None)
+                lo, hi = rules['pasta_g_per_serving']
+                if not pasta:
+                    say('FAIL', w, 'no weighed pasta line (e.g. "Spaghetti 400 g")')
+                elif not lo <= pasta / serves <= hi:
+                    say('WARN', w, f'pasta {pasta / serves:.0f} g a person (range {lo}-{hi} g)')
+            if rules.get('salt_g'):
+                salt = next((grams(q) for n, q in base2 + sauce2 if 'salt' in n.lower() and 'flaky' not in n.lower()), None)
+                lo, hi = rules['salt_g']
+                if salt and not lo <= salt <= hi:
+                    say('WARN', w, f'pasta-water salt {salt:g} g (range {lo}-{hi} g)')
             say('OK', w, f"base {total:g} g, portion {total / serves:.0f} g" if serves else f'base {total:g} g'
                 + (f", gelatin {100 * gel / total:.2f}%" if gel else ''))
             if gel:
                 out['OK'][-1] += f", gelatin {100 * gel / total:.2f}%, sugar {100 * (sugar or 0) / total:.1f}%"
-        if serves and not any(re.search(rf'\b{serves}\b[^.]*?(mould|ramekin|glass|portion|serving|cup)', s) for s in method):
+        if serves and not any(re.search(rf'\b{serves}\b[^.]*?(mould|ramekin|glass|portion|serving|cup|bowl)', s) for s in method):
             say('WARN', w, f'method never says {serves} (moulds/portions) to match "{c["serves"]}"')
     cores = {}
     for r in c['recipes']:

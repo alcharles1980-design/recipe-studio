@@ -197,3 +197,18 @@ def test_despeckle_removes_dots_and_keeps_an_edge():   # E132 (retouch aid)
     for x, y in dots:
         assert abs(int(out[y, x, 1]) - 190) < 15
     assert (mask[:, 195:205] == 0).all()                              # the edge is not touched
+
+
+def test_spaghetti_rules_check_the_pasta():   # E03: the spaghetti dish brief's rules (pasta per person, salt)
+    import json, subprocess, tempfile
+    c = json.loads((ROOT / 'content' / 'spaghetti.json').read_text())
+    c['recipes'][0]['sauce'][0][1] = '250 g'           # 62 g a person
+    c['recipes'][1]['sauce'][1][1] = '40 g'            # too much salt
+    c['recipes'][2]['sauce'] = [x for x in c['recipes'][2]['sauce'] if x[0] != 'Spaghetti']
+    with tempfile.NamedTemporaryFile('w', suffix='.json', dir=ROOT / 'content', delete=False) as f:
+        json.dump(c, f, ensure_ascii=False)
+    try:
+        out = subprocess.run([sys.executable, str(ROOT / 'tools' / 'validate.py'), f.name], capture_output=True, text=True).stdout
+    finally:
+        Path(f.name).unlink()
+    assert 'pasta 62 g a person' in out and 'pasta-water salt 40 g' in out and 'no weighed pasta line' in out

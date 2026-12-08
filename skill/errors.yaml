@@ -1138,3 +1138,15 @@
   check: review
   seen: [mousse r3#5]
   ref: 7_review.md
+- id: E144
+  stage: process
+  title: A gate's failure hidden by a pipe
+  what: '`photo_check.py base ... | tail -1 && launch` started the spaghetti edit job although the gate said BASE FAIL:
+    the pipe''s exit code is tail''s, not the gate''s. (Here the candidate was a shadow between plain strands that the
+    sauce edit covers, so no harm; on a smooth dessert it would carry a speck into 9 photos.)'
+  prevent: Run a gate on its own line and read its verdict before the next command; in a chain, never pipe a gate's
+    output (or use `set -o pipefail`). On pasta and other textured bases, judge the gate's candidates by eye and write
+    the verdict in SOURCES.md.
+  check: review
+  seen: [build]
+  ref: 7_review.md

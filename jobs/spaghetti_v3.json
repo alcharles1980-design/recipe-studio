@@ -1,0 +1,143 @@
+{
+ "edits": {
+  "from": "00_clean_r",
+  "keep": "Keep everything else exactly the same: the same bowl, the same shape and size of the twirled spaghetti nest, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.",
+  "items": [
+   {
+    "name": "02_bolognese_s1",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti bolognese: spaghetti tossed in a thick, rich, brown-red minced beef rag\u00f9, with a little more rag\u00f9 spooned on top of the nest. Replace everything on top with a few thin, curled shavings of parmesan cheese.",
+    "seed": 1
+   },
+   {
+    "name": "02_bolognese_s2",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti bolognese: spaghetti tossed in a thick, rich, brown-red minced beef rag\u00f9, with a little more rag\u00f9 spooned on top of the nest. Replace everything on top with a few thin, curled shavings of parmesan cheese.",
+    "seed": 2
+   },
+   {
+    "name": "02_bolognese_s3",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti bolognese: spaghetti tossed in a thick, rich, brown-red minced beef rag\u00f9, with a little more rag\u00f9 spooned on top of the nest. Replace everything on top with a few thin, curled shavings of parmesan cheese.",
+    "seed": 3
+   },
+   {
+    "name": "03_arrabbiata_s1",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti arrabbiata: spaghetti tossed in a deep red, glossy tomato sauce flecked with small red chilli flakes. Replace everything on top with four thin round slices of fresh red chilli.",
+    "seed": 1
+   },
+   {
+    "name": "03_arrabbiata_s2",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti arrabbiata: spaghetti tossed in a deep red, glossy tomato sauce flecked with small red chilli flakes. Replace everything on top with four thin round slices of fresh red chilli.",
+    "seed": 2
+   },
+   {
+    "name": "03_arrabbiata_s3",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti arrabbiata: spaghetti tossed in a deep red, glossy tomato sauce flecked with small red chilli flakes. Replace everything on top with four thin round slices of fresh red chilli.",
+    "seed": 3
+   },
+   {
+    "name": "04_puttanesca_s1",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti puttanesca: spaghetti tossed in a rich red tomato sauce with pieces of black olive and small green capers through it. Replace everything on top with three whole pitted black olives and a few small capers.",
+    "seed": 1
+   },
+   {
+    "name": "04_puttanesca_s2",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti puttanesca: spaghetti tossed in a rich red tomato sauce with pieces of black olive and small green capers through it. Replace everything on top with three whole pitted black olives and a few small capers.",
+    "seed": 2
+   },
+   {
+    "name": "04_puttanesca_s3",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti puttanesca: spaghetti tossed in a rich red tomato sauce with pieces of black olive and small green capers through it. Replace everything on top with three whole pitted black olives and a few small capers.",
+    "seed": 3
+   },
+   {
+    "name": "05_carbonara_s1",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti carbonara: spaghetti coated in a silky, glossy, pale golden-yellow egg and pecorino sauce with small crisp pieces of guanciale through it. Replace everything on top with a few small crisp golden cubes of guanciale and a light scatter of coarsely cracked black pepper.",
+    "seed": 1
+   },
+   {
+    "name": "05_carbonara_s2",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti carbonara: spaghetti coated in a silky, glossy, pale golden-yellow egg and pecorino sauce with small crisp pieces of guanciale through it. Replace everything on top with a few small crisp golden cubes of guanciale and a light scatter of coarsely cracked black pepper.",
+    "seed": 2
+   },
+   {
+    "name": "05_carbonara_s3",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti carbonara: spaghetti coated in a silky, glossy, pale golden-yellow egg and pecorino sauce with small crisp pieces of guanciale through it. Replace everything on top with a few small crisp golden cubes of guanciale and a light scatter of coarsely cracked black pepper.",
+    "seed": 3
+   },
+   {
+    "name": "06_alfredo_s1",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti alfredo: spaghetti coated in a smooth, glossy, creamy ivory-white parmesan cream sauce. Replace everything on top with a small pinch of finely chopped fresh flat-leaf parsley.",
+    "seed": 1
+   },
+   {
+    "name": "06_alfredo_s2",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti alfredo: spaghetti coated in a smooth, glossy, creamy ivory-white parmesan cream sauce. Replace everything on top with a small pinch of finely chopped fresh flat-leaf parsley.",
+    "seed": 2
+   },
+   {
+    "name": "06_alfredo_s3",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti alfredo: spaghetti coated in a smooth, glossy, creamy ivory-white parmesan cream sauce. Replace everything on top with a small pinch of finely chopped fresh flat-leaf parsley.",
+    "seed": 3
+   },
+   {
+    "name": "07_cacio_s1",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti cacio e pepe: spaghetti coated in a creamy, pale ivory pecorino cheese sauce speckled with coarsely ground black pepper. Replace everything on top with a small mound of finely grated pecorino and a little more coarse black pepper.",
+    "seed": 1
+   },
+   {
+    "name": "07_cacio_s2",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti cacio e pepe: spaghetti coated in a creamy, pale ivory pecorino cheese sauce speckled with coarsely ground black pepper. Replace everything on top with a small mound of finely grated pecorino and a little more coarse black pepper.",
+    "seed": 2
+   },
+   {
+    "name": "07_cacio_s3",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti cacio e pepe: spaghetti coated in a creamy, pale ivory pecorino cheese sauce speckled with coarsely ground black pepper. Replace everything on top with a small mound of finely grated pecorino and a little more coarse black pepper.",
+    "seed": 3
+   },
+   {
+    "name": "08_pesto_s1",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti with basil pesto: spaghetti coated in a vibrant, fresh green basil pesto. Replace everything on top with a small scatter of toasted golden pine nuts and one small fresh basil leaf.",
+    "seed": 1
+   },
+   {
+    "name": "08_pesto_s2",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti with basil pesto: spaghetti coated in a vibrant, fresh green basil pesto. Replace everything on top with a small scatter of toasted golden pine nuts and one small fresh basil leaf.",
+    "seed": 2
+   },
+   {
+    "name": "08_pesto_s3",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti with basil pesto: spaghetti coated in a vibrant, fresh green basil pesto. Replace everything on top with a small scatter of toasted golden pine nuts and one small fresh basil leaf.",
+    "seed": 3
+   },
+   {
+    "name": "09_aglio_s1",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti aglio e olio: spaghetti glossy with golden olive oil, with thin golden slices of garlic and a few red chilli flakes through it. Replace everything on top with a small scatter of crisp golden garlic slices and a pinch of red chilli flakes.",
+    "seed": 1
+   },
+   {
+    "name": "09_aglio_s2",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti aglio e olio: spaghetti glossy with golden olive oil, with thin golden slices of garlic and a few red chilli flakes through it. Replace everything on top with a small scatter of crisp golden garlic slices and a pinch of red chilli flakes.",
+    "seed": 2
+   },
+   {
+    "name": "09_aglio_s3",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti aglio e olio: spaghetti glossy with golden olive oil, with thin golden slices of garlic and a few red chilli flakes through it. Replace everything on top with a small scatter of crisp golden garlic slices and a pinch of red chilli flakes.",
+    "seed": 3
+   },
+   {
+    "name": "10_mushroom_s1",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes creamy mushroom spaghetti: spaghetti coated in a pale beige cream sauce with golden sliced chestnut mushrooms through it. Replace everything on top with a few golden saut\u00e9ed mushroom slices and a few small fresh thyme leaves.",
+    "seed": 1
+   },
+   {
+    "name": "10_mushroom_s2",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes creamy mushroom spaghetti: spaghetti coated in a pale beige cream sauce with golden sliced chestnut mushrooms through it. Replace everything on top with a few golden saut\u00e9ed mushroom slices and a few small fresh thyme leaves.",
+    "seed": 2
+   },
+   {
+    "name": "10_mushroom_s3",
+    "prompt": "Change only the sauce on the spaghetti and the garnish. The spaghetti becomes creamy mushroom spaghetti: spaghetti coated in a pale beige cream sauce with golden sliced chestnut mushrooms through it. Replace everything on top with a few golden saut\u00e9ed mushroom slices and a few small fresh thyme leaves.",
+    "seed": 3
+   }
+  ]
+ }
+}

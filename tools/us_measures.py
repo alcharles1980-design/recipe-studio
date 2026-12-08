@@ -32,6 +32,22 @@ DENSITY = [
     ('cream of tartar', ('tsp', 3.0)),
     ('cream cheese', ('cup', 227)),
     ('mascarpone', ('cup', 227)),
+    # savoury (spaghetti post, 7 Dec 2026); sources: USDA FoodData Central household measures, King Arthur chart
+    ('olive oil', ('cup', 216)),              # USDA: 1 tbsp = 13.5 g
+    ('fine salt', ('tsp', 6.0)),              # USDA table salt: 1 tsp = 6 g
+    ('black pepper', ('tsp', 2.3)),           # USDA ground black pepper: 1 tsp = 2.3 g
+    ('chilli flakes', ('tsp', 1.8)),          # USDA crushed red pepper: 1 tsp = 1.8 g
+    ('oregano', ('tsp', 1.0)),                # USDA dried oregano: 1 tsp = 1.0 g
+    ('thyme', ('tsp', 0.8)),                  # USDA fresh thyme leaves: 1 tsp = 0.8 g
+    ('basil', ('cup', 24)),                   # USDA fresh basil, chopped: 1 cup = 24 g (packed leaves ~ the same)
+    ('pine nuts', ('cup', 135)),              # USDA pine nuts: 1 cup = 135 g
+    ('parmesan', ('cup', 100)),               # King Arthur: grated Parmesan, 1 cup = 100 g (finely grated, loosely packed)
+    ('pecorino', ('cup', 100)),               # as Parmesan
+    ('olives', ('cup', 135)),                 # USDA ripe olives, pitted: 1 cup = 134 g
+    ('capers', ('cup', 136)),                 # USDA capers, canned: 1 tbsp = 8.6 g
+    ('mushrooms', ('cup', 70)),               # USDA sliced raw mushrooms: 1 cup = 70 g
+    ('tomatoes', ('cup', 240)),               # USDA canned tomatoes: 1 cup = 240 g
+    ('mince', ('oz',)), ('guanciale', ('oz',)), ('pancetta', ('oz',)), ('spaghetti', ('oz',)),
     ('vanilla extract', ('tsp', 4.2)),        # USDA FoodData Central: 1 tsp = 4.2 g
     ('sandwich cookies', ('oz',)),            # weighed, crushed: oz (about 11 g a cookie)
     ('strawberries', ('cup', 152)),           # USDA: 1 cup halves = 152 g
@@ -148,6 +164,10 @@ def us_measure(name, uk):
     if rule[0] == 'oz':
         oz = g / 28.35
         q = round(oz * 4) / 4
+        if q >= 16:                       # 1 lb and over: pounds and whole ounces (450 g mince = 1 lb)
+            q = round(oz)
+            lb, rest = divmod(int(q), 16)
+            return (f'{lb} lb' + (f' {rest} oz' if rest else '')), abs(q - oz) / oz
         return f'{num(Fraction(q).limit_denominator(4))} oz', abs(q - oz) / oz
     tsp = g / rule[1] if rule[0] == 'tsp' else g / rule[1] * TSP_PER_CUP
     return spoons(tsp)

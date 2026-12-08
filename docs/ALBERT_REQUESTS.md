@@ -49,3 +49,5 @@ what he is aiming for. Add each new request at the end.
 22. 20:05 ET: "Let's work on the next post, different types of mousses." Answers: glasses on the gold-rim plate; "Let's
     make a without eggs version"; the 10 proposed flavours (D20-D22).
 23. 20:22 ET: "Cover s23" - the mousse cover (assets/mousse/SOURCES.md).
+24. 22:55 ET: "Okay, let's work on the next one, spaghetti sauces." Answers: a shallow pasta bowl; the 10 proposed sauces;
+    pasteurised eggs for carbonara; serves 4 (D23-D26).

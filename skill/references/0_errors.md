@@ -45,7 +45,7 @@ It is how the skill learns: every review finding becomes a rule here, and where 
 
 Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - mousse: 4 rounds, first PASS in round 3; pannacotta: 10 rounds, first PASS in round 4.
 
-## Coverage: 116 errors; 61 caught by a script or tool (46 auto, 8 auto + look, 2 precheck, 5 tool); 32 only by looking; 23 working rules; 0 for the caption stage still to build.
+## Coverage: 117 errors; 61 caught by a script or tool (46 auto, 8 auto + look, 2 precheck, 5 tool); 33 only by looking; 23 working rules; 0 for the caption stage still to build.
 
 **Most frequent so far:** E56 The tip cannot make the garnish in the photo (11); E61 The garnish reads as something else at 2x (11); E109 Posting steps say what, not how (8); E113 Docs out of step with the card (7); E10 Something on top is in no list line (6); E01 Garnish the image model cannot render (5); E103 Alt text missing, too long or wrong (5); E41 A warm or hot ingredient with no heating cue (5).
 
@@ -191,6 +191,7 @@ Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - m
 - [ ] **E129 A dollar sign before a digit in SKILL.md** (tool). Write amounts in SKILL.md as "one US dollar" or "USD 0.20"; a test fails on any dollar sign before a digit.
 - [ ] **E138 The speck scan switched off by vanilla extract** (tool). Only vanilla bean, seeds, paste or pod skip the scan (`skips_scan`).
 - [ ] **E143 A new rule filed in the catalogue but not in its reference file** (look). After each review, the update protocol's last step puts every new prevent rule into the reference file its `ref` names (in the same commit), and the reviewer checks it.
+- [ ] **E144 A gate's failure hidden by a pipe** (look). Run a gate on its own line and read its verdict before the next command; in a chain, never pipe a gate's output (or use `set -o pipefail`). On pasta and other textured bases, judge the gate's candidates by eye and write the verdict in SOURCES.md.
 
 ## The catalogue
 
@@ -312,3 +313,4 @@ Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - m
 | E141 | method | Liquid too cool to melt a rich ganache | 100 g milk heated only "until steaming" poured over 175 g of 70% chocolate (1.75 x its weight) can leave unmelted bits; rich ganache needs liquid brought to a simmer. | mousse r2#7, mousse r3#1 | MINOR | look | 4_method.md |
 | E142 | method | A kept-back component with nowhere to wait | 3 tbsp of milk caramel kept back for the top waited about 4½ hours (the mousse's chill) with no word on where; on the counter that is past the 2-hour food-safety guidance. | mousse r3#3, mousse r4#2 | MINOR | look | 4_method.md 4.3 |
 | E143 | process | A new rule filed in the catalogue but not in its reference file | E139-E141 named 4_method.md as their reference, but the rules were never copied there, so an agent reading the reference file did not see them. | mousse r3#5 | MINOR | look | 7_review.md |
+| E144 | process | A gate's failure hidden by a pipe | `photo_check.py base ... | tail -1 && launch` started the spaghetti edit job although the gate said BASE FAIL: the pipe's exit code is tail's, not the gate's. (Here the candidate was a shadow between plain strands that the sauce edit covers, so no harm; on a smooth dessert it would carry a speck into 9 photos.) | build | build | look | 7_review.md |

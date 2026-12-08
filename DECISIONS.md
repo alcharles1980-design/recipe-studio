@@ -27,6 +27,10 @@ Review images for each step are in `docs/review/`.
 | D20 | 7 Dec 2026 20:05 | **Mousse post: served in small glasses on the gold-rim plate**, same cream background, angle and light | Answers HANDOVER open question 1 for mousse; other non-dome dishes still ask |
 | D21 | 7 Dec 2026 20:05 | **Mousse without eggs** (whipped cream, set by chocolate or gelatin) | No raw-egg risk (E58) |
 | D22 | 7 Dec 2026 20:05 | **Mousse flavours**: Dark Chocolate, White Chocolate & Raspberry, Salted Caramel, Cookies & Cream, Strawberry, Lemon, Mango, Blueberry, Pistachio, Cherry | Card 01 = Dark Chocolate |
+| D23 | 7 Dec 2026 22:55 | **Spaghetti post: served in a shallow pasta bowl** (wide ivory bowl with a gold rim), same cream background, angle and light | Answers HANDOVER open question 1 for pasta |
+| D24 | 7 Dec 2026 22:55 | **Spaghetti sauces**: Marinara, Bolognese, Arrabbiata, Puttanesca, Carbonara, Alfredo, Cacio e Pepe, Basil Pesto, Aglio e Olio, Creamy Mushroom | Card 01 = Marinara |
+| D25 | 7 Dec 2026 22:55 | **Carbonara with pasteurised eggs** (classic method, the hot pasta sets the sauce) | Raw-egg rule E58 |
+| D26 | 7 Dec 2026 22:55 | **Spaghetti recipes serve 4** (400 g dry spaghetti) | Desserts stay at 6 |
 
 ## Defaults chosen by Claude, not yet confirmed by Albert
 

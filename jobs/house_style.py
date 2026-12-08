@@ -49,3 +49,29 @@ def glass_master_prompt(dessert, top, garnish, extra=''):
 def glass_edit_prompt(dessert_look, top, garnish):
     return (f'Change only the mousse inside the glass, its top layer and its garnish. The mousse becomes '
             f'{dessert_look}. {top} Replace everything on top with {garnish}').replace('  ', ' ')
+
+
+# --- Serving form 3: a shallow pasta bowl (Albert, D23, 7 Dec 2026 22:55 - the spaghetti post). Same background, angle
+# and light; a wide ivory pasta bowl with a gold edge instead of the coupe plate; savoury food, so the camera line says
+# "the food".
+CAMERA_FOOD = CAMERA.replace('crisp focus on the dessert', 'crisp focus on the food')
+BOWL = ('a wide, shallow ivory porcelain pasta bowl with a broad flat rim edged with a thin gold line, standing alone on '
+        'the table')
+BOWL_FORMAT = FORMAT.replace('looking down at the plate, which', 'looking down at the bowl, which').replace(
+    'a soft natural shadow under the plate', 'a soft natural shadow under the bowl')
+NEST = ('a neat, generous twirled nest of spaghetti in the centre of the bowl, the sauce coating every strand, the '
+        "bowl's rim clean")
+KEEP_BOWL = ('Keep everything else exactly the same: the same bowl, the same shape and size of the twirled spaghetti '
+             'nest, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food '
+             'photograph.')
+
+
+def pasta_master_prompt(pasta, garnish, extra=''):
+    """pasta: e.g. 'spaghetti marinara: al dente spaghetti tossed in a glossy bright red tomato sauce'."""
+    return (f'{CAMERA_FOOD} A pasta dish: {pasta}, served as {NEST}, in {BOWL}. {PLATING} {garnish} {extra} '
+            f'{BOWL_FORMAT}').replace('  ', ' ')
+
+
+def pasta_edit_prompt(pasta_look, garnish):
+    return (f'Change only the sauce on the spaghetti and the garnish. The spaghetti becomes {pasta_look}. '
+            f'Replace everything on top with {garnish}').replace('  ', ' ')

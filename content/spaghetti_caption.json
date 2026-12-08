@@ -1,0 +1,37 @@
+{
+  "content": "content/spaghetti.json",
+  "hook": "10 Spaghetti Sauces 🍝 From a 15-minute aglio e olio to a slow Sunday bolognese.",
+  "intro": "Swipe for all 10 recipe cards, with UK and US measures side by side. Each recipe serves 4.",
+  "flavours_heading": "The sauces:",
+  "tips_heading": "How to get it right:",
+  "tips": [
+    "Save 250 ml (1 cup) of the pasta water: its starch turns oil, cheese and cream into a sauce that clings.",
+    "Add eggs and cheese off the heat (carbonara, alfredo, cacio e pepe, pesto) so they turn creamy, not grainy.",
+    "Taste before salting the sauce: anchovies, olives, guanciale and pecorino already bring salt.",
+    "Carbonara uses pasteurised eggs: the hot pasta only half-cooks the sauce."
+  ],
+  "save": "Save this for later, and send it to the friend who always cooks the pasta.",
+  "question": "Which sauce is your go-to? Tell me in the comments 👇",
+  "ai_note": "Photos are AI-generated.",
+  "hashtags": [
+    "#spaghetti",
+    "#spaghettirecipe",
+    "#pastasauce",
+    "#easydinner",
+    "#italianfood"
+  ],
+  "alt_text": {
+    "01_cover.png": "Cover: 10 Spaghetti Sauces, easy, 15–30 min. Spaghetti marinara with basil in a gold-rimmed bowl.",
+    "02_marinara.png": "Spaghetti marinara in a gold-rimmed bowl, topped with tomato sauce and basil. Recipe card.",
+    "03_bolognese.png": "Spaghetti bolognese with a rich beef ragù and parmesan shavings on top. Recipe card.",
+    "04_arrabbiata.png": "Spaghetti arrabbiata in a deep red chilli sauce, topped with 4 slices of red chilli. Recipe card.",
+    "05_puttanesca.png": "Spaghetti puttanesca with black olives and capers in tomato sauce. Recipe card.",
+    "06_carbonara.png": "Spaghetti carbonara with black pepper, topped with crisp golden guanciale. Recipe card.",
+    "07_alfredo.png": "Spaghetti alfredo in a creamy parmesan sauce, topped with chopped parsley. Recipe card.",
+    "08_cacio.png": "Spaghetti cacio e pepe, peppery and creamy, topped with grated pecorino. Recipe card.",
+    "09_pesto.png": "Spaghetti in green basil pesto, topped with toasted pine nuts and basil. Recipe card.",
+    "10_aglio.png": "Spaghetti aglio e olio, glossy with olive oil, topped with garlic slices and chilli. Recipe card.",
+    "11_mushroom.png": "Creamy mushroom spaghetti topped with golden mushroom slices and thyme. Recipe card.",
+    "12_closing.png": "All 10 spaghetti dishes in a grid. Which one will you make first? Save and share this post."
+  }
+}

@@ -315,6 +315,155 @@ Edit bases used (each flavour photo is an edit of one of these):
 - `00_clean_r` (job `pannacotta_v6`)
 - `00_clean_r` (job `pannacotta_v7`)
 
+### spaghetti
+
+**01_marinara.jpg** - job `spaghetti_v1`, image `masters/01_marinara_s23.png` - the master
+
+seed 23, 1792 x 896:
+
+```
+Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A pasta dish: spaghetti marinara: al dente spaghetti tossed in a glossy, bright red tomato sauce with small soft pieces of tomato, a little sauce pooled at the base of the nest, served as a neat, generous twirled nest of spaghetti in the centre of the bowl, the sauce coating every strand, the bowl's rim clean, in a wide, shallow ivory porcelain pasta bowl with a broad flat rim edged with a thin gold line, standing alone on the table. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: three small fresh green basil leaves, torn, resting on top of the nest. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the bowl, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the bowl. Elegant, calm, minimal catalogue style.
+```
+
+**02_bolognese.jpg** - job `spaghetti_v4`, image `edits/02_bolognese_s1.png` - retake: saucier ragù
+
+seed 1, edited from `00_clean_r`:
+
+```
+Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti bolognese: spaghetti tossed in a thick, glossy, saucy brown-red ragù of finely minced beef simmered in tomato, soft and spoonable, with a generous spoonful of ragù on top of the nest. Replace everything on top with a few thin, curled shavings of parmesan cheese.
+```
+
+KEEP clause of this job:
+
+```
+Keep everything else exactly the same: the same bowl, the same shape and size of the twirled spaghetti nest, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.
+```
+
+**03_arrabbiata.jpg** - job `spaghetti_v3`, image `edits/03_arrabbiata_s2.png` - 4 chilli slices
+
+seed 2, edited from `00_clean_r`:
+
+```
+Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti arrabbiata: spaghetti tossed in a deep red, glossy tomato sauce flecked with small red chilli flakes. Replace everything on top with four thin round slices of fresh red chilli.
+```
+
+KEEP clause of this job:
+
+```
+Keep everything else exactly the same: the same bowl, the same shape and size of the twirled spaghetti nest, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.
+```
+
+**04_puttanesca.jpg** - job `spaghetti_v3`, image `edits/04_puttanesca_s3.png` - 3 olives on top, capers
+
+seed 3, edited from `00_clean_r`:
+
+```
+Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti puttanesca: spaghetti tossed in a rich red tomato sauce with pieces of black olive and small green capers through it. Replace everything on top with three whole pitted black olives and a few small capers.
+```
+
+KEEP clause of this job:
+
+```
+Keep everything else exactly the same: the same bowl, the same shape and size of the twirled spaghetti nest, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.
+```
+
+**05_carbonara.jpg** - job `spaghetti_v4`, image `edits/05_carbonara_s3.png` - retake: crisp golden guanciale
+
+seed 3, edited from `00_clean_r`:
+
+```
+Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti carbonara: spaghetti coated in a silky, creamy, glossy pale golden sauce of egg yolk and pecorino that clings to every strand. Replace everything on top with a small pile of crisp, golden-brown fried guanciale pieces with browned edges and a light sprinkle of coarsely cracked black pepper.
+```
+
+KEEP clause of this job:
+
+```
+Keep everything else exactly the same: the same bowl, the same shape and size of the twirled spaghetti nest, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.
+```
+
+**06_alfredo.jpg** - job `spaghetti_v3`, image `edits/06_alfredo_s2.png` - chopped parsley
+
+seed 2, edited from `00_clean_r`:
+
+```
+Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti alfredo: spaghetti coated in a smooth, glossy, creamy ivory-white parmesan cream sauce. Replace everything on top with a small pinch of finely chopped fresh flat-leaf parsley.
+```
+
+KEEP clause of this job:
+
+```
+Keep everything else exactly the same: the same bowl, the same shape and size of the twirled spaghetti nest, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.
+```
+
+**07_cacio.jpg** - job `spaghetti_v4`, image `edits/07_cacio_s3.png` - retake: fewer pepper specks
+
+seed 3, edited from `00_clean_r`:
+
+```
+Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti cacio e pepe: spaghetti coated in a creamy, glossy, pale ivory pecorino cheese sauce with a fine, even scattering of freshly cracked black pepper. Replace everything on top with a small, soft mound of finely grated pecorino with a light pinch of coarsely cracked black pepper on it.
+```
+
+KEEP clause of this job:
+
+```
+Keep everything else exactly the same: the same bowl, the same shape and size of the twirled spaghetti nest, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.
+```
+
+**08_pesto.jpg** - job `spaghetti_v3`, image `edits/08_pesto_s1.png` - golden pine nuts, basil sprig
+
+seed 1, edited from `00_clean_r`:
+
+```
+Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti with basil pesto: spaghetti coated in a vibrant, fresh green basil pesto. Replace everything on top with a small scatter of toasted golden pine nuts and one small fresh basil leaf.
+```
+
+KEEP clause of this job:
+
+```
+Keep everything else exactly the same: the same bowl, the same shape and size of the twirled spaghetti nest, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.
+```
+
+**09_aglio.jpg** - job `spaghetti_v3`, image `edits/09_aglio_s2.png` - thin garlic slices
+
+seed 2, edited from `00_clean_r`:
+
+```
+Change only the sauce on the spaghetti and the garnish. The spaghetti becomes spaghetti aglio e olio: spaghetti glossy with golden olive oil, with thin golden slices of garlic and a few red chilli flakes through it. Replace everything on top with a small scatter of crisp golden garlic slices and a pinch of red chilli flakes.
+```
+
+KEEP clause of this job:
+
+```
+Keep everything else exactly the same: the same bowl, the same shape and size of the twirled spaghetti nest, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.
+```
+
+**10_mushroom.jpg** - job `spaghetti_v4`, image `edits/10_mushroom_s2.png` - retake: real thyme sprigs
+
+seed 2, edited from `00_clean_r`:
+
+```
+Change only the sauce on the spaghetti and the garnish. The spaghetti becomes creamy mushroom spaghetti: spaghetti coated in a pale beige cream sauce with golden sliced chestnut mushrooms through it. Replace everything on top with a few golden sautéed mushroom slices and two small sprigs of fresh thyme with tiny, round, soft green leaves.
+```
+
+KEEP clause of this job:
+
+```
+Keep everything else exactly the same: the same bowl, the same shape and size of the twirled spaghetti nest, the same cream background, lighting, shadows, framing and camera angle. Hyper-realistic food photograph.
+```
+
+**cover.jpg** - job `spaghetti_v1`, image `covers/cover_s51.png` - provisional pick (bowl fills the frame); Albert to confirm
+
+seed 51, 1440 x 1152:
+
+```
+Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A pasta dish: spaghetti marinara: al dente spaghetti tossed in a glossy, bright red tomato sauce with small soft pieces of tomato, a little sauce pooled at the base of the nest, served as a neat, generous twirled nest of spaghetti in the centre of the bowl, the sauce coating every strand, the bowl's rim clean, in a wide, shallow ivory porcelain pasta bowl with a broad flat rim edged with a thin gold line, standing alone on the table. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: three small fresh green basil leaves, torn, resting on top of the nest. The dish is whole and untouched, with no fork, spoon or cutlery anywhere in the frame. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the bowl, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the bowl. Elegant, calm, minimal catalogue style.
+```
+
+Edit bases used (each flavour photo is an edit of one of these):
+
+- `00_clean_r` (job `spaghetti_v3`)
+- `00_clean_r` (job `spaghetti_v4`)
+
 ### Clean-base prompt for mousse (`jobs/spec_mousse.py`: turns the master into a plain base)
 
 ```
@@ -328,6 +477,15 @@ Then retouch it (`tools/retouch.py`, spots logged in assets/<dish>/RETOUCH.json)
 
 ```
 Change only the dessert and its top: make the panna cotta a plain, smooth, uniform ivory-white with a perfectly even colour, and remove everything on top so the top is bare and smooth. Keep the amber caramel sauce pool exactly as it is.
+```
+
+Then retouch it (`tools/retouch.py`, spots logged in assets/<dish>/RETOUCH.json) until
+`python tools/photo_check.py base` says BASE PASS (catalogue E62).
+
+### Clean-base prompt for spaghetti (`jobs/spec_spaghetti.py`: turns the master into a plain base)
+
+```
+Change only the spaghetti and its garnish: make it plain cooked spaghetti, pale golden and lightly glossy with a little olive oil, with no sauce and nothing on top. Keep the bowl and the shape and size of the twirled nest exactly as they are.
 ```
 
 Then retouch it (`tools/retouch.py`, spots logged in assets/<dish>/RETOUCH.json) until

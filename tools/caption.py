@@ -48,6 +48,16 @@ ALLERGEN_RULES = [
     ('praline', ['praline']),
     ('ladyfinger', ['gluten', 'eggs']), ('savoiardi', ['gluten', 'eggs']), ('breadcrumb', ['gluten']),
     ('sesame', ['sesame']), ('tahini', ['sesame']), ('halva', ['sesame']), ('soy', ['soy']),
+    # savoury dishes (spaghetti post, 7 Dec 2026): pasta, hard cheeses (milk + animal rennet), fish and shellfish,
+    # celery, mustard; pine nuts are a seed, not one of the 14, but named so nut-allergic readers can check
+    ('spaghetti', ['gluten']), ('pasta', ['gluten']), ('linguine', ['gluten']), ('fettuccine', ['gluten']),
+    ('penne', ['gluten']), ('noodle', ['gluten']),
+    ('parmesan', ['milk', 'rennet']), ('parmigiano', ['milk', 'rennet']), ('pecorino', ['milk', 'rennet']),
+    ('grana padano', ['milk', 'rennet']),
+    ('anchov', ['fish']), ('tuna', ['fish']), ('salmon', ['fish']), ('cod ', ['fish']),
+    ('prawn', ['crustaceans']), ('shrimp', ['crustaceans']), ('crab', ['crustaceans']),
+    ('clam', ['molluscs']), ('mussel', ['molluscs']), ('squid', ['molluscs']),
+    ('celery', ['celery']), ('mustard', ['mustard']), ('pine nut', ['pine nuts']),
 ]
 # caffeine: coffee, tea and any chocolate with cocoa solids (not white chocolate or cocoa butter) - review r7 #1, r8 note
 CAFFEINE = ['espresso', 'coffee', 'matcha', 'green tea', 'black tea', 'chai', 'cocoa', 'chocolate', 'choc ']
@@ -118,7 +128,9 @@ def allergen_line(content):
     nuts = sorted(set(a) & NUTS)
     if nuts:
         parts.append('tree nuts - ' + ', '.join(f"{k} ({which(k)})" for k in nuts))
-    for k in ('peanuts', 'eggs', 'gluten', 'sesame'):
+    if 'pine nuts' in a:
+        parts.append(f"pine nuts ({which('pine nuts')})")
+    for k in ('peanuts', 'eggs', 'gluten', 'fish', 'crustaceans', 'molluscs', 'celery', 'mustard', 'sesame'):
         if k in a:
             parts.append(f"{k} ({which(k)})")
     if 'soy' in a:
@@ -127,6 +139,8 @@ def allergen_line(content):
     if 'gelatin' in a:
         line += ' Contains gelatin, so not vegetarian.' if len(a['gelatin']) == n else \
             f" Gelatin in {which('gelatin')} (not vegetarian)."
+    if 'rennet' in a:
+        line += f" Parmesan and pecorino are made with animal rennet (not vegetarian): {which('rennet')}."
     if 'alcohol' in a:
         line += f" Alcohol: {which('alcohol')}."
     if 'caffeine' in a:
