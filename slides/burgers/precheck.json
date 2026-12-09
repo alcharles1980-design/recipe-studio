@@ -1,10 +1,10 @@
 {
  "verdict": "PASS",
  "content": "content/burgers.json",
- "content_sha256": "f73ee43585e2c2c1c86e26340083f6f9ec1134a41916e12c770fe9dd3f7bacfb",
+ "content_sha256": "d306cdf2db706f1c3c59fc44b4fe9b028e5fe3ba54ffdcecbc841cd3b42e2e63",
  "caption": "content/burgers_caption.json",
- "caption_sha256": "234d75f9a9ebd2c38968e6c0ed9005d82d35ccd3a9b6c8166af5733c2089cfa5",
- "checked_at": "2026-12-09T02:58:57+00:00",
+ "caption_sha256": "b5e4cdb60bd569ebf76cac5dff4dd341d74c6bcd82d2f0acd32cefdecedf64c8",
+ "checked_at": "2026-12-09T03:06:07+00:00",
  "slides": [
   "01_cover.png",
   "02_cheeseburger.png",

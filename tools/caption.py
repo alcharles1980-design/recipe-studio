@@ -221,7 +221,11 @@ def allergen_line(content):
         verb = 'is' if len(cheeses) == 1 else 'are'
         line += f" {names} {verb} often made with animal rennet too; vegetarians check the label: {which('rennet_often')}."
     if 'sulphites_vinegar' in a:   # dressing r1#19
-        line += f" Wine vinegars, balsamic, mustard, pickles and jarred peppers can contain sulphites ({', '.join(dict.fromkeys(a['sulphites_vinegar']))}): check the label."
+        text = ' '.join(x[0].lower() for r in content['recipes'] for x in r.get('base', []) + r.get('sauce', []))
+        kinds = [lab for key, lab in (('wine vinegar', 'wine vinegars'), ('balsamic', 'balsamic'), ('mustard', 'mustard'),
+                                      ('gherkin', 'gherkins'), ('pickle', 'pickles'), ('roasted red pepper', 'jarred peppers')) if key in text]
+        names = kinds[0].capitalize() if len(kinds) == 1 else ', '.join(kinds[:-1]).capitalize() + ' and ' + kinds[-1]
+        line += f" {names} can contain sulphites ({', '.join(dict.fromkeys(a['sulphites_vinegar']))}): check the label."   # burgers r2#15: name only what the cards use
     if 'alcohol' in a:
         line += f" Alcohol: {which('alcohol')}."
     if 'caffeine' in a:

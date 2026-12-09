@@ -6,18 +6,18 @@ toasted bun. Photos: an open burger on the gold-rim plate, bottom bun with the p
 beside it (D54). Patties are always drawn cooked right through.
 
 ## Patty formulas
-- **Beef, lamb** (01-05): 600 g mince (beef 15-20% fat) shaped into 4; salt just before cooking. Stuffed (03): cheese sealed inside two thin halves.
-- **Chicken, turkey, pork** (06-10): 500 g mince with a binder (breadcrumbs, or squeezed grated apple) and flavourings;
+- **Beef, lamb** (01-05, 11, 12, 14): 600 g mince (beef 15-20% fat) shaped into 4; plain beef is seasoned at frying, mixes with herbs or paste take the salt in the mix. Stuffed (03): cheese sealed inside two thin halves.
+- **Chicken, turkey, pork** (06-10): 500 g mince with a breadcrumb binder (pork 09: squeezed grated apple too); no egg and flavourings;
   lean poultry mince needs the binder to hold together.
 - **Veg** (13, 15): mashed black beans or chickpeas with breadcrumb or flour. 14 is beef with griddled halloumi (D57).
 
-## Food safety (every meat or fish card)
+## Food safety (every meat and prawn card)
 - UK FSA: burgers made from mince must be cooked thoroughly - steaming hot all the way through, no pink in the centre,
   juices running clear; 70 °C for 2 minutes in the middle (food.gov.uk, burgers; cooking your food). Burgers should not
   be served rare or pink at home. Poultry and pork the same.
 - Prawns (12): cooked until pink and opaque all the way through. Beansprouts (10): ready-to-eat, or cooked until steaming hot (FSA).
 - Wash hands after handling raw mince; keep raw patties away from buns and toppings.
-- Raw egg in a binder is cooked in the patty. Mayonnaise in sauces: shop-bought (pasteurised egg).
+- Mayonnaise in sauces: shop-bought (pasteurised egg).
 
 ## Flavour table
 | # | Burger | Patty | Toppings in the photo |

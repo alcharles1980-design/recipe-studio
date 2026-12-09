@@ -8,7 +8,7 @@
     "number": "15",
     "title": "Burger Creations",
     "script": "Made Easy",
-    "subtitle": "Beef, lamb, pork, poultry, fish and veggie.",
+    "subtitle": "Beef, lamb, pork, poultry, prawns and veggie.",
     "label": "Recipe Cards",
     "meta": [
       {
@@ -80,7 +80,7 @@
       ],
       "sauce_label": "To build",
       "method": [
-        "Divide the beef into 4; shape each into a patty about 2 cm thick, a little wider than the bun.",
+        "Divide the beef into 4; shape each into a patty 2 cm (¾ in) thick, a little wider than the bun.",
         "Press a shallow dip in the middle of each with your thumb so they stay flat; chill 20 minutes.",
         "Season with the salt and pepper; fry in a hot dry pan 6 minutes a side, until no pink is left.",
         "Lay a cheddar slice on each for the last minute, with a lid on, so it melts.",
@@ -138,14 +138,14 @@
       "sauce_label": "To build",
       "method": [
         "Fry the bacon in a frying pan over a medium heat 8 minutes, turning, until crisp; lift out.",
-        "Divide the beef into 4; shape each into a patty about 2 cm thick, a little wider than the bun.",
+        "Divide the beef into 4; shape each into a patty 2 cm (¾ in) thick, a little wider than the bun.",
         "Press a shallow dip in the middle of each with your thumb so they stay flat; chill 20 minutes.",
-        "Season with salt and pepper; fry in the bacon fat 6 minutes a side, until no pink is left.",
-        "Toast the buns cut side down 1 minute; top the patties with 2 rashers of bacon."
+        "Season with salt and pepper; fry in the bacon fat on medium-high 6 minutes a side, until no pink is left.",
+        "Melt the cheddar on the patties, lid on, 1 minute; toast the buns; top with 2 rashers of bacon."
       ],
       "notes": [
         "Streaky bacon (US: bacon) crisps better than back bacon.",
-        "Lay a cheddar slice on each for the last minute, with a lid on, so it melts.",
+        "Put a lid on for the last minute so the cheddar melts evenly.",
         "Rest the patties 2 minutes before building so the buns stay crisp."
       ]
     },
@@ -277,7 +277,7 @@
       "sauce_label": "To build",
       "method": [
         "Mix the lamb with the mint, garlic, salt and pepper using your hands.",
-        "Divide the mix into 4; shape each into a patty about 2 cm thick, a little wider than the bun.",
+        "Divide the mix into 4; shape each into a patty 2 cm (¾ in) thick, a little wider than the bun.",
         "Press a shallow dip in the middle of each with your thumb so they stay flat; chill 20 minutes.",
         "Fry in a hot dry frying pan 6 minutes a side, until no pink is left in the centre.",
         "Toast the buns cut side down 1 minute; top the patties with feta, red onion and cucumber."
@@ -354,7 +354,7 @@
       "sauce_label": "To build",
       "method": [
         "Mix the lamb with the cumin, coriander, parsley, garlic and salt using your hands.",
-        "Divide the mix into 4; shape each into a patty about 2 cm thick, a little wider than the bun.",
+        "Divide the mix into 4; shape each into a patty 2 cm (¾ in) thick, a little wider than the bun.",
         "Press a shallow dip in the middle of each with your thumb so they stay flat; chill 20 minutes.",
         "Fry in a hot dry frying pan 6 minutes a side, until no pink is left in the centre.",
         "Toast the buns cut side down 1 minute; top the patties with yogurt, little gem and pomegranate."
@@ -421,15 +421,15 @@
       "sauce_label": "To build",
       "method": [
         "Mix the chicken with half the pesto, the breadcrumbs and salt.",
-        "Divide the mix into 4; shape each into a patty about 2 cm thick, a little wider than the bun.",
+        "Divide the mix into 4; shape each into a patty 2 cm (¾ in) thick, a little wider than the bun.",
         "Press a shallow dip in the middle of each with your thumb so they stay flat; chill 20 minutes.",
-        "Fry the patties in the vegetable oil over a medium heat 6 minutes a side, until no pink is left.",
+        "Fry in the vegetable oil on a medium heat 6 minutes a side until no pink is left; melt the mozzarella on.",
         "Toast the buns cut side down 1 minute; top the patties with the rest of the pesto and tomatoes."
       ],
       "notes": [
         "Chicken must be white all through, with no pink, before serving.",
         "Wet your hands to shape the chicken: it is sticky.",
-        "Lay the mozzarella on the patties for the last minute, with a lid on."
+        "Put a lid on for the last minute so the mozzarella softens."
       ]
     },
     {
@@ -493,7 +493,7 @@
       "sauce_label": "To build",
       "method": [
         "Mix the chicken with the breadcrumbs and salt.",
-        "Divide the mix into 4; shape each into a patty about 2 cm thick, a little wider than the bun.",
+        "Divide the mix into 4; shape each into a patty 2 cm (¾ in) thick, a little wider than the bun.",
         "Fry the patties in the vegetable oil over a medium heat 6 minutes a side, until no pink is left.",
         "Brush the hot sauce over the patties for the last minute; mix the finely sliced celery with the mayonnaise.",
         "Toast the buns cut side down 1 minute; top the patties with celery slaw and blue cheese."
@@ -560,14 +560,14 @@
       "sauce_label": "To build",
       "method": [
         "Mix the turkey with the sage, breadcrumbs and salt.",
-        "Divide the mix into 4; shape each into a patty about 2 cm thick, a little wider than the bun.",
+        "Divide the mix into 4; shape each into a patty 2 cm (¾ in) thick, a little wider than the bun.",
         "Press a shallow dip in the middle of each with your thumb so they stay flat; chill 20 minutes.",
-        "Fry the patties in the vegetable oil over a medium heat 6 minutes a side, until no pink is left.",
+        "Fry in the vegetable oil on a medium heat 6 minutes a side until no pink is left; melt the brie on.",
         "Toast the buns cut side down 1 minute; top the patties with cranberry sauce."
       ],
       "notes": [
         "Turkey mince is lean: the breadcrumbs keep it juicy.",
-        "Lay the brie on the patties for the last minute, with a lid on.",
+        "Put a lid on for the last minute so the brie melts.",
         "Leftover cranberry sauce from a roast dinner works well."
       ]
     },
@@ -637,7 +637,7 @@
       "sauce_label": "To build",
       "method": [
         "Squeeze the grated apple to remove its juice; mix with the pork, sage, breadcrumbs and salt.",
-        "Divide the mix into 4; shape each into a patty about 2 cm thick, a little wider than the bun.",
+        "Divide the mix into 4; shape each into a patty 2 cm (¾ in) thick, a little wider than the bun.",
         "Fry the patties in the vegetable oil over a medium heat 6 minutes a side, until no pink is left.",
         "Stir the mustard into the mayonnaise.",
         "Toast the buns cut side down 1 minute; top the patties with mustard mayonnaise and apple slices."
@@ -714,7 +714,7 @@
       "sauce_label": "To build",
       "method": [
         "Mix the pork with the ginger, garlic, half the soy sauce and most of the spring onions (scallions).",
-        "Divide the mix into 4; shape each into a patty about 2 cm thick, a little wider than the bun.",
+        "Divide the mix into 4; shape each into a patty 2 cm (¾ in) thick, a little wider than the bun.",
         "Fry the patties in the vegetable oil over a medium heat 6 minutes a side, until no pink is left.",
         "Mix the gochujang with the rest of the soy sauce; brush over the patties for the last minute.",
         "Toast the buns cut side down 1 minute; top the patties with beansprouts, spring onion and sesame."
@@ -733,7 +733,7 @@
         "& Swiss"
       ],
       "short": "Mushroom & Swiss",
-      "tagline": "Garlicky mushrooms and melting Swiss cheese.",
+      "tagline": "Buttery thyme mushrooms and melting Swiss cheese.",
       "base": [
         [
           "Beef mince (15–20% fat)",
@@ -781,13 +781,13 @@
       "sauce_label": "To build",
       "method": [
         "Fry the mushrooms and thyme leaves in the butter on a medium-high heat 6 minutes, until golden.",
-        "Divide the beef into 4; shape each into a patty about 2 cm thick, a little wider than the bun.",
+        "Divide the beef into 4; shape each into a patty 2 cm (¾ in) thick, a little wider than the bun.",
         "Press a shallow dip in the middle of each with your thumb so they stay flat; chill 20 minutes.",
         "Season with the salt and pepper; fry in a hot dry pan 6 minutes a side, until no pink is left.",
         "Melt the Swiss cheese on the patties, lid on, 1 minute; toast the buns; top with the mushrooms."
       ],
       "notes": [
-        "Do not crowd the mushrooms: they brown instead of stewing.",
+        "Give the mushrooms room in the pan so they brown rather than stew.",
         "Emmental or Gruyère are classic Swiss cheeses that melt well.",
         "Chestnut mushrooms are cremini in the US."
       ]
@@ -847,11 +847,11 @@
       ],
       "sauce_label": "To build",
       "method": [
-        "Mix the beef with the curry paste, most of the coriander (cilantro) and the salt.",
-        "Divide the mix into 4; shape each into a patty about 2 cm thick, a little wider than the bun.",
+        "Mix the beef with the curry paste, most of the coriander (cilantro) and salt.",
+        "Divide the mix into 4; shape each into a patty 2 cm (¾ in) thick, a little wider than the bun.",
         "Press a shallow dip in the middle of each with your thumb so they stay flat; chill 20 minutes.",
         "Fry in a hot dry pan 6 minutes a side, until no pink is left; add the prawns for the last 3 minutes.",
-        "Toast the buns cut side down 1 minute; top the patties with prawns, sweet chilli, veg sticks and coriander."
+        "Toast the buns 1 minute; top with the prawns, sweet chilli and carrot & cucumber sticks."
       ],
       "notes": [
         "The prawns (shrimp) are done when pink and opaque all the way through.",
@@ -933,7 +933,7 @@
       "notes": [
         "Two standard tins of beans give about 480 g (2¾ cups) drained.",
         "Chipotle paste is smoky and hot: add a little at a time.",
-        "Slice the avocado just before serving and lay it on top so it stays green."
+        "Slice the avocado just before serving so it stays green."
       ]
     },
     {
@@ -992,7 +992,7 @@
       "sauce_label": "To build",
       "method": [
         "Mix the beef with the oregano, garlic and salt.",
-        "Divide the mix into 4; shape each into a patty about 2 cm thick, a little wider than the bun.",
+        "Divide the mix into 4; shape each into a patty 2 cm (¾ in) thick, a little wider than the bun.",
         "Press a shallow dip in the middle of each with your thumb so they stay flat; chill 20 minutes.",
         "Fry in a hot dry pan 6 minutes a side, until no pink is left; griddle the halloumi 2 minutes a side.",
         "Toast the buns cut side down 1 minute; top the patties with halloumi, red pepper and rocket (arugula)."
@@ -1029,7 +1029,7 @@
           "2 tsp"
         ],
         [
-          "Plain flour",
+          "Plain (all-purpose) flour",
           "30 g",
           "¼ cup"
         ],
@@ -1069,7 +1069,7 @@
       "sauce_label": "To build",
       "method": [
         "Pulse the chickpeas, parsley, cumin, flour and salt in a food processor until coarse, not smooth.",
-        "Divide the mix into 4; shape each into a patty about 2 cm thick, a little wider than the bun.",
+        "Divide the mix into 4; shape each into a patty 2 cm (¾ in) thick, a little wider than the bun.",
         "Chill 30 minutes so they hold together.",
         "Fry in the vegetable oil over a medium heat 4 minutes a side, until crisp, golden and hot all through.",
         "Whisk the tahini with 3 tbsp water until creamy; build with little gem, tomatoes and tahini."
