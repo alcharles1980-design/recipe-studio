@@ -4,6 +4,17 @@ This repo is the working memory of the project. Any agent starts at `AGENTS.md` 
 then this file, `DECISIONS.md`, `skill/SKILL.md` and `skill/references/0_errors.md`, and carries on without asking
 Albert to repeat anything.
 
+## 0. Now (pick up here; rewrite this block at every stage gate and before you stop)
+
+- **Updated:** 8 Dec 2026, 23:20 ET, after the fried rice post was delivered (r3 PASS).
+- **Current post:** none in flight. Ten posts delivered (panna cotta to fried rice); `python tools/session.py start` confirms.
+- **Next action:** ask Albert for the next dish, then skill Section 1 (one AskUserQuestion: photo look, the list, yield).
+- **Waiting on Albert:** post links for the delivered posts (insights after 48 hours); open questions in 2a.
+- **Jobs in flight:** none (`jobs/JOBS.tsv`; anything listed and not in `results/` is unfetched).
+- **Last message to Albert:** the fried rice delivery (slides, caption, alt text, posting steps, skill package).
+- **Model and effort (recommended, 8 Dec):** Sonnet 5.5 Medium to build a post in a known serving form; Sonnet 5.5 High
+  or Opus 5.5 Medium for a new serving form; the independent reviewer on Opus 5.5 High. One post per chat.
+
 ## 1. What this is
 
 **Easy Recipes Made Simple** (Instagram **@easy_recipes_simple**) is Albert's new recipe account. Each post is a
@@ -20,7 +31,7 @@ Albert works from an Android phone, often by voice. Keep messages short, show co
 | Photo pipeline (HF GPU jobs) | **Done** for one dish | `jobs/studio_job.py`, `jobs/launch.py`, `jobs/spec_pannacotta.py` |
 | Slide templates (cover, card, closing) | **Done, theme A chosen** | `render.py` |
 | Recipe content | Panna cotta written and reviewed: 0 FAIL, 1 accepted WARN (card 02 gelatin, set_note) | `content/pannacotta.json`, `dishes/pannacotta.md` |
-| First post | **Done: independent review PASS** (rounds 24 -> 15 -> 12 -> 10 -> 1 -> 0 findings; round 6 confirmed the round-5 fix, 0 findings). Accepted photo polish: coconut texture at 2-4x, matcha dust texture, bean size about a quarter of the top, card 01 shard flecks | `slides/pannacotta/`, `reviews/`, HF `recipe/posts/pannacotta/` |
+| First post (pannacotta) | **DONE 7 Dec 2026: independent review PASS; delivered; on Hugging Face `recipe/posts/pannacotta/`.** (rounds 24 -> 15 -> 12 -> 10 -> 1 -> 0 findings; round 6 confirmed the round-5 fix, 0 findings). Accepted photo polish: coconut texture at 2-4x, matcha dust texture, bean size about a quarter of the top, card 01 shard flecks | `slides/pannacotta/`, `reviews/`, HF `recipe/posts/pannacotta/` |
 | Caption, hashtags, alt text | **Done** (see caption pack below) | `tools/caption.py`, `skill/references/8_caption.md` |
 | **Post 2: egg-free mousse, 10 flavours** | **DONE 7 Dec 2026: review r3 PASS, confirmation r4 PASS (0/0/4, all doc drift, fixed); delivered to Albert; on Hugging Face `recipe/posts/mousse/`.** Rounds 24 -> 11 -> 5 -> 4 findings. Open: Albert's call on the card 04 crumb look (2a question 6). Photos 9 GPU jobs, about $1.80, none above $0.63 | `content/mousse.json`, `content/mousse_caption.json`, `slides/mousse/`, `assets/mousse/`, `dishes/mousse.md`, `jobs/spec_mousse.py`, `reviews/mousse_2026-12-07*.md` |
 | **Post 3: 10 spaghetti sauces** | **DONE 8 Dec 2026: r2 PASS, confirmation r3 and r4 PASS (0/0/5); delivered to Albert; on Hugging Face `recipe/posts/spaghetti/`.** r1 34 -> r2 15 -> r3 6 -> r4 5 findings; r4's card minors in the backlog; photo looks that pass at phone size but not at 2x are with Albert (2a question 7). Photos 7 GPU jobs, about $1.40, none above $0.63 | `content/spaghetti.json`, `content/spaghetti_caption.json`, `slides/spaghetti/`, `assets/spaghetti/`, `dishes/spaghetti.md`, `jobs/spec_spaghetti.py`, `reviews/spaghetti_*` |

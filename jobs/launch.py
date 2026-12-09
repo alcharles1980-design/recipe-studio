@@ -40,6 +40,14 @@ def launch(tag, script, timeout, flavor, *extras):
     job = api.run_job(image=IMAGE, command=cmd, flavor=flavor, env={'REPO': REPO, 'TAG': tag},
                       secrets={'HF_TOKEN': get_token()}, timeout=int(timeout))
     print('job', job.id)
+    # job log for any later session (tools/session.py lists jobs launched but not yet fetched)
+    from datetime import datetime, timezone
+    log = Path(__file__).with_name('JOBS.tsv')
+    new = not log.exists()
+    with log.open('a') as f:
+        if new:
+            f.write('launched_utc\ttag\tjob\tflavor\ttimeout_s\n')
+        f.write(f"{datetime.now(timezone.utc):%Y-%m-%dT%H:%M}\t{tag}\t{job.id}\t{flavor}\t{timeout}\n")
 
 
 def status(job):

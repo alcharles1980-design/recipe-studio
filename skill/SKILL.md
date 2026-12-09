@@ -3,7 +3,7 @@ name: easy-recipes-post
 description: Turn a dish name into a finished, independently reviewed Easy Recipes Made Simple Instagram carousel (photos, recipe cards, slides, caption, hashtags, alt text) using Albert's recipe-studio repo.
 ---
 
-# Easy Recipes Made Simple: dish -> Instagram carousel (v0.8, 7 Dec 2026)
+# Easy Recipes Made Simple: dish -> Instagram carousel (v0.9, 8 Dec 2026)
 
 Use when Albert names a dish for his recipe account (@easy_recipes_simple) - "do tiramisu", "next post:
 cheesecake" - or asks to change the recipes, photos, slides or caption. The source of truth is the private repo
@@ -22,7 +22,7 @@ The first post (10 Panna Cotta Variations) is the worked example for every step.
 5. **Phone-first reporting.** Start each message with one line naming the chat's objective and the current task;
    standout first, short lines, contact sheets.
 6. **Nothing reaches Albert unchecked.** Tests + precheck PASS AND an independent fresh-agent review PASS (Section 7).
-7. **Never make the same mistake twice.** `references/0_errors.md` (generated from `errors.yaml`: 130 errors, every
+7. **Never make the same mistake twice.** `references/0_errors.md` (generated from `errors.yaml`: 168 errors, every
    review finding filed) lists every mistake so far with the rule that prevents it. Read it before starting; tick each
    stage's list as you go; after every review, file what was learned (Section 7). Faster ways: `docs/LEARNINGS.md`.
 8. **Generate, don't type.** US measures (`us_measures.py fill`), the caption's flavour list and allergen line
@@ -36,6 +36,37 @@ Attach and clone the repo (`add_repo` alcharles1980-design / recipe-studio, push
 tool or person: `hf auth login`; HANDOVER.md section 4). Never ask Albert to paste a key. Then
 `python -m pytest -q tests/` - everything green before you start. After a workspace restart, re-check files and job
 status before redoing anything (background waits are gone).
+
+## Section S - Pick up and hand off (every chat)
+**One post per chat.** A long chat gets summarised and costs more tokens on every turn; the repo, not the chat, holds
+the state, so a fresh chat loses nothing.
+
+**Picking up (first thing in any new chat, or after a restart):**
+1. Workspace not set up yet: Section 0. Then `cd recipe-studio && git pull`.
+2. `python tools/session.py start` (read-only): git state, HANDOVER's "Now" block, posts not yet delivered with their
+   next action, GPU jobs launched but not fetched (`jobs/JOBS.tsv`), open questions for Albert.
+3. Read HANDOVER section 0 "Now", then `references/0_errors.md` (pre-flight below). Mid-post:
+   `python tools/session.py status <dish>` lists each stage from the files it leaves behind (brief, spec, picked
+   photos, content, caption, precheck freshness, review rounds, delivery) and the next action. Trust it over memory.
+4. An unfetched job: `python jobs/launch.py status JOB`, then `fetch TAG results`; never relaunch a job before checking.
+5. A review that was running when the chat ended: look for its report in `reviews/`; if it is missing, launch the
+   round again (a stopped reviewer writes nothing). Never run two reviewers on the same round.
+6. Tell Albert in one line where you picked up ("Fried rice: round 2 fixes in, starting review round 3").
+
+**Handing off (at every stage gate, before a long wait, and before you stop):**
+1. Rewrite HANDOVER section 0 "Now": updated time, current post and stage, next action, waiting on Albert, jobs in
+   flight, the last message sent to him. Keep it under 12 lines; history goes in section 2 and the backlog.
+2. Anything asked of Albert goes into HANDOVER 2a; his answer becomes a D-row in DECISIONS.md the same turn.
+3. `python tools/session.py end` until it says HAND-OFF READY (tests, error catalogue, PROMPTS.md, fresh precheck,
+   no unfetched job, committed and pushed, skill package rebuilt after any skill change).
+4. When the chat is getting long or Albert switches chats, say so and give him this line to paste in the new chat:
+   "Use the easy-recipes-post skill. Pick up recipe-studio from HANDOVER's Now block."
+
+**Model and effort (recommended 8 Dec 2026; Albert switches the chat's model himself):** Sonnet 5.5 at Medium for a post
+in a serving form we already have (the scripts carry the precision); Sonnet 5.5 at High or Opus 5.5 at Medium for a new
+serving form (new photo style, new food-safety research); the independent reviewer (Section 7) on Opus 5.5 at High,
+the step where judgement matters most. Max and extra-high are not needed for this work. Save tokens by viewing contact
+sheets and 2x crops rather than slide after slide.
 
 ## Pre-flight (every post, before Section 1) -> `references/0_errors.md`
 - Read the pre-flight checklist once (about 10 minutes; it holds every lesson from earlier posts).
@@ -177,7 +208,8 @@ The repo copy (`skill/`) is the master. After each change: update the section an
 SKILL.md, references/, errors.yaml, dishes/, review/ incl. prompts, docs/ AGENTS + WORKFLOW + LEARNINGS +
 INSTAGRAM_RULES, zipped under `easy-recipes-post/`) and send it to Albert so his account copy stays in step.
 
-Version history: v0.8 (7 Dec 2026, night) desserts in a glass (mousse), corrupted-frame check, despeckle
+Version history: v0.9 (8 Dec 2026, night) Section S pick-up and hand-off (`tools/session.py start | status | end`,
+HANDOVER "Now" block, `jobs/JOBS.tsv`), one post per chat, model and effort; v0.8 (7 Dec 2026, night) desserts in a glass (mousse), corrupted-frame check, despeckle
 retouch, US spoon steps 1¼ / 1¾ tsp and the 10% rule, caption_name, cooling cue before a fold, stone-fruit and
 kept-back-component rules (E130-E143); v0.7 (7 Dec 2026, evening) caption pack, delivery steps, review stop rule, photo job modes, retouch
 log, raw egg / alcohol rules; v0.6 error catalogue and hand-over for any agent; v0.5 independent review gate.

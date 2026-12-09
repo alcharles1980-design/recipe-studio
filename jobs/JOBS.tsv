@@ -1,0 +1,3 @@
+launched_utc	tag	job	flavor	timeout_s
+2026-12-09T03:20	friedrice_v1	6b18c822126924c4c8520d29	a100-large	1200
+2026-12-09T03:40	friedrice_retake1	6b18c9a26c8590431153201b	a100-large	600

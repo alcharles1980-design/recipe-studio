@@ -1,5 +1,12 @@
 # Runbook: dish -> finished, reviewed post
 
+
+## Pick up and hand off (skill Section S)
+- New chat or restart: `python tools/session.py start` (read-only), then HANDOVER section 0 "Now".
+- One post: `python tools/session.py status <dish>` -> each stage and the next action.
+- Before stopping: rewrite HANDOVER "Now"; `python tools/session.py end` until HAND-OFF READY.
+- Every GPU launch is logged to `jobs/JOBS.tsv` by `jobs/launch.py`; `start` lists the unfetched ones.
+
 **Order:** the recipe plan comes first and drives the photos (flavour table, garnish from the render list); the photos
 come next; then the cards are written from the plan and checked against the photos. If a good photo shows a garnish
 the recipe can really make, the card's words may follow the photo (LEARNINGS) - never leave them disagreeing (E56).

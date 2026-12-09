@@ -29,12 +29,9 @@ can pick the work up at its current stage without asking Albert to repeat anythi
   can catch it, an automatic check and a test (the update protocol in `skill/references/0_errors.md`).
 - Commits end with the `Co-Authored-By` and session lines (CLAUDE.md); push after every change.
 
-## 3. Where things stand (7 Dec 2026)
-- First post, **10 Panna Cotta Variations**: done and independently reviewed (5 rounds, final PASS). Slides in
-  `slides/pannacotta/`, photos in `assets/pannacotta/`, recipes in `content/pannacotta.json`.
-- Caption pack (Section 8) built 7 Dec: `content/pannacotta_caption.json` -> `slides/pannacotta/caption.txt`,
-  `alt_text.txt`, `POSTING.md`. Albert posts by hand in the app (AI label on).
-- Next: open questions for Albert (HANDOVER 2a), then a generic dish pipeline and the next dish.
+## 3. Where things stand
+Never from memory: run `python tools/session.py start` (read-only), then read `HANDOVER.md` section 0 "Now". For one
+post: `python tools/session.py status <dish>` gives each stage and the next action, read from the files on disk.
 
 ## 4. The loop for every post (short form; full form in docs/WORKFLOW.md)
 1. Pre-flight: read `skill/references/0_errors.md`; `python tools/errors.py checklist <stage>` at each section.
@@ -57,7 +54,9 @@ can pick the work up at its current stage without asking Albert to repeat anythi
   `tools/prompts_doc.py --check`, `tools/photo_check.py base`.
 
 ## 6. Before you stop (handing over to the next agent)
-- `python -m pytest -q tests/` passes (it also checks that `0_errors.md` and `docs/PROMPTS.md` are current).
-- HANDOVER.md status and next steps are true; new learnings are in `docs/LEARNINGS.md`; new mistakes in `skill/errors.yaml`.
-- New prompts or job specs are in `jobs/`; new photos are in `assets/<dish>/SOURCES.md`.
-- Everything is committed and pushed; large outputs are on Hugging Face (`recipe/`).
+- Rewrite `HANDOVER.md` section 0 "Now" (current post, stage, next action, waiting on Albert, jobs in flight, last
+  message sent).
+- `python tools/session.py end` must say HAND-OFF READY: tests, error catalogue, PROMPTS.md, fresh precheck, no
+  unfetched GPU job, committed and pushed, skill package rebuilt after a skill change.
+- New learnings in `docs/LEARNINGS.md`, new mistakes in `skill/errors.yaml`, new prompts or job specs in `jobs/`, new
+  photos in `assets/<dish>/SOURCES.md`, large outputs on Hugging Face (`recipe/`).
