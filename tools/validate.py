@@ -40,7 +40,9 @@ RULES = {  # per dish: dishes/<dish>.md explains each range
     'cookies': {'portion_g': (25, 45), 'sugar_pct': (15, 35)},
     # salad dressings (D48-D52, dishes/dressings.md): 'Makes 250 ml', so portion = grams of dressing per ml made
     # (oil 0.92 g/ml, creamy bases about 1.0); the 'To serve' salad is not counted
-    'dressings': {'portion_g': (0.6, 1.5), 'sugar_pct': (0, 15)},   # counted lemons / avocado are not weighed
+    'dressings': {'portion_g': (0.6, 1.5), 'sugar_pct': (0, 15)},
+    # burgers (D54-D57, dishes/burgers.md): makes 4; the patty list per burger (meat 125-150 g, beans more); toppings excluded
+    'burgers': {'portion_g': (100, 200), 'sugar_pct': (0, 10)},   # counted lemons / avocado are not weighed
 }
 # UK / US / cook's synonyms: one card must use one name (round 3)
 SYNONYMS = [('vanilla bean', 'vanilla pod'), ('heavy cream', 'double cream'), ('icing sugar', 'powdered sugar'),
@@ -405,7 +407,7 @@ def check(path):
                 out['OK'][-1] += f", gelatin {100 * gel / total:.2f}%, sugar {100 * (sugar or 0) / total:.1f}%"
         # one serving (an omelette): the dish itself is the portion, so there is nothing to divide
         # a yield in ml (dressings) is not a count of portions to name in the method
-        if serves and serves > 1 and not re.search(r'\d+\s*ml', c['serves']) and not any(re.search(rf'\b{serves}\b[^.]*?(mould|ramekin|glass|portion|serving|cup|bowl|plate|ball|cookie)', s) for s in method):
+        if serves and serves > 1 and not re.search(r'\d+\s*ml', c['serves']) and not any(re.search(rf'\b{serves}\b[^.]*?(mould|ramekin|glass|portion|serving|cup|bowl|plate|ball|cookie|patt)', s) for s in method):
             say('WARN', w, f'method never says {serves} (moulds/portions) to match "{c["serves"]}"')
     cores = {}
     for r in c['recipes']:

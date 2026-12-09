@@ -300,3 +300,12 @@ def test_mustard_gherkin_sulphites_and_miso_barley():   # dressings r2#9
                      {'name': 'M', 'short': 'Miso', 'base': [['White miso paste', '60 g', '¼ cup']], 'sauce': []}]}
     line = caption.allergen_line(c)
     assert 'sulphites (Honey Mustard)' in line and 'barley, which contains gluten (Miso)' in line
+
+
+def test_burger_allergen_rules():   # burger post: buns, cheeses, pesto, burger sauce, gochujang
+    c = {'recipes': [{'name': 'A', 'short': 'Pesto', 'base': [['Green pesto', '60 g', '¼ cup']], 'sauce': [['Brioche buns, halved', '4', '4']]},
+                     {'name': 'B', 'short': 'Korean', 'base': [['Gochujang paste', '38 g', '2 tbsp']],
+                      'sauce': [['Cheddar slices', '4', '4'], ['Burger sauce', '60 g', '¼ cup']]}]}
+    line = caption.allergen_line(c)
+    assert 'gluten (every recipe)' in line and 'eggs (every recipe)' in line and 'milk (every recipe)' in line
+    assert 'mustard (Korean)' in line and 'soy (Korean)' in line and 'Pesto contains pine nuts' in line

@@ -61,6 +61,7 @@ Review images for each step are in `docs/review/`.
 | D54 | 8 Dec 2026 19:43 | Burger photo look: **an open burger on the gold-rim plate** - bottom bun with the patty and toppings, the top bun leaning beside it | Albert |
 | D55 | 8 Dec 2026 19:43 | **15 burger patty creations**: Classic Smash Beef, Bacon Cheeseburger, Blue Cheese Stuffed Beef, Lamb & Feta, Spiced Lamb Kofta, Chicken Pesto, Buffalo Chicken, Turkey & Cranberry, Pork & Apple, Korean BBQ Pork, Salmon & Dill, Thai Prawn, Black Bean & Chipotle, Halloumi & Mushroom, Chickpea Falafel | Albert |
 | D56 | 8 Dec 2026 19:43 | Each recipe **makes 4** burgers (patties about 150 g) | Albert |
+| D57 | 8 Dec 2026 20:20 | Burgers the model would not draw: card 01 **Classic Cheeseburger** (was Smash), card 12 **Surf & Turf** (Thai-spiced beef with prawns, was Thai Prawn), card 14 **Beef & Halloumi** (was Halloumi & Mushroom), each written to match its photo; cover **K7** (black bean) | Albert |
 
 ## Defaults chosen by Claude, not yet confirmed by Albert
 

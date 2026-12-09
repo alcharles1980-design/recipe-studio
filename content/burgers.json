@@ -1,0 +1,1101 @@
+{
+  "dish": "Burgers",
+  "series": "15 Burger Creations",
+  "serves": "Makes 4",
+  "photos": "assets/burgers",
+  "cover": {
+    "photo": "cover.jpg",
+    "number": "15",
+    "title": "Burger Creations",
+    "script": "Made Easy",
+    "subtitle": "Beef, lamb, chicken, fish and veggie.",
+    "label": "Recipe Cards",
+    "meta": [
+      {
+        "icon": "hat",
+        "main": "Easy",
+        "sub": "Shape, chill, fry"
+      },
+      {
+        "icon": "clock",
+        "main": "35–50 min",
+        "sub": "With chilling"
+      },
+      {
+        "icon": "cards",
+        "main": "15 Recipes",
+        "sub": "Full recipe cards"
+      }
+    ],
+    "swipe": "Swipe for the full recipe cards"
+  },
+  "recipes": [
+    {
+      "n": "01",
+      "photo": "01_cheeseburger.jpg",
+      "title": [
+        "Classic",
+        "Cheeseburger"
+      ],
+      "short": "Cheeseburger",
+      "tagline": "Juicy beef, melted cheddar and tangy pickles.",
+      "base": [
+        [
+          "Beef mince (15–20% fat)",
+          "600 g",
+          "1 lb 5 oz"
+        ],
+        [
+          "Fine sea salt",
+          "3 g",
+          "½ tsp"
+        ],
+        [
+          "Ground black pepper",
+          "to finish",
+          "to finish"
+        ]
+      ],
+      "sauce": [
+        [
+          "Brioche buns, halved",
+          "4",
+          "4"
+        ],
+        [
+          "Cheddar slices",
+          "4",
+          "4"
+        ],
+        [
+          "Dill pickles, sliced",
+          "to serve",
+          "to serve"
+        ],
+        [
+          "Burger sauce",
+          "60 g",
+          "¼ cup"
+        ]
+      ],
+      "sauce_label": "To build",
+      "method": [
+        "Divide the beef into 4; shape each into a patty about 2 cm thick, a little wider than the bun.",
+        "Press a shallow dip in the middle of each with your thumb so they stay flat; chill 20 minutes.",
+        "Season with the salt and pepper; fry in a hot dry pan 6 minutes a side, until no pink is left.",
+        "Lay a cheddar slice on each for the last minute, with a lid on, so it melts.",
+        "Toast the buns cut side down 1 minute; top the patties with burger sauce and pickles."
+      ],
+      "notes": [
+        "Cut into one patty to check: it should be steaming hot all through with no pink.",
+        "Handle the mince lightly: pressing hard makes dense, tough burgers.",
+        "Make burger sauce: 3 tbsp mayonnaise, 1 tbsp ketchup and chopped pickle."
+      ]
+    },
+    {
+      "n": "02",
+      "photo": "02_bacon.jpg",
+      "title": [
+        "Bacon",
+        "Cheeseburger"
+      ],
+      "short": "Bacon Cheeseburger",
+      "tagline": "Beef, cheddar and crispy smoked bacon.",
+      "base": [
+        [
+          "Beef mince (15–20% fat)",
+          "600 g",
+          "1 lb 5 oz"
+        ],
+        [
+          "Fine sea salt",
+          "3 g",
+          "½ tsp"
+        ],
+        [
+          "Ground black pepper",
+          "to finish",
+          "to finish"
+        ]
+      ],
+      "sauce": [
+        [
+          "Brioche buns, halved",
+          "4",
+          "4"
+        ],
+        [
+          "Cheddar slices",
+          "4",
+          "4"
+        ],
+        [
+          "Smoked streaky bacon",
+          "8",
+          "8"
+        ]
+      ],
+      "sauce_label": "To build",
+      "method": [
+        "Grill the bacon 8 minutes, turning once, until crisp; keep warm.",
+        "Divide the beef into 4; shape each into a patty about 2 cm thick, a little wider than the bun.",
+        "Press a shallow dip in the middle of each with your thumb so they stay flat; chill 20 minutes.",
+        "Season with the salt and pepper; fry 6 minutes a side, until no pink is left; melt cheddar on each.",
+        "Toast the buns cut side down 1 minute; top the patties with 2 rashers of bacon."
+      ],
+      "notes": [
+        "Streaky bacon (US: bacon) crisps better than back bacon.",
+        "Fry the burgers in the bacon fat for extra flavour.",
+        "Rest the patties 2 minutes before building so the buns stay crisp."
+      ]
+    },
+    {
+      "n": "03",
+      "photo": "03_bluecheese.jpg",
+      "title": [
+        "Blue Cheese",
+        "Stuffed Beef"
+      ],
+      "short": "Blue Cheese Beef",
+      "tagline": "A molten blue cheese middle with sweet onions.",
+      "base": [
+        [
+          "Beef mince (15–20% fat)",
+          "600 g",
+          "1 lb 5 oz"
+        ],
+        [
+          "Blue cheese, crumbled",
+          "68 g",
+          "½ cup"
+        ],
+        [
+          "Fine sea salt",
+          "3 g",
+          "½ tsp"
+        ],
+        [
+          "Ground black pepper",
+          "to finish",
+          "to finish"
+        ]
+      ],
+      "sauce": [
+        [
+          "Brioche buns, halved",
+          "4",
+          "4"
+        ],
+        [
+          "Red onions, thinly sliced",
+          "2",
+          "2"
+        ],
+        [
+          "Olive oil",
+          "14 g",
+          "1 tbsp"
+        ],
+        [
+          "Rocket leaves",
+          "to serve",
+          "to serve"
+        ]
+      ],
+      "sauce_label": "To build",
+      "method": [
+        "Cook the onions in the olive oil over a low heat 15 minutes, stirring, until soft and dark.",
+        "Divide the beef into 8; flatten each into a thin round about 10 cm (4 in) across.",
+        "Put the blue cheese on 4 rounds; cover with the others and pinch to seal into 4 patties.",
+        "Season with the salt and pepper; fry in a hot dry pan 7 minutes a side, until no pink is left.",
+        "Toast the buns cut side down 1 minute; top the patties with onions and rocket (arugula)."
+      ],
+      "notes": [
+        "Seal the edges well so the cheese stays inside as it melts.",
+        "The cheese inside is very hot: let them rest 2 minutes before eating.",
+        "Stilton or any crumbly blue cheese works."
+      ]
+    },
+    {
+      "n": "04",
+      "photo": "04_lambfeta.jpg",
+      "title": [
+        "Lamb",
+        "& Feta"
+      ],
+      "short": "Lamb & Feta",
+      "tagline": "Minty lamb with salty feta and crisp cucumber.",
+      "base": [
+        [
+          "Lamb mince",
+          "600 g",
+          "1 lb 5 oz"
+        ],
+        [
+          "Fresh mint, chopped",
+          "8 g",
+          "⅓ cup"
+        ],
+        [
+          "Garlic clove, crushed",
+          "1",
+          "1"
+        ],
+        [
+          "Fine sea salt",
+          "3 g",
+          "½ tsp"
+        ],
+        [
+          "Ground black pepper",
+          "to finish",
+          "to finish"
+        ]
+      ],
+      "sauce": [
+        [
+          "Brioche buns, halved",
+          "4",
+          "4"
+        ],
+        [
+          "Feta cheese, crumbled",
+          "100 g",
+          "⅔ cup"
+        ],
+        [
+          "Red onion, thinly sliced",
+          "½",
+          "½"
+        ],
+        [
+          "Cucumber, sliced",
+          "to serve",
+          "to serve"
+        ]
+      ],
+      "sauce_label": "To build",
+      "method": [
+        "Mix the lamb with the mint, garlic, salt and pepper using your hands.",
+        "Divide the mix into 4; shape each into a patty about 2 cm thick, a little wider than the bun.",
+        "Press a shallow dip in the middle of each with your thumb so they stay flat; chill 20 minutes.",
+        "Fry in a hot dry frying pan 6 minutes a side, until no pink is left in the centre.",
+        "Toast the buns cut side down 1 minute; top the patties with feta, red onion and cucumber."
+      ],
+      "notes": [
+        "Lamb mince is fatty: drain the pan between batches if it smokes.",
+        "Crumble the feta with your fingers into small pieces.",
+        "Warm the buns while the patties rest 2 minutes."
+      ]
+    },
+    {
+      "n": "05",
+      "photo": "05_kofta.jpg",
+      "title": [
+        "Spiced Lamb",
+        "Kofta"
+      ],
+      "short": "Lamb Kofta",
+      "tagline": "Warm spices, cool yogurt and jewel-bright pomegranate.",
+      "base": [
+        [
+          "Lamb mince",
+          "600 g",
+          "1 lb 5 oz"
+        ],
+        [
+          "Ground cumin",
+          "4 g",
+          "2 tsp"
+        ],
+        [
+          "Ground coriander",
+          "4 g",
+          "¼ cup"
+        ],
+        [
+          "Flat-leaf parsley, chopped",
+          "15 g",
+          "¼ cup"
+        ],
+        [
+          "Garlic clove, crushed",
+          "1",
+          "1"
+        ],
+        [
+          "Fine sea salt",
+          "3 g",
+          "½ tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Brioche buns, halved",
+          "4",
+          "4"
+        ],
+        [
+          "Greek yogurt",
+          "120 g",
+          "½ cup"
+        ],
+        [
+          "Little gem, shredded",
+          "to serve",
+          "to serve"
+        ],
+        [
+          "Pomegranate seeds",
+          "to serve",
+          "to serve"
+        ]
+      ],
+      "sauce_label": "To build",
+      "method": [
+        "Mix the lamb with the cumin, coriander, parsley, garlic and salt using your hands.",
+        "Divide the mix into 4; shape each into a patty about 2 cm thick, a little wider than the bun.",
+        "Press a shallow dip in the middle of each with your thumb so they stay flat; chill 20 minutes.",
+        "Fry in a hot dry frying pan 6 minutes a side, until no pink is left in the centre.",
+        "Toast the buns cut side down 1 minute; top the patties with yogurt, little gem and pomegranate."
+      ],
+      "notes": [
+        "Toast the ground spices in a dry pan 1 minute first for more flavour.",
+        "Stir a pinch of salt into the yogurt so it tastes seasoned.",
+        "Shape the patties a little oval for a kofta look."
+      ]
+    },
+    {
+      "n": "06",
+      "photo": "06_chickenpesto.jpg",
+      "title": [
+        "Chicken",
+        "Pesto"
+      ],
+      "short": "Chicken Pesto",
+      "tagline": "Herby chicken with pesto, mozzarella and tomato.",
+      "base": [
+        [
+          "Chicken mince",
+          "500 g",
+          "1 lb 2 oz"
+        ],
+        [
+          "Green pesto",
+          "60 g",
+          "¼ cup"
+        ],
+        [
+          "Fresh breadcrumbs",
+          "45 g",
+          "1 cup"
+        ],
+        [
+          "Fine sea salt",
+          "3 g",
+          "½ tsp"
+        ],
+        [
+          "Vegetable oil",
+          "14 g",
+          "1 tbsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Brioche buns, halved",
+          "4",
+          "4"
+        ],
+        [
+          "Mozzarella, sliced",
+          "125 g",
+          "4½ oz"
+        ],
+        [
+          "Tomatoes, sliced",
+          "2",
+          "2"
+        ]
+      ],
+      "sauce_label": "To build",
+      "method": [
+        "Mix the chicken with half the pesto, the breadcrumbs and salt.",
+        "Divide the mix into 4; shape each into a patty about 2 cm thick, a little wider than the bun.",
+        "Press a shallow dip in the middle of each with your thumb so they stay flat; chill 20 minutes.",
+        "Fry the patties in the vegetable oil over a medium heat 6 minutes a side, until no pink is left.",
+        "Toast the buns cut side down 1 minute; top the patties with the rest of the pesto, mozzarella and tomatoes."
+      ],
+      "notes": [
+        "Chicken must be white all through, with no pink, before serving.",
+        "Wet your hands to shape the chicken: it is sticky.",
+        "Lay the mozzarella on for the last minute, with a lid on, to soften."
+      ]
+    },
+    {
+      "n": "07",
+      "photo": "07_buffalo.jpg",
+      "title": [
+        "Buffalo",
+        "Chicken"
+      ],
+      "short": "Buffalo Chicken",
+      "tagline": "Hot, tangy chicken with cool celery slaw.",
+      "base": [
+        [
+          "Chicken mince",
+          "500 g",
+          "1 lb 2 oz"
+        ],
+        [
+          "Fresh breadcrumbs",
+          "45 g",
+          "1 cup"
+        ],
+        [
+          "Fine sea salt",
+          "3 g",
+          "½ tsp"
+        ],
+        [
+          "Vegetable oil",
+          "14 g",
+          "1 tbsp"
+        ],
+        [
+          "Buffalo hot sauce",
+          "60 g",
+          "¼ cup"
+        ]
+      ],
+      "sauce": [
+        [
+          "Brioche buns, halved",
+          "4",
+          "4"
+        ],
+        [
+          "Celery sticks, sliced",
+          "2",
+          "2"
+        ],
+        [
+          "Shop-bought mayonnaise",
+          "28 g",
+          "2 tbsp"
+        ],
+        [
+          "Blue cheese, crumbled",
+          "30 g",
+          "3½ tbsp"
+        ]
+      ],
+      "sauce_label": "To build",
+      "method": [
+        "Mix the chicken with the breadcrumbs and salt.",
+        "Divide the mix into 4; shape each into a patty about 2 cm thick, a little wider than the bun.",
+        "Fry the patties in the vegetable oil over a medium heat 6 minutes a side, until no pink is left.",
+        "Brush the hot sauce over the patties for the last minute; mix the finely sliced celery with the mayonnaise.",
+        "Toast the buns cut side down 1 minute; top the patties with celery slaw and blue cheese."
+      ],
+      "notes": [
+        "Wash your hands after shaping raw chicken, before touching the buns.",
+        "Buffalo sauce is hot: start with half and taste.",
+        "Slice the celery very thinly so the slaw stays crunchy but soft."
+      ]
+    },
+    {
+      "n": "08",
+      "photo": "08_turkey.jpg",
+      "title": [
+        "Turkey",
+        "& Cranberry"
+      ],
+      "short": "Turkey & Cranberry",
+      "tagline": "Christmas in a bun: sage, cranberry and brie.",
+      "base": [
+        [
+          "Turkey mince",
+          "500 g",
+          "1 lb 2 oz"
+        ],
+        [
+          "Fresh sage, chopped",
+          "5 g",
+          "2½ tbsp"
+        ],
+        [
+          "Fresh breadcrumbs",
+          "45 g",
+          "1 cup"
+        ],
+        [
+          "Fine sea salt",
+          "3 g",
+          "½ tsp"
+        ],
+        [
+          "Vegetable oil",
+          "14 g",
+          "1 tbsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Brioche buns, halved",
+          "4",
+          "4"
+        ],
+        [
+          "Cranberry sauce",
+          "70 g",
+          "¼ cup"
+        ],
+        [
+          "Brie, sliced",
+          "120 g",
+          "4¼ oz"
+        ]
+      ],
+      "sauce_label": "To build",
+      "method": [
+        "Mix the turkey with the sage, breadcrumbs and salt.",
+        "Divide the mix into 4; shape each into a patty about 2 cm thick, a little wider than the bun.",
+        "Press a shallow dip in the middle of each with your thumb so they stay flat; chill 20 minutes.",
+        "Fry the patties in the vegetable oil over a medium heat 6 minutes a side, until no pink is left.",
+        "Toast the buns cut side down 1 minute; top the patties with brie and cranberry sauce."
+      ],
+      "notes": [
+        "Turkey mince is lean: the breadcrumbs keep it juicy.",
+        "Lay the brie on for the last minute, with a lid on, so it melts.",
+        "Leftover cranberry sauce from a roast dinner works well."
+      ]
+    },
+    {
+      "n": "09",
+      "photo": "09_porkapple.jpg",
+      "title": [
+        "Pork",
+        "& Apple"
+      ],
+      "short": "Pork & Apple",
+      "tagline": "Sweet apple, sage and a mustardy mayo.",
+      "base": [
+        [
+          "Pork mince",
+          "500 g",
+          "1 lb 2 oz"
+        ],
+        [
+          "Eating apple, grated",
+          "1",
+          "1"
+        ],
+        [
+          "Fresh sage, chopped",
+          "5 g",
+          "2½ tbsp"
+        ],
+        [
+          "Fresh breadcrumbs",
+          "34 g",
+          "¾ cup"
+        ],
+        [
+          "Fine sea salt",
+          "3 g",
+          "½ tsp"
+        ],
+        [
+          "Vegetable oil",
+          "14 g",
+          "1 tbsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Brioche buns, halved",
+          "4",
+          "4"
+        ],
+        [
+          "Green apple, thinly sliced",
+          "1",
+          "1"
+        ],
+        [
+          "Wholegrain mustard",
+          "15 g",
+          "1 tbsp"
+        ],
+        [
+          "Shop-bought mayonnaise",
+          "41 g",
+          "3 tbsp"
+        ]
+      ],
+      "sauce_label": "To build",
+      "method": [
+        "Squeeze the grated apple to remove its juice; mix with the pork, sage, breadcrumbs and salt.",
+        "Divide the mix into 4; shape each into a patty about 2 cm thick, a little wider than the bun.",
+        "Fry the patties in the vegetable oil over a medium heat 6 minutes a side, until no pink is left.",
+        "Stir the mustard into the mayonnaise.",
+        "Toast the buns cut side down 1 minute; top the patties with mustard mayonnaise and apple slices."
+      ],
+      "notes": [
+        "Pork must be white in the middle, not pink, before serving.",
+        "Squeezing the apple dry stops the patties falling apart.",
+        "Slice the green apple just before serving so it stays pale."
+      ]
+    },
+    {
+      "n": "10",
+      "photo": "10_korean.jpg",
+      "title": [
+        "Korean BBQ",
+        "Pork"
+      ],
+      "short": "Korean BBQ Pork",
+      "tagline": "Sticky, spicy-sweet gochujang glaze and crunch.",
+      "base": [
+        [
+          "Pork mince",
+          "500 g",
+          "1 lb 2 oz"
+        ],
+        [
+          "Fresh ginger, grated",
+          "6 g",
+          "1 tbsp"
+        ],
+        [
+          "Garlic clove, crushed",
+          "1",
+          "1"
+        ],
+        [
+          "Soy sauce",
+          "30 g",
+          "2 tbsp"
+        ],
+        [
+          "Spring onions, sliced",
+          "2",
+          "2"
+        ],
+        [
+          "Vegetable oil",
+          "14 g",
+          "1 tbsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Brioche buns, halved",
+          "4",
+          "4"
+        ],
+        [
+          "Gochujang paste",
+          "38 g",
+          "2 tbsp"
+        ],
+        [
+          "Beansprouts",
+          "to serve",
+          "to serve"
+        ],
+        [
+          "Sesame seeds",
+          "to serve",
+          "to serve"
+        ]
+      ],
+      "sauce_label": "To build",
+      "method": [
+        "Mix the pork with the ginger, garlic, half the soy sauce and most of the spring onions.",
+        "Divide the mix into 4; shape each into a patty about 2 cm thick, a little wider than the bun.",
+        "Fry the patties in the vegetable oil over a medium heat 6 minutes a side, until no pink is left.",
+        "Mix the gochujang with the rest of the soy sauce; brush over the patties for the last minute.",
+        "Toast the buns cut side down 1 minute; top the patties with beansprouts, spring onion and sesame."
+      ],
+      "notes": [
+        "Wash your hands after shaping raw pork, before touching the buns.",
+        "Gochujang is a Korean chilli paste, sold in tubs in most supermarkets.",
+        "The glaze catches quickly: keep the heat medium once it goes on."
+      ]
+    },
+    {
+      "n": "11",
+      "photo": "11_salmon.jpg",
+      "title": [
+        "Salmon",
+        "& Dill"
+      ],
+      "short": "Salmon & Dill",
+      "tagline": "Flaky salmon with a cool lemon and dill sauce.",
+      "base": [
+        [
+          "Skinless salmon fillets",
+          "500 g",
+          "1 lb 2 oz"
+        ],
+        [
+          "Fresh dill, chopped",
+          "9 g",
+          "1 cup"
+        ],
+        [
+          "Unwaxed lemon",
+          "1",
+          "1"
+        ],
+        [
+          "Fresh breadcrumbs",
+          "45 g",
+          "1 cup"
+        ],
+        [
+          "Fine sea salt",
+          "3 g",
+          "½ tsp"
+        ],
+        [
+          "Vegetable oil",
+          "14 g",
+          "1 tbsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Brioche buns, halved",
+          "4",
+          "4"
+        ],
+        [
+          "Greek yogurt",
+          "120 g",
+          "½ cup"
+        ],
+        [
+          "Cucumber, in ribbons",
+          "to serve",
+          "to serve"
+        ],
+        [
+          "Dill sprigs",
+          "to serve",
+          "to serve"
+        ]
+      ],
+      "sauce_label": "To build",
+      "method": [
+        "Finely chop the salmon; mix with half the dill, the lemon zest, breadcrumbs and salt.",
+        "Divide the mix into 4; shape each into a patty about 2 cm thick, a little wider than the bun.",
+        "Press a shallow dip in the middle of each with your thumb so they stay flat; chill 20 minutes.",
+        "Fry in the vegetable oil over a medium heat 4 minutes a side, until golden and the salmon flakes all through.",
+        "Mix the yogurt with the rest of the dill and a squeeze of lemon; build with cucumber and dill."
+      ],
+      "notes": [
+        "Cut into one to check: the salmon should be opaque and flake all the way through.",
+        "Chop the salmon by hand: a food processor makes it pasty.",
+        "Peel the cucumber into ribbons with a vegetable peeler."
+      ]
+    },
+    {
+      "n": "12",
+      "photo": "12_surfturf.jpg",
+      "title": [
+        "Surf",
+        "& Turf"
+      ],
+      "short": "Surf & Turf",
+      "tagline": "Thai-spiced beef topped with sweet chilli prawns.",
+      "base": [
+        [
+          "Beef mince (15–20% fat)",
+          "600 g",
+          "1 lb 5 oz"
+        ],
+        [
+          "Thai red curry paste",
+          "15 g",
+          "1 tbsp"
+        ],
+        [
+          "Fresh coriander, chopped",
+          "8 g",
+          "½ cup"
+        ],
+        [
+          "Fine sea salt",
+          "3 g",
+          "½ tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Brioche buns, halved",
+          "4",
+          "4"
+        ],
+        [
+          "Raw king prawns, peeled",
+          "12",
+          "12"
+        ],
+        [
+          "Sweet chilli sauce",
+          "40 g",
+          "2 tbsp"
+        ],
+        [
+          "Carrot & cucumber sticks",
+          "to serve",
+          "to serve"
+        ]
+      ],
+      "sauce_label": "To build",
+      "method": [
+        "Mix the beef with the curry paste, most of the coriander and the salt.",
+        "Divide the mix into 4; shape each into a patty about 2 cm thick, a little wider than the bun.",
+        "Press a shallow dip in the middle of each with your thumb so they stay flat; chill 20 minutes.",
+        "Fry in a hot dry pan 6 minutes a side, until no pink is left; add the prawns for the last 3 minutes.",
+        "Toast the buns cut side down 1 minute; top the patties with prawns, sweet chilli, veg sticks and coriander."
+      ],
+      "notes": [
+        "The prawns are done when pink and opaque all the way through.",
+        "Frozen raw prawns work: thaw them in the fridge and cook them through.",
+        "Thai red curry paste varies in heat: start with less."
+      ]
+    },
+    {
+      "n": "13",
+      "photo": "13_blackbean.jpg",
+      "title": [
+        "Black Bean",
+        "& Chipotle"
+      ],
+      "short": "Black Bean",
+      "tagline": "Smoky, hearty and all plant-powered.",
+      "base": [
+        [
+          "Tinned black beans",
+          "480 g",
+          "2¾ cups"
+        ],
+        [
+          "Tinned sweetcorn, drained",
+          "110 g",
+          "⅔ cup"
+        ],
+        [
+          "Chipotle paste",
+          "16 g",
+          "1 tbsp"
+        ],
+        [
+          "Fresh breadcrumbs",
+          "60 g",
+          "1⅓ cups"
+        ],
+        [
+          "Fine sea salt",
+          "3 g",
+          "½ tsp"
+        ],
+        [
+          "Vegetable oil",
+          "14 g",
+          "1 tbsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Brioche buns, halved",
+          "4",
+          "4"
+        ],
+        [
+          "Ripe avocados, sliced",
+          "2",
+          "2"
+        ],
+        [
+          "Shop-bought mayonnaise",
+          "55 g",
+          "¼ cup"
+        ],
+        [
+          "Red onion, in rings",
+          "½",
+          "½"
+        ]
+      ],
+      "sauce_label": "To build",
+      "method": [
+        "Drain the black beans and mash them roughly with a fork.",
+        "Mix in the sweetcorn, half the chipotle paste, the breadcrumbs and salt; shape into 4 patties.",
+        "Chill 30 minutes so they hold together.",
+        "Fry in the vegetable oil over a medium heat 4 minutes a side, until crisp and hot all the way through.",
+        "Mix the rest of the chipotle into the mayonnaise; toast the buns; top the patties with it, avocado, onion."
+      ],
+      "notes": [
+        "Pat the beans dry after draining so the patties hold.",
+        "Chipotle paste is smoky and hot: add a little at a time.",
+        "Slice the avocado just before serving and lay it on top so it stays green."
+      ]
+    },
+    {
+      "n": "14",
+      "photo": "14_beefhalloumi.jpg",
+      "title": [
+        "Beef",
+        "& Halloumi"
+      ],
+      "short": "Beef & Halloumi",
+      "tagline": "Garlicky beef with squeaky griddled halloumi.",
+      "base": [
+        [
+          "Beef mince (15–20% fat)",
+          "600 g",
+          "1 lb 5 oz"
+        ],
+        [
+          "Dried oregano",
+          "2 g",
+          "2 tsp"
+        ],
+        [
+          "Garlic clove, crushed",
+          "1",
+          "1"
+        ],
+        [
+          "Fine sea salt",
+          "3 g",
+          "½ tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Brioche buns, halved",
+          "4",
+          "4"
+        ],
+        [
+          "Halloumi, in 4 slices",
+          "225 g",
+          "8 oz"
+        ],
+        [
+          "Roasted red peppers (jar)",
+          "to serve",
+          "to serve"
+        ],
+        [
+          "Rocket leaves",
+          "to serve",
+          "to serve"
+        ]
+      ],
+      "sauce_label": "To build",
+      "method": [
+        "Mix the beef with the oregano, garlic and salt.",
+        "Divide the mix into 4; shape each into a patty about 2 cm thick, a little wider than the bun.",
+        "Press a shallow dip in the middle of each with your thumb so they stay flat; chill 20 minutes.",
+        "Fry in a hot dry pan 6 minutes a side, until no pink is left; griddle the halloumi 2 minutes a side.",
+        "Toast the buns cut side down 1 minute; top the patties with halloumi, red pepper and rocket (arugula)."
+      ],
+      "notes": [
+        "Griddle the halloumi only when the burgers are cooked through.",
+        "Pat the halloumi dry so it browns instead of steaming.",
+        "Serve straight away: halloumi turns rubbery as it cools."
+      ]
+    },
+    {
+      "n": "15",
+      "photo": "15_falafel.jpg",
+      "title": [
+        "Chickpea",
+        "Falafel"
+      ],
+      "short": "Falafel",
+      "tagline": "Crisp, herby falafel with creamy tahini.",
+      "base": [
+        [
+          "Tinned chickpeas, drained",
+          "480 g",
+          "3 cups"
+        ],
+        [
+          "Flat-leaf parsley, chopped",
+          "20 g",
+          "⅓ cup"
+        ],
+        [
+          "Ground cumin",
+          "4 g",
+          "2 tsp"
+        ],
+        [
+          "Plain flour",
+          "30 g",
+          "¼ cup"
+        ],
+        [
+          "Fine sea salt",
+          "3 g",
+          "½ tsp"
+        ],
+        [
+          "Vegetable oil",
+          "28 g",
+          "2 tbsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Brioche buns, halved",
+          "4",
+          "4"
+        ],
+        [
+          "Tahini",
+          "45 g",
+          "3 tbsp"
+        ],
+        [
+          "Little gem, shredded",
+          "to serve",
+          "to serve"
+        ],
+        [
+          "Tomatoes, sliced",
+          "2",
+          "2"
+        ]
+      ],
+      "sauce_label": "To build",
+      "method": [
+        "Pulse the chickpeas, parsley, cumin, flour and salt in a food processor until coarse, not smooth.",
+        "Divide the mix into 4; shape each into a patty about 2 cm thick, a little wider than the bun.",
+        "Chill 30 minutes so they hold together.",
+        "Fry in the vegetable oil over a medium heat 4 minutes a side, until crisp, golden and hot all through.",
+        "Whisk the tahini with 3 tbsp water until creamy; build with little gem, tomatoes and tahini."
+      ],
+      "notes": [
+        "Pat the chickpeas dry with kitchen paper so the falafel crisp up.",
+        "Tahini thickens as you whisk, then loosens: keep going.",
+        "Shape them with wet hands so the mix does not stick."
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Which one will you build first?",
+    "save": "Save this post for later",
+    "follow": "for more easy recipes, made simple.",
+    "share": "Share it with someone who loves a good burger."
+  },
+  "accepted_warnings": []
+}

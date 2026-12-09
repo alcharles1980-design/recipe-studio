@@ -24,7 +24,7 @@ beside it (D54). Patties are always drawn cooked right through.
 ## Flavour table
 | # | Burger | Patty | Toppings in the photo |
 |---|---|---|---|
-| 01 | Classic Smash Beef | beef, smashed thin | cheddar, pickles, burger sauce |
+| 01 | Classic Cheeseburger (D57, was Smash) | beef | cheddar, pickles, burger sauce |
 | 02 | Bacon Cheeseburger | beef | cheddar, streaky bacon |
 | 03 | Blue Cheese Stuffed Beef | beef stuffed with blue cheese | caramelised onions, rocket |
 | 04 | Lamb & Feta | lamb, mint | feta, red onion, cucumber |
@@ -35,9 +35,9 @@ beside it (D54). Patties are always drawn cooked right through.
 | 09 | Pork & Apple | pork, grated apple, sage | apple slices, mustard mayo |
 | 10 | Korean BBQ Pork | pork, ginger, garlic, gochujang glaze | slaw, spring onion, sesame |
 | 11 | Salmon & Dill | salmon, dill, lemon | lemon dill sauce, cucumber ribbons, dill |
-| 12 | Thai Prawn | prawns, Thai curry paste, coriander | sweet chilli, carrot + cucumber, coriander |
+| 12 | Surf & Turf (D57, was Thai Prawn) | beef, Thai red curry paste, coriander | prawns, sweet chilli, carrot + cucumber sticks |
 | 13 | Black Bean & Chipotle | black beans, sweetcorn, chipotle | avocado, chipotle mayo, red onion |
-| 14 | Halloumi & Mushroom | portobello + griddled halloumi | roasted red pepper, rocket |
+| 14 | Beef & Halloumi (D57, was Halloumi & Mushroom) | beef, oregano, garlic | griddled halloumi, roasted red pepper, rocket |
 | 15 | Chickpea Falafel | chickpeas, herbs, cumin | tahini sauce, lettuce, tomato |
 
 ## Sources (read 8 Dec 2026)

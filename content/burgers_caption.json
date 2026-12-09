@@ -1,0 +1,42 @@
+{
+ "content": "content/burgers.json",
+ "hook": "15 Burger Creations 🍔 From a classic cheeseburger to Korean BBQ pork and falafel.",
+ "intro": "Swipe for all 15 recipe cards, with UK and US measures side by side. Each recipe makes 4 burgers.",
+ "flavours_heading": "The burgers:",
+ "tips_heading": "How to get them right:",
+ "tips": [
+  "Burgers must be cooked right through: cut one open, it should be steaming hot with no pink in the middle.",
+  "Chill the shaped patties 20 minutes so they hold together in the pan.",
+  "Press a shallow dip in the middle of each patty so it cooks flat, not domed.",
+  "Wash your hands after shaping raw mince, before you touch the buns or toppings."
+ ],
+ "save": "Save this for later, and send it to the friend who always runs the barbecue.",
+ "question": "Which burger are you building first? Tell me in the comments 👇",
+ "ai_note": "Photos are AI-generated.",
+ "hashtags": [
+  "#burgers",
+  "#burgerrecipe",
+  "#homemadeburger",
+  "#burgernight",
+  "#bbqideas"
+ ],
+ "alt_text": {
+  "01_cover.png": "Cover: 15 Burger Creations, easy, 35–50 min. A black bean burger with avocado and red onion.",
+  "02_cheeseburger.png": "Open burger: classic cheeseburger, beef with melted cheddar and pickles. Recipe card.",
+  "03_bacon.png": "Open burger: beef patty with cheddar and crispy streaky bacon on a brioche bun. Recipe card.",
+  "04_bluecheese.png": "Open burger: blue cheese stuffed beef patty with dark onions and rocket. Recipe card.",
+  "05_lambfeta.png": "Open burger: lamb patty with crumbled feta, red onion and cucumber slices. Recipe card.",
+  "06_kofta.png": "Open burger: spiced lamb patty with yogurt, shredded lettuce and pomegranate. Recipe card.",
+  "07_chickenpesto.png": "Open burger: chicken patty with pesto, mozzarella and tomato slices. Recipe card.",
+  "08_buffalo.png": "Open burger: chicken patty glazed in buffalo sauce with celery slaw. Recipe card.",
+  "09_turkey.png": "Open burger: turkey patty with brie and glossy cranberry sauce on top. Recipe card.",
+  "10_porkapple.png": "Open burger: pork patty with green apple slices and mustard mayonnaise. Recipe card.",
+  "11_korean.png": "Open burger: pork patty in red gochujang glaze with beansprouts and sesame. Recipe card.",
+  "12_salmon.png": "Open burger: salmon patty with dill sauce, cucumber ribbons and fresh dill. Recipe card.",
+  "13_surfturf.png": "Open burger: Surf & Turf, Thai-spiced beef with prawns and sweet chilli. Recipe card.",
+  "14_blackbean.png": "Open burger: black bean patty with sweetcorn, avocado and red onion rings. Recipe card.",
+  "15_beefhalloumi.png": "Open burger: beef patty with griddled halloumi, red peppers and rocket. Recipe card.",
+  "16_falafel.png": "Open burger: crisp falafel patty with tahini, lettuce and tomato slices. Recipe card.",
+  "17_closing.png": "All 15 burgers in a grid. Which one will you build first? Save and share this post."
+ }
+}

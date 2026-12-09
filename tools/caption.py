@@ -38,7 +38,9 @@ ALLERGEN_RULES = [
     ('buttermilk', ['milk']), ('butter', ['milk']), ('ghee', ['milk']), ('cream cheese', ['milk']),
     ('mascarpone', ['milk']), ('ricotta', ['milk']), ('crème fraîche', ['milk']), ('creme fraiche', ['milk']),
     ('quark', ['milk']), ('kefir', ['milk']), ('whey', ['milk']), ('custard', ['milk', 'eggs']),
-    ('cream', ['milk']), ('milk', ['milk']), ('yogurt', ['milk']), ('yoghurt', ['milk']), ('cheese', ['milk']),
+    ('cream', ['milk']), ('milk', ['milk']), ('yogurt', ['milk']), ('yoghurt', ['milk']), ('cheese', ['milk']), ('cheddar', ['milk']), ('mozzarella', ['milk']), ('brie', ['milk']), ('halloumi', ['milk']),
+    ('parmesan', ['milk']), ('brioche', ['gluten', 'eggs', 'milk']), ('burger sauce', ['eggs', 'mustard']),
+    ('pesto', ['milk', 'pesto_nuts']), ('gochujang', ['gluten', 'soy_plain']),
     ('pistachio', ['pistachio']), ('almond', ['almond']), ('marzipan', ['almond']), ('frangipane', ['almond', 'eggs', 'milk', 'gluten']),
     ('hazelnut', ['hazelnut']), ('walnut', ['walnut']), ('pecan', ['pecan']), ('cashew', ['cashew']),
     ('macadamia', ['macadamia']), ('brazil nut', ['brazil nut']), ('peanut', ['peanuts']),
@@ -186,6 +188,8 @@ def allergen_line(content):
         line += ' The gluten is in shop-bought crispy fried onions: check their label if you avoid gluten.'
     if 'celery_stock' in a:   # Thai curry r3#1: shop-bought stock usually contains celery (UK 14)
         line += f" Shop-bought stock often contains celery ({', '.join(dict.fromkeys(a['celery_stock']))}): check the label."
+    if 'pesto_nuts' in a:   # burger post: pesto has pine nuts and often cashews, and parmesan (animal rennet)
+        line += f" Pesto contains pine nuts (often cashews too) and usually Parmesan made with animal rennet ({', '.join(dict.fromkeys(a['pesto_nuts']))}): check the label."
     if 'miso_gluten' in a:   # dressings r2#9: some miso is made with barley
         line += f" Some miso is made with barley, which contains gluten ({', '.join(dict.fromkeys(a['miso_gluten']))}): check the label."
     if 'mayo_mustard' in a:   # dressing post: UK shop mayonnaise usually contains mustard

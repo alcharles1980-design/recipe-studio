@@ -105,6 +105,23 @@ DENSITY = [
     ('vanilla extract', ('tsp', 4.2)),        # USDA FoodData Central: 1 tsp = 4.2 g
     # cookie post (8 Dec 2026): King Arthur ingredient weight chart unless marked USDA or label
     ('plain (all-purpose) flour', ('cup', 120)),  # King Arthur all-purpose flour: 1 cup = 120 g
+    # burger post (8 Dec 2026): USDA FoodData Central household measures unless marked
+    ('burger sauce', ('tsp', 5.0)),           # like mayonnaise / ketchup: 1 tbsp = 15 g (estimate)
+    ('fresh mint', ('cup', 25)),              # USDA spearmint, fresh: 2 tbsp = 3.2 g
+    ('ground cumin', ('tsp', 2.1)),           # USDA cumin, ground: 1 tsp = 2.1 g
+    ('ground coriander', ('tsp', 1.8)),       # USDA coriander seed, ground: 1 tsp = 1.8 g
+    ('green pesto', ('tsp', 5.33)),           # pesto, label: 1 tbsp = 16 g (estimate)
+    ('fresh breadcrumbs', ('cup', 45)),       # USDA bread crumbs, soft: 1 cup = 45 g
+    ('buffalo hot sauce', ('tsp', 4.7)),      # USDA hot pepper sauce: 1 tsp = 4.7 g
+    ('fresh sage', ('tsp', 0.7)),             # USDA sage, fresh, chopped: 1 tsp = 0.7 g
+    ('cranberry sauce', ('cup', 277)),        # USDA cranberry sauce: 1 cup = 277 g
+    ('brie', ('oz',)), ('halloumi', ('oz',)), ('salmon fillets', ('oz',)),   # weighed cheese and fish: oz
+    ('gochujang', ('tsp', 6.3)),              # label: 1 tbsp = 19 g
+    ('fresh dill', ('cup', 9)),               # USDA dill weed, fresh: 1 cup sprigs = 8.9 g
+    ('sweet chilli sauce', ('tsp', 6.7)),     # label: 1 tbsp = 20 g
+    ('tinned black beans', ('cup', 172)),     # USDA black beans, canned, drained: 1 cup = 172 g
+    ('tinned sweetcorn', ('cup', 164)),       # USDA corn, canned, drained: 1 cup = 164 g
+    ('chipotle paste', ('tsp', 5.3)),         # label: 1 tbsp = 16 g
     # salad dressing post (8 Dec 2026): USDA FoodData Central household measures
     ('fine sea salt', ('tsp', 6.0)),          # USDA salt, table: 1 tsp = 6 g (fine salt, not flakes)
     ('balsamic vinegar', ('tsp', 5.3)),       # USDA balsamic: 1 tbsp = 16 g

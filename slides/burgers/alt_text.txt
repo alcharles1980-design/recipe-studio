@@ -1,0 +1,50 @@
+Pick 1 - cover (15 Burger Creations) (01_cover.png)
+Cover: 15 Burger Creations, easy, 35–50 min. A black bean burger with avocado and red onion.
+
+Pick 2 - card 01 Classic Cheeseburger (02_cheeseburger.png)
+Open burger: classic cheeseburger, beef with melted cheddar and pickles. Recipe card.
+
+Pick 3 - card 02 Bacon Cheeseburger (03_bacon.png)
+Open burger: beef patty with cheddar and crispy streaky bacon on a brioche bun. Recipe card.
+
+Pick 4 - card 03 Blue Cheese Stuffed Beef (04_bluecheese.png)
+Open burger: blue cheese stuffed beef patty with dark onions and rocket. Recipe card.
+
+Pick 5 - card 04 Lamb & Feta (05_lambfeta.png)
+Open burger: lamb patty with crumbled feta, red onion and cucumber slices. Recipe card.
+
+Pick 6 - card 05 Spiced Lamb Kofta (06_kofta.png)
+Open burger: spiced lamb patty with yogurt, shredded lettuce and pomegranate. Recipe card.
+
+Pick 7 - card 06 Chicken Pesto (07_chickenpesto.png)
+Open burger: chicken patty with pesto, mozzarella and tomato slices. Recipe card.
+
+Pick 8 - card 07 Buffalo Chicken (08_buffalo.png)
+Open burger: chicken patty glazed in buffalo sauce with celery slaw. Recipe card.
+
+Pick 9 - card 08 Turkey & Cranberry (09_turkey.png)
+Open burger: turkey patty with brie and glossy cranberry sauce on top. Recipe card.
+
+Pick 10 - card 09 Pork & Apple (10_porkapple.png)
+Open burger: pork patty with green apple slices and mustard mayonnaise. Recipe card.
+
+Pick 11 - card 10 Korean BBQ Pork (11_korean.png)
+Open burger: pork patty in red gochujang glaze with beansprouts and sesame. Recipe card.
+
+Pick 12 - card 11 Salmon & Dill (12_salmon.png)
+Open burger: salmon patty with dill sauce, cucumber ribbons and fresh dill. Recipe card.
+
+Pick 13 - card 12 Surf & Turf (13_surfturf.png)
+Open burger: Surf & Turf, Thai-spiced beef with prawns and sweet chilli. Recipe card.
+
+Pick 14 - card 13 Black Bean & Chipotle (14_blackbean.png)
+Open burger: black bean patty with sweetcorn, avocado and red onion rings. Recipe card.
+
+Pick 15 - card 14 Beef & Halloumi (15_beefhalloumi.png)
+Open burger: beef patty with griddled halloumi, red peppers and rocket. Recipe card.
+
+Pick 16 - card 15 Chickpea Falafel (16_falafel.png)
+Open burger: crisp falafel patty with tahini, lettuce and tomato slices. Recipe card.
+
+Pick 17 - closing slide (17_closing.png)
+All 15 burgers in a grid. Which one will you build first? Save and share this post.

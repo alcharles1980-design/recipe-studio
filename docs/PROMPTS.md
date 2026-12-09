@@ -51,6 +51,8 @@ Lightning 8-step LoRA, true_cfg_scale 1.0). Sizes: card 1792 x 896, cover 1440 x
 
 ### biryani
 
+### burgers
+
 ### cookies
 
 **cover.jpg** - job `cookies_v1`, image `cover_s88` - Albert picked C88 (D47)
