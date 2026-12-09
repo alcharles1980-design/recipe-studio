@@ -146,3 +146,11 @@ been used on a post.
   storage times for raw garlic / shallot / ginger in oil, shop-bought mayonnaise for no raw egg, tinned vs frozen corn.
 - Caption label notes now cover sulphites (wine vinegars, balsamic, mustard, gherkins, dried fruit), miso barley,
   mayonnaise mustard, honey for under-1s, and rennet in feta, blue and goat's cheese.
+
+## Burger post (8 Dec 2026)
+- Z-Image draws a beef patty for most non-beef burgers (prawn, halloumi-mushroom, salmon) and will not draw a smashed
+  patty; cooked salmon came out raw-looking on 7 seeds over 2 runs. Plan burgers around beef, lamb, pork, chicken,
+  turkey, bean and falafel patties, and ask Albert after the second failed run (D57, D58).
+- us_measures: a longer density key that contains the first match wins ('ground coriander' over 'coriander'); test
+  every new key with the regression over all earlier content files.
+- FSA wording for every mince card: "until no pink is left in the centre"; beansprouts ready-to-eat or cooked.

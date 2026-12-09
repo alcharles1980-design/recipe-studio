@@ -97,7 +97,7 @@
   check: auto+review
   rule: two names for one ingredient
   seen: [pannacotta r2#8, pannacotta r3#11, mousse r2#4, mousse r2#8, spaghetti r1#16, spaghetti r1#17,
-    spaghetti r1#20, omelette r1#16, omelette r2#2, thaicurry r2#4, dressings r1#10, burgers r2#10]
+    spaghetti r1#20, omelette r1#16, omelette r2#2, thaicurry r2#4, dressings r1#10, burgers r2#10, burgers r3#10]
   ref: 4_method.md 4.1
 - id: E13
   stage: ingredients
@@ -110,7 +110,7 @@
   check: auto+review
   rule: "but its list line does not say ', sieved'"
   seen: [pannacotta r1#17, pannacotta r2#3, pannacotta r3#12, mousse r1#12, omelette r2#3, biryani r1#14,
-    thaicurry r1#24, burgers r1#5]
+    thaicurry r1#24, burgers r1#5, burgers r3#10]
   ref: 2_ingredients.md 2.1
 - id: E14
   stage: ingredients
@@ -358,7 +358,7 @@
   what: A split vanilla pod heated and strained keeps its seeds; the photo shows seed flecks the method never gets.
   prevent: '"vanilla bean and scraped seeds"; say what is strained out and what stays.'
   check: review
-  seen: [pannacotta r1#10]
+  seen: [pannacotta r1#10, burgers r3#3]
   ref: 4_method.md 4.1
 - id: E48
   stage: method
@@ -387,7 +387,7 @@
   check: auto+review
   rule: (moulds/portions) to match
   seen: [pannacotta r1#12, mousse r1#8, mousse r1#20, mousse r2#1, spaghetti r1#9, spaghetti r1#17, omelette r1#18,
-    omelette r2#9, biryani r1#11, biryani r2#1, cookies r1#14, cookies r2#2, burgers r1#13]
+    omelette r2#9, biryani r1#11, biryani r2#1, cookies r1#14, cookies r2#2, burgers r1#13, burgers r3#6, burgers r3#5]
   ref: 4_method.md 4.2
 - id: E51
   stage: method
@@ -447,7 +447,7 @@
     omelette r2#8, biryani r1#3, biryani r1#16, biryani r1#17, biryani r1#24, biryani r2#4, biryani r2#8,
     biryani r2#9, thaicurry r4#1, thaicurry r4#2, cookies r1#2, cookies r1#3, cookies r1#8, cookies r1#9,
     cookies r2#3, cookies r3#1, cookies r3#3, dressings r1#5, dressings r1#6, dressings r2#5, burgers r1#7,
-    burgers r1#10, burgers r1#27]
+    burgers r1#10, burgers r1#27, burgers r3#1, burgers r3#2]
   ref: 4_method.md 4.4
 - id: E57
   stage: tips
@@ -761,7 +761,7 @@
   rule: gelatin in the recipes but the caption
   test: test_allergen_line_is_built_from_the_cards
   seen: [build, pannacotta r7#1, pannacotta r7#2, omelette r1#29, omelette r2#7, biryani r1#28, thaicurry r1#5,
-    thaicurry r3#1, cookies r1#16, burgers r1#22, burgers r2#15, burgers r2#15]
+    thaicurry r3#1, cookies r1#16, burgers r1#22, burgers r2#15, burgers r2#15, burgers r3#8]
   ref: 8_caption.md
 - id: E101
   stage: caption
@@ -849,7 +849,7 @@
     "or simmer fresh purée first"); read it against the card and the photo before checking.
   check: review
   seen: [pannacotta r7#3, mousse r1#15, spaghetti r1#32, omelette r1#28, omelette r2#4, biryani r1#27, cookies r1#17,
-    cookies r2#8, dressings r1#18, dressings r2#4, burgers r1#23, burgers r2#14]
+    cookies r2#8, dressings r1#18, dressings r2#4, burgers r1#23, burgers r2#14, burgers r3#7]
   ref: 8_caption.md
 - id: E109
   stage: caption
@@ -905,7 +905,7 @@
     spaghetti r1#33, spaghetti r2#13, spaghetti r2#15, spaghetti r3#6, spaghetti r4#5, omelette r1#23, omelette r2#5,
     omelette r2#6, biryani r1#2, biryani r1#29, biryani r2#12, thaicurry r1#4, thaicurry r1#12, thaicurry r2#16,
     thaicurry r3#6, thaicurry r4#3, cookies r1#18, cookies r2#7, cookies r3#1, dressings r1#1, dressings r1#17,
-    dressings r2#10, burgers r1#26, burgers r2#16]
+    dressings r2#10, burgers r1#26, burgers r2#16, burgers r3#9]
   ref: 7_review.md
 
 - id: E114
@@ -1488,7 +1488,8 @@
   what: Thai curry r1 - the red beef card had two tips ending "so it stays tender" and no finish tip.
   prevent: The three tips cover success, ingredient and finish (rule 4.4); no two give the same reason.
   check: review
-  seen: [thaicurry r1#21, thaicurry r2#8, thaicurry r2#9, thaicurry r3#5, dressings r3#3, dressings r4#1]
+  seen: [thaicurry r1#21, thaicurry r2#8, thaicurry r2#9, thaicurry r3#5, dressings r3#3, dressings r4#1,
+    burgers r3#6]
   ref: 4_method.md 4.4
 - id: E175
   stage: tips
@@ -1514,7 +1515,7 @@
   prevent: Accepted house pattern - water for cooking rice or loosening a braise is given in the step with its US
     measure; list it only when it is part of a recipe's formula (bloom water, a brine).
   check: review
-  seen: [thaicurry r1#26, dressings r1#3]
+  seen: [thaicurry r1#26, dressings r1#3, burgers r3#4]
   ref: 2_ingredients.md 2.4
 - id: E178
   stage: caption
