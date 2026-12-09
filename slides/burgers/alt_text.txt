@@ -1,5 +1,5 @@
 Pick 1 - cover (15 Burger Creations) (01_cover.png)
-Cover: 15 Burger Creations, easy, 35–50 min. A black bean burger with avocado and red onion.
+Cover: 15 Burger Creations, easy, 25–50 min. A black bean burger with avocado and red onion.
 
 Pick 2 - card 01 Classic Cheeseburger (02_cheeseburger.png)
 Open burger: classic cheeseburger, beef with melted cheddar and pickles. Recipe card.
@@ -31,8 +31,8 @@ Open burger: pork patty with green apple slices and mustard mayonnaise. Recipe c
 Pick 11 - card 10 Korean BBQ Pork (11_korean.png)
 Open burger: pork patty in red gochujang glaze with beansprouts and sesame. Recipe card.
 
-Pick 12 - card 11 Salmon & Dill (12_salmon.png)
-Open burger: salmon patty with dill sauce, cucumber ribbons and fresh dill. Recipe card.
+Pick 12 - card 11 Mushroom & Swiss (12_mushroomswiss.png)
+Open burger: Mushroom & Swiss, beef with melted Swiss cheese and mushrooms. Recipe card.
 
 Pick 13 - card 12 Surf & Turf (13_surfturf.png)
 Open burger: Surf & Turf, Thai-spiced beef with prawns and sweet chilli. Recipe card.

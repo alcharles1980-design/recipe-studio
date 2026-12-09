@@ -76,7 +76,7 @@
   rule: "no garnish: no"
   seen: [pannacotta r1#1, pannacotta r1#3, pannacotta r1#4, pannacotta r1#19, pannacotta r3#5, pannacotta r1#6,
     spaghetti r2#5, omelette r1#14, biryani r1#3, thaicurry r1#1, thaicurry r1#2, thaicurry r1#17, cookies r1#4,
-    cookies r1#5]
+    cookies r1#5, burgers r1#7, burgers r1#10, burgers r1#12]
   ref: 2_ingredients.md 2.4
 - id: E11
   stage: ingredients
@@ -110,7 +110,7 @@
   check: auto+review
   rule: "but its list line does not say ', sieved'"
   seen: [pannacotta r1#17, pannacotta r2#3, pannacotta r3#12, mousse r1#12, omelette r2#3, biryani r1#14,
-    thaicurry r1#24]
+    thaicurry r1#24, burgers r1#5]
   ref: 2_ingredients.md 2.1
 - id: E14
   stage: ingredients
@@ -155,7 +155,7 @@
   prevent: Every purée the cook makes gets a tip "Blend N g (US) <fruit>; sieve for the purée."
   check: auto
   rule: how much fruit to blend
-  seen: [pannacotta r4#8]
+  seen: [pannacotta r4#8, burgers r1#7]
   ref: 2_ingredients.md 2.4
 - id: E19
   stage: ingredients
@@ -257,7 +257,7 @@
   prevent: 'UK column: "400 g", "1", "1 lime", "to finish" only.'
   check: auto
   rule: quantity format
-  seen: [build]
+  seen: [build, burgers r1#18]
   ref: 3_quantities.md 3.1
 - id: E30
   stage: quantities
@@ -368,7 +368,8 @@
   check: review
   seen: [pannacotta r1#12, pannacotta r2#2, spaghetti r1#18, spaghetti r1#25, omelette r1#17, omelette r2#2,
     biryani r1#2, biryani r1#5, thaicurry r1#4, thaicurry r1#20, thaicurry r3#2, thaicurry r4#1, cookies r1#7,
-    dressings r1#2, dressings r1#6, dressings r1#15, dressings r2#6]
+    dressings r1#2, dressings r1#6, dressings r1#15, dressings r2#6, burgers r1#6, burgers r1#8, burgers r1#9,
+    burgers r1#10]
   ref: 4_method.md 4.4
 - id: E49
   stage: method
@@ -386,7 +387,7 @@
   check: auto+review
   rule: (moulds/portions) to match
   seen: [pannacotta r1#12, mousse r1#8, mousse r1#20, mousse r2#1, spaghetti r1#9, spaghetti r1#17, omelette r1#18,
-    omelette r2#9, biryani r1#11, biryani r2#1, cookies r1#14, cookies r2#2]
+    omelette r2#9, biryani r1#11, biryani r2#1, cookies r1#14, cookies r2#2, burgers r1#13]
   ref: 4_method.md 4.2
 - id: E51
   stage: method
@@ -445,7 +446,8 @@
     spaghetti r2#9, omelette r1#5, omelette r1#6, omelette r1#7, omelette r1#8, omelette r1#9, omelette r1#10,
     omelette r2#8, biryani r1#3, biryani r1#16, biryani r1#17, biryani r1#24, biryani r2#4, biryani r2#8,
     biryani r2#9, thaicurry r4#1, thaicurry r4#2, cookies r1#2, cookies r1#3, cookies r1#8, cookies r1#9,
-    cookies r2#3, cookies r3#1, cookies r3#3, dressings r1#5, dressings r1#6, dressings r2#5]
+    cookies r2#3, cookies r3#1, cookies r3#3, dressings r1#5, dressings r1#6, dressings r2#5, burgers r1#7,
+    burgers r1#10, burgers r1#27]
   ref: 4_method.md 4.4
 - id: E57
   stage: tips
@@ -484,7 +486,7 @@
   prevent: Put the count in the prompt in words ("exactly four ...") and count at 2x before accepting.
   check: review
   seen: [pannacotta r1#2, mousse r1#13, spaghetti r1#4, spaghetti r1#24, omelette r1#9, omelette r2#1, biryani r1#4,
-    biryani r1#19, biryani r2#1, cookies r1#4, cookies r2#4, dressings r2#5]
+    biryani r1#19, biryani r2#1, cookies r1#4, cookies r2#4, dressings r2#5, burgers r1#15]
   ref: 5_imagery.md 5.6
 - id: E61
   stage: imagery
@@ -500,7 +502,7 @@
     spaghetti r2#2, spaghetti r2#9, spaghetti r2#10, spaghetti r2#11, spaghetti r3#5, biryani r1#23, thaicurry r1#3,
     thaicurry r1#4, thaicurry r1#15, thaicurry r1#16, thaicurry r2#14, thaicurry r2#12, thaicurry r3#3,
     thaicurry r4#2, cookies r1#2, cookies r1#5, cookies r1#10, cookies r2#3, cookies r3#3, dressings r1#5,
-    dressings r1#7, dressings r1#8, dressings r1#9, dressings r1#10, dressings r1#11]
+    dressings r1#7, dressings r1#8, dressings r1#9, dressings r1#10, dressings r1#11, burgers r1#14]
   ref: 5_imagery.md 5.5
 - id: E62
   stage: imagery
@@ -511,7 +513,8 @@
   check: tool
   rule: "BASE FAIL: retouch"
   test: test_three_specks_are_found_at_the_known_places
-  seen: [pannacotta r1#20, pannacotta r2#11, pannacotta r3#8, pannacotta r4#2, mousse r1#2, spaghetti r1#29, omelette r1#4]
+  seen: [pannacotta r1#20, pannacotta r2#11, pannacotta r3#8, pannacotta r4#2, mousse r1#2, spaghetti r1#29,
+    omelette r1#4, burgers r1#17]
   ref: 5_imagery.md 5.5
 - id: E63
   stage: imagery
@@ -544,7 +547,7 @@
   prevent: '"one clear, glassy amber caramel shard"; keep the caption''s allergen line exact (E100).'
   check: review
   seen: [pannacotta r3#10, pannacotta r4#7, spaghetti r1#22, spaghetti r2#9, omelette r1#8, dressings r1#7,
-    dressings r1#23]
+    dressings r1#23, burgers r1#15]
   ref: 5_imagery.md 5.6
 - id: E67
   stage: imagery
@@ -552,7 +555,7 @@
   what: A crumb on the tabletop, a spoon, a hand, a camera.
   prevent: Check the whole frame at 2x, not just the dessert; inpaint small crumbs.
   check: review
-  seen: [pannacotta r4#7, mousse r1#17, omelette r1#9]
+  seen: [pannacotta r4#7, mousse r1#17, omelette r1#9, burgers r1#12, burgers r1#17]
   ref: 5_imagery.md 5.6
 - id: E68
   stage: imagery
@@ -734,7 +737,7 @@
   what: '"Wild Blueberry" when the photo shows cultivated-size berries.'
   prevent: Name the card from the photo you have (E01).
   check: review
-  seen: [pannacotta r2#12, dressings r1#11]
+  seen: [pannacotta r2#12, dressings r1#11, burgers r1#16]
   ref: 1_recipe_concept.md
 - id: E97
   stage: copy
@@ -758,7 +761,7 @@
   rule: gelatin in the recipes but the caption
   test: test_allergen_line_is_built_from_the_cards
   seen: [build, pannacotta r7#1, pannacotta r7#2, omelette r1#29, omelette r2#7, biryani r1#28, thaicurry r1#5,
-    thaicurry r3#1, cookies r1#16]
+    thaicurry r3#1, cookies r1#16, burgers r1#22]
   ref: 8_caption.md
 - id: E101
   stage: caption
@@ -823,7 +826,7 @@
   prevent: Describe, don't claim; BANNED in tools/caption.py lists the words.
   check: auto
   rule: claim the post cannot back
-  seen: [build, spaghetti r1#21, spaghetti r2#12, omelette r1#27, omelette r1#12, dressings r1#4, dressings r2#8]
+  seen: [build, spaghetti r1#21, spaghetti r2#12, omelette r1#27, omelette r1#12, dressings r1#4, dressings r2#8, burgers r1#25]
   ref: 8_caption.md
 - id: E107
   stage: caption
@@ -846,7 +849,7 @@
     "or simmer fresh purée first"); read it against the card and the photo before checking.
   check: review
   seen: [pannacotta r7#3, mousse r1#15, spaghetti r1#32, omelette r1#28, omelette r2#4, biryani r1#27, cookies r1#17,
-    cookies r2#8, dressings r1#18, dressings r2#4]
+    cookies r2#8, dressings r1#18, dressings r2#4, burgers r1#23]
   ref: 8_caption.md
 - id: E109
   stage: caption
@@ -902,7 +905,7 @@
     spaghetti r1#33, spaghetti r2#13, spaghetti r2#15, spaghetti r3#6, spaghetti r4#5, omelette r1#23, omelette r2#5,
     omelette r2#6, biryani r1#2, biryani r1#29, biryani r2#12, thaicurry r1#4, thaicurry r1#12, thaicurry r2#16,
     thaicurry r3#6, thaicurry r4#3, cookies r1#18, cookies r2#7, cookies r3#1, dressings r1#1, dressings r1#17,
-    dressings r2#10]
+    dressings r2#10, burgers r1#26]
   ref: 7_review.md
 
 - id: E114
@@ -1081,7 +1084,7 @@
     1 tsp vanilla); validate.py WARNs on any US measure more than 10% off.
   check: auto
   rule: converts within 10%
-  seen: [mousse r1#3, spaghetti r1#30]
+  seen: [mousse r1#3, spaghetti r1#30, burgers r1#1]
   ref: 3_quantities.md 3.2
 - id: E136
   stage: ingredients
@@ -1103,7 +1106,7 @@
   check: auto
   rule: caption_name
   test: test_caption_name_is_used_in_the_flavour_list
-  seen: [mousse r1#21, mousse r2#10, omelette r1#26]
+  seen: [mousse r1#21, mousse r2#10, omelette r1#26, burgers r1#24]
   ref: 8_caption.md
 - id: E138
   stage: process
@@ -1227,7 +1230,7 @@
     eggplant, coriander / cilantro, double cream / heavy cream) - in the line or a tip.
   check: review
   seen: [spaghetti r1#26, spaghetti r2#8, omelette r1#15, biryani r1#15, thaicurry r1#23, thaicurry r2#7,
-    cookies r1#12, dressings r1#16]
+    cookies r1#12, dressings r1#16, burgers r1#11]
   ref: 2_ingredients.md
 - id: E150
   stage: ingredients
@@ -1264,7 +1267,7 @@
   prevent: When a step works in batches, say how the fat is split ("half the butter each") and when the batches are
     combined ("return the rest").
   check: review
-  seen: [spaghetti r2#7, biryani r1#18, biryani r2#5]
+  seen: [spaghetti r2#7, biryani r1#18, biryani r2#5, burgers r1#9]
   ref: 4_method.md 4.3
 - id: E154
   stage: process
@@ -1285,7 +1288,7 @@
   prevent: Every step that moves food names where it goes ("into the pan", "into the bowl").
   check: review
   seen: [spaghetti r3#3, spaghetti r4#3, omelette r1#19, thaicurry r1#11, thaicurry r1#19, thaicurry r2#2,
-    thaicurry r2#3]
+    thaicurry r2#3, burgers r1#13]
   ref: 4_method.md 4.3
 - id: E156
   stage: process
@@ -1317,7 +1320,7 @@
   check: tool
   rule: density keys match at a word start
   test: test_us_measures
-  seen: [build, cookies r1#1]
+  seen: [build, cookies r1#1, burgers r1#1]
   ref: 3_quantities.md 3.1
 - id: E159
   stage: imagery
@@ -1352,7 +1355,8 @@
     minutes" gave neither a heat level nor what done looks like.
   prevent: Every frying step gives a heat level or a visible cue ("until tender", "until golden", "until soft").
   check: review
-  seen: [omelette r1#20, biryani r1#7, biryani r1#6, thaicurry r1#11, thaicurry r2#2, cookies r1#13, cookies r2#2]
+  seen: [omelette r1#20, biryani r1#7, biryani r1#6, thaicurry r1#11, thaicurry r2#2, cookies r1#13, cookies r2#2,
+    burgers r1#6]
   ref: 4_method.md 4.1
 - id: E162
   stage: quantities
@@ -1374,7 +1378,7 @@
   check: tool
   rule: a step must give a doneness cue
   test: test_checker_catches
-  seen: [build, biryani r1#1]
+  seen: [build, biryani r1#1, burgers r1#2]
   ref: 4_method.md 4.3
 - id: E164
   stage: concept
@@ -1434,7 +1438,7 @@
   check: auto
   rule: "says vegan / plant-based but these lines are not"
   test: test_e169_e172_e173_thai_curry_rules
-  seen: [thaicurry r1#6]
+  seen: [thaicurry r1#6, burgers r1#4]
   ref: 2_ingredients.md
 - id: E170
   stage: method
@@ -1520,7 +1524,7 @@
   prevent: Each card has one short name, used in the closing grid, the caption list and the allergen line; set
     caption_name only when the short name cannot fit the grid, and then use it everywhere.
   check: review
-  seen: [thaicurry r1#27]
+  seen: [thaicurry r1#27, burgers r1#24]
   ref: 8_caption.md
 - id: E179
   stage: caption
@@ -1588,7 +1592,7 @@
   prevent: The UK amount comes from the sources; let the US column carry a small tail (half cup + 1 tbsp) rather than
     change the recipe, and record any deliberate change in the dish brief.
   check: review
-  seen: [cookies r2#5, dressings r1#14]
+  seen: [cookies r2#5, dressings r1#14, burgers r1#19]
   ref: 3_quantities.md 3.7
 - id: E186
   stage: method
@@ -1607,7 +1611,7 @@
   prevent: The cover's time range runs from the quickest card's hands-on time to the slowest card's total, waits
     included.
   check: review
-  seen: [dressings r1#21, dressings r3#2]
+  seen: [dressings r1#21, dressings r3#2, burgers r1#21, burgers r1#20]
   ref: 6_content_file.md
 - id: E188
   stage: tips
@@ -1620,5 +1624,5 @@
   check: auto
   rule: "frozen produce used uncooked"
   test: test_e188_frozen_produce_uncooked
-  seen: [dressings r2#1, dressings r2#2, dressings r3#1, dressings r3#1]
+  seen: [dressings r2#1, dressings r2#2, dressings r3#1, dressings r3#1, burgers r1#3]
   ref: 4_method.md 4.4

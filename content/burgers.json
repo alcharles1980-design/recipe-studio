@@ -8,7 +8,7 @@
     "number": "15",
     "title": "Burger Creations",
     "script": "Made Easy",
-    "subtitle": "Beef, lamb, chicken, fish and veggie.",
+    "subtitle": "Beef, lamb, pork, poultry, fish and veggie.",
     "label": "Recipe Cards",
     "meta": [
       {
@@ -18,7 +18,7 @@
       },
       {
         "icon": "clock",
-        "main": "35–50 min",
+        "main": "25–50 min",
         "sub": "With chilling"
       },
       {
@@ -89,7 +89,7 @@
       "notes": [
         "Cut into one patty to check: it should be steaming hot all through with no pink.",
         "Handle the mince lightly: pressing hard makes dense, tough burgers.",
-        "Make burger sauce: 3 tbsp mayonnaise, 1 tbsp ketchup and chopped pickle."
+        "No burger sauce? Mix 3 tbsp shop-bought mayo, 1 tbsp ketchup and chopped pickle."
       ]
     },
     {
@@ -137,15 +137,15 @@
       ],
       "sauce_label": "To build",
       "method": [
-        "Grill the bacon 8 minutes, turning once, until crisp; keep warm.",
+        "Fry the bacon in a frying pan over a medium heat 8 minutes, turning, until crisp; lift out.",
         "Divide the beef into 4; shape each into a patty about 2 cm thick, a little wider than the bun.",
         "Press a shallow dip in the middle of each with your thumb so they stay flat; chill 20 minutes.",
-        "Season with the salt and pepper; fry 6 minutes a side, until no pink is left; melt cheddar on each.",
+        "Season with salt and pepper; fry in the bacon fat 6 minutes a side, until no pink is left.",
         "Toast the buns cut side down 1 minute; top the patties with 2 rashers of bacon."
       ],
       "notes": [
         "Streaky bacon (US: bacon) crisps better than back bacon.",
-        "Fry the burgers in the bacon fat for extra flavour.",
+        "Lay a cheddar slice on each for the last minute, with a lid on, so it melts.",
         "Rest the patties 2 minutes before building so the buns stay crisp."
       ]
     },
@@ -283,9 +283,9 @@
         "Toast the buns cut side down 1 minute; top the patties with feta, red onion and cucumber."
       ],
       "notes": [
-        "Lamb mince is fatty: drain the pan between batches if it smokes.",
+        "Lamb mince is fatty: pour off some fat before turning the patties if it smokes.",
         "Crumble the feta with your fingers into small pieces.",
-        "Warm the buns while the patties rest 2 minutes."
+        "Add a little chopped dill with the mint for a fresher taste."
       ]
     },
     {
@@ -311,7 +311,7 @@
         [
           "Ground coriander",
           "4 g",
-          "¼ cup"
+          "2 tsp"
         ],
         [
           "Flat-leaf parsley, chopped",
@@ -361,8 +361,8 @@
       ],
       "notes": [
         "Toast the ground spices in a dry pan 1 minute first for more flavour.",
-        "Stir a pinch of salt into the yogurt so it tastes seasoned.",
-        "Shape the patties a little oval for a kofta look."
+        "Keep a pinch of the salt back to stir into the yogurt.",
+        "Serve extra pomegranate seeds on the side."
       ]
     },
     {
@@ -424,12 +424,12 @@
         "Divide the mix into 4; shape each into a patty about 2 cm thick, a little wider than the bun.",
         "Press a shallow dip in the middle of each with your thumb so they stay flat; chill 20 minutes.",
         "Fry the patties in the vegetable oil over a medium heat 6 minutes a side, until no pink is left.",
-        "Toast the buns cut side down 1 minute; top the patties with the rest of the pesto, mozzarella and tomatoes."
+        "Toast the buns cut side down 1 minute; top the patties with the rest of the pesto and tomatoes."
       ],
       "notes": [
         "Chicken must be white all through, with no pink, before serving.",
         "Wet your hands to shape the chicken: it is sticky.",
-        "Lay the mozzarella on for the last minute, with a lid on, to soften."
+        "Lay the mozzarella on the patties for the last minute, with a lid on."
       ]
     },
     {
@@ -563,11 +563,11 @@
         "Divide the mix into 4; shape each into a patty about 2 cm thick, a little wider than the bun.",
         "Press a shallow dip in the middle of each with your thumb so they stay flat; chill 20 minutes.",
         "Fry the patties in the vegetable oil over a medium heat 6 minutes a side, until no pink is left.",
-        "Toast the buns cut side down 1 minute; top the patties with brie and cranberry sauce."
+        "Toast the buns cut side down 1 minute; top the patties with cranberry sauce."
       ],
       "notes": [
         "Turkey mince is lean: the breadcrumbs keep it juicy.",
-        "Lay the brie on for the last minute, with a lid on, so it melts.",
+        "Lay the brie on the patties for the last minute, with a lid on.",
         "Leftover cranberry sauce from a roast dinner works well."
       ]
     },
@@ -701,7 +701,7 @@
           "2 tbsp"
         ],
         [
-          "Beansprouts",
+          "Beansprouts (ready to eat)",
           "to serve",
           "to serve"
         ],
@@ -713,7 +713,7 @@
       ],
       "sauce_label": "To build",
       "method": [
-        "Mix the pork with the ginger, garlic, half the soy sauce and most of the spring onions.",
+        "Mix the pork with the ginger, garlic, half the soy sauce and most of the spring onions (scallions).",
         "Divide the mix into 4; shape each into a patty about 2 cm thick, a little wider than the bun.",
         "Fry the patties in the vegetable oil over a medium heat 6 minutes a side, until no pink is left.",
         "Mix the gochujang with the rest of the soy sauce; brush over the patties for the last minute.",
@@ -722,38 +722,23 @@
       "notes": [
         "Wash your hands after shaping raw pork, before touching the buns.",
         "Gochujang is a Korean chilli paste, sold in tubs in most supermarkets.",
-        "The glaze catches quickly: keep the heat medium once it goes on."
+        "Use beansprouts labelled ready to eat, or stir-fry them until steaming hot."
       ]
     },
     {
       "n": "11",
-      "photo": "11_salmon.jpg",
+      "photo": "11_mushroomswiss.jpg",
       "title": [
-        "Salmon",
-        "& Dill"
+        "Mushroom",
+        "& Swiss"
       ],
-      "short": "Salmon & Dill",
-      "tagline": "Flaky salmon with a cool lemon and dill sauce.",
+      "short": "Mushroom & Swiss",
+      "tagline": "Garlicky mushrooms and melting Swiss cheese.",
       "base": [
         [
-          "Skinless salmon fillets",
-          "500 g",
-          "1 lb 2 oz"
-        ],
-        [
-          "Fresh dill, chopped",
-          "9 g",
-          "1 cup"
-        ],
-        [
-          "Unwaxed lemon",
-          "1",
-          "1"
-        ],
-        [
-          "Fresh breadcrumbs",
-          "45 g",
-          "1 cup"
+          "Beef mince (15–20% fat)",
+          "600 g",
+          "1 lb 5 oz"
         ],
         [
           "Fine sea salt",
@@ -761,9 +746,14 @@
           "½ tsp"
         ],
         [
-          "Vegetable oil",
-          "14 g",
-          "1 tbsp"
+          "Ground black pepper",
+          "to finish",
+          "to finish"
+        ],
+        [
+          "Fresh thyme sprigs",
+          "2",
+          "2"
         ]
       ],
       "sauce": [
@@ -773,33 +763,33 @@
           "4"
         ],
         [
-          "Greek yogurt",
-          "120 g",
-          "½ cup"
+          "Chestnut mushrooms, sliced",
+          "250 g",
+          "3½ cups"
         ],
         [
-          "Cucumber, in ribbons",
-          "to serve",
-          "to serve"
+          "Butter",
+          "14 g",
+          "1 tbsp"
         ],
         [
-          "Dill sprigs",
-          "to serve",
-          "to serve"
+          "Swiss cheese slices",
+          "4",
+          "4"
         ]
       ],
       "sauce_label": "To build",
       "method": [
-        "Finely chop the salmon; mix with half the dill, the lemon zest, breadcrumbs and salt.",
-        "Divide the mix into 4; shape each into a patty about 2 cm thick, a little wider than the bun.",
+        "Fry the mushrooms and thyme leaves in the butter on a medium-high heat 6 minutes, until golden.",
+        "Divide the beef into 4; shape each into a patty about 2 cm thick, a little wider than the bun.",
         "Press a shallow dip in the middle of each with your thumb so they stay flat; chill 20 minutes.",
-        "Fry in the vegetable oil over a medium heat 4 minutes a side, until golden and the salmon flakes all through.",
-        "Mix the yogurt with the rest of the dill and a squeeze of lemon; build with cucumber and dill."
+        "Season with the salt and pepper; fry in a hot dry pan 6 minutes a side, until no pink is left.",
+        "Melt the Swiss cheese on the patties, lid on, 1 minute; toast the buns; top with the mushrooms."
       ],
       "notes": [
-        "Cut into one to check: the salmon should be opaque and flake all the way through.",
-        "Chop the salmon by hand: a food processor makes it pasty.",
-        "Peel the cucumber into ribbons with a vegetable peeler."
+        "Do not crowd the mushrooms: they brown instead of stewing.",
+        "Emmental or Gruyère are classic Swiss cheeses that melt well.",
+        "Chestnut mushrooms are cremini in the US."
       ]
     },
     {
@@ -857,14 +847,14 @@
       ],
       "sauce_label": "To build",
       "method": [
-        "Mix the beef with the curry paste, most of the coriander and the salt.",
+        "Mix the beef with the curry paste, most of the coriander (cilantro) and the salt.",
         "Divide the mix into 4; shape each into a patty about 2 cm thick, a little wider than the bun.",
         "Press a shallow dip in the middle of each with your thumb so they stay flat; chill 20 minutes.",
         "Fry in a hot dry pan 6 minutes a side, until no pink is left; add the prawns for the last 3 minutes.",
         "Toast the buns cut side down 1 minute; top the patties with prawns, sweet chilli, veg sticks and coriander."
       ],
       "notes": [
-        "The prawns are done when pink and opaque all the way through.",
+        "The prawns (shrimp) are done when pink and opaque all the way through.",
         "Frozen raw prawns work: thaw them in the fridge and cook them through.",
         "Thai red curry paste varies in heat: start with less."
       ]
@@ -877,10 +867,10 @@
         "& Chipotle"
       ],
       "short": "Black Bean",
-      "tagline": "Smoky, hearty and all plant-powered.",
+      "tagline": "Smoky, hearty and meat-free.",
       "base": [
         [
-          "Tinned black beans",
+          "Black beans, drained",
           "480 g",
           "2¾ cups"
         ],
@@ -934,14 +924,14 @@
       ],
       "sauce_label": "To build",
       "method": [
-        "Drain the black beans and mash them roughly with a fork.",
+        "Mash the drained black beans roughly with a fork.",
         "Mix in the sweetcorn, half the chipotle paste, the breadcrumbs and salt; shape into 4 patties.",
         "Chill 30 minutes so they hold together.",
         "Fry in the vegetable oil over a medium heat 4 minutes a side, until crisp and hot all the way through.",
         "Mix the rest of the chipotle into the mayonnaise; toast the buns; top the patties with it, avocado, onion."
       ],
       "notes": [
-        "Pat the beans dry after draining so the patties hold.",
+        "Two standard tins of beans give about 480 g (2¾ cups) drained.",
         "Chipotle paste is smoky and hot: add a little at a time.",
         "Slice the avocado just before serving and lay it on top so it stays green."
       ]

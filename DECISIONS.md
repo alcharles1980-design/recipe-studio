@@ -62,6 +62,7 @@ Review images for each step are in `docs/review/`.
 | D55 | 8 Dec 2026 19:43 | **15 burger patty creations**: Classic Smash Beef, Bacon Cheeseburger, Blue Cheese Stuffed Beef, Lamb & Feta, Spiced Lamb Kofta, Chicken Pesto, Buffalo Chicken, Turkey & Cranberry, Pork & Apple, Korean BBQ Pork, Salmon & Dill, Thai Prawn, Black Bean & Chipotle, Halloumi & Mushroom, Chickpea Falafel | Albert |
 | D56 | 8 Dec 2026 19:43 | Each recipe **makes 4** burgers (patties about 150 g) | Albert |
 | D57 | 8 Dec 2026 20:20 | Burgers the model would not draw: card 01 **Classic Cheeseburger** (was Smash), card 12 **Surf & Turf** (Thai-spiced beef with prawns, was Thai Prawn), card 14 **Beef & Halloumi** (was Halloumi & Mushroom), each written to match its photo; cover **K7** (black bean) | Albert |
+| D58 | 8 Dec 2026 ~22:00 | Burger card 11 **Mushroom & Swiss** beef (replaces Salmon & Dill: three photo runs drew the salmon raw-looking) | Albert |
 
 ## Defaults chosen by Claude, not yet confirmed by Albert
 

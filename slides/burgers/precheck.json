@@ -1,10 +1,10 @@
 {
  "verdict": "PASS",
  "content": "content/burgers.json",
- "content_sha256": "66aba5f09f3a31b41effbee0fa7136eb74f54a08c05128f2e082a5c8dd368de3",
+ "content_sha256": "f73ee43585e2c2c1c86e26340083f6f9ec1134a41916e12c770fe9dd3f7bacfb",
  "caption": "content/burgers_caption.json",
- "caption_sha256": "15f12dcd35eb786d1e7699c480824ec04607ac2e279871cf78e45ae7c9045a06",
- "checked_at": "2026-12-09T01:03:22+00:00",
+ "caption_sha256": "234d75f9a9ebd2c38968e6c0ed9005d82d35ccd3a9b6c8166af5733c2089cfa5",
+ "checked_at": "2026-12-09T02:58:57+00:00",
  "slides": [
   "01_cover.png",
   "02_cheeseburger.png",
@@ -17,7 +17,7 @@
   "09_turkey.png",
   "10_porkapple.png",
   "11_korean.png",
-  "12_salmon.png",
+  "12_mushroomswiss.png",
   "13_surfturf.png",
   "14_blackbean.png",
   "15_beefhalloumi.png",

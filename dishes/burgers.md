@@ -6,18 +6,16 @@ toasted bun. Photos: an open burger on the gold-rim plate, bottom bun with the p
 beside it (D54). Patties are always drawn cooked right through.
 
 ## Patty formulas
-- **Beef, lamb** (01-05): 600 g mince (beef 15-20% fat) shaped into 4; salt just before cooking. Smash (01): 4 x 150 g
-  balls pressed thin in a very hot pan. Stuffed (03): cheese sealed inside two thin halves.
-- **Chicken, turkey, pork** (06-10): 500 g mince with a binder (breadcrumbs + egg, or grated apple) and flavourings;
+- **Beef, lamb** (01-05): 600 g mince (beef 15-20% fat) shaped into 4; salt just before cooking. Stuffed (03): cheese sealed inside two thin halves.
+- **Chicken, turkey, pork** (06-10): 500 g mince with a binder (breadcrumbs, or squeezed grated apple) and flavourings;
   lean poultry mince needs the binder to hold together.
-- **Fish** (11-12): chopped salmon or prawns, a little breadcrumb and egg; chill 20 minutes before cooking so they hold.
-- **Veg** (13-15): mashed black beans or chickpeas with breadcrumb or flour; halloumi + portobello is a stack.
+- **Veg** (13, 15): mashed black beans or chickpeas with breadcrumb or flour. 14 is beef with griddled halloumi (D57).
 
 ## Food safety (every meat or fish card)
 - UK FSA: burgers made from mince must be cooked thoroughly - steaming hot all the way through, no pink in the centre,
   juices running clear; 70 °C for 2 minutes in the middle (food.gov.uk, burgers; cooking your food). Burgers should not
   be served rare or pink at home. Poultry and pork the same.
-- Fish and prawns: cooked until opaque all the way through and flaking.
+- Prawns (12): cooked until pink and opaque all the way through. Beansprouts (10): ready-to-eat, or cooked until steaming hot (FSA).
 - Wash hands after handling raw mince; keep raw patties away from buns and toppings.
 - Raw egg in a binder is cooked in the patty. Mayonnaise in sauces: shop-bought (pasteurised egg).
 
@@ -33,8 +31,8 @@ beside it (D54). Patties are always drawn cooked right through.
 | 07 | Buffalo Chicken | chicken, glazed in buffalo sauce | celery slaw, blue cheese |
 | 08 | Turkey & Cranberry | turkey, sage | cranberry sauce, brie |
 | 09 | Pork & Apple | pork, grated apple, sage | apple slices, mustard mayo |
-| 10 | Korean BBQ Pork | pork, ginger, garlic, gochujang glaze | slaw, spring onion, sesame |
-| 11 | Salmon & Dill | salmon, dill, lemon | lemon dill sauce, cucumber ribbons, dill |
+| 10 | Korean BBQ Pork | pork, ginger, garlic, gochujang glaze | ready-to-eat beansprouts, spring onion, sesame |
+| 11 | Mushroom & Swiss (D58, was Salmon & Dill) | beef | chestnut mushrooms in butter + thyme, Swiss cheese |
 | 12 | Surf & Turf (D57, was Thai Prawn) | beef, Thai red curry paste, coriander | prawns, sweet chilli, carrot + cucumber sticks |
 | 13 | Black Bean & Chipotle | black beans, sweetcorn, chipotle | avocado, chipotle mayo, red onion |
 | 14 | Beef & Halloumi (D57, was Halloumi & Mushroom) | beef, oregano, garlic | griddled halloumi, roasted red pepper, rocket |

@@ -11,7 +11,7 @@ Albert renamed three cards to match their photos (D57).
 | 01_cheeseburger.jpg | burgers_retake1 | 01_smash_r_s7 (card renamed Classic Cheeseburger) |
 | 02, 03, 04, 05, 06, 08, 09, 10, 13, 15 | burgers_v1 | <name>_s23 |
 | 07_buffalo.jpg | burgers_retake1 | 07_buffalo_r_s7 |
-| 11_salmon.jpg | burgers_retake1 | 11_salmon_r_s88 |
+| 11_mushroomswiss.jpg | burgers_retake3 | 11_mushroomswiss_s7 (card swapped from Salmon & Dill, D58: three runs drew raw-looking salmon) |
 | 12_surfturf.jpg | burgers_retake1 | 12_thaiprawn_r_s7 (card renamed Surf & Turf) |
 | 14_beefhalloumi.jpg | burgers_retake1 | 14_halloumi_r_s7 (card renamed Beef & Halloumi) |
 

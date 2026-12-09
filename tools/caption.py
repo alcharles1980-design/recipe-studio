@@ -57,10 +57,10 @@ ALLERGEN_RULES = [
     ('parmesan', ['milk', 'rennet']), ('parmigiano', ['milk', 'rennet']), ('pecorino', ['milk', 'rennet']),
     ('grana padano', ['milk', 'rennet']),
     # omelette post (8 Dec 2026): Gruyère and Emmental (AOP rules) are made with animal rennet too
-    ('gruyère', ['milk', 'rennet']), ('gruyere', ['milk', 'rennet']), ('emmental', ['milk', 'rennet']),
+    ('gruyère', ['milk', 'rennet']), ('gruyere', ['milk', 'rennet']), ('emmental', ['milk', 'rennet']), ('swiss cheese', ['milk', 'rennet']),
     ('feta', ['milk', 'rennet_often']), ('blue cheese', ['milk', 'rennet_often']), ("goat's cheese", ['milk', 'rennet_often']),
     ('wine vinegar', ['sulphites_vinegar']), ('balsamic', ['sulphites_vinegar']), ('dijon', ['sulphites_vinegar']),
-    ('wholegrain mustard', ['sulphites_vinegar']), ('gherkin', ['sulphites_vinegar']),     # PDO feta: traditional rennet; many brands vegetarian (omelette r1#29)
+    ('wholegrain mustard', ['sulphites_vinegar']), ('gherkin', ['sulphites_vinegar']), ('pickle', ['sulphites_vinegar']), ('roasted red pepper', ['sulphites_vinegar']),     # PDO feta: traditional rennet; many brands vegetarian (omelette r1#29)
     # biryani post (8 Dec 2026): white fish fillets; shop-bought crispy onions are usually coated in wheat flour
     # Thai curry post (8 Dec 2026): fish sauce; soy sauce is usually wheat-brewed; tofu; pastes often hold shrimp paste
     ('fish sauce', ['fish']), ('soy sauce', ['soy_sauce', 'gluten']), ('tofu', ['soy_plain']),
@@ -140,7 +140,7 @@ def allergens(content):
 
 
 RENNET_NAMES = [('parmesan', 'Parmesan'), ('parmigiano', 'Parmesan'), ('pecorino', 'pecorino'),
-                ('grana padano', 'Grana Padano'), ('gruyère', 'Gruyère'), ('gruyere', 'Gruyère'), ('emmental', 'Emmental')]
+                ('grana padano', 'Grana Padano'), ('gruyère', 'Gruyère'), ('gruyere', 'Gruyère'), ('emmental', 'Emmental'), ('swiss cheese', 'Swiss cheese')]
 
 
 def rennet_cheeses(content):
@@ -221,7 +221,7 @@ def allergen_line(content):
         verb = 'is' if len(cheeses) == 1 else 'are'
         line += f" {names} {verb} often made with animal rennet too; vegetarians check the label: {which('rennet_often')}."
     if 'sulphites_vinegar' in a:   # dressing r1#19
-        line += f" Wine vinegars, balsamic, mustard and gherkins can contain sulphites ({', '.join(dict.fromkeys(a['sulphites_vinegar']))}): check the label."
+        line += f" Wine vinegars, balsamic, mustard, pickles and jarred peppers can contain sulphites ({', '.join(dict.fromkeys(a['sulphites_vinegar']))}): check the label."
     if 'alcohol' in a:
         line += f" Alcohol: {which('alcohol')}."
     if 'caffeine' in a:

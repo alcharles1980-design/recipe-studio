@@ -119,7 +119,7 @@ DENSITY = [
     ('gochujang', ('tsp', 6.3)),              # label: 1 tbsp = 19 g
     ('fresh dill', ('cup', 9)),               # USDA dill weed, fresh: 1 cup sprigs = 8.9 g
     ('sweet chilli sauce', ('tsp', 6.7)),     # label: 1 tbsp = 20 g
-    ('tinned black beans', ('cup', 172)),     # USDA black beans, canned, drained: 1 cup = 172 g
+    ('tinned black beans', ('cup', 172)), ('black beans, drained', ('cup', 172)),  # USDA black beans, canned, drained: 1 cup = 172 g
     ('tinned sweetcorn', ('cup', 164)),       # USDA corn, canned, drained: 1 cup = 164 g
     ('chipotle paste', ('tsp', 5.3)),         # label: 1 tbsp = 16 g
     # salad dressing post (8 Dec 2026): USDA FoodData Central household measures
@@ -266,7 +266,14 @@ def us_measure(name, uk):
     g = float(m.group(1))
     low = name.lower()
     # E158: density keys match at a word start - 'salt' must not match 'unsalted butter' (omelette post, 8 Dec 2026)
-    rule = next((r for k, r in DENSITY if re.search(r'(?<![a-z])' + re.escape(k), low)), 'missing')
+    # the most specific (longest) matching key wins, whatever its place in the list (burger r1#1: 'coriander' fresh
+    # leaves matched before 'ground coriander')
+    hits = [(k, r) for k, r in DENSITY if re.search(r'(?<![a-z])' + re.escape(k), low)]
+    if hits:                              # a longer key that contains the first match's key is more specific
+        first = hits[0][0]
+        rule = max((h for h in hits if first in h[0]), key=lambda h: len(h[0]))[1]
+    else:
+        rule = 'missing'
     if rule == 'missing':
         raise KeyError(f'no US density for "{name}": add it to DENSITY with a source')
     if rule is None:

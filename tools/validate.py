@@ -291,7 +291,7 @@ def check(path):
                 say('WARN', w, f"'{x[0]}': no step or tip says how much fruit to blend for it ('Blend N g (US) ...')")
         # catalogue E169: a vegan / plant-based claim the list cannot back (Thai curry r1#6)
         claim_text = ' '.join([r.get('tagline', '')] + notes).lower()
-        if re.search(r'plant-based|\bvegan\b', claim_text):
+        if re.search(r'plant-based|plant-powered|\bvegan\b', claim_text):   # burger r1#4: 'plant-powered' too
             bad = [x[0] for x in base + sauce if re.search(r'fish sauce|shrimp|prawn|anchov|honey|egg\b|butter|cream|milk', x[0].lower())
                    and not re.search(r'coconut|vegan|plant|oat|soy', x[0].lower())]
             bad += [x[0] for x in base + sauce if 'paste' in x[0].lower() and 'vegan' not in x[0].lower()]
