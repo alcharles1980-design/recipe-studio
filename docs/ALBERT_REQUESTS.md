@@ -67,5 +67,5 @@ what he is aiming for. Add each new request at the end.
 37. 19:13 ET (8 Dec): dressings cover "R23" (D53; already on the post).
 38. 19:43 ET (8 Dec): "15 burger patties. Creations." - open burger, the 15 proposed, makes 4 (D54-D56).
 39. ~20:20 ET (8 Dec): burgers - Surf & Turf, Beef & Halloumi, Classic Cheeseburger, cover K7 (D57).
-40. 19:59 ET (8 Dec): "After this is done do 11 fried rice dishes" - in progress: domed on the gold-rim plate, the 11 proposed, serves 2 (D59-D61).
+40. 19:59 ET (8 Dec): "After this is done do 11 fried rice dishes" - DONE 8 Dec: domed on the gold-rim plate, serves 2, delivered after r3 PASS (D59-D64).
 41. ~22:00 ET (8 Dec): burger card 11 "Mushroom & Swiss beef" in place of salmon (D58).

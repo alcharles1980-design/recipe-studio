@@ -154,3 +154,13 @@ been used on a post.
 - us_measures: a longer density key that contains the first match wins ('ground coriander' over 'coriander'); test
   every new key with the regression over all earlier content files.
 - FSA wording for every mince card: "until no pink is left in the centre"; beansprouts ready-to-eat or cooked.
+
+## Fried rice post (8 Dec 2026)
+- Z-Image draws a fried-rice dome cleanly on the first run (seed 23 good for 10 of 11); chicken comes out as glazed slices,
+  not cubes or mince - write the card to the photo.
+- A fried egg's yolk is always drawn glossy and runny, even with "fully cooked, firm, matte" wording (2 runs): plan for
+  British Lion eggs (D63) or a different topping.
+- Review lessons: frying is the rice's one reheat (leftovers: chill within 1 hour, eat cold within 24 hours, never reheat
+  again - E191); crushed garlic goes in for the last minute on high heat (E194); a step that cooks something in a full wok
+  must say where the rice goes first.
+- Method boxes shrink when the 5 steps wrap to more than about 9 lines: one-line steps (under ~58 characters) buy room.

@@ -98,7 +98,7 @@
   rule: two names for one ingredient
   seen: [pannacotta r2#8, pannacotta r3#11, mousse r2#4, mousse r2#8, spaghetti r1#16, spaghetti r1#17,
     spaghetti r1#20, omelette r1#16, omelette r2#2, thaicurry r2#4, dressings r1#10, burgers r2#10, burgers r3#10,
-    friedrice r1#13, friedrice r2#5]
+    friedrice r1#13, friedrice r2#5, friedrice r3#2]
   ref: 4_method.md 4.1
 - id: E13
   stage: ingredients
@@ -370,7 +370,7 @@
   seen: [pannacotta r1#12, pannacotta r2#2, spaghetti r1#18, spaghetti r1#25, omelette r1#17, omelette r2#2,
     biryani r1#2, biryani r1#5, thaicurry r1#4, thaicurry r1#20, thaicurry r3#2, thaicurry r4#1, cookies r1#7,
     dressings r1#2, dressings r1#6, dressings r1#15, dressings r2#6, burgers r1#6, burgers r1#8, burgers r1#9,
-    burgers r1#10, burgers r2#4, friedrice r1#2]
+    burgers r1#10, burgers r2#4, friedrice r1#2, friedrice r3#1]
   ref: 4_method.md 4.4
 - id: E49
   stage: method
@@ -388,7 +388,8 @@
   check: auto+review
   rule: (moulds/portions) to match
   seen: [pannacotta r1#12, mousse r1#8, mousse r1#20, mousse r2#1, spaghetti r1#9, spaghetti r1#17, omelette r1#18,
-    omelette r2#9, biryani r1#11, biryani r2#1, cookies r1#14, cookies r2#2, burgers r1#13, burgers r3#6, burgers r3#5]
+    omelette r2#9, biryani r1#11, biryani r2#1, cookies r1#14, cookies r2#2, burgers r1#13, burgers r3#6,
+    burgers r3#5, friedrice r3#5]
   ref: 4_method.md 4.2
 - id: E51
   stage: method
@@ -854,7 +855,8 @@
     "or simmer fresh purée first"); read it against the card and the photo before checking.
   check: review
   seen: [pannacotta r7#3, mousse r1#15, spaghetti r1#32, omelette r1#28, omelette r2#4, biryani r1#27, cookies r1#17,
-    cookies r2#8, dressings r1#18, dressings r2#4, burgers r1#23, burgers r2#14, burgers r3#7, friedrice r1#15]
+    cookies r2#8, dressings r1#18, dressings r2#4, burgers r1#23, burgers r2#14, burgers r3#7, friedrice r1#15,
+    friedrice r3#3]
   ref: 8_caption.md
 - id: E109
   stage: caption
@@ -910,7 +912,7 @@
     spaghetti r1#33, spaghetti r2#13, spaghetti r2#15, spaghetti r3#6, spaghetti r4#5, omelette r1#23, omelette r2#5,
     omelette r2#6, biryani r1#2, biryani r1#29, biryani r2#12, thaicurry r1#4, thaicurry r1#12, thaicurry r2#16,
     thaicurry r3#6, thaicurry r4#3, cookies r1#18, cookies r2#7, cookies r3#1, dressings r1#1, dressings r1#17,
-    dressings r2#10, burgers r1#26, burgers r2#16, burgers r3#9]
+    dressings r2#10, burgers r1#26, burgers r2#16, burgers r3#9, friedrice r3#7]
   ref: 7_review.md
 
 - id: E114
@@ -1243,7 +1245,7 @@
   what: Puttanesca, cacio e pepe and pesto listed ingredients in a different order from the steps that use them.
   prevent: Savoury lists follow the order of use in the method (dessert bases keep the fixed order of rule 2.2).
   check: review
-  seen: [spaghetti r1#28, biryani r1#13, thaicurry r2#6, burgers r2#7]
+  seen: [spaghetti r1#28, biryani r1#13, thaicurry r2#6, burgers r2#7, friedrice r3#4]
   ref: 2_ingredients.md 2.2
 - id: E151
   stage: method
@@ -1698,3 +1700,12 @@
   check: review
   seen: [friedrice r2#4]
   ref: 4_method.md 4.2
+- id: E195
+  stage: caption
+  title: Allergen dishes listed out of card order
+  what: Fried rice r3 - the soy group joined soy-sauce dishes and other soy dishes one after the other, so Veg & Tofu came
+    before Thai Basil, Nasi Goreng and Kimchi.
+  prevent: caption.allergen_line lists every group's dishes in card order (sort the merged soy list by card index).
+  check: pending
+  seen: [friedrice r3#6]
+  ref: 8_caption.md 8.3

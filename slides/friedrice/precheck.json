@@ -4,7 +4,7 @@
  "content_sha256": "36388ef3ff014804a128ab0fa62d689fab2a6f7a8f0ab353a4c82719353d309b",
  "caption": "content/friedrice_caption.json",
  "caption_sha256": "2a8409a0a73309abe415714fef9d9b9e98ba1d24711ce5c6951825b144c7a66b",
- "checked_at": "2026-12-09T03:43:25+00:00",
+ "checked_at": "2026-12-09T03:47:28+00:00",
  "slides": [
   "01_cover.png",
   "02_egg.png",

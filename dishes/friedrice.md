@@ -22,8 +22,8 @@ of every card makes that dome, so the photo and the method agree.
   runny (UK FSA 2017: Lion eggs are safe runny, even for vulnerable groups, except the severely immunocompromised); the
   card tells readers with any other eggs to cook the yolk firm (validator E190). The eggs fry after the rice is plated, in
   the wiped wok.
-- Leftovers: frying is the rice's one reheat, so serve straight away; chill leftovers within 1 hour, never reheat them
-  again (caption tip, E191).
+- Leftovers: frying is the rice's one reheat, so serve straight away; chill leftovers within 1 hour, eat them cold
+  within 24 hours, never reheat them again (caption tip, E191).
 - Frozen peas, sweetcorn, peas and carrots go in straight from frozen and are stir-fried until steaming hot (E188).
 - Beansprouts: ready-to-eat (FSA). Kimchi often contains fish sauce or shrimp: tip on the card.
 
