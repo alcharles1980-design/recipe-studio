@@ -65,3 +65,4 @@ what he is aiming for. Add each new request at the end.
 35. 18:44 ET (8 Dec): "Lets do 15 salad dressings next" - small salad + jug, these 15, about 250 ml, Caesar on mayo (D48-D51).
 36. 18:59 ET (8 Dec): dressing photos "Yes"; cover "Definitely a more colorful one" (D52).
 37. 19:13 ET (8 Dec): dressings cover "R23" (D53; already on the post).
+38. 19:43 ET (8 Dec): "15 burger patties. Creations." - open burger, the 15 proposed, makes 4 (D54-D56).

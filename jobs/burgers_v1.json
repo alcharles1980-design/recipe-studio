@@ -1,0 +1,349 @@
+{
+ "masters": [
+  {
+   "name": "01_smash_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a classic smashed beef burger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The beef patty is thin and wide with deeply browned crispy lacy edges. On top: a slice of melted orange cheddar, a few thin pickle slices and a little burger sauce. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "01_smash_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a classic smashed beef burger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The beef patty is thin and wide with deeply browned crispy lacy edges. On top: a slice of melted orange cheddar, a few thin pickle slices and a little burger sauce. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "01_smash_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a classic smashed beef burger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The beef patty is thin and wide with deeply browned crispy lacy edges. On top: a slice of melted orange cheddar, a few thin pickle slices and a little burger sauce. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "02_bacon_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a bacon cheeseburger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The thick beef patty is deeply browned all over. On top: a slice of melted cheddar and two crisp rashers of streaky bacon. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "02_bacon_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a bacon cheeseburger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The thick beef patty is deeply browned all over. On top: a slice of melted cheddar and two crisp rashers of streaky bacon. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "02_bacon_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a bacon cheeseburger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The thick beef patty is deeply browned all over. On top: a slice of melted cheddar and two crisp rashers of streaky bacon. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "03_bluecheese_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a blue cheese stuffed beef burger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The thick browned beef patty has a little blue cheese melting out of one side. On top: a few dark red caramelised onions and some rocket leaves. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "03_bluecheese_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a blue cheese stuffed beef burger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The thick browned beef patty has a little blue cheese melting out of one side. On top: a few dark red caramelised onions and some rocket leaves. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "03_bluecheese_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a blue cheese stuffed beef burger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The thick browned beef patty has a little blue cheese melting out of one side. On top: a few dark red caramelised onions and some rocket leaves. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "04_lambfeta_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a lamb and feta burger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The thick browned lamb patty is flecked with green mint. On top: crumbled white feta, thin slices of red onion and a few cucumber slices. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "04_lambfeta_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a lamb and feta burger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The thick browned lamb patty is flecked with green mint. On top: crumbled white feta, thin slices of red onion and a few cucumber slices. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "04_lambfeta_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a lamb and feta burger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The thick browned lamb patty is flecked with green mint. On top: crumbled white feta, thin slices of red onion and a few cucumber slices. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "05_kofta_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a spiced lamb kofta burger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The thick browned lamb patty is flecked with spices and herbs. On top: a spoonful of white yogurt sauce, a little shredded lettuce and a few pomegranate seeds. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "05_kofta_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a spiced lamb kofta burger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The thick browned lamb patty is flecked with spices and herbs. On top: a spoonful of white yogurt sauce, a little shredded lettuce and a few pomegranate seeds. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "05_kofta_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a spiced lamb kofta burger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The thick browned lamb patty is flecked with spices and herbs. On top: a spoonful of white yogurt sauce, a little shredded lettuce and a few pomegranate seeds. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "06_chickenpesto_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a chicken pesto burger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The thick golden chicken patty is flecked with green herbs. On top: a spoonful of green basil pesto, a slice of mozzarella and two slices of red tomato. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "06_chickenpesto_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a chicken pesto burger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The thick golden chicken patty is flecked with green herbs. On top: a spoonful of green basil pesto, a slice of mozzarella and two slices of red tomato. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "06_chickenpesto_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a chicken pesto burger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The thick golden chicken patty is flecked with green herbs. On top: a spoonful of green basil pesto, a slice of mozzarella and two slices of red tomato. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "07_buffalo_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a buffalo chicken burger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The thick golden chicken patty is glazed with glossy orange-red buffalo hot sauce. On top: crunchy pale green celery-flecked slaw and a few crumbs of blue cheese. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "07_buffalo_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a buffalo chicken burger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The thick golden chicken patty is glazed with glossy orange-red buffalo hot sauce. On top: crunchy pale green celery-flecked slaw and a few crumbs of blue cheese. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "07_buffalo_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a buffalo chicken burger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The thick golden chicken patty is glazed with glossy orange-red buffalo hot sauce. On top: crunchy pale green celery-flecked slaw and a few crumbs of blue cheese. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "08_turkey_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a turkey and cranberry burger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The thick golden turkey patty is flecked with herbs. On top: a spoonful of glossy deep red cranberry sauce and a slice of melted brie. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "08_turkey_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a turkey and cranberry burger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The thick golden turkey patty is flecked with herbs. On top: a spoonful of glossy deep red cranberry sauce and a slice of melted brie. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "08_turkey_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a turkey and cranberry burger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The thick golden turkey patty is flecked with herbs. On top: a spoonful of glossy deep red cranberry sauce and a slice of melted brie. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "09_porkapple_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a pork and apple burger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The thick golden-brown pork patty is flecked with sage. On top: thin slices of green apple and a little wholegrain mustard mayonnaise. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "09_porkapple_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a pork and apple burger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The thick golden-brown pork patty is flecked with sage. On top: thin slices of green apple and a little wholegrain mustard mayonnaise. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "09_porkapple_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a pork and apple burger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The thick golden-brown pork patty is flecked with sage. On top: thin slices of green apple and a little wholegrain mustard mayonnaise. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "10_korean_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a Korean barbecue pork burger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The thick pork patty is glazed with a glossy dark red gochujang barbecue sauce. On top: crisp pale kimchi-style slaw, sliced spring onion and a sprinkle of sesame seeds. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "10_korean_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a Korean barbecue pork burger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The thick pork patty is glazed with a glossy dark red gochujang barbecue sauce. On top: crisp pale kimchi-style slaw, sliced spring onion and a sprinkle of sesame seeds. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "10_korean_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a Korean barbecue pork burger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The thick pork patty is glazed with a glossy dark red gochujang barbecue sauce. On top: crisp pale kimchi-style slaw, sliced spring onion and a sprinkle of sesame seeds. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "11_salmon_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a salmon and dill burger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The thick golden salmon patty shows flakes of pink cooked salmon and green dill. On top: a spoonful of white lemon dill sauce, a few cucumber ribbons and a sprig of dill. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "11_salmon_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a salmon and dill burger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The thick golden salmon patty shows flakes of pink cooked salmon and green dill. On top: a spoonful of white lemon dill sauce, a few cucumber ribbons and a sprig of dill. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "11_salmon_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a salmon and dill burger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The thick golden salmon patty shows flakes of pink cooked salmon and green dill. On top: a spoonful of white lemon dill sauce, a few cucumber ribbons and a sprig of dill. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "12_thaiprawn_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a Thai prawn burger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The thick golden patty of chopped prawns is flecked with coriander and chilli. On top: a little sweet chilli sauce, crunchy carrot and cucumber matchsticks and a few coriander leaves. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "12_thaiprawn_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a Thai prawn burger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The thick golden patty of chopped prawns is flecked with coriander and chilli. On top: a little sweet chilli sauce, crunchy carrot and cucumber matchsticks and a few coriander leaves. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "12_thaiprawn_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a Thai prawn burger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The thick golden patty of chopped prawns is flecked with coriander and chilli. On top: a little sweet chilli sauce, crunchy carrot and cucumber matchsticks and a few coriander leaves. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "13_blackbean_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a black bean and chipotle burger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The thick dark brown black bean patty shows whole beans and sweetcorn kernels. On top: slices of ripe avocado, a little smoky chipotle mayonnaise and a few red onion rings. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "13_blackbean_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a black bean and chipotle burger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The thick dark brown black bean patty shows whole beans and sweetcorn kernels. On top: slices of ripe avocado, a little smoky chipotle mayonnaise and a few red onion rings. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "13_blackbean_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a black bean and chipotle burger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The thick dark brown black bean patty shows whole beans and sweetcorn kernels. On top: slices of ripe avocado, a little smoky chipotle mayonnaise and a few red onion rings. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "14_halloumi_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a halloumi and mushroom burger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. A whole grilled portobello mushroom cap with a thick slice of golden griddled halloumi cheese on top, with dark grill marks. On top: a few roasted red pepper strips and some rocket leaves. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "14_halloumi_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a halloumi and mushroom burger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. A whole grilled portobello mushroom cap with a thick slice of golden griddled halloumi cheese on top, with dark grill marks. On top: a few roasted red pepper strips and some rocket leaves. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "14_halloumi_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a halloumi and mushroom burger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. A whole grilled portobello mushroom cap with a thick slice of golden griddled halloumi cheese on top, with dark grill marks. On top: a few roasted red pepper strips and some rocket leaves. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "15_falafel_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a chickpea falafel burger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The thick crisp golden-brown falafel patty is flecked with green herbs inside. On top: a drizzle of creamy tahini sauce, a little shredded lettuce and a few slices of tomato. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "15_falafel_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a chickpea falafel burger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The thick crisp golden-brown falafel patty is flecked with green herbs inside. On top: a drizzle of creamy tahini sauce, a little shredded lettuce and a few slices of tomato. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "15_falafel_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a chickpea falafel burger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The thick crisp golden-brown falafel patty is flecked with green herbs inside. On top: a drizzle of creamy tahini sauce, a little shredded lettuce and a few slices of tomato. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  }
+ ],
+ "covers": [
+  {
+   "name": "cover_bacon_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a bacon cheeseburger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The thick beef patty is deeply browned all over. On top: a slice of melted cheddar and two crisp rashers of streaky bacon. Everything is fresh and untouched, with no fork, knife or cutlery anywhere in the frame. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1440,
+   "h": 1152,
+   "seed": 7
+  },
+  {
+   "name": "cover_bacon_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a bacon cheeseburger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The thick beef patty is deeply browned all over. On top: a slice of melted cheddar and two crisp rashers of streaky bacon. Everything is fresh and untouched, with no fork, knife or cutlery anywhere in the frame. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1440,
+   "h": 1152,
+   "seed": 23
+  },
+  {
+   "name": "cover_blackbean_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a black bean and chipotle burger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The thick dark brown black bean patty shows whole beans and sweetcorn kernels. On top: slices of ripe avocado, a little smoky chipotle mayonnaise and a few red onion rings. Everything is fresh and untouched, with no fork, knife or cutlery anywhere in the frame. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1440,
+   "h": 1152,
+   "seed": 7
+  },
+  {
+   "name": "cover_blackbean_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A burger: a black bean and chipotle burger, served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half of the bun rests on the plate, leaning against the side of the burger. The thick dark brown black bean patty shows whole beans and sweetcorn kernels. On top: slices of ripe avocado, a little smoky chipotle mayonnaise and a few red onion rings. Everything is fresh and untouched, with no fork, knife or cutlery anywhere in the frame. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1440,
+   "h": 1152,
+   "seed": 23
+  }
+ ]
+}

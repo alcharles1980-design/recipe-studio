@@ -58,6 +58,9 @@ Review images for each step are in `docs/review/`.
 | D51 | 8 Dec 2026 18:44 | **Caesar on a shop-bought mayonnaise base** (no raw egg) | Albert |
 | D52 | 8 Dec 2026 18:59 | Dressing photos (dressings_v1 seed 23) **approved**; cover: **a more colourful dressing** than the French vinaigrette (Greek and raspberry covers drawn to choose from) | Albert |
 | D53 | 8 Dec 2026 19:13 | Salad dressings cover **R23** (raspberry vinaigrette on spinach, raspberries and goat's cheese) | Albert |
+| D54 | 8 Dec 2026 19:43 | Burger photo look: **an open burger on the gold-rim plate** - bottom bun with the patty and toppings, the top bun leaning beside it | Albert |
+| D55 | 8 Dec 2026 19:43 | **15 burger patty creations**: Classic Smash Beef, Bacon Cheeseburger, Blue Cheese Stuffed Beef, Lamb & Feta, Spiced Lamb Kofta, Chicken Pesto, Buffalo Chicken, Turkey & Cranberry, Pork & Apple, Korean BBQ Pork, Salmon & Dill, Thai Prawn, Black Bean & Chipotle, Halloumi & Mushroom, Chickpea Falafel | Albert |
+| D56 | 8 Dec 2026 19:43 | Each recipe **makes 4** burgers (patties about 150 g) | Albert |
 
 ## Defaults chosen by Claude, not yet confirmed by Albert
 

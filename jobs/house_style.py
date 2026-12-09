@@ -156,3 +156,17 @@ def dressing_master_prompt(dressing, salad, extra=''):
     """dressing: e.g. 'a classic French vinaigrette, golden and glossy with tiny flecks of shallot'; salad: what is on the plate."""
     return (f'{CAMERA_FOOD} A salad dressing: {dressing}, {SALAD_JUG}. The salad is {salad} {extra} '
             f'{FORMAT}').replace('  ', ' ')
+
+
+# --- Serving form 9: an open burger on the gold-rim plate (Albert, D54, 8 Dec 2026). Positive wording only (E75).
+# Patties are always drawn cooked right through (UK FSA: no pink in a burger at home).
+OPEN_BURGER = ('served as an open burger in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, '
+               'with clean ivory plate all around it: the bottom half of a soft golden toasted bun, cut side up, carries a '
+               'thick round patty, browned all over and cooked right through, with its toppings neatly on top; the top half '
+               'of the bun rests on the plate, leaning against the side of the burger')
+
+
+def burger_master_prompt(burger, patty, toppings, extra=''):
+    """burger: e.g. 'a classic smashed beef burger'; patty: how the patty looks; toppings: what sits on the patty."""
+    return (f'{CAMERA_FOOD} A burger: {burger}, {OPEN_BURGER}. {patty} {toppings} {extra} '
+            f'{FORMAT}').replace('  ', ' ')
