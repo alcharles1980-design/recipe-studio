@@ -60,7 +60,7 @@
   what: Repeats make the post look padded (DECISIONS - every flavour different, each with its own garnish).
   prevent: Plan all 10 flavours and garnishes in the dish brief table first; check the table for repeats.
   check: review
-  seen: [build, biryani r1#22]
+  seen: [build, biryani r1#22, dressings r1#22]
   ref: 1_recipe_concept.md
 
 # ---------------------------------------------------------------------------------------------- ingredients
@@ -97,7 +97,7 @@
   check: auto+review
   rule: two names for one ingredient
   seen: [pannacotta r2#8, pannacotta r3#11, mousse r2#4, mousse r2#8, spaghetti r1#16, spaghetti r1#17,
-    spaghetti r1#20, omelette r1#16, omelette r2#2, thaicurry r2#4]
+    spaghetti r1#20, omelette r1#16, omelette r2#2, thaicurry r2#4, dressings r1#10]
   ref: 4_method.md 4.1
 - id: E13
   stage: ingredients
@@ -367,7 +367,8 @@
   prevent: Read each tip against the five steps before finishing a card.
   check: review
   seen: [pannacotta r1#12, pannacotta r2#2, spaghetti r1#18, spaghetti r1#25, omelette r1#17, omelette r2#2,
-    biryani r1#2, biryani r1#5, thaicurry r1#4, thaicurry r1#20, thaicurry r3#2, thaicurry r4#1, cookies r1#7]
+    biryani r1#2, biryani r1#5, thaicurry r1#4, thaicurry r1#20, thaicurry r3#2, thaicurry r4#1, cookies r1#7,
+    dressings r1#2, dressings r1#6, dressings r1#15]
   ref: 4_method.md 4.4
 - id: E49
   stage: method
@@ -444,7 +445,7 @@
     spaghetti r2#9, omelette r1#5, omelette r1#6, omelette r1#7, omelette r1#8, omelette r1#9, omelette r1#10,
     omelette r2#8, biryani r1#3, biryani r1#16, biryani r1#17, biryani r1#24, biryani r2#4, biryani r2#8,
     biryani r2#9, thaicurry r4#1, thaicurry r4#2, cookies r1#2, cookies r1#3, cookies r1#8, cookies r1#9,
-    cookies r2#3, cookies r3#1, cookies r3#3]
+    cookies r2#3, cookies r3#1, cookies r3#3, dressings r1#5, dressings r1#6]
   ref: 4_method.md 4.4
 - id: E57
   stage: tips
@@ -498,7 +499,8 @@
     spaghetti r1#8, spaghetti r1#13, spaghetti r1#14, spaghetti r1#19, spaghetti r1#22, spaghetti r2#1,
     spaghetti r2#2, spaghetti r2#9, spaghetti r2#10, spaghetti r2#11, spaghetti r3#5, biryani r1#23, thaicurry r1#3,
     thaicurry r1#4, thaicurry r1#15, thaicurry r1#16, thaicurry r2#14, thaicurry r2#12, thaicurry r3#3,
-    thaicurry r4#2, cookies r1#2, cookies r1#5, cookies r1#10, cookies r2#3, cookies r3#3]
+    thaicurry r4#2, cookies r1#2, cookies r1#5, cookies r1#10, cookies r2#3, cookies r3#3, dressings r1#5,
+    dressings r1#7, dressings r1#8, dressings r1#9, dressings r1#10, dressings r1#11]
   ref: 5_imagery.md 5.5
 - id: E62
   stage: imagery
@@ -541,7 +543,8 @@
   what: Pale seed-like flecks on a caramel shard read as sesame or nut brittle.
   prevent: '"one clear, glassy amber caramel shard"; keep the caption''s allergen line exact (E100).'
   check: review
-  seen: [pannacotta r3#10, pannacotta r4#7, spaghetti r1#22, spaghetti r2#9, omelette r1#8]
+  seen: [pannacotta r3#10, pannacotta r4#7, spaghetti r1#22, spaghetti r2#9, omelette r1#8, dressings r1#7,
+    dressings r1#23]
   ref: 5_imagery.md 5.6
 - id: E67
   stage: imagery
@@ -730,7 +733,7 @@
   what: '"Wild Blueberry" when the photo shows cultivated-size berries.'
   prevent: Name the card from the photo you have (E01).
   check: review
-  seen: [pannacotta r2#12]
+  seen: [pannacotta r2#12, dressings r1#11]
   ref: 1_recipe_concept.md
 - id: E97
   stage: copy
@@ -787,7 +790,7 @@
   check: auto+review
   rule: no alt text for
   seen: [build, pannacotta r7#5, pannacotta r7#7, pannacotta r8#4, pannacotta r9#2, mousse r1#13, spaghetti r1#31,
-    omelette r1#30, biryani r2#11, thaicurry r1#28, thaicurry r2#15]
+    omelette r1#30, biryani r2#11, thaicurry r1#28, thaicurry r2#15, dressings r1#20]
   ref: 8_caption.md
 - id: E104
   stage: caption
@@ -819,7 +822,7 @@
   prevent: Describe, don't claim; BANNED in tools/caption.py lists the words.
   check: auto
   rule: claim the post cannot back
-  seen: [build, spaghetti r1#21, spaghetti r2#12, omelette r1#27, omelette r1#12]
+  seen: [build, spaghetti r1#21, spaghetti r2#12, omelette r1#27, omelette r1#12, dressings r1#4]
   ref: 8_caption.md
 - id: E107
   stage: caption
@@ -842,7 +845,7 @@
     "or simmer fresh purée first"); read it against the card and the photo before checking.
   check: review
   seen: [pannacotta r7#3, mousse r1#15, spaghetti r1#32, omelette r1#28, omelette r2#4, biryani r1#27, cookies r1#17,
-    cookies r2#8]
+    cookies r2#8, dressings r1#18]
   ref: 8_caption.md
 - id: E109
   stage: caption
@@ -897,7 +900,7 @@
   seen: [pannacotta r2#15, mousse r1#22, mousse r2#11, mousse r3#4, mousse r4#1, mousse r4#3, mousse r4#4,
     spaghetti r1#33, spaghetti r2#13, spaghetti r2#15, spaghetti r3#6, spaghetti r4#5, omelette r1#23, omelette r2#5,
     omelette r2#6, biryani r1#2, biryani r1#29, biryani r2#12, thaicurry r1#4, thaicurry r1#12, thaicurry r2#16,
-    thaicurry r3#6, thaicurry r4#3, cookies r1#18, cookies r2#7, cookies r3#1]
+    thaicurry r3#6, thaicurry r4#3, cookies r1#18, cookies r2#7, cookies r3#1, dressings r1#1, dressings r1#17]
   ref: 7_review.md
 
 - id: E114
@@ -1222,7 +1225,7 @@
     eggplant, coriander / cilantro, double cream / heavy cream) - in the line or a tip.
   check: review
   seen: [spaghetti r1#26, spaghetti r2#8, omelette r1#15, biryani r1#15, thaicurry r1#23, thaicurry r2#7,
-    cookies r1#12]
+    cookies r1#12, dressings r1#16]
   ref: 2_ingredients.md
 - id: E150
   stage: ingredients
@@ -1505,7 +1508,7 @@
   prevent: Accepted house pattern - water for cooking rice or loosening a braise is given in the step with its US
     measure; list it only when it is part of a recipe's formula (bloom water, a brine).
   check: review
-  seen: [thaicurry r1#26]
+  seen: [thaicurry r1#26, dressings r1#3]
   ref: 2_ingredients.md 2.4
 - id: E178
   stage: caption
@@ -1527,7 +1530,7 @@
   check: auto
   rule: "crispy fried shallots are often coated in wheat flour"
   test: test_crispy_shallots_gluten
-  seen: [thaicurry r2#1, thaicurry r2#17, thaicurry r3#1]
+  seen: [thaicurry r2#1, thaicurry r2#17, thaicurry r3#1, dressings r1#19]
   ref: 8_caption.md
 - id: E180
   stage: method
@@ -1553,7 +1556,7 @@
   prevent: The photo prompt names the sauce colour the card's paste gives (red paste -> orange-red), and the pick is
     checked for it.
   check: review
-  seen: [thaicurry r2#13, cookies r1#7]
+  seen: [thaicurry r2#13, cookies r1#7, dressings r1#12]
   ref: 5_imagery.md
 - id: E183
   stage: method
@@ -1583,5 +1586,24 @@
   prevent: The UK amount comes from the sources; let the US column carry a small tail (half cup + 1 tbsp) rather than
     change the recipe, and record any deliberate change in the dish brief.
   check: review
-  seen: [cookies r2#5]
+  seen: [cookies r2#5, dressings r1#14]
   ref: 3_quantities.md 3.7
+- id: E186
+  stage: method
+  title: A texture promised that the recipe cannot give
+  what: Dressings r1 - the Greek vinaigrette was shaken "until thick and glossy" with no mustard or honey to hold the
+    emulsion, and step 1 said "the jar" before any step brought one in.
+  prevent: Only promise an emulsion when the card has an emulsifier (mustard, honey, egg, tahini); otherwise "until well
+    mixed". Introduce each vessel ("a jar", "a bowl") the first time it is used.
+  check: review
+  seen: [dressings r1#13]
+  ref: 4_method.md
+- id: E187
+  stage: layout
+  title: A cover time that leaves out a wait
+  what: Dressings r1 - the cover said 5-30 min, but the creamy dressings take 5 minutes plus a 30-minute chill.
+  prevent: The cover's time range runs from the quickest card's hands-on time to the slowest card's total, waits
+    included.
+  check: review
+  seen: [dressings r1#21]
+  ref: 6_content_file.md

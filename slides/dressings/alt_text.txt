@@ -1,5 +1,5 @@
 Pick 1 - cover (15 Salad Dressings) (01_cover.png)
-Cover: 15 Salad Dressings, easy, 5–30 min. Spinach with raspberries and raspberry dressing.
+Cover: 15 Salad Dressings, easy, 5–35 min. Spinach, raspberries, goat's cheese, raspberry dressing.
 
 Pick 2 - card 01 Classic French Vinaigrette (02_french.png)
 Salad dressing: French vinaigrette in a glass jug beside lettuce and chives. Recipe card.
@@ -14,7 +14,7 @@ Pick 5 - card 04 Caesar Dressing (05_caesar.png)
 Salad dressing: Caesar dressing on romaine with croutons and shaved parmesan. Recipe card.
 
 Pick 6 - card 05 Ranch Dressing (06_ranch.png)
-Salad dressing: ranch with herbs on romaine, cucumber and cherry tomatoes. Recipe card.
+Salad dressing: ranch with herbs on iceberg, cucumber and cherry tomatoes. Recipe card.
 
 Pick 7 - card 06 Blue Cheese Dressing (07_bluecheese.png)
 Salad dressing: chunky blue cheese dressing on iceberg with chives. Recipe card.
@@ -26,13 +26,13 @@ Pick 9 - card 08 Green Goddess (09_greengoddess.png)
 Salad dressing: pale green goddess on little gem, cucumber and radish. Recipe card.
 
 Pick 10 - card 09 Lemon Herb (10_lemonherb.png)
-Salad dressing: lemon herb vinaigrette on rocket and fennel with lemon. Recipe card.
+Salad dressing: lemon herb vinaigrette on rocket and fennel with a lemon wedge. Recipe card.
 
 Pick 11 - card 10 Tahini Lemon (11_tahini.png)
 Salad dressing: creamy tahini lemon on kale, chickpeas and pomegranate. Recipe card.
 
 Pick 12 - card 11 Sesame Ginger (12_sesameginger.png)
-Salad dressing: sesame ginger on red cabbage and carrot with sesame seeds. Recipe card.
+Salad dressing: sesame ginger on red cabbage and carrot sticks with sesame seeds. Recipe card.
 
 Pick 13 - card 12 Miso Dressing (13_miso.png)
 Salad dressing: creamy miso on spinach, cucumber and edamame beans. Recipe card.
@@ -41,7 +41,7 @@ Pick 14 - card 13 Raspberry Vinaigrette (14_raspberry.png)
 Salad dressing: pink raspberry vinaigrette on spinach, raspberries, goat's cheese. Recipe card.
 
 Pick 15 - card 14 Greek Vinaigrette (15_greek.png)
-Salad dressing: Greek vinaigrette on tomato, cucumber, feta and olives. Recipe card.
+Salad dressing: Greek vinaigrette on tomato, cucumber, feta cubes and olives. Recipe card.
 
 Pick 16 - card 15 Avocado Lime (16_avocadolime.png)
 Salad dressing: green avocado lime on romaine, sweetcorn and tomatoes. Recipe card.

@@ -105,7 +105,7 @@ def test_allergens_count_every_match_and_plant_milks():
     assert 'alcohol' in caption.allergens(card_with('Marsala wine'))
     assert 'milk' in caption.allergens(card_with('Heavy cream (35%)'))
     # review r8 notes
-    assert caption.allergens(card_with("Goat's cheese")) == {'milk': ['X']}
+    assert caption.allergens(card_with("Goat's cheese")) == {'milk': ['X'], 'rennet_often': ['X']}   # dressing r1#19
     assert set(caption.allergens(card_with('Whipped cream, toasted almonds'))) == {'milk', 'almond'}
     assert caption.allergens(card_with('Cocoa butter')) == {}
     assert caption.allergens(card_with('Biscuit crumbs')) == {'gluten': ['X']}
@@ -286,3 +286,10 @@ def test_honey_and_mayo_notes():   # dressing post
     c = {'recipes': [{'name': 'H', 'short': 'Honey Mustard', 'base': [['Runny honey', '40 g', '2 tbsp'], ['Mayonnaise', '50 g', '¼ cup']], 'sauce': []}]}
     line = caption.allergen_line(c)
     assert 'not suitable for babies under 1' in line and 'mayonnaise often contains mustard' in line
+
+
+def test_rennet_often_names_and_vinegar_sulphites():   # dressing r1#19
+    c = {'recipes': [{'name': 'B', 'short': 'Blue Cheese', 'base': [['Blue cheese, crumbled', '100 g', '¾ cup']], 'sauce': []},
+                     {'name': 'G', 'short': 'Greek', 'base': [['Red wine vinegar', '50 g', '3 tbsp']], 'sauce': [['Feta cheese, cubed', 'to serve', 'to serve']]}]}
+    line = caption.allergen_line(c)
+    assert 'Feta and blue cheese are often made with animal rennet' in line and 'contain sulphites (Greek)' in line

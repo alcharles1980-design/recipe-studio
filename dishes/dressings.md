@@ -19,7 +19,8 @@ mayonnaise, no raw egg (D51).
 - With fresh garlic, shallot, herbs or citrus: in the fridge, up to 1 week (Ask Extension); raw garlic in oil kept
   chilled and used within a few days (America's Test Kitchen with UC Davis; RecipeTin Eats).
 - Dairy, mayonnaise, avocado: fridge, 3-4 days (OXO; avocado 1 day, it browns).
-Cards round down: plain vinaigrette 1 week; garlic, herbs, shallot, citrus 3-5 days; creamy 3 days; avocado 1 day.
+Cards round down: oil, vinegar, mustard and honey only (02, 03) 2 weeks; miso (12) 1 week; shallot or fresh ginger (01, 11)
+5 days; raw garlic, herbs, fruit or citrus (09, 10, 13, 14) 3-4 days; dairy and mayonnaise 3 days; avocado (15) 1 day.
 
 ## Safety and allergens
 No raw egg (Caesar on mayonnaise; mayonnaise is made with pasteurised egg). Mustard (14 allergens) in 01-03, 13;
@@ -29,21 +30,21 @@ babies under 1. Blue cheese and goat's cheese: no pregnancy claims on the cards.
 ## Flavour table
 | # | Dressing | Base | Salad in the photo |
 |---|---|---|---|
-| 01 | Classic French Vinaigrette | olive oil, white wine vinegar, Dijon, shallot | butterhead + chives |
+| 01 | Classic French Vinaigrette | olive oil, white wine vinegar, Dijon, shallot | soft lettuce + chives |
 | 02 | Balsamic | olive oil, balsamic, honey, Dijon | rocket + cherry tomatoes |
 | 03 | Honey Mustard | oil, cider vinegar, Dijon, wholegrain, honey | little gem + green apple |
-| 04 | Caesar | mayonnaise, parmesan, lemon, anchovy, garlic, Worcestershire | romaine + croutons + parmesan shavings |
-| 05 | Ranch | mayonnaise, soured cream, buttermilk, chives + dill, garlic | romaine, cucumber, cherry tomatoes |
+| 04 | Caesar | mayonnaise, parmesan, lemon, anchovy, garlic, water | romaine + croutons + parmesan shavings |
+| 05 | Ranch | mayonnaise, soured cream, buttermilk, chives + dill, garlic | iceberg, cucumber, cherry tomatoes |
 | 06 | Blue Cheese | blue cheese, soured cream, mayonnaise, lemon | iceberg wedge + blue cheese + chives |
 | 07 | Thousand Island | mayonnaise, ketchup, gherkins, paprika | shredded iceberg + tomato wedges |
 | 08 | Green Goddess | yogurt, mayonnaise, soft herbs, lemon, garlic | little gem, cucumber, radish |
-| 09 | Lemon Herb | olive oil, lemon juice + zest, parsley, honey | rocket, fennel, lemon slice |
+| 09 | Lemon Herb | olive oil, lemon juice + zest, parsley, honey | rocket, shaved fennel, lemon wedge |
 | 10 | Tahini Lemon | tahini, lemon, water, garlic, maple syrup | kale, chickpeas, pomegranate |
-| 11 | Sesame Ginger | oil, sesame oil, rice vinegar, soy, honey, ginger | red cabbage, carrot, sesame |
+| 11 | Sesame Ginger | oil, sesame oil, rice vinegar, soy, honey, ginger | red cabbage, carrot matchsticks, sesame |
 | 12 | Miso | white miso, rice vinegar, oil, honey, water | spinach, cucumber, edamame |
 | 13 | Raspberry Vinaigrette | raspberries blended, oil, red wine vinegar, honey | spinach, raspberries, goat's cheese |
-| 14 | Greek | olive oil, red wine vinegar, lemon, oregano, garlic | tomato, cucumber, feta, olives |
-| 15 | Avocado Lime | avocado, yogurt, lime, coriander, garlic | romaine, sweetcorn, cherry tomatoes |
+| 14 | Greek | olive oil, red wine vinegar, lemon, oregano, garlic | tomato, cucumber, feta cubes, black olives |
+| 15 | Avocado Lime | avocado, yogurt, lime, coriander, water, salt | romaine, sweetcorn, cherry tomatoes |
 
 ## Sources (read 8 Dec 2026)
 - BBC Good Food, classic vinaigrette (bbcgoodfoodme.com/recipes/classic-vinaigrette)

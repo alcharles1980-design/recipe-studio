@@ -1,10 +1,10 @@
 {
  "verdict": "PASS",
  "content": "content/dressings.json",
- "content_sha256": "e6f347b58e116515a8a518e9dcce984141b42b88220d74197fdb9cd82c808438",
+ "content_sha256": "33fca14cbcc2cde66ad735881726ad3e14845e2519384ed7cbc7c0a02d41477c",
  "caption": "content/dressings_caption.json",
- "caption_sha256": "c54bc6355cc49053135a784354d91e961015cfae5473f9b6e52780d5bfc5cb9d",
- "checked_at": "2026-12-09T00:04:38+00:00",
+ "caption_sha256": "17527c0e96f2af44de2092adb8c7640f0945de6b7cf9564803f6c76ccb22dc60",
+ "checked_at": "2026-12-09T00:11:26+00:00",
  "slides": [
   "01_cover.png",
   "02_french.png",

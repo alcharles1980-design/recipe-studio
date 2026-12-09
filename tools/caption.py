@@ -56,7 +56,8 @@ ALLERGEN_RULES = [
     ('grana padano', ['milk', 'rennet']),
     # omelette post (8 Dec 2026): Gruyère and Emmental (AOP rules) are made with animal rennet too
     ('gruyère', ['milk', 'rennet']), ('gruyere', ['milk', 'rennet']), ('emmental', ['milk', 'rennet']),
-    ('feta', ['milk', 'rennet_often']),     # PDO feta: traditional rennet; many brands vegetarian (omelette r1#29)
+    ('feta', ['milk', 'rennet_often']), ('blue cheese', ['milk', 'rennet_often']), ("goat's cheese", ['milk', 'rennet_often']),
+    ('wine vinegar', ['sulphites_vinegar']), ('balsamic', ['sulphites_vinegar']),     # PDO feta: traditional rennet; many brands vegetarian (omelette r1#29)
     # biryani post (8 Dec 2026): white fish fillets; shop-bought crispy onions are usually coated in wheat flour
     # Thai curry post (8 Dec 2026): fish sauce; soy sauce is usually wheat-brewed; tofu; pastes often hold shrimp paste
     ('fish sauce', ['fish']), ('soy sauce', ['soy_sauce', 'gluten']), ('tofu', ['soy_plain']),
@@ -205,8 +206,15 @@ def allergen_line(content):
         line += ' Thai curry pastes often contain shrimp paste (crustaceans) and some contain fish: check the label.'
     if 'spice_mix' in a:
         line += ' Shop-bought spice mixes can contain mustard or celery: check the label.'
-    if 'rennet_often' in a:
-        line += f" Feta is often made with animal rennet too; vegetarians check the label: {which('rennet_often')}."
+    if 'rennet_often' in a:   # dressing r1#19: name each such cheese on the cards
+        text = ' '.join(x[0].lower() for r in content['recipes'] for x in r.get('base', []) + r.get('sauce', []))
+        cheeses = [n for k, n in (('feta', 'Feta'), ('blue cheese', 'Blue cheese'), ("goat's cheese", "Goat's cheese")) if k in text]
+        rest = [n.lower() for n in cheeses[1:]]
+        names = cheeses[0] if not rest else cheeses[0] + (', ' + ', '.join(rest[:-1]) if len(rest) > 1 else '') + ' and ' + rest[-1]
+        verb = 'is' if len(cheeses) == 1 else 'are'
+        line += f" {names} {verb} often made with animal rennet too; vegetarians check the label: {which('rennet_often')}."
+    if 'sulphites_vinegar' in a:   # dressing r1#19
+        line += f" Wine vinegars and balsamic contain sulphites ({', '.join(dict.fromkeys(a['sulphites_vinegar']))})."
     if 'alcohol' in a:
         line += f" Alcohol: {which('alcohol')}."
     if 'caffeine' in a:
