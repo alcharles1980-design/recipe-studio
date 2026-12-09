@@ -46,3 +46,12 @@ def test_cherry_tomatoes_have_no_stone():   # E139 false positive (dressing post
     import re
     pat = r'cherr(?!y tomato)|olive|\bdates?\b|lychee|apricot|plum'
     assert not re.search(pat, 'cherry tomatoes, halved') and re.search(pat, 'cherries')
+
+
+def test_e188_frozen_produce_uncooked(tmp_path):   # E188, dressings r2#1-2
+    import copy, json, subprocess, sys
+    c = json.load(open('content/dressings.json'))
+    c['recipes'][11]['notes'][1] = 'Thaw frozen edamame in a sieve under cold running water.'
+    f = tmp_path / 'c.json'; f.write_text(json.dumps(c, ensure_ascii=False))
+    out = subprocess.run([sys.executable, 'tools/validate.py', str(f)], capture_output=True, text=True).stdout
+    assert 'frozen produce used uncooked' in out

@@ -292,4 +292,11 @@ def test_rennet_often_names_and_vinegar_sulphites():   # dressing r1#19
     c = {'recipes': [{'name': 'B', 'short': 'Blue Cheese', 'base': [['Blue cheese, crumbled', '100 g', '¾ cup']], 'sauce': []},
                      {'name': 'G', 'short': 'Greek', 'base': [['Red wine vinegar', '50 g', '3 tbsp']], 'sauce': [['Feta cheese, cubed', 'to serve', 'to serve']]}]}
     line = caption.allergen_line(c)
-    assert 'Feta and blue cheese are often made with animal rennet' in line and 'contain sulphites (Greek)' in line
+    assert 'Feta and blue cheese are often made with animal rennet' in line and 'can contain sulphites (Greek)' in line
+
+
+def test_mustard_gherkin_sulphites_and_miso_barley():   # dressings r2#9
+    c = {'recipes': [{'name': 'H', 'short': 'Honey Mustard', 'base': [['Dijon mustard', '30 g', '2 tbsp']], 'sauce': []},
+                     {'name': 'M', 'short': 'Miso', 'base': [['White miso paste', '60 g', '¼ cup']], 'sauce': []}]}
+    line = caption.allergen_line(c)
+    assert 'sulphites (Honey Mustard)' in line and 'barley, which contains gluten (Miso)' in line

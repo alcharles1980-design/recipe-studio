@@ -295,6 +295,11 @@ def check(path):
             bad += [x[0] for x in base + sauce if 'paste' in x[0].lower() and 'vegan' not in x[0].lower()]
             if bad:
                 say('FAIL', w, f"says vegan / plant-based but these lines are not: {bad}")
+        # catalogue E188: frozen vegetables or berries eaten uncooked (UK FSA / FSS / PHE 2018 listeria advice; FSAI on berries)
+        for t in method + notes:
+            lt = t.lower()
+            if re.search(r'\bfrozen\b', lt) and re.search(r'thaw|defrost|work|use', lt) and not re.search(r'cook|simmer|boil|bake|roast|fry', lt):
+                say('FAIL', w, f'frozen produce used uncooked - say to cook it first (E188): {t[:60]!r}')
         # catalogue E172: a time claim in a tagline (Thai curry r1#10) - times live on the cover badge and in the steps
         if re.search(r'\d+\s*(min|minutes|hours?|h)\b', r.get('tagline', '').lower()):
             say('FAIL', w, f"tagline gives a time: {r.get('tagline')!r} (times go on the cover badge and in the steps)")

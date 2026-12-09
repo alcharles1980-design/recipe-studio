@@ -23,8 +23,11 @@ Cards round down: oil, vinegar, mustard and honey only (02, 03) 2 weeks; miso (1
 5 days; raw garlic, herbs, fruit or citrus (09, 10, 13, 14) 3-4 days; dairy and mayonnaise 3 days; avocado (15) 1 day.
 
 ## Safety and allergens
+Frozen produce: cook frozen vegetables (edamame) and frozen berries before eating them uncooked in a salad or
+dressing (UK FSA / FSS / PHE advice after the 2018 frozen sweetcorn listeria outbreak; FSAI and safefood on frozen
+berries). Mayonnaise is shop-bought (pasteurised egg).
 No raw egg (Caesar on mayonnaise; mayonnaise is made with pasteurised egg). Mustard (14 allergens) in 01-03, 13;
-fish in Caesar (anchovy, Worcestershire); milk in the dairy dressings; sesame in 10, 11; soy in 11, 12; honey: not for
+fish in Caesar (anchovy); milk in the dairy dressings; sesame in 10, 11; soy in 11, 12; honey: not for
 babies under 1. Blue cheese and goat's cheese: no pregnancy claims on the cards.
 
 ## Flavour table
@@ -35,7 +38,7 @@ babies under 1. Blue cheese and goat's cheese: no pregnancy claims on the cards.
 | 03 | Honey Mustard | oil, cider vinegar, Dijon, wholegrain, honey | little gem + green apple |
 | 04 | Caesar | mayonnaise, parmesan, lemon, anchovy, garlic, water | romaine + croutons + parmesan shavings |
 | 05 | Ranch | mayonnaise, soured cream, buttermilk, chives + dill, garlic | iceberg, cucumber, cherry tomatoes |
-| 06 | Blue Cheese | blue cheese, soured cream, mayonnaise, lemon | iceberg wedge + blue cheese + chives |
+| 06 | Blue Cheese | blue cheese, soured cream, mayonnaise, lemon | torn iceberg + blue cheese + chives |
 | 07 | Thousand Island | mayonnaise, ketchup, gherkins, paprika | shredded iceberg + tomato wedges |
 | 08 | Green Goddess | yogurt, mayonnaise, soft herbs, lemon, garlic | little gem, cucumber, radish |
 | 09 | Lemon Herb | olive oil, lemon juice + zest, parsley, honey | rocket, shaved fennel, lemon wedge |

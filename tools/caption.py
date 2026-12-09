@@ -57,11 +57,12 @@ ALLERGEN_RULES = [
     # omelette post (8 Dec 2026): Gruyère and Emmental (AOP rules) are made with animal rennet too
     ('gruyère', ['milk', 'rennet']), ('gruyere', ['milk', 'rennet']), ('emmental', ['milk', 'rennet']),
     ('feta', ['milk', 'rennet_often']), ('blue cheese', ['milk', 'rennet_often']), ("goat's cheese", ['milk', 'rennet_often']),
-    ('wine vinegar', ['sulphites_vinegar']), ('balsamic', ['sulphites_vinegar']),     # PDO feta: traditional rennet; many brands vegetarian (omelette r1#29)
+    ('wine vinegar', ['sulphites_vinegar']), ('balsamic', ['sulphites_vinegar']), ('dijon', ['sulphites_vinegar']),
+    ('wholegrain mustard', ['sulphites_vinegar']), ('gherkin', ['sulphites_vinegar']),     # PDO feta: traditional rennet; many brands vegetarian (omelette r1#29)
     # biryani post (8 Dec 2026): white fish fillets; shop-bought crispy onions are usually coated in wheat flour
     # Thai curry post (8 Dec 2026): fish sauce; soy sauce is usually wheat-brewed; tofu; pastes often hold shrimp paste
     ('fish sauce', ['fish']), ('soy sauce', ['soy_sauce', 'gluten']), ('tofu', ['soy_plain']),
-    ('curry paste', ['curry_paste']), ('panang', ['panang']), ('speculoos', ['speculoos']), ('miso', ['soy_plain']), ('honey', ['honey']), ('mayonnaise', ['mayo_mustard']), ('crouton', ['gluten']), ('worcestershire', ['fish', 'worcestershire']), ('raisin', ['sulphites_dried']), ('dried cranberr', ['sulphites_dried']),
+    ('curry paste', ['curry_paste']), ('panang', ['panang']), ('speculoos', ['speculoos']), ('miso', ['soy_plain', 'miso_gluten']), ('honey', ['honey']), ('mayonnaise', ['mayo_mustard']), ('crouton', ['gluten']), ('worcestershire', ['fish', 'worcestershire']), ('raisin', ['sulphites_dried']), ('dried cranberr', ['sulphites_dried']),
     ('crystallised ginger', ['sulphites_dried']), ('food colouring', ['carmine']), ('caramel sweets', ['caramel_sweets']), ('massaman curry paste', ['massaman_paste']),
     ('white fish', ['fish']), ('fish fillet', ['fish']), ('crispy fried onions', ['gluten', 'gluten_onions']), ('fried shallots', ['gluten', 'gluten_shallots']), (' stock', ['celery_stock']), ('spice mix', ['spice_mix']),
     ('anchov', ['fish']), ('tuna', ['fish']), ('salmon', ['fish']), ('cod ', ['fish']),
@@ -185,6 +186,8 @@ def allergen_line(content):
         line += ' The gluten is in shop-bought crispy fried onions: check their label if you avoid gluten.'
     if 'celery_stock' in a:   # Thai curry r3#1: shop-bought stock usually contains celery (UK 14)
         line += f" Shop-bought stock often contains celery ({', '.join(dict.fromkeys(a['celery_stock']))}): check the label."
+    if 'miso_gluten' in a:   # dressings r2#9: some miso is made with barley
+        line += f" Some miso is made with barley, which contains gluten ({', '.join(dict.fromkeys(a['miso_gluten']))}): check the label."
     if 'mayo_mustard' in a:   # dressing post: UK shop mayonnaise usually contains mustard
         line += f" Shop-bought mayonnaise often contains mustard ({', '.join(dict.fromkeys(a['mayo_mustard']))}): check the label."
     if 'honey' in a:          # NHS: no honey for babies under 1 (infant botulism)
@@ -214,7 +217,7 @@ def allergen_line(content):
         verb = 'is' if len(cheeses) == 1 else 'are'
         line += f" {names} {verb} often made with animal rennet too; vegetarians check the label: {which('rennet_often')}."
     if 'sulphites_vinegar' in a:   # dressing r1#19
-        line += f" Wine vinegars and balsamic contain sulphites ({', '.join(dict.fromkeys(a['sulphites_vinegar']))})."
+        line += f" Wine vinegars, balsamic, mustard and gherkins can contain sulphites ({', '.join(dict.fromkeys(a['sulphites_vinegar']))}): check the label."
     if 'alcohol' in a:
         line += f" Alcohol: {which('alcohol')}."
     if 'caffeine' in a:

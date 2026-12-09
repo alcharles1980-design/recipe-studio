@@ -274,7 +274,7 @@
     6-8).'
   prevent: Every "about N fruit / shots / lemons" is checked against a source and the figure recorded in the dish brief.
   check: review
-  seen: [pannacotta r1#18, pannacotta r2#13, mousse r1#11, spaghetti r1#3, thaicurry r2#10]
+  seen: [pannacotta r1#18, pannacotta r2#13, mousse r1#11, spaghetti r1#3, thaicurry r2#10, dressings r2#7]
   ref: 3_quantities.md 3.2
 - id: E32
   stage: quantities
@@ -368,7 +368,7 @@
   check: review
   seen: [pannacotta r1#12, pannacotta r2#2, spaghetti r1#18, spaghetti r1#25, omelette r1#17, omelette r2#2,
     biryani r1#2, biryani r1#5, thaicurry r1#4, thaicurry r1#20, thaicurry r3#2, thaicurry r4#1, cookies r1#7,
-    dressings r1#2, dressings r1#6, dressings r1#15]
+    dressings r1#2, dressings r1#6, dressings r1#15, dressings r2#6]
   ref: 4_method.md 4.4
 - id: E49
   stage: method
@@ -445,7 +445,7 @@
     spaghetti r2#9, omelette r1#5, omelette r1#6, omelette r1#7, omelette r1#8, omelette r1#9, omelette r1#10,
     omelette r2#8, biryani r1#3, biryani r1#16, biryani r1#17, biryani r1#24, biryani r2#4, biryani r2#8,
     biryani r2#9, thaicurry r4#1, thaicurry r4#2, cookies r1#2, cookies r1#3, cookies r1#8, cookies r1#9,
-    cookies r2#3, cookies r3#1, cookies r3#3, dressings r1#5, dressings r1#6]
+    cookies r2#3, cookies r3#1, cookies r3#3, dressings r1#5, dressings r1#6, dressings r2#5]
   ref: 4_method.md 4.4
 - id: E57
   stage: tips
@@ -484,7 +484,7 @@
   prevent: Put the count in the prompt in words ("exactly four ...") and count at 2x before accepting.
   check: review
   seen: [pannacotta r1#2, mousse r1#13, spaghetti r1#4, spaghetti r1#24, omelette r1#9, omelette r2#1, biryani r1#4,
-    biryani r1#19, biryani r2#1, cookies r1#4, cookies r2#4]
+    biryani r1#19, biryani r2#1, cookies r1#4, cookies r2#4, dressings r2#5]
   ref: 5_imagery.md 5.6
 - id: E61
   stage: imagery
@@ -822,7 +822,7 @@
   prevent: Describe, don't claim; BANNED in tools/caption.py lists the words.
   check: auto
   rule: claim the post cannot back
-  seen: [build, spaghetti r1#21, spaghetti r2#12, omelette r1#27, omelette r1#12, dressings r1#4]
+  seen: [build, spaghetti r1#21, spaghetti r2#12, omelette r1#27, omelette r1#12, dressings r1#4, dressings r2#8]
   ref: 8_caption.md
 - id: E107
   stage: caption
@@ -845,7 +845,7 @@
     "or simmer fresh purée first"); read it against the card and the photo before checking.
   check: review
   seen: [pannacotta r7#3, mousse r1#15, spaghetti r1#32, omelette r1#28, omelette r2#4, biryani r1#27, cookies r1#17,
-    cookies r2#8, dressings r1#18]
+    cookies r2#8, dressings r1#18, dressings r2#4]
   ref: 8_caption.md
 - id: E109
   stage: caption
@@ -900,7 +900,8 @@
   seen: [pannacotta r2#15, mousse r1#22, mousse r2#11, mousse r3#4, mousse r4#1, mousse r4#3, mousse r4#4,
     spaghetti r1#33, spaghetti r2#13, spaghetti r2#15, spaghetti r3#6, spaghetti r4#5, omelette r1#23, omelette r2#5,
     omelette r2#6, biryani r1#2, biryani r1#29, biryani r2#12, thaicurry r1#4, thaicurry r1#12, thaicurry r2#16,
-    thaicurry r3#6, thaicurry r4#3, cookies r1#18, cookies r2#7, cookies r3#1, dressings r1#1, dressings r1#17]
+    thaicurry r3#6, thaicurry r4#3, cookies r1#18, cookies r2#7, cookies r3#1, dressings r1#1, dressings r1#17,
+    dressings r2#10]
   ref: 7_review.md
 
 - id: E114
@@ -1530,7 +1531,7 @@
   check: auto
   rule: "crispy fried shallots are often coated in wheat flour"
   test: test_crispy_shallots_gluten
-  seen: [thaicurry r2#1, thaicurry r2#17, thaicurry r3#1, dressings r1#19]
+  seen: [thaicurry r2#1, thaicurry r2#17, thaicurry r3#1, dressings r1#19, dressings r2#9]
   ref: 8_caption.md
 - id: E180
   stage: method
@@ -1566,7 +1567,7 @@
   prevent: Add up every counted item (in the dough, on top, beside) against the batch and the photo's serving; write
     "one of the 2 left-over biscuits beside each serving", never a per-stack count the batch cannot give.
   check: review
-  seen: [cookies r1#6, cookies r2#1]
+  seen: [cookies r1#6, cookies r2#1, dressings r2#7]
   ref: 4_method.md
 - id: E184
   stage: quantities
@@ -1596,7 +1597,7 @@
   prevent: Only promise an emulsion when the card has an emulsifier (mustard, honey, egg, tahini); otherwise "until well
     mixed". Introduce each vessel ("a jar", "a bowl") the first time it is used.
   check: review
-  seen: [dressings r1#13]
+  seen: [dressings r1#13, dressings r2#3, dressings r2#4]
   ref: 4_method.md
 - id: E187
   stage: layout
@@ -1607,3 +1608,16 @@
   check: review
   seen: [dressings r1#21]
   ref: 6_content_file.md
+- id: E188
+  stage: tips
+  title: Frozen vegetables or berries eaten uncooked
+  what: Dressings r2 - a tip thawed frozen edamame for a salad, and another blended thawed frozen raspberries raw; UK
+    and Irish food safety advice is to cook frozen vegetables and frozen berries before eating them uncooked (listeria,
+    hepatitis A, norovirus).
+  prevent: Any frozen vegetable or berry that is eaten without further cooking gets "cook as the pack says, then cool"
+    (berries - simmer 2 minutes and cool), unless the pack says ready to eat.
+  check: auto
+  rule: "frozen produce used uncooked"
+  test: test_e188_frozen_produce_uncooked
+  seen: [dressings r2#1, dressings r2#2]
+  ref: 4_method.md 4.4
