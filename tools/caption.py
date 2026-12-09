@@ -293,7 +293,8 @@ def check(cap, content):
     # E191: fried rice reheats cooked rice, so leftovers must not be reheated again (friedrice r1#3)
     if 'fried rice' in content['dish'].lower():
         tips = ' '.join(cap.get('tips', [])).lower()
-        if not ('leftover' in tips and re.search(r"(don't|do not|never) reheat (them|it) again", tips)):
+        left = ' '.join(t.lower() for t in cap.get('tips', []) if 'leftover' in t.lower())
+        if not (left and re.search(r"(don't|do not|never) reheat (them|it) again", left) and '24 hours' in left):
             fails.append('E191 fried rice: add a tip - serve straight away; chill leftovers within 1 hour, do not reheat them again')
     tags = re.findall(r'#\w+', text)
     if len(tags) > HASHTAG_MAX:

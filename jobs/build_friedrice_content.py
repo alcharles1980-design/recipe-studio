@@ -7,7 +7,7 @@ from pathlib import Path
 
 RICE = ['Cooked jasmine rice, cold', '400 g', '']
 OIL = lambda g=28: ['Vegetable oil', f'{g} g', '']
-EGGS = lambda n=2: ['Eggs, beaten', str(n), str(n)]
+EGGS = lambda n=2: ['Large eggs, beaten', str(n), str(n)]
 SOY = lambda g=30: ['Light soy sauce', f'{g} g', '']
 SESAME_OIL = ['Toasted sesame oil', '5 g', '']
 GARLIC = lambda n=2: ['Garlic cloves, crushed', str(n), str(n)]
@@ -49,7 +49,7 @@ R = [
           'Toast the sesame seeds in a dry pan 1 minute, until golden.']),
     card('03', '03_special.jpg', ('Special', 'Fried Rice'), 'Special', 'Char siu pork and juicy prawns, takeaway style.',
          [RICE, EGGS(), OIL(), SOY(), ['Oyster sauce', '15 g', '']],
-         [['Char siu pork, diced', '120 g', ''], ['Raw king prawns (shrimp)', '150 g', ''], PEAS,
+         [['Char siu pork, diced', '120 g', ''], ['Peeled king prawns, raw', '150 g', ''], PEAS,
           ['Ready-to-eat beansprouts', '80 g', '']],
          ['Fry the prawns in half the vegetable oil on high 3 minutes, until pink and opaque; lift out.',
           'Add the rest of the oil. ' + SCRAMBLE,
@@ -57,7 +57,7 @@ R = [
           HOT('Add the beansprouts, sauces and all but 6 prawns'),
           PLATE('3 of the prawns')],
          ['Char siu is Chinese barbecue pork: find it at a Chinese supermarket or deli.',
-          'Peel the prawns but leave the tails on: they look neat on top.',
+          'Leave the tails on the peeled prawns (shrimp): they look neat on top.',
           'Pat the prawns dry first so they sear instead of stewing.']),
     card('04', '04_yangzhou.jpg', ('Yangzhou', 'Fried Rice'), 'Yangzhou', 'Lightly seasoned, with ham, egg and bright sweetcorn.',
          [RICE, EGGS(3), OIL(), ['Fine sea salt', '3 g', '']],
@@ -85,8 +85,8 @@ R = [
     card('06', '06_basil.jpg', ('Thai Basil', 'Fried Rice'), 'Thai Basil', 'Garlicky chicken with fresh chilli and crispy basil.',
          [RICE, OIL(), ['Chicken thigh, sliced', '250 g', ''], GARLIC(3), ['Oyster sauce', '15 g', ''], ['Fish sauce', '10 g', '']],
          [['Green beans, sliced', '80 g', ''], ['Red chillies, sliced', '2', '2'], ['Thai basil leaves', '10 g', '']],
-         ['Fry the basil leaves in the vegetable oil 20 seconds until crisp; lift out onto kitchen paper.',
-          'Stir-fry the chicken and garlic over a high heat 5 minutes, until no pink is left.',
+         ['Heat the vegetable oil in a wok until it shimmers; fry the basil 20 seconds until crisp; lift out.',
+          'Stir-fry the chicken over a high heat 5 minutes, until no pink is left; add the garlic for the last minute.',
           'Add the green beans and half the chillies; stir-fry 2 minutes.',
           'Add the cold rice, oyster sauce and fish sauce; stir-fry 5 minutes until steaming hot all through.',
           PLATE('the basil and other chillies')],
@@ -95,15 +95,15 @@ R = [
           'Scrape out the chilli seeds for a milder heat.']),
     card('07', '07_nasigoreng.jpg', ('Nasi', 'Goreng'), 'Nasi Goreng', 'Sweet, sticky and spicy, crowned with a fried egg.',
          [RICE, OIL(42), ['Shallots, finely chopped', '2', '2'], GARLIC(), ['Kecap manis', '30 g', ''], ['Sambal oelek', '10 g', '']],
-         [['Chicken thigh, diced', '200 g', ''], ['Eggs, British Lion', '2', '2'], ['Crispy fried shallots', 'to finish', 'to finish']],
+         [['Chicken thigh, diced', '200 g', ''], ['Large eggs, British Lion', '2', '2'], ['Crispy fried shallots', 'to finish', 'to finish']],
          ['Fry the chicken in half the vegetable oil on high 6 minutes, until no pink is left.',
           'Add the shallots, garlic and sambal oelek; fry 2 minutes.',
           'Add the cold rice and kecap manis; stir-fry 5 minutes until steaming hot all through.',
           'Using a small bowl, mould the rice into domes on 2 plates; wipe the wok.',
-          'Fry the eggs in the rest of the oil 3 minutes, whites fully set; top the domes with them and the shallots.'],
+          'Fry the eggs in the rest of the oil 3 minutes, whites fully set; top with them and the crispy shallots.'],
          ['Kecap manis is a thick, sweet soy sauce; find it beside the soy sauce.',
           'Sambal oelek is a hot chilli paste: use less if you like it mild.',
-          'For a runny yolk use British Lion eggs; with any other eggs, cook it firm.']),
+          'Runny yolk: British Lion eggs only. Other eggs: lid on 2 more minutes, yolk firm.']),
     card('08', '08_kimchi.jpg', ('Kimchi', 'Fried Rice'), 'Kimchi', 'Tangy, spicy kimchi with toasted seaweed.',
          [RICE, OIL(), ['Kimchi, chopped', '150 g', ''], ['Kimchi juice', '30 g', ''], ['Gochujang', '15 g', ''], SESAME_OIL],
          [['Toasted seaweed sheets', '2', '2']],
@@ -141,9 +141,9 @@ R = [
          [RICE, OIL(42), ['Red (bell) pepper, diced', '1', '1'], GARLIC(), SOY(), SESAME_OIL],
          [['Firm tofu, cubed', '200 g', ''], ['Cornflour', '10 g', ''], ['Frozen peas and carrots', '100 g', ''],
           ['Pea shoots', 'to finish', 'to finish']],
-         ['Toss the tofu in the cornflour (cornstarch); fry in half the vegetable oil 8 minutes, until golden; lift out.',
-          'Add the rest of the oil, the red pepper and garlic; stir-fry 2 minutes.',
-          RICE_IN(' and frozen peas and carrots'),
+         ['Coat the tofu in the cornflour (cornstarch); fry in half the oil in a wok on medium-high 8 minutes.',
+          'Lift out the golden tofu. Add the rest of the vegetable oil, the pepper and garlic; stir-fry 2 minutes.',
+          'Turn the heat to high; add the cold rice and frozen peas and carrots; stir-fry 4 minutes.',
           HOT('Return the tofu; add the light soy sauce and sesame oil'),
           PLATE('the pea shoots')],
          ['Press the tofu between kitchen paper for 10 minutes so it crisps up.',

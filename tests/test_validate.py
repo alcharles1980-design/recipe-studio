@@ -75,7 +75,7 @@ def test_e190_runny_yolk_needs_british_lion(tmp_path):   # E190, fried rice post
     import json, subprocess, sys
     c = json.load(open('content/friedrice.json'))
     r = c['recipes'][6]
-    r['sauce'] = [['Eggs' if x[0].startswith('Eggs') else x[0]] + x[1:] for x in r['sauce']]
+    r['sauce'] = [['Large eggs' if 'British Lion' in x[0] else x[0]] + x[1:] for x in r['sauce']]
     f = tmp_path / 'c.json'; f.write_text(json.dumps(c, ensure_ascii=False))
     out = subprocess.run([sys.executable, 'tools/validate.py', str(f)], capture_output=True, text=True).stdout
     assert 'card 07: raw egg' in out

@@ -20,7 +20,7 @@ Pick 7 - card 06 Thai Basil Fried Rice (07_basil.png)
 A dome of Thai basil fried rice with chicken, crispy basil and red chilli on top. Recipe card.
 
 Pick 8 - card 07 Nasi Goreng (08_nasigoreng.png)
-A dome of nasi goreng, Indonesian fried rice with chicken, a fried egg on top. Recipe card.
+A dome of nasi goreng fried rice with a fried egg and crispy shallots on top. Recipe card.
 
 Pick 9 - card 08 Kimchi Fried Rice (09_kimchi.png)
 A dome of red kimchi fried rice topped with thin strips of toasted seaweed. Recipe card.

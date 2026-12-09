@@ -98,7 +98,7 @@
   rule: two names for one ingredient
   seen: [pannacotta r2#8, pannacotta r3#11, mousse r2#4, mousse r2#8, spaghetti r1#16, spaghetti r1#17,
     spaghetti r1#20, omelette r1#16, omelette r2#2, thaicurry r2#4, dressings r1#10, burgers r2#10, burgers r3#10,
-    friedrice r1#13]
+    friedrice r1#13, friedrice r2#5]
   ref: 4_method.md 4.1
 - id: E13
   stage: ingredients
@@ -111,7 +111,7 @@
   check: auto+review
   rule: "but its list line does not say ', sieved'"
   seen: [pannacotta r1#17, pannacotta r2#3, pannacotta r3#12, mousse r1#12, omelette r2#3, biryani r1#14,
-    thaicurry r1#24, burgers r1#5, burgers r3#10, friedrice r1#10, friedrice r1#11]
+    thaicurry r1#24, burgers r1#5, burgers r3#10, friedrice r1#10, friedrice r1#11, friedrice r2#7]
   ref: 2_ingredients.md 2.1
 - id: E14
   stage: ingredients
@@ -128,7 +128,7 @@
   what: Without fat %, cocoa %, bloom strength or "100%" paste the result changes from country to country.
   prevent: Add the bracket whenever it changes the result (2_ingredients 2.1), in the master name.
   check: review
-  seen: [pannacotta r1#16, spaghetti r1#12, omelette r1#15, omelette r2#10, cookies r2#6]
+  seen: [pannacotta r1#16, spaghetti r1#12, omelette r1#15, omelette r2#10, cookies r2#6, friedrice r2#8]
   ref: 2_ingredients.md 2.1
 - id: E16
   stage: ingredients
@@ -798,7 +798,8 @@
   check: auto+review
   rule: no alt text for
   seen: [build, pannacotta r7#5, pannacotta r7#7, pannacotta r8#4, pannacotta r9#2, mousse r1#13, spaghetti r1#31,
-    omelette r1#30, biryani r2#11, thaicurry r1#28, thaicurry r2#15, dressings r1#20, friedrice r1#17]
+    omelette r1#30, biryani r2#11, thaicurry r1#28, thaicurry r2#15, dressings r1#20, friedrice r1#17,
+    friedrice r2#10]
   ref: 8_caption.md
 - id: E104
   stage: caption
@@ -1088,7 +1089,7 @@
     1 tsp vanilla); validate.py WARNs on any US measure more than 10% off.
   check: auto
   rule: converts within 10%
-  seen: [mousse r1#3, spaghetti r1#30, burgers r1#1, burgers r2#3]
+  seen: [mousse r1#3, spaghetti r1#30, burgers r1#1, burgers r2#3, friedrice r2#9]
   ref: 3_quantities.md 3.2
 - id: E136
   stage: ingredients
@@ -1360,7 +1361,7 @@
   prevent: Every frying step gives a heat level or a visible cue ("until tender", "until golden", "until soft").
   check: review
   seen: [omelette r1#20, biryani r1#7, biryani r1#6, thaicurry r1#11, thaicurry r2#2, cookies r1#13, cookies r2#2,
-    burgers r1#6, burgers r2#5, friedrice r1#6]
+    burgers r1#6, burgers r2#5, friedrice r1#6, friedrice r2#2, friedrice r2#3]
   ref: 4_method.md 4.1
 - id: E162
   stage: quantities
@@ -1649,11 +1650,11 @@
   what: Fried rice post - the card said whites and yolks firm, but two photo runs drew a glossy runny-looking yolk.
     Albert chose the runny yolk with British Lion eggs (D63, UK FSA 2017 advice), the whites fully set.
   prevent: A runny yolk on a card only with British Lion eggs named in the line, the whites fully set in the step, and a
-    tip telling readers with any other eggs to cook the yolk firm; otherwise the photo must show a firm yolk.
+    tip telling readers with any other eggs to cook the yolk firm, with a time or cue (lid on 2 more minutes); otherwise the photo must show a firm yolk.
   check: auto
   rule: "raw egg: say"
   test: test_e190_runny_yolk_needs_british_lion
-  seen: [build]
+  seen: [build, friedrice r2#6]
   ref: 5_imagery.md 5.5
 - id: E191
   stage: caption
@@ -1665,7 +1666,7 @@
   check: auto
   rule: "E191 fried rice"
   test: test_e191_fried_rice_leftovers_line
-  seen: [friedrice r1#3]
+  seen: [friedrice r1#3, friedrice r2#1]
   ref: 4_method.md 4.3
 - id: E192
   stage: tips
@@ -1687,3 +1688,13 @@
   check: process
   seen: [friedrice r1#18]
   ref: 1_recipe_concept.md 1.2
+- id: E194
+  stage: method
+  title: Crushed garlic fried on high for the whole browning time
+  what: Fried rice r2 - 3 crushed garlic cloves went in with raw chicken over a high heat for 5 minutes; crushed garlic
+    scorches and turns bitter in 1-2 minutes on high.
+  prevent: On a high heat, crushed or chopped garlic goes in for the last minute of browning (or with the vegetables),
+    never with raw meat for the full time.
+  check: review
+  seen: [friedrice r2#4]
+  ref: 4_method.md 4.2
