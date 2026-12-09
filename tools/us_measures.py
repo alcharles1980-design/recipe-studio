@@ -32,6 +32,24 @@ DENSITY = [
     ('cream of tartar', ('tsp', 3.0)),
     ('cream cheese', ('cup', 227)),
     ('mascarpone', ('cup', 227)),
+    # fried rice post (8 Dec 2026); specific names first. Sources: USDA FoodData Central household measures (label
+    # where USDA has none)
+    ('cooked jasmine rice', ('cup', 158)),     # USDA rice, white, long-grain, cooked: 1 cup = 158 g
+    ('white pepper', ('tsp', 2.4)),            # USDA spices, pepper, white: 1 tsp = 2.4 g
+    ('oyster sauce', ('tsp', 6.0)),            # USDA oyster sauce: 1 tbsp = 18 g
+    ('curry powder', ('tsp', 2.0)),            # USDA curry powder: 1 tsp = 2.0 g
+    ('kecap manis', ('tsp', 6.7)),             # label: 1 tbsp = 20 g
+    ('sambal oelek', ('tsp', 5.0)),            # label: 1 tsp = 5 g
+    ('kimchi juice', ('tsp', 5.0)),            # as water-like brine: 1 tbsp = 15 g
+    ('kimchi', ('cup', 150)),                  # USDA kimchi: 1 cup = 150 g
+    ('chilli oil', ('tsp', 4.0)),              # label (crispy chilli in oil): 1 tbsp = 12 g
+    ('sichuan peppercorns', ('tsp', 2.0)),     # label, whole: 1 tsp = 2 g
+    ('sweetcorn', ('cup', 136)),               # USDA corn, frozen kernels: 1 cup = 136 g
+    ('peas and carrots', ('cup', 134)),        # USDA peas and carrots, frozen: 1 cup = 134 g
+    ('beansprouts', ('cup', 104)),             # USDA mung bean sprouts: 1 cup = 104 g
+    ('basil leaves', ('cup', 24)),             # USDA basil, fresh, whole leaves: 1 cup = 24 g
+    ('cashew nuts', ('cup', 137)),             # USDA cashews, whole: 1 cup = 137 g
+    ('char siu', ('oz',)), ('ham', ('oz',)), ('prawns', ('oz',)), ('chicken', ('oz',)),
     # Thai curry post (8 Dec 2026); specific names first. Sources: USDA FoodData Central household measures (branded
     # entries where USDA has no generic one)
     ('vegetable oil', ('tsp', 4.5)),          # USDA vegetable oil: 1 tbsp = 13.6 g

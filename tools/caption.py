@@ -71,6 +71,12 @@ ALLERGEN_RULES = [
     ('prawn', ['crustaceans']), ('shrimp', ['crustaceans']), ('crab', ['crustaceans']),
     ('clam', ['molluscs']), ('mussel', ['molluscs']), ('squid', ['molluscs']),
     ('celery', ['celery']), ('mustard', ['mustard']), ('pine nut', ['pine nuts']),
+    # fried rice post (8 Dec 2026): oyster sauce (oyster extract + wheat-brewed soy), kecap manis (soy, wheat), char siu
+    # (soy, wheat, often sesame), kimchi (often fish sauce or shrimp), crispy chilli oil (soybeans; some peanuts or sesame),
+    # curry powder (some blends hold mustard or celery)
+    ('oyster sauce', ['molluscs', 'gluten', 'soy_plain']), ('kecap manis', ['soy_plain', 'gluten']),
+    ('char siu', ['soy_plain', 'gluten', 'char_siu']), ('kimchi', ['kimchi']), ('chilli oil', ['soy_plain', 'chilli_oil']),
+    ('curry powder', ['curry_powder']),
 ]
 # caffeine: coffee, tea and any chocolate with cocoa solids (not white chocolate or cocoa butter) - review r7 #1, r8 note
 CAFFEINE = ['espresso', 'coffee', 'matcha', 'green tea', 'black tea', 'chai', 'cocoa', 'chocolate', 'choc ']
@@ -211,6 +217,14 @@ def allergen_line(content):
         line += f" {' and '.join(kinds)} paste{'s' if len(kinds) > 1 else ''} often contain{'' if len(kinds) > 1 else 's'} peanuts: check the label."
     if 'curry_paste' in a:
         line += ' Thai curry pastes often contain shrimp paste (crustaceans) and some contain fish: check the label.'
+    if 'char_siu' in a:
+        line += f" Shop-bought char siu often contains sesame too ({', '.join(dict.fromkeys(a['char_siu']))}): check the label."
+    if 'kimchi' in a:
+        line += f" Kimchi often contains fish sauce or shrimp, so fish and crustaceans ({', '.join(dict.fromkeys(a['kimchi']))}): check the label."
+    if 'chilli_oil' in a:
+        line += f" Some crispy chilli oils contain peanuts or sesame ({', '.join(dict.fromkeys(a['chilli_oil']))}): check the label."
+    if 'curry_powder' in a:
+        line += f" Curry powder can contain mustard or celery ({', '.join(dict.fromkeys(a['curry_powder']))}): check the label."
     if 'spice_mix' in a:
         line += ' Shop-bought spice mixes can contain mustard or celery: check the label.'
     if 'rennet_often' in a:   # dressing r1#19: name each such cheese on the cards

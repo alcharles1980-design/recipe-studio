@@ -1,0 +1,38 @@
+Pick 1 - cover (11 Fried Rice Dishes) (01_cover.png)
+Cover: 11 Fried Rice Dishes, easy, 15–25 min. Special fried rice with char siu and prawns.
+
+Pick 2 - card 01 Egg Fried Rice (02_egg.png)
+A dome of egg fried rice with soft egg and peas, topped with spring onion. Recipe card.
+
+Pick 3 - card 02 Chicken Fried Rice (03_chicken.png)
+A dome of chicken fried rice with carrot and peas, topped with sesame seeds. Recipe card.
+
+Pick 4 - card 03 Special Fried Rice (04_special.png)
+A dome of special fried rice with char siu pork, egg and peas, topped with prawns. Recipe card.
+
+Pick 5 - card 04 Yangzhou Fried Rice (05_yangzhou.png)
+A dome of pale Yangzhou fried rice with ham, peas and sweetcorn, topped with chives. Recipe card.
+
+Pick 6 - card 05 Thai Pineapple Fried Rice (06_pineapple.png)
+A dome of yellow pineapple fried rice with red pepper, topped with cashews. Recipe card.
+
+Pick 7 - card 06 Thai Basil Fried Rice (07_basil.png)
+A dome of Thai basil fried rice with chicken and green beans, crispy basil on top. Recipe card.
+
+Pick 8 - card 07 Nasi Goreng (08_nasigoreng.png)
+A dome of nasi goreng, Indonesian fried rice with chicken, a fried egg on top. Recipe card.
+
+Pick 9 - card 08 Kimchi Fried Rice (09_kimchi.png)
+A dome of red kimchi fried rice topped with thin strips of toasted seaweed. Recipe card.
+
+Pick 10 - card 09 Japanese Garlic Fried Rice (10_garlic.png)
+A dome of pale garlic fried rice topped with crisp golden garlic chips. Recipe card.
+
+Pick 11 - card 10 Spicy Sichuan Pork (11_sichuan.png)
+A dome of red-brown Sichuan pork fried rice, dried chillies on top. Recipe card.
+
+Pick 12 - card 11 Vegetable & Tofu (12_tofu.png)
+A dome of fried rice with golden tofu cubes, peas and carrot, pea shoots on top. Recipe card.
+
+Pick 13 - closing slide (13_closing.png)
+All 11 fried rice dishes in a grid. Which one will you cook first? Save and share this post.

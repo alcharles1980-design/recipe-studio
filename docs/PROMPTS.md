@@ -73,6 +73,8 @@ Hyper-realistic professional studio food photograph for a luxury cookbook, shall
 
 ### dressings
 
+### friedrice
+
 ### mousse
 
 **cover.jpg** - job `mousse_v1`, image `covers/cover_s23.png` - Albert's pick, 7 Dec 2026 20:22 ET ("Cover s23")

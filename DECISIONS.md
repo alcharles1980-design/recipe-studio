@@ -63,6 +63,12 @@ Review images for each step are in `docs/review/`.
 | D56 | 8 Dec 2026 19:43 | Each recipe **makes 4** burgers (patties about 150 g) | Albert |
 | D57 | 8 Dec 2026 20:20 | Burgers the model would not draw: card 01 **Classic Cheeseburger** (was Smash), card 12 **Surf & Turf** (Thai-spiced beef with prawns, was Thai Prawn), card 14 **Beef & Halloumi** (was Halloumi & Mushroom), each written to match its photo; cover **K7** (black bean) | Albert |
 | D58 | 8 Dec 2026 ~22:00 | Burger card 11 **Mushroom & Swiss** beef (replaces Salmon & Dill: three photo runs drew the salmon raw-looking) | Albert |
+| D59 | 8 Dec 2026 ~22:30 | Fried rice photo look: **a smooth dome turned out from a bowl onto the gold-rim plate** (cream background, house angle), garnish on top | Albert |
+| D60 | 8 Dec 2026 ~22:30 | **11 fried rice dishes**: Egg Fried Rice, Chicken, Special (char siu pork & prawn), Yangzhou, Thai Pineapple, Thai Basil (Khao Pad Krapow), Nasi Goreng, Kimchi, Japanese Garlic (Yakimeshi), Spicy Sichuan Pork, Vegetable & Tofu (13 slides) | Albert |
+| D61 | 8 Dec 2026 ~22:30 | Each recipe **serves 2** (one wok batch) | Albert |
+| D62 | 8 Dec 2026 ~23:10 | The 11 fried rice photos (friedrice_v1 seed 23) **approved**; cards written to match them (sliced chicken on 02 and 06, 2 dried chillies each on 10) | Albert |
+| D63 | 8 Dec 2026 ~23:10 | Nasi goreng: **runny yolk with British Lion eggs**, whites fully set; the card tells readers with other eggs to cook the yolk firm (two runs would not draw a firm yolk) | Albert |
+| D64 | 8 Dec 2026 ~23:10 | Fried rice cover **P23** (special fried rice with char siu and prawns) | Albert |
 
 ## Defaults chosen by Claude, not yet confirmed by Albert
 

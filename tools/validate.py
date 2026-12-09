@@ -43,6 +43,9 @@ RULES = {  # per dish: dishes/<dish>.md explains each range
     'dressings': {'portion_g': (0.6, 1.5), 'sugar_pct': (0, 15)},
     # burgers (D54-D57, dishes/burgers.md): makes 4; the patty list per burger (meat 125-150 g, beans more); toppings excluded
     'burgers': {'portion_g': (100, 200), 'sugar_pct': (0, 10)},   # counted lemons / avocado are not weighed
+    # fried rice (D59-D61, dishes/friedrice.md): serves 2; the base list carries 400 g COOKED, chilled rice (sources
+    # 200-250 g cooked a person for a main); reheated rice must be steaming hot all through (UK FSA; E189)
+    'fried rice': {'portion_g': (200, 450), 'rice_g_per_serving': (180, 250), 'reheat_rice': True},
 }
 # UK / US / cook's synonyms: one card must use one name (round 3)
 SYNONYMS = [('vanilla bean', 'vanilla pod'), ('heavy cream', 'double cream'), ('icing sugar', 'powdered sugar'),
@@ -261,6 +264,12 @@ def check(path):
                          for st in method)
             # omelettes and scrambles: the visible doneness cue for 71 °C / 160 °F (Egg Safety Center; D29)
             cooked = cooked or any(re.search(r'no (visible )?liquid egg', st.lower()) for st in method)
+            # fried eggs (fried rice post): whites and yolks firm (UK FSA advice for people at higher risk)
+            cooked = cooked or any(re.search(r'whites? and yolks? (are )?(firm|solid)', st.lower()) for st in method)
+            # E190 (fried rice post, D63): a runny yolk only with British Lion eggs (UK FSA 2017), the whites fully set,
+            # and a note telling readers with other eggs to cook the yolk firm
+            lion = any('british lion' in n.lower() for n in egg_lines) and any('british lion' in t.lower() and 'firm' in t.lower() for t in notes)
+            cooked = cooked or (lion and any(re.search(r'whites? (are )?(fully )?set', st.lower()) for st in method))
             # hard-boiled eggs (biryani post): a 'hard-boiled' line or a step that boils the eggs for N minutes
             cooked = cooked or all('boiled' in n.lower() for n in egg_lines) or \
                 any(re.search(r'boil the eggs? (for )?\d+ minutes', st.lower()) for st in method)
@@ -302,6 +311,9 @@ def check(path):
             lt = t.lower()
             if re.search(r'\bfrozen\b', lt) and re.search(r'thaw|defrost|work|use', lt) and not re.search(r'cook|simmer|boil|bake|roast|fry', lt):
                 say('FAIL', w, f'frozen produce used uncooked - say to cook it first (E188): {t[:60]!r}')
+        # catalogue E189: fried rice reheats cooked rice - the method must take it to steaming hot all through (UK FSA)
+        if RULES.get(c['dish'].lower(), {}).get('reheat_rice') and not any('steaming hot' in t.lower() for t in method):
+            say('FAIL', w, 'reheated rice: a step must say "until steaming hot all through" (E189)')
         # catalogue E172: a time claim in a tagline (Thai curry r1#10) - times live on the cover badge and in the steps
         if re.search(r'\d+\s*(min|minutes|hours?|h)\b', r.get('tagline', '').lower()):
             say('FAIL', w, f"tagline gives a time: {r.get('tagline')!r} (times go on the cover badge and in the steps)")

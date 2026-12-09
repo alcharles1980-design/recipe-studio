@@ -309,3 +309,14 @@ def test_burger_allergen_rules():   # burger post: buns, cheeses, pesto, burger 
     line = caption.allergen_line(c)
     assert 'gluten (every recipe)' in line and 'eggs (every recipe)' in line and 'milk (every recipe)' in line
     assert 'mustard (Korean)' in line and 'soy (Korean)' in line and 'Pesto contains pine nuts' in line
+
+
+def test_fried_rice_allergen_rules():   # fried rice post: oyster sauce, kecap manis, char siu, kimchi, chilli oil, curry powder
+    c = {'recipes': [{'name': 'S', 'short': 'Special', 'base': [['Oyster sauce', '15 g', '2½ tsp']], 'sauce': [['Char siu pork, diced', '120 g', '4¼ oz']]},
+                     {'name': 'N', 'short': 'Nasi Goreng', 'base': [['Kecap manis', '30 g', '1½ tbsp']], 'sauce': []},
+                     {'name': 'K', 'short': 'Kimchi', 'base': [['Kimchi, chopped', '150 g', '1 cup']], 'sauce': []},
+                     {'name': 'P', 'short': 'Pork', 'base': [['Crispy chilli oil', '30 g', '2½ tbsp'], ['Mild curry powder', '4 g', '2 tsp']], 'sauce': []}]}
+    line = caption.allergen_line(c)
+    assert 'molluscs (Special)' in line and 'char siu often contains sesame' in line
+    assert 'Nasi Goreng' in line.split('soy (')[1] and 'Kimchi often contains fish sauce or shrimp' in line
+    assert 'crispy chilli oils contain peanuts or sesame (Pork)' in line and 'Curry powder can contain mustard or celery (Pork)' in line

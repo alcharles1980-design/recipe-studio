@@ -67,7 +67,7 @@ It is how the skill learns: every review finding becomes a rule here, and where 
 
 Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - biryani: 2 rounds, first PASS in round 2; burgers: 3 rounds, first PASS in round 3; cookies: 3 rounds, first PASS in round 1; dressings: 4 rounds, first PASS in round 3; mousse: 4 rounds, first PASS in round 3; omelette: 2 rounds, first PASS in round 2; pannacotta: 10 rounds, first PASS in round 4; spaghetti: 4 rounds, first PASS in round 2; thaicurry: 4 rounds, first PASS in round 4.
 
-## Coverage: 161 errors; 73 caught by a script or tool (53 auto, 8 auto + look, 2 precheck, 10 tool); 63 only by looking; 25 working rules; 0 for the caption stage still to build.
+## Coverage: 163 errors; 75 caught by a script or tool (55 auto, 8 auto + look, 2 precheck, 10 tool); 63 only by looking; 25 working rules; 0 for the caption stage still to build.
 
 **Most frequent so far:** E56 The tip cannot make the garnish in the photo (46); E61 The garnish reads as something else at 2x (46); E113 Docs out of step with the card (32); E48 A tip contradicts a step (22); E10 Something on top is in no list line (17); E95 Tagline repeats a word or promises a topping not shown (17); E50 The same action in different words (15); E108 A caption tip says more or less than its card (13).
 
@@ -159,6 +159,7 @@ Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - b
 - [ ] **E180 A time with no unit** (look). Every number in a step carries its unit; shorten other words, never the unit.
 - [ ] **E183 A count that cannot be split as the tip says** (look). Add up every counted item (in the dough, on top, beside) against the batch and the photo's serving; write "one of the 2 left-over biscuits beside each serving", never a per-stack count the batch cannot give.
 - [ ] **E186 A texture promised that the recipe cannot give** (look). Only promise an emulsion when the card has an emulsifier (mustard, honey, egg, tahini); otherwise "until well mixed". Introduce each vessel ("a jar", "a bowl") the first time it is used.
+- [ ] **E189 Fried rice that never says the rice gets steaming hot** (auto). Every fried rice card has a step ending "until steaming hot all through", and card 01 plus the caption carry the cool-within-1-hour, use-within-24-hours tip (E171).
 
 ### Quick Tips (Section 4)
 - [ ] **E55 Not exactly 3 tips, too long, or repeated** (auto). Three tips, up to about 80 characters, each unique in the post.
@@ -188,6 +189,7 @@ Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - b
 - [ ] **E145 A cooked sauce drawn as raw chopped food** (look). Describe the cooked state: "a soft, broken-down, simmered tomato sauce"; check at 2x that sauces look cooked (no raw cubes) and that flecks match the listed herbs.
 - [ ] **E159 An edit changes what the keep line did not name** (rule). The keep line names the dish's surface texture and its exact form ("rolled oval with one open end", "soft, smooth cooked-egg surface"); check every edit at 2x for texture and shape against the cover, not only the garnish.
 - [ ] **E182 A sauce colour the paste cannot give** (look). The photo prompt names the sauce colour the card's paste gives (red paste -> orange-red), and the pick is checked for it.
+- [ ] **E190 A photo shows a runny yolk the card says is firm** (auto). A runny yolk on a card only with British Lion eggs named in the line, the whites fully set in the step, and a tip telling readers with any other eggs to cook the yolk firm; otherwise the photo must show a firm yolk.
 
 ### Photos: writing the prompts (Section 5)
 - [ ] **E75 Negations backfire** (rule). Say only what you want; leave out what you don't.
@@ -424,3 +426,5 @@ Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - b
 | E186 | method | A texture promised that the recipe cannot give | Dressings r1 - the Greek vinaigrette was shaken "until thick and glossy" with no mustard or honey to hold the emulsion, and step 1 said "the jar" before any step brought one in. | dressings r1#13, dressings r2#3, dressings r2#4 | MINOR | look | 4_method.md |
 | E187 | layout | A cover time that leaves out a wait | Dressings r1 - the cover said 5-30 min, but the creamy dressings take 5 minutes plus a 30-minute chill. | dressings r1#21, dressings r3#2, burgers r1#21, burgers r1#20, burgers r2#2 | MINOR | look | 6_content_file.md |
 | E188 | tips | Frozen vegetables or berries eaten uncooked | Dressings r2 - a tip thawed frozen edamame for a salad, and another blended thawed frozen raspberries raw; UK and Irish food safety advice is to cook frozen vegetables and frozen berries before eating them uncooked (listeria, hepatitis A, norovirus). | dressings r2#1, dressings r2#2, dressings r3#1, dressings r3#1, burgers r1#3 | BLOCKER | auto: `frozen produce used uncooked` / test `test_e188_frozen_produce_uncooked` | 4_method.md 4.4 |
+| E189 | method | Fried rice that never says the rice gets steaming hot | Fried rice post (prevented before review) - the dish reheats cooked, chilled rice, and UK FSA / FSS advice is to reheat rice only once and until it is steaming hot all the way through. | build | build | auto: `reheated rice: a step must say` / test `test_e189_fried_rice_must_reach_steaming_hot` | 4_method.md 4.4 |
+| E190 | imagery | A photo shows a runny yolk the card says is firm | Fried rice post - the card said whites and yolks firm, but two photo runs drew a glossy runny-looking yolk. Albert chose the runny yolk with British Lion eggs (D63, UK FSA 2017 advice), the whites fully set. | build | build | auto: `raw egg: say` / test `test_e190_runny_yolk_needs_british_lion` | 5_imagery.md 5.5 |

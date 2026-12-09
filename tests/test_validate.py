@@ -55,3 +55,27 @@ def test_e188_frozen_produce_uncooked(tmp_path):   # E188, dressings r2#1-2
     f = tmp_path / 'c.json'; f.write_text(json.dumps(c, ensure_ascii=False))
     out = subprocess.run([sys.executable, 'tools/validate.py', str(f)], capture_output=True, text=True).stdout
     assert 'frozen produce used uncooked' in out
+
+
+def test_e189_fried_rice_must_reach_steaming_hot(tmp_path):   # E189, fried rice post: reheated rice (UK FSA)
+    import copy, json, subprocess, sys
+    c = json.load(open('content/friedrice.json'))
+    c['recipes'][0]['method'][3] = 'Add the light soy sauce and sesame oil; toss 2 minutes.'
+    f = tmp_path / 'c.json'; f.write_text(json.dumps(c, ensure_ascii=False))
+    out = subprocess.run([sys.executable, 'tools/validate.py', str(f)], capture_output=True, text=True).stdout
+    assert 'E189' in out
+
+
+def test_fried_egg_firm_counts_as_cooked():   # E58: 'until the whites and yolks are firm' (nasi goreng)
+    import re
+    assert re.search(r'whites? and yolks? (are )?(firm|solid)', 'fry 4 minutes, until the whites and yolks are firm.')
+
+
+def test_e190_runny_yolk_needs_british_lion(tmp_path):   # E190, fried rice post (D63): runny yolk only with British Lion eggs
+    import json, subprocess, sys
+    c = json.load(open('content/friedrice.json'))
+    r = c['recipes'][6]
+    r['sauce'] = [['Eggs' if x[0].startswith('Eggs') else x[0]] + x[1:] for x in r['sauce']]
+    f = tmp_path / 'c.json'; f.write_text(json.dumps(c, ensure_ascii=False))
+    out = subprocess.run([sys.executable, 'tools/validate.py', str(f)], capture_output=True, text=True).stdout
+    assert 'card 07: raw egg' in out

@@ -170,3 +170,17 @@ def burger_master_prompt(burger, patty, toppings, extra=''):
     """burger: e.g. 'a classic smashed beef burger'; patty: how the patty looks; toppings: what sits on the patty."""
     return (f'{CAMERA_FOOD} A burger: {burger}, {OPEN_BURGER}. {patty} {toppings} {extra} '
             f'{FORMAT}').replace('  ', ' ')
+
+
+# --- Serving form 10: fried rice, a smooth dome turned out from a bowl onto the gold-rim plate (Albert, D59, 8 Dec 2026).
+# Positive wording only (E75). Rice is always shown hot and freshly fried; meat and egg cooked through.
+FRIED_RICE_DOME = ('served as a neat, smooth, round dome of fried rice, pressed into a bowl and turned out, about 13 cm across, '
+                   'in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate '
+                   'all around it; the dome is made of separate glossy wok-fried grains of rice with small pieces of the '
+                   'other ingredients showing all over its surface')
+
+
+def fried_rice_master_prompt(dish, showing, garnish, extra=''):
+    """dish: e.g. 'a classic egg fried rice'; showing: the rice colour and what shows in it; garnish: on top of the dome."""
+    return (f'{CAMERA_FOOD} An Asian rice dish: {dish}, {FRIED_RICE_DOME}. {showing} {PLATING} {garnish} {extra} '
+            f'{FORMAT}').replace('  ', ' ')

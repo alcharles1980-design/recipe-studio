@@ -1,0 +1,25 @@
+{
+ "verdict": "PASS",
+ "content": "content/friedrice.json",
+ "content_sha256": "1a8ee28c5520925b78828beacc05a910b592b91568b2f0ff8d76b5f40613dbad",
+ "caption": "content/friedrice_caption.json",
+ "caption_sha256": "4633accd7ba75d92151021e23b3ceaad59d38f6060c589fad36aa4426f2faa16",
+ "checked_at": "2026-12-09T03:28:48+00:00",
+ "slides": [
+  "01_cover.png",
+  "02_egg.png",
+  "03_chicken.png",
+  "04_special.png",
+  "05_yangzhou.png",
+  "06_pineapple.png",
+  "07_basil.png",
+  "08_nasigoreng.png",
+  "09_kimchi.png",
+  "10_garlic.png",
+  "11_sichuan.png",
+  "12_tofu.png",
+  "13_closing.png"
+ ],
+ "fails": [],
+ "warnings": []
+}

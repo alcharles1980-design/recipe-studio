@@ -1627,3 +1627,27 @@
   test: test_e188_frozen_produce_uncooked
   seen: [dressings r2#1, dressings r2#2, dressings r3#1, dressings r3#1, burgers r1#3]
   ref: 4_method.md 4.4
+- id: E189
+  stage: method
+  title: Fried rice that never says the rice gets steaming hot
+  what: Fried rice post (prevented before review) - the dish reheats cooked, chilled rice, and UK FSA / FSS advice is to
+    reheat rice only once and until it is steaming hot all the way through.
+  prevent: Every fried rice card has a step ending "until steaming hot all through", and card 01 plus the caption carry the
+    cool-within-1-hour, use-within-24-hours tip (E171).
+  check: auto
+  rule: "reheated rice: a step must say"
+  test: test_e189_fried_rice_must_reach_steaming_hot
+  seen: [build]
+  ref: 4_method.md 4.4
+- id: E190
+  stage: imagery
+  title: A photo shows a runny yolk the card says is firm
+  what: Fried rice post - the card said whites and yolks firm, but two photo runs drew a glossy runny-looking yolk.
+    Albert chose the runny yolk with British Lion eggs (D63, UK FSA 2017 advice), the whites fully set.
+  prevent: A runny yolk on a card only with British Lion eggs named in the line, the whites fully set in the step, and a
+    tip telling readers with any other eggs to cook the yolk firm; otherwise the photo must show a firm yolk.
+  check: auto
+  rule: "raw egg: say"
+  test: test_e190_runny_yolk_needs_british_lion
+  seen: [build]
+  ref: 5_imagery.md 5.5

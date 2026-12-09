@@ -1,0 +1,793 @@
+{
+  "dish": "Fried Rice",
+  "series": "11 Fried Rice Dishes",
+  "serves": "Serves 2",
+  "photos": "assets/friedrice",
+  "cover": {
+    "photo": "cover.jpg",
+    "number": "11",
+    "title": "Fried Rice Dishes",
+    "script": "Made Easy",
+    "subtitle": "Egg fried rice to nasi goreng, in one wok.",
+    "label": "Recipe Cards",
+    "meta": [
+      {
+        "icon": "hat",
+        "main": "Easy",
+        "sub": "One wok"
+      },
+      {
+        "icon": "clock",
+        "main": "15–25 min",
+        "sub": "With cooked rice"
+      },
+      {
+        "icon": "cards",
+        "main": "11 Recipes",
+        "sub": "Full recipe cards"
+      }
+    ],
+    "swipe": "Swipe for the full recipe cards"
+  },
+  "recipes": [
+    {
+      "n": "01",
+      "photo": "01_egg.jpg",
+      "title": [
+        "Egg",
+        "Fried Rice"
+      ],
+      "short": "Egg Fried Rice",
+      "tagline": "The takeaway classic with soft egg and sweet peas.",
+      "base": [
+        [
+          "Cooked jasmine rice, cold",
+          "400 g",
+          "2½ cups"
+        ],
+        [
+          "Eggs, beaten",
+          "3",
+          "3"
+        ],
+        [
+          "Vegetable oil",
+          "28 g",
+          "2 tbsp"
+        ],
+        [
+          "Light soy sauce",
+          "20 g",
+          "1 tbsp + ¾ tsp"
+        ],
+        [
+          "Toasted sesame oil",
+          "5 g",
+          "1 tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Frozen peas",
+          "60 g",
+          "¼ cup + 3 tbsp"
+        ],
+        [
+          "Spring onions, sliced",
+          "2",
+          "2"
+        ]
+      ],
+      "sauce_label": "Add-ins & garnish",
+      "method": [
+        "Heat the vegetable oil in a wok over a high heat until it shimmers.",
+        "Pour in the eggs; stir 1 minute, until no liquid egg is left; push them to one side.",
+        "Add the cold rice and frozen peas; stir-fry 4 minutes, pressing out any clumps.",
+        "Add the light soy sauce and sesame oil; toss 2 minutes until steaming hot all through.",
+        "Pack half into a bowl, turn out onto one of 2 plates; repeat; top with the spring onions (scallions)."
+      ],
+      "notes": [
+        "Cook the rice a day ahead: cool it within 1 hour, chill, use within 24 hours.",
+        "Break up the cold rice with your fingers before it goes in the wok.",
+        "Keep the heat high and the wok moving so the rice fries, not steams."
+      ]
+    },
+    {
+      "n": "02",
+      "photo": "02_chicken.jpg",
+      "title": [
+        "Chicken",
+        "Fried Rice"
+      ],
+      "short": "Chicken",
+      "tagline": "Tender chicken, sweet carrot and a nutty sesame finish.",
+      "base": [
+        [
+          "Cooked jasmine rice, cold",
+          "400 g",
+          "2½ cups"
+        ],
+        [
+          "Eggs, beaten",
+          "2",
+          "2"
+        ],
+        [
+          "Vegetable oil",
+          "28 g",
+          "2 tbsp"
+        ],
+        [
+          "Light soy sauce",
+          "30 g",
+          "2 tbsp"
+        ],
+        [
+          "Garlic cloves, crushed",
+          "2",
+          "2"
+        ]
+      ],
+      "sauce": [
+        [
+          "Chicken breast, sliced",
+          "250 g",
+          "8¾ oz"
+        ],
+        [
+          "Frozen peas",
+          "60 g",
+          "¼ cup + 3 tbsp"
+        ],
+        [
+          "Carrot, finely diced",
+          "1",
+          "1"
+        ],
+        [
+          "Sesame seeds, toasted",
+          "to finish",
+          "to finish"
+        ]
+      ],
+      "sauce_label": "Add-ins & garnish",
+      "method": [
+        "Stir-fry the chicken in half the vegetable oil on high 5 minutes, until no pink is left; lift out.",
+        "Add the rest of the oil, the carrot and garlic; stir-fry 2 minutes.",
+        "Scramble the eggs 1 minute, until no liquid egg is left; push them to one side.",
+        "Add the cold rice, peas, chicken and light soy sauce; stir-fry 5 minutes until steaming hot all through.",
+        "Pack half into a bowl, turn out onto one of 2 plates; repeat; top with the sesame seeds."
+      ],
+      "notes": [
+        "Slice the chicken thinly across the grain so it cooks quickly and evenly.",
+        "Ready-cooked rice pouches work too: break the rice up before frying.",
+        "Toast the sesame seeds in a dry pan 1 minute, until golden."
+      ]
+    },
+    {
+      "n": "03",
+      "photo": "03_special.jpg",
+      "title": [
+        "Special",
+        "Fried Rice"
+      ],
+      "short": "Special",
+      "tagline": "Char siu pork and juicy prawns, takeaway style.",
+      "base": [
+        [
+          "Cooked jasmine rice, cold",
+          "400 g",
+          "2½ cups"
+        ],
+        [
+          "Eggs, beaten",
+          "2",
+          "2"
+        ],
+        [
+          "Vegetable oil",
+          "28 g",
+          "2 tbsp"
+        ],
+        [
+          "Light soy sauce",
+          "30 g",
+          "2 tbsp"
+        ],
+        [
+          "Oyster sauce",
+          "15 g",
+          "2½ tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Char siu pork, diced",
+          "120 g",
+          "4¼ oz"
+        ],
+        [
+          "Raw king prawns, peeled",
+          "150 g",
+          "5¼ oz"
+        ],
+        [
+          "Frozen peas",
+          "60 g",
+          "¼ cup + 3 tbsp"
+        ],
+        [
+          "Ready-to-eat beansprouts",
+          "80 g",
+          "¾ cup"
+        ]
+      ],
+      "sauce_label": "Add-ins & garnish",
+      "method": [
+        "Fry the prawns in half the vegetable oil on high 3 minutes, until pink and opaque; lift out.",
+        "Add the rest of the oil. Scramble the eggs 1 minute, until no liquid egg is left; push them to one side.",
+        "Add the cold rice, peas and char siu; stir-fry 4 minutes, pressing out any clumps.",
+        "Add the beansprouts, sauces and all but 6 prawns; toss 2 minutes until steaming hot all through.",
+        "Pack half into a bowl, turn out onto one of 2 plates; repeat; top with 3 of the prawns."
+      ],
+      "notes": [
+        "Char siu is Chinese barbecue pork: find it at a Chinese supermarket or deli.",
+        "Peel the prawns but leave the tails on: they look neat on top.",
+        "Pat the prawns dry first so they sear instead of stewing."
+      ]
+    },
+    {
+      "n": "04",
+      "photo": "04_yangzhou.jpg",
+      "title": [
+        "Yangzhou",
+        "Fried Rice"
+      ],
+      "short": "Yangzhou",
+      "tagline": "Lightly seasoned, with ham, egg and bright sweetcorn.",
+      "base": [
+        [
+          "Cooked jasmine rice, cold",
+          "400 g",
+          "2½ cups"
+        ],
+        [
+          "Eggs, beaten",
+          "3",
+          "3"
+        ],
+        [
+          "Vegetable oil",
+          "28 g",
+          "2 tbsp"
+        ],
+        [
+          "Fine sea salt",
+          "3 g",
+          "½ tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Cooked ham, diced",
+          "120 g",
+          "⅔ cup + 3 tbsp"
+        ],
+        [
+          "Frozen peas",
+          "60 g",
+          "¼ cup + 3 tbsp"
+        ],
+        [
+          "Frozen sweetcorn",
+          "60 g",
+          "¼ cup + 3 tbsp"
+        ],
+        [
+          "Chives, snipped",
+          "to finish",
+          "to finish"
+        ]
+      ],
+      "sauce_label": "Add-ins & garnish",
+      "method": [
+        "Beat half the salt into the eggs. Heat the vegetable oil in a wok over a high heat.",
+        "Scramble the eggs 1 minute, until no liquid egg is left; lift out.",
+        "Stir-fry the ham, frozen peas and sweetcorn 2 minutes, then add the cold rice and fry 3 minutes.",
+        "Return the eggs; add the rest of the salt; toss 2 minutes until steaming hot all through.",
+        "Pack half into a bowl, turn out onto one of 2 plates; repeat; top with the chives."
+      ],
+      "notes": [
+        "Yangzhou rice has no soy sauce, so its colours stay bright.",
+        "Cook the peas and sweetcorn straight from frozen.",
+        "Diced cooked chicken works instead of the ham."
+      ]
+    },
+    {
+      "n": "05",
+      "photo": "05_pineapple.jpg",
+      "title": [
+        "Thai Pineapple",
+        "Fried Rice"
+      ],
+      "short": "Thai Pineapple",
+      "tagline": "Sweet pineapple, warm curry spice and crunchy cashews.",
+      "base": [
+        [
+          "Cooked jasmine rice, cold",
+          "400 g",
+          "2½ cups"
+        ],
+        [
+          "Vegetable oil",
+          "28 g",
+          "2 tbsp"
+        ],
+        [
+          "Mild curry powder",
+          "4 g",
+          "2 tsp"
+        ],
+        [
+          "Fish sauce",
+          "15 g",
+          "2½ tsp"
+        ],
+        [
+          "Light soy sauce",
+          "15 g",
+          "2¾ tsp"
+        ],
+        [
+          "Garlic cloves, crushed",
+          "2",
+          "2"
+        ]
+      ],
+      "sauce": [
+        [
+          "Pineapple chunks, drained",
+          "150 g",
+          "¾ cup + 3 tbsp"
+        ],
+        [
+          "Red pepper, diced",
+          "1",
+          "1"
+        ],
+        [
+          "Cashew nuts, toasted",
+          "40 g",
+          "¼ cup + 2 tsp"
+        ],
+        [
+          "Coriander sprigs",
+          "to finish",
+          "to finish"
+        ]
+      ],
+      "sauce_label": "Add-ins & garnish",
+      "method": [
+        "Stir-fry the red pepper and garlic in the vegetable oil over a high heat 2 minutes.",
+        "Add the curry powder; stir 30 seconds until fragrant.",
+        "Add the cold rice; stir-fry 4 minutes, pressing out any clumps, until evenly yellow.",
+        "Add the pineapple, fish sauce and light soy sauce; toss 2 minutes until steaming hot all through.",
+        "Pack half into a bowl, turn out onto one of 2 plates; repeat; top with the cashews and coriander."
+      ],
+      "notes": [
+        "Pat the pineapple dry so it browns instead of making the rice wet.",
+        "Toast the cashews in a dry pan 3 minutes, shaking, until golden.",
+        "Tinned or fresh pineapple both work; cut fresh into 1.5 cm (½ in) chunks."
+      ]
+    },
+    {
+      "n": "06",
+      "photo": "06_basil.jpg",
+      "title": [
+        "Thai Basil",
+        "Fried Rice"
+      ],
+      "short": "Thai Basil",
+      "tagline": "Garlicky chicken with fresh chilli and crispy basil.",
+      "base": [
+        [
+          "Cooked jasmine rice, cold",
+          "400 g",
+          "2½ cups"
+        ],
+        [
+          "Vegetable oil",
+          "28 g",
+          "2 tbsp"
+        ],
+        [
+          "Chicken thigh, sliced",
+          "250 g",
+          "8¾ oz"
+        ],
+        [
+          "Garlic cloves, crushed",
+          "3",
+          "3"
+        ],
+        [
+          "Oyster sauce",
+          "15 g",
+          "2½ tsp"
+        ],
+        [
+          "Fish sauce",
+          "10 g",
+          "1¾ tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Green beans, sliced",
+          "80 g",
+          "¾ cup"
+        ],
+        [
+          "Red chillies, sliced",
+          "2",
+          "2"
+        ],
+        [
+          "Thai basil leaves",
+          "10 g",
+          "¼ cup + 3 tbsp"
+        ]
+      ],
+      "sauce_label": "Add-ins & garnish",
+      "method": [
+        "Fry the basil leaves in the vegetable oil 20 seconds until crisp; lift out onto kitchen paper.",
+        "Stir-fry the chicken and garlic over a high heat 5 minutes, until no pink is left.",
+        "Add the green beans and half the chillies; stir-fry 2 minutes.",
+        "Add the cold rice, oyster sauce and fish sauce; stir-fry 5 minutes until steaming hot all through.",
+        "Pack half into a bowl, turn out onto one of 2 plates; repeat; top with the basil and other chillies."
+      ],
+      "notes": [
+        "Holy basil is the classic; Thai basil or Italian basil works too.",
+        "Dry the basil leaves well before frying, or the oil will spit.",
+        "Scrape out the chilli seeds for a milder heat."
+      ]
+    },
+    {
+      "n": "07",
+      "photo": "07_nasigoreng.jpg",
+      "title": [
+        "Nasi",
+        "Goreng"
+      ],
+      "short": "Nasi Goreng",
+      "tagline": "Sweet, sticky and spicy, crowned with a fried egg.",
+      "base": [
+        [
+          "Cooked jasmine rice, cold",
+          "400 g",
+          "2½ cups"
+        ],
+        [
+          "Vegetable oil",
+          "42 g",
+          "3 tbsp"
+        ],
+        [
+          "Shallots, finely chopped",
+          "2",
+          "2"
+        ],
+        [
+          "Garlic cloves, crushed",
+          "2",
+          "2"
+        ],
+        [
+          "Kecap manis",
+          "30 g",
+          "1½ tbsp"
+        ],
+        [
+          "Sambal oelek",
+          "10 g",
+          "2 tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Chicken thigh, diced",
+          "200 g",
+          "7 oz"
+        ],
+        [
+          "Eggs, British Lion",
+          "2",
+          "2"
+        ],
+        [
+          "Crispy fried shallots",
+          "to finish",
+          "to finish"
+        ]
+      ],
+      "sauce_label": "Add-ins & garnish",
+      "method": [
+        "Stir-fry the chicken in half the vegetable oil over a high heat 6 minutes, until no pink is left.",
+        "Add the shallots, garlic and sambal oelek; stir-fry 2 minutes until soft.",
+        "Add the cold rice and kecap manis; stir-fry 5 minutes until steaming hot all through.",
+        "Fry the eggs in the rest of the oil 3 minutes, until the whites are fully set.",
+        "Pack half into a bowl, turn out onto one of 2 plates; repeat; top with an egg and the shallots."
+      ],
+      "notes": [
+        "Kecap manis is a thick, sweet soy sauce; find it beside the soy sauce.",
+        "Sambal oelek is a hot chilli paste: use less if you like it mild.",
+        "For a runny yolk use British Lion eggs; with any other eggs, cook it firm."
+      ]
+    },
+    {
+      "n": "08",
+      "photo": "08_kimchi.jpg",
+      "title": [
+        "Kimchi",
+        "Fried Rice"
+      ],
+      "short": "Kimchi",
+      "tagline": "Tangy, spicy kimchi with toasted seaweed.",
+      "base": [
+        [
+          "Cooked jasmine rice, cold",
+          "400 g",
+          "2½ cups"
+        ],
+        [
+          "Vegetable oil",
+          "28 g",
+          "2 tbsp"
+        ],
+        [
+          "Kimchi, chopped",
+          "150 g",
+          "1 cup"
+        ],
+        [
+          "Kimchi juice",
+          "30 g",
+          "2 tbsp"
+        ],
+        [
+          "Gochujang",
+          "15 g",
+          "2½ tsp"
+        ],
+        [
+          "Toasted sesame oil",
+          "5 g",
+          "1 tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Roasted seaweed sheets",
+          "2",
+          "2"
+        ]
+      ],
+      "sauce_label": "Add-ins & garnish",
+      "method": [
+        "Stir-fry the kimchi in the vegetable oil over a medium-high heat 3 minutes, until soft.",
+        "Stir in the gochujang and kimchi juice; cook 1 minute.",
+        "Add the cold rice; stir-fry 4 minutes, pressing out any clumps, until evenly red.",
+        "Add the sesame oil; toss 2 minutes until steaming hot all through.",
+        "Pack half into a bowl, turn out onto one of 2 plates; repeat; top with the seaweed strips."
+      ],
+      "notes": [
+        "Older, sourer kimchi gives the best flavour.",
+        "Snip the seaweed into thin strips with scissors just before serving.",
+        "Many kimchis contain fish sauce or shrimp: check the label if that matters."
+      ]
+    },
+    {
+      "n": "09",
+      "photo": "09_garlic.jpg",
+      "title": [
+        "Japanese Garlic",
+        "Fried Rice"
+      ],
+      "short": "Garlic",
+      "tagline": "Buttery rice with golden, crunchy garlic chips.",
+      "base": [
+        [
+          "Cooked jasmine rice, cold",
+          "400 g",
+          "2½ cups"
+        ],
+        [
+          "Vegetable oil",
+          "28 g",
+          "2 tbsp"
+        ],
+        [
+          "Garlic cloves, sliced",
+          "6",
+          "6"
+        ]
+      ],
+      "sauce": [
+        [
+          "Butter",
+          "20 g",
+          "1½ tbsp"
+        ],
+        [
+          "Light soy sauce",
+          "15 g",
+          "2¾ tsp"
+        ]
+      ],
+      "sauce_label": "Add-ins & garnish",
+      "method": [
+        "Fry the garlic in the vegetable oil over a low heat 4 minutes, stirring, until pale gold.",
+        "Lift out half the garlic onto kitchen paper for the top; it crisps as it cools.",
+        "Turn the heat to high; add the butter and the cold rice; stir-fry 4 minutes, pressing out any clumps.",
+        "Add the light soy sauce; toss 2 minutes until steaming hot all through.",
+        "Pack half into a bowl, turn out onto one of 2 plates; repeat; top with the garlic chips."
+      ],
+      "notes": [
+        "Take the garlic off as soon as it turns pale gold: dark garlic tastes bitter.",
+        "Slice the garlic evenly so every chip crisps at the same time.",
+        "Japanese short-grain rice works well here too."
+      ]
+    },
+    {
+      "n": "10",
+      "photo": "10_sichuan.jpg",
+      "title": [
+        "Spicy Sichuan",
+        "Pork"
+      ],
+      "short": "Sichuan Pork",
+      "tagline": "Chilli oil, browned pork and tingly Sichuan pepper.",
+      "base": [
+        [
+          "Cooked jasmine rice, cold",
+          "400 g",
+          "2½ cups"
+        ],
+        [
+          "Vegetable oil",
+          "28 g",
+          "2 tbsp"
+        ],
+        [
+          "Pork mince",
+          "200 g",
+          "7 oz"
+        ],
+        [
+          "Crispy chilli oil",
+          "30 g",
+          "2½ tbsp"
+        ],
+        [
+          "Light soy sauce",
+          "20 g",
+          "1 tbsp + ¾ tsp"
+        ],
+        [
+          "Sichuan peppercorns",
+          "2 g",
+          "1 tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Spring onions, sliced",
+          "3",
+          "3"
+        ],
+        [
+          "Dried red chillies",
+          "4",
+          "4"
+        ]
+      ],
+      "sauce_label": "Add-ins & garnish",
+      "method": [
+        "Toast the Sichuan peppercorns in a dry wok 1 minute; crush them, keeping a pinch for the top.",
+        "Fry the pork in the vegetable oil over a high heat 6 minutes, until browned with no pink left.",
+        "Add the cold rice, chilli oil and crushed peppercorns; stir-fry 4 minutes, pressing out any clumps.",
+        "Add the light soy sauce and spring onions; toss 2 minutes until steaming hot all through.",
+        "Pack half into a bowl, turn out onto one of 2 plates; repeat; top with the chillies and peppercorns."
+      ],
+      "notes": [
+        "Put 2 dried chillies on each; they are for show, so move them aside to eat.",
+        "Sichuan peppercorns make your lips tingle; that is part of the fun.",
+        "Use crispy chilli oil with its crunchy bits, not plain chilli oil."
+      ]
+    },
+    {
+      "n": "11",
+      "photo": "11_tofu.jpg",
+      "title": [
+        "Vegetable",
+        "& Tofu"
+      ],
+      "short": "Veg & Tofu",
+      "tagline": "Crisp golden tofu with peas, carrot and red pepper.",
+      "base": [
+        [
+          "Cooked jasmine rice, cold",
+          "400 g",
+          "2½ cups"
+        ],
+        [
+          "Vegetable oil",
+          "42 g",
+          "3 tbsp"
+        ],
+        [
+          "Red pepper, diced",
+          "1",
+          "1"
+        ],
+        [
+          "Garlic cloves, crushed",
+          "2",
+          "2"
+        ],
+        [
+          "Light soy sauce",
+          "30 g",
+          "2 tbsp"
+        ],
+        [
+          "Toasted sesame oil",
+          "5 g",
+          "1 tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Firm tofu, cubed",
+          "200 g",
+          "7 oz"
+        ],
+        [
+          "Cornflour",
+          "10 g",
+          "1½ tbsp"
+        ],
+        [
+          "Frozen peas and carrots",
+          "100 g",
+          "¾ cup"
+        ],
+        [
+          "Pea shoots",
+          "to finish",
+          "to finish"
+        ]
+      ],
+      "sauce_label": "Add-ins & garnish",
+      "method": [
+        "Toss the tofu in the cornflour; fry in half the vegetable oil 8 minutes, turning, until golden; lift out.",
+        "Add the rest of the oil, the red pepper and garlic; stir-fry 2 minutes.",
+        "Add the cold rice and frozen peas and carrots; stir-fry 4 minutes, pressing out any clumps.",
+        "Return the tofu; add the light soy sauce and sesame oil; toss 2 minutes until steaming hot all through.",
+        "Pack half into a bowl, turn out onto one of 2 plates; repeat; top with the pea shoots."
+      ],
+      "notes": [
+        "Press the tofu between kitchen paper for 10 minutes so it crisps up.",
+        "Fry the tofu in one layer and leave it alone so it browns.",
+        "Use tamari instead of the soy sauce for a gluten-free version."
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Which one will you cook first?",
+    "save": "Save this post for later",
+    "follow": "for more easy recipes, made simple.",
+    "share": "Share it with your fakeaway buddy."
+  },
+  "accepted_warnings": []
+}

@@ -72,7 +72,7 @@ Albert works from an Android phone, often by voice. Keep messages short, show co
 9. **Thai curry cover: ANSWERED 17:42 "S7 is fine" (D43).** Still open: **card 08 whole shell-on prawns** (two photo runs drew head-on prawns, so the card lists 600 g whole with a 340 g peeled option). Asked 8 Dec 2026.
 
 ## 3. Next steps, in order
-- **Queued (Albert 19:59 ET, 8 Dec): 11 fried rice dishes, after the burger post.**
+- **In progress (Albert 19:59 ET, 8 Dec): 11 fried rice dishes (D59-D61), photo job friedrice_v1.**
 - **Biryani backlog** (r2 minors; a change needs a confirmation round): card 05 bay leaves - cook 2, lay the rest on the rice (E166) and "each topped with 2 bay leaves"; card 06 "the fried onions"; card 07 tagline peas; card 09 tip 1 "then combine"; card 08 frozen veg spit; card 01 saffron tip how/when (E167); card 04 prawns "tail on"; kofta charred look (accept); en dashes in cards 07/08 tips (E168); alt text Pick 2 drop "saffron", Pick 6 "pieces"; brief opening paragraph and SOURCES.md chilli line.
 - **Omelette backlog** (r2 minors; any change to the post needs a confirmation round): card 07 tip 3 "a small basil sprig" (photo shows 4 leaves) and basil count; card 11 step 1 "spring onion whites" (+ time); card 09 line "Chorizo, sliced"; caption tip 3 "spring onion" not "onion"; brief row 06 dill, filling floor and cheese range; a general rennet note (mozzarella, goat's cheese, some cheddars); card 08 photo not turmeric-gold; card 10 step 5 names the 2 tips; card 10 line "Goat's cheese (pasteurised)".
 
