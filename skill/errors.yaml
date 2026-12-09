@@ -726,7 +726,7 @@
   rule: tagline repeats the word
   seen: [pannacotta r4#10, mousse r1#5, mousse r1#6, spaghetti r1#18, omelette r1#7, omelette r1#22, biryani r1#3,
     biryani r1#16, biryani r1#20, biryani r1#26, biryani r2#4, thaicurry r1#5, thaicurry r3#4, cookies r1#8,
-    dressings r3#3]
+    dressings r3#3, dressings r4#2]
   ref: 6_content_file.md
 - id: E96
   stage: copy
@@ -1484,7 +1484,7 @@
   what: Thai curry r1 - the red beef card had two tips ending "so it stays tender" and no finish tip.
   prevent: The three tips cover success, ingredient and finish (rule 4.4); no two give the same reason.
   check: review
-  seen: [thaicurry r1#21, thaicurry r2#8, thaicurry r2#9, thaicurry r3#5, dressings r3#3]
+  seen: [thaicurry r1#21, thaicurry r2#8, thaicurry r2#9, thaicurry r3#5, dressings r3#3, dressings r4#1]
   ref: 4_method.md 4.4
 - id: E175
   stage: tips
@@ -1548,7 +1548,7 @@
   what: Thai curry r2 - "crunchy vegetables" on a card whose step simmers the broccoli until tender.
   prevent: Read the tagline against the steps; texture words describe what the method actually gives.
   check: review
-  seen: [thaicurry r2#11, cookies r1#7]
+  seen: [thaicurry r2#11, cookies r1#7, dressings r4#2]
   ref: 6_content_file.md
 - id: E182
   stage: imagery

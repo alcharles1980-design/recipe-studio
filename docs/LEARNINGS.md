@@ -137,3 +137,12 @@ been used on a post.
   regression on every earlier content file (0 changes).
 - Tools find slides/<dish> from the dish name, the renderer from the file name: keep them the same ('Cookies').
 - 13-15 cards close on a 5 x 3 grid (render.py); 12 or fewer are unchanged.
+
+## Salad dressing post (8 Dec 2026)
+- One Z-Image job drew 15 salads + jugs x 3 seeds + 4 covers (dressings_v1, under $0.83), all right first time on seed
+  23; a colourful cover was a second small job (dressings_covers, 8 images).
+- A dressing post lists its photo's salad as "To serve" (quantity 'to serve'; validate, us_measures and render accept it).
+- Food safety to check on every savoury post: frozen vegetables and berries eaten uncooked (E188, now a validate FAIL),
+  storage times for raw garlic / shallot / ginger in oil, shop-bought mayonnaise for no raw egg, tinned vs frozen corn.
+- Caption label notes now cover sulphites (wine vinegars, balsamic, mustard, gherkins, dried fruit), miso barley,
+  mayonnaise mustard, honey for under-1s, and rennet in feta, blue and goat's cheese.
