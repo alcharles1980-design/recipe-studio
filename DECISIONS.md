@@ -57,6 +57,7 @@ Review images for each step are in `docs/review/`.
 | D50 | 8 Dec 2026 18:44 | Each recipe **makes about 250 ml** (dresses about 4 big salads); storage time on each card | Albert |
 | D51 | 8 Dec 2026 18:44 | **Caesar on a shop-bought mayonnaise base** (no raw egg) | Albert |
 | D52 | 8 Dec 2026 18:59 | Dressing photos (dressings_v1 seed 23) **approved**; cover: **a more colourful dressing** than the French vinaigrette (Greek and raspberry covers drawn to choose from) | Albert |
+| D53 | 8 Dec 2026 19:13 | Salad dressings cover **R23** (raspberry vinaigrette on spinach, raspberries and goat's cheese) | Albert |
 
 ## Defaults chosen by Claude, not yet confirmed by Albert
 
