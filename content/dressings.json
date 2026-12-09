@@ -1,0 +1,1076 @@
+{
+  "dish": "Dressings",
+  "series": "15 Salad Dressings",
+  "serves": "Makes 250 ml",
+  "photos": "assets/dressings",
+  "cover": {
+    "photo": "cover.jpg",
+    "number": "15",
+    "title": "Salad Dressings",
+    "script": "Made Easy",
+    "subtitle": "Vinaigrettes, creamy classics and more.",
+    "label": "Recipe Cards",
+    "meta": [
+      {
+        "icon": "hat",
+        "main": "Easy",
+        "sub": "Shake or whisk"
+      },
+      {
+        "icon": "clock",
+        "main": "5–30 min",
+        "sub": "Creamy ones chill"
+      },
+      {
+        "icon": "cards",
+        "main": "15 Recipes",
+        "sub": "Full recipe cards"
+      }
+    ],
+    "swipe": "Swipe for the full recipe cards"
+  },
+  "recipes": [
+    {
+      "n": "01",
+      "photo": "01_french.jpg",
+      "title": [
+        "Classic French",
+        "Vinaigrette"
+      ],
+      "short": "French Vinaigrette",
+      "tagline": "Sharp, silky and mustardy: the one to know by heart.",
+      "base": [
+        [
+          "Light olive oil",
+          "165 g",
+          "¾ cup"
+        ],
+        [
+          "White wine vinegar",
+          "60 g",
+          "¼ cup"
+        ],
+        [
+          "Dijon mustard",
+          "15 g",
+          "1 tbsp"
+        ],
+        [
+          "Shallot, finely chopped",
+          "1",
+          "1"
+        ],
+        [
+          "Fine sea salt",
+          "3 g",
+          "½ tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Soft lettuce leaves",
+          "to serve",
+          "to serve"
+        ],
+        [
+          "Fresh chives",
+          "to serve",
+          "to serve"
+        ]
+      ],
+      "sauce_label": "To serve",
+      "method": [
+        "Peel and very finely chop the shallot.",
+        "Put the vinegar, mustard, shallot and salt in a jar; close the lid and shake until the salt dissolves.",
+        "Add the olive oil, close the lid tightly and shake hard 30 seconds, until thick and glossy.",
+        "Taste it on a lettuce leaf; add a pinch more salt if it tastes flat.",
+        "Drizzle over the salad just before serving; keep the rest in the fridge up to 1 week."
+      ],
+      "notes": [
+        "Three parts oil to one part vinegar is the classic balance.",
+        "Light olive oil keeps it mellow; extra virgin can taste bitter when shaken hard.",
+        "Snip a few chives over the lettuce to serve."
+      ]
+    },
+    {
+      "n": "02",
+      "photo": "02_balsamic.jpg",
+      "title": [
+        "Balsamic",
+        "Vinaigrette"
+      ],
+      "short": "Balsamic",
+      "tagline": "Dark, sweet and tangy, made for peppery leaves.",
+      "base": [
+        [
+          "Extra virgin olive oil",
+          "165 g",
+          "¾ cup"
+        ],
+        [
+          "Balsamic vinegar",
+          "70 g",
+          "¼ cup + 1 tsp"
+        ],
+        [
+          "Runny honey",
+          "14 g",
+          "2 tsp"
+        ],
+        [
+          "Dijon mustard",
+          "10 g",
+          "2 tsp"
+        ],
+        [
+          "Fine sea salt",
+          "3 g",
+          "½ tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Rocket leaves",
+          "to serve",
+          "to serve"
+        ],
+        [
+          "Cherry tomatoes, halved",
+          "to serve",
+          "to serve"
+        ]
+      ],
+      "sauce_label": "To serve",
+      "method": [
+        "Put the vinegar, honey, mustard and salt in a jar; close the lid and shake until the honey dissolves.",
+        "Add the olive oil, close the lid tightly and shake hard 30 seconds, until thick and glossy.",
+        "Rest 5 minutes, then taste; add a little more honey if it is too sharp.",
+        "Pile the rocket (arugula) and halved cherry tomatoes on a plate.",
+        "Drizzle over the salad just before serving; keep the rest in the fridge up to 2 weeks."
+      ],
+      "notes": [
+        "Shake again before each use: it separates as it stands.",
+        "A thick aged balsamic needs less honey; start with half.",
+        "Dress the rocket at the last minute so it stays crisp."
+      ]
+    },
+    {
+      "n": "03",
+      "photo": "03_honeymustard.jpg",
+      "title": [
+        "Honey",
+        "Mustard"
+      ],
+      "short": "Honey Mustard",
+      "tagline": "Sweet, creamy and mustardy, with a little crunch.",
+      "base": [
+        [
+          "Light olive oil",
+          "135 g",
+          "½ cup + 2 tbsp"
+        ],
+        [
+          "Cider vinegar",
+          "45 g",
+          "3 tbsp"
+        ],
+        [
+          "Dijon mustard",
+          "30 g",
+          "2 tbsp"
+        ],
+        [
+          "Wholegrain mustard",
+          "15 g",
+          "1 tbsp"
+        ],
+        [
+          "Runny honey",
+          "40 g",
+          "2 tbsp"
+        ],
+        [
+          "Fine sea salt",
+          "3 g",
+          "½ tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Little gem lettuce",
+          "to serve",
+          "to serve"
+        ],
+        [
+          "Green apple",
+          "to serve",
+          "to serve"
+        ]
+      ],
+      "sauce_label": "To serve",
+      "method": [
+        "Put the vinegar, both mustards, honey and salt in a jar; close the lid and shake until the honey dissolves.",
+        "Add the olive oil, close the lid tightly and shake hard 30 seconds, until thick and glossy.",
+        "Taste; add a little more honey for sweeter, or more vinegar for sharper.",
+        "Thinly slice the apple just before serving; tuck it among the little gem leaves.",
+        "Drizzle over the salad just before serving; keep the rest in the fridge up to 2 weeks."
+      ],
+      "notes": [
+        "The mustard holds the oil and vinegar together, so it stays creamy.",
+        "Warm the honey jar in hot water if it is too thick to pour.",
+        "Slice the apple last so it stays pale and crisp."
+      ]
+    },
+    {
+      "n": "04",
+      "photo": "04_caesar.jpg",
+      "title": [
+        "Caesar",
+        "Dressing"
+      ],
+      "short": "Caesar",
+      "tagline": "Rich, garlicky and salty with parmesan and anchovy.",
+      "base": [
+        [
+          "Mayonnaise",
+          "150 g",
+          "⅔ cup"
+        ],
+        [
+          "Parmesan, finely grated",
+          "40 g",
+          "⅓ cup + 1 tbsp"
+        ],
+        [
+          "Lemon juice",
+          "30 g",
+          "2 tbsp"
+        ],
+        [
+          "Anchovy fillets, chopped",
+          "4",
+          "4"
+        ],
+        [
+          "Garlic clove, crushed",
+          "1",
+          "1"
+        ],
+        [
+          "Worcestershire sauce",
+          "6 g",
+          "1 tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Romaine lettuce",
+          "to serve",
+          "to serve"
+        ],
+        [
+          "Croutons",
+          "to serve",
+          "to serve"
+        ],
+        [
+          "Shaved parmesan",
+          "to serve",
+          "to serve"
+        ]
+      ],
+      "sauce_label": "To serve",
+      "method": [
+        "Mash the anchovy fillets and garlic to a paste in a bowl with the back of a spoon.",
+        "Stir in the mayonnaise, grated parmesan, lemon juice and Worcestershire sauce.",
+        "Loosen with 1–2 tbsp water until it just falls from the spoon.",
+        "Toss the romaine with a little dressing; top with croutons and shaved parmesan.",
+        "Keep the rest in the fridge up to 3 days."
+      ],
+      "notes": [
+        "Made with mayonnaise, so there is no raw egg to worry about.",
+        "Anchovies melt into the dressing: it tastes savoury, not fishy.",
+        "Shave the parmesan with a vegetable peeler for wide curls."
+      ]
+    },
+    {
+      "n": "05",
+      "photo": "05_ranch.jpg",
+      "title": [
+        "Ranch",
+        "Dressing"
+      ],
+      "short": "Ranch",
+      "tagline": "Cool, creamy and herby: the American favourite.",
+      "base": [
+        [
+          "Mayonnaise",
+          "100 g",
+          "⅓ cup + 2 tbsp"
+        ],
+        [
+          "Soured cream",
+          "120 g",
+          "½ cup"
+        ],
+        [
+          "Buttermilk",
+          "60 g",
+          "¼ cup"
+        ],
+        [
+          "Chives and dill, chopped",
+          "10 g",
+          "3 tbsp + 1 tsp"
+        ],
+        [
+          "Garlic clove, crushed",
+          "1",
+          "1"
+        ],
+        [
+          "Fine sea salt",
+          "3 g",
+          "½ tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Romaine lettuce, chopped",
+          "to serve",
+          "to serve"
+        ],
+        [
+          "Cucumber, in half-moons",
+          "to serve",
+          "to serve"
+        ],
+        [
+          "Cherry tomatoes, halved",
+          "to serve",
+          "to serve"
+        ]
+      ],
+      "sauce_label": "To serve",
+      "method": [
+        "Stir the mayonnaise, soured cream and buttermilk in a bowl until smooth.",
+        "Stir in the chopped chives and dill, garlic and salt.",
+        "Cover and chill 30 minutes so the flavours blend.",
+        "Toss the romaine, cucumber and cherry tomatoes on a plate.",
+        "Drizzle over the salad just before serving; keep the rest in the fridge up to 3 days."
+      ],
+      "notes": [
+        "No buttermilk? Stir 1 tsp lemon juice into 60 ml (¼ cup) milk; wait 5 minutes.",
+        "Soured cream is sour cream in the US.",
+        "Spoon it over thickly: ranch is meant to coat the salad."
+      ]
+    },
+    {
+      "n": "06",
+      "photo": "06_bluecheese.jpg",
+      "title": [
+        "Blue Cheese",
+        "Dressing"
+      ],
+      "short": "Blue Cheese",
+      "tagline": "Tangy, chunky and bold, for crisp iceberg.",
+      "base": [
+        [
+          "Blue cheese, crumbled",
+          "100 g",
+          "¾ cup"
+        ],
+        [
+          "Soured cream",
+          "120 g",
+          "½ cup"
+        ],
+        [
+          "Mayonnaise",
+          "50 g",
+          "3½ tbsp"
+        ],
+        [
+          "Lemon juice",
+          "15 g",
+          "1 tbsp"
+        ],
+        [
+          "Whole milk",
+          "30 g",
+          "2 tbsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Iceberg lettuce, torn",
+          "to serve",
+          "to serve"
+        ],
+        [
+          "Fresh chives",
+          "to serve",
+          "to serve"
+        ]
+      ],
+      "sauce_label": "To serve",
+      "method": [
+        "Mash half the blue cheese with the soured cream in a bowl until fairly smooth.",
+        "Stir in the mayonnaise, lemon juice, milk and the rest of the cheese, keeping a few crumbs back.",
+        "Cover and chill 30 minutes; it thickens as it stands.",
+        "Spoon over the iceberg; scatter the kept crumbs and snipped chives on top.",
+        "Keep the rest in the fridge up to 3 days."
+      ],
+      "notes": [
+        "A creamy blue such as dolcelatte mashes most easily.",
+        "Loosen it with a splash more milk if it is too thick to pour.",
+        "Cold, crisp iceberg is the classic match for the rich dressing."
+      ]
+    },
+    {
+      "n": "07",
+      "photo": "07_thousand.jpg",
+      "title": [
+        "Thousand",
+        "Island"
+      ],
+      "short": "Thousand Island",
+      "tagline": "Pink, tangy and sweet, with crunchy gherkins.",
+      "base": [
+        [
+          "Mayonnaise",
+          "150 g",
+          "⅔ cup"
+        ],
+        [
+          "Tomato ketchup",
+          "50 g",
+          "3 tbsp"
+        ],
+        [
+          "Gherkins, finely chopped",
+          "40 g",
+          "¼ cup + 1½ tsp"
+        ],
+        [
+          "Lemon juice",
+          "10 g",
+          "2 tsp"
+        ],
+        [
+          "Smoked paprika",
+          "3 g",
+          "1¼ tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Iceberg lettuce, shredded",
+          "to serve",
+          "to serve"
+        ],
+        [
+          "Tomatoes, in wedges",
+          "to serve",
+          "to serve"
+        ]
+      ],
+      "sauce_label": "To serve",
+      "method": [
+        "Stir the mayonnaise and ketchup in a bowl until evenly pink.",
+        "Stir in the gherkins, lemon juice and smoked paprika.",
+        "Cover and chill 30 minutes so the flavours blend.",
+        "Pile the shredded iceberg on a plate with the tomato wedges.",
+        "Drizzle over the salad just before serving; keep the rest in the fridge up to 3 days."
+      ],
+      "notes": [
+        "Pat the gherkins dry before chopping so the dressing stays thick.",
+        "Gherkins are dill pickles in the US.",
+        "It doubles as a burger or prawn cocktail sauce."
+      ]
+    },
+    {
+      "n": "08",
+      "photo": "08_greengoddess.jpg",
+      "title": [
+        "Green",
+        "Goddess"
+      ],
+      "short": "Green Goddess",
+      "tagline": "Bright, creamy and packed with soft herbs.",
+      "base": [
+        [
+          "Greek yogurt",
+          "120 g",
+          "½ cup"
+        ],
+        [
+          "Mayonnaise",
+          "60 g",
+          "¼ cup + 1 tsp"
+        ],
+        [
+          "Basil, parsley and chives",
+          "30 g",
+          "1¼ cups"
+        ],
+        [
+          "Lemon juice",
+          "20 g",
+          "1½ tbsp"
+        ],
+        [
+          "Garlic clove, crushed",
+          "1",
+          "1"
+        ],
+        [
+          "Fine sea salt",
+          "3 g",
+          "½ tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Little gem lettuce",
+          "to serve",
+          "to serve"
+        ],
+        [
+          "Cucumber, thinly sliced",
+          "to serve",
+          "to serve"
+        ],
+        [
+          "Radishes, thinly sliced",
+          "to serve",
+          "to serve"
+        ]
+      ],
+      "sauce_label": "To serve",
+      "method": [
+        "Roughly chop the basil, parsley and chives, stalks and all.",
+        "Blend the herbs, yogurt, mayonnaise, lemon juice, garlic and salt 1 minute, until smooth.",
+        "Taste; add a little more lemon juice or salt if it needs it.",
+        "Arrange the little gem, cucumber and radish slices on a plate.",
+        "Drizzle over the salad just before serving; keep the rest in the fridge up to 3 days."
+      ],
+      "notes": [
+        "Use full-fat Greek yogurt so it stays thick and creamy.",
+        "Any soft herbs work: tarragon or mint are good swaps.",
+        "Slice the radishes thinly so they curl on top of the salad."
+      ]
+    },
+    {
+      "n": "09",
+      "photo": "09_lemonherb.jpg",
+      "title": [
+        "Lemon",
+        "Herb"
+      ],
+      "short": "Lemon Herb",
+      "tagline": "Zesty and fresh, with a handful of parsley.",
+      "base": [
+        [
+          "Extra virgin olive oil",
+          "135 g",
+          "½ cup + 2 tbsp"
+        ],
+        [
+          "Unwaxed lemons",
+          "2",
+          "2"
+        ],
+        [
+          "Flat-leaf parsley, chopped",
+          "15 g",
+          "¼ cup"
+        ],
+        [
+          "Runny honey",
+          "7 g",
+          "1 tsp"
+        ],
+        [
+          "Fine sea salt",
+          "3 g",
+          "½ tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Rocket leaves",
+          "to serve",
+          "to serve"
+        ],
+        [
+          "Fennel, very thinly sliced",
+          "to serve",
+          "to serve"
+        ],
+        [
+          "Lemon slices",
+          "to serve",
+          "to serve"
+        ]
+      ],
+      "sauce_label": "To serve",
+      "method": [
+        "Finely zest 1 of the lemons, then juice both (about 60 ml / ¼ cup).",
+        "Put the lemon zest and juice, honey and salt in a jar; close the lid and shake until the honey dissolves.",
+        "Add the olive oil, close the lid tightly and shake hard 30 seconds, until thick and glossy.",
+        "Stir in the chopped parsley just before serving so it stays green.",
+        "Drizzle over the salad just before serving; keep the rest in the fridge up to 3 days."
+      ],
+      "notes": [
+        "Lemon is milder than vinegar, so it takes a little less oil.",
+        "Unwaxed lemons have clean skins for zesting; scrub waxed ones well.",
+        "Pile rocket and peeler-shaved fennel on a plate; add a lemon slice on top."
+      ]
+    },
+    {
+      "n": "10",
+      "photo": "10_tahini.jpg",
+      "title": [
+        "Tahini",
+        "Lemon"
+      ],
+      "short": "Tahini Lemon",
+      "tagline": "Nutty, creamy and plant-based, with a lemon kick.",
+      "base": [
+        [
+          "Tahini",
+          "90 g",
+          "¼ cup + 2 tbsp"
+        ],
+        [
+          "Lemon juice",
+          "62 g",
+          "¼ cup + 1 tsp"
+        ],
+        [
+          "Cold water",
+          "75 g",
+          "⅓ cup"
+        ],
+        [
+          "Garlic clove, crushed",
+          "1",
+          "1"
+        ],
+        [
+          "Maple syrup",
+          "10 g",
+          "1½ tsp"
+        ],
+        [
+          "Fine sea salt",
+          "3 g",
+          "½ tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Curly kale, shredded",
+          "to serve",
+          "to serve"
+        ],
+        [
+          "Chickpeas, drained",
+          "to serve",
+          "to serve"
+        ],
+        [
+          "Pomegranate seeds",
+          "to serve",
+          "to serve"
+        ]
+      ],
+      "sauce_label": "To serve",
+      "method": [
+        "Whisk the tahini and lemon juice in a bowl; it will thicken and look split.",
+        "Whisk in the cold water a little at a time, until smooth and pourable.",
+        "Whisk in the garlic, maple syrup and salt.",
+        "Rub the kale with a spoonful of dressing 1 minute; add chickpeas and pomegranate.",
+        "Drizzle over the salad just before serving; keep the rest in the fridge up to 4 days."
+      ],
+      "notes": [
+        "Stir the tahini in its jar first: the oil settles on top.",
+        "It thickens in the fridge; whisk in a splash of water to loosen.",
+        "Rubbing the kale softens it and takes away its bitterness."
+      ]
+    },
+    {
+      "n": "11",
+      "photo": "11_sesameginger.jpg",
+      "title": [
+        "Sesame",
+        "Ginger"
+      ],
+      "short": "Sesame Ginger",
+      "tagline": "Salty, sweet and fragrant with toasted sesame.",
+      "base": [
+        [
+          "Vegetable oil",
+          "82 g",
+          "¼ cup + 2 tbsp"
+        ],
+        [
+          "Toasted sesame oil",
+          "30 g",
+          "2 tbsp + ½ tsp"
+        ],
+        [
+          "Rice vinegar",
+          "60 g",
+          "¼ cup"
+        ],
+        [
+          "Soy sauce",
+          "45 g",
+          "3 tbsp"
+        ],
+        [
+          "Runny honey",
+          "20 g",
+          "1 tbsp"
+        ],
+        [
+          "Fresh ginger, grated",
+          "15 g",
+          "2½ tbsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Red cabbage, shredded",
+          "to serve",
+          "to serve"
+        ],
+        [
+          "Carrot, in ribbons",
+          "to serve",
+          "to serve"
+        ],
+        [
+          "Sesame seeds",
+          "to serve",
+          "to serve"
+        ]
+      ],
+      "sauce_label": "To serve",
+      "method": [
+        "Peel the ginger with a teaspoon and grate it finely.",
+        "Put the rice vinegar, soy sauce, honey and ginger in a jar; close the lid and shake until the honey dissolves.",
+        "Add the vegetable and sesame oils; close the lid tightly and shake hard 30 seconds.",
+        "Pile the red cabbage and carrot ribbons on a plate; scatter with sesame seeds.",
+        "Drizzle over the salad just before serving; keep the rest in the fridge up to 1 week."
+      ],
+      "notes": [
+        "Toasted sesame oil is strong: it is the flavour, not the main oil.",
+        "Use tamari instead of soy sauce for a gluten-free dressing.",
+        "Peel the carrot into ribbons with a vegetable peeler."
+      ]
+    },
+    {
+      "n": "12",
+      "photo": "12_miso.jpg",
+      "title": [
+        "Miso",
+        "Dressing"
+      ],
+      "short": "Miso",
+      "tagline": "Savoury, creamy and gently sweet.",
+      "base": [
+        [
+          "White miso paste",
+          "60 g",
+          "3½ tbsp"
+        ],
+        [
+          "Rice vinegar",
+          "45 g",
+          "3 tbsp"
+        ],
+        [
+          "Vegetable oil",
+          "82 g",
+          "¼ cup + 2 tbsp"
+        ],
+        [
+          "Runny honey",
+          "15 g",
+          "2 tsp"
+        ],
+        [
+          "Water",
+          "45 g",
+          "3 tbsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Baby spinach",
+          "to serve",
+          "to serve"
+        ],
+        [
+          "Cucumber, thinly sliced",
+          "to serve",
+          "to serve"
+        ],
+        [
+          "Edamame beans, shelled",
+          "to serve",
+          "to serve"
+        ]
+      ],
+      "sauce_label": "To serve",
+      "method": [
+        "Whisk the miso and water in a bowl until smooth.",
+        "Whisk in the rice vinegar and honey.",
+        "Whisk in the vegetable oil slowly, until creamy.",
+        "Arrange the spinach, cucumber and edamame beans on a plate.",
+        "Drizzle over the salad just before serving; keep the rest in the fridge up to 1 week."
+      ],
+      "notes": [
+        "White (shiro) miso is the mildest; darker miso is saltier and stronger.",
+        "Thaw frozen edamame in a sieve under cold running water.",
+        "Spoon it over the cucumber, where it clings best."
+      ]
+    },
+    {
+      "n": "13",
+      "photo": "13_raspberry.jpg",
+      "title": [
+        "Raspberry",
+        "Vinaigrette"
+      ],
+      "short": "Raspberry",
+      "tagline": "Bright pink, fruity and sweet-sharp.",
+      "base": [
+        [
+          "Raspberries",
+          "123 g",
+          "1 cup"
+        ],
+        [
+          "Light olive oil",
+          "82 g",
+          "¼ cup + 2 tbsp"
+        ],
+        [
+          "Red wine vinegar",
+          "45 g",
+          "3 tbsp"
+        ],
+        [
+          "Runny honey",
+          "20 g",
+          "1 tbsp"
+        ],
+        [
+          "Dijon mustard",
+          "5 g",
+          "1 tsp"
+        ],
+        [
+          "Fine sea salt",
+          "3 g",
+          "½ tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Baby spinach",
+          "to serve",
+          "to serve"
+        ],
+        [
+          "Fresh raspberries",
+          "to serve",
+          "to serve"
+        ],
+        [
+          "Goat's cheese, crumbled",
+          "to serve",
+          "to serve"
+        ]
+      ],
+      "sauce_label": "To serve",
+      "method": [
+        "Put the raspberries, olive oil, vinegar, honey, mustard and salt in a blender.",
+        "Blend 30 seconds, until smooth and bright pink.",
+        "Press through a sieve if you want it seed-free.",
+        "Arrange the spinach on a plate with fresh raspberries and goat's cheese.",
+        "Drizzle over the salad just before serving; keep the rest in the fridge up to 4 days."
+      ],
+      "notes": [
+        "Frozen raspberries work: thaw them first.",
+        "Add a little more honey if your raspberries are tart.",
+        "Crumble the goat's cheese with your fingers into small pieces."
+      ]
+    },
+    {
+      "n": "14",
+      "photo": "14_greek.jpg",
+      "title": [
+        "Greek",
+        "Vinaigrette"
+      ],
+      "short": "Greek",
+      "tagline": "Red wine vinegar, oregano and good olive oil.",
+      "base": [
+        [
+          "Extra virgin olive oil",
+          "150 g",
+          "⅔ cup"
+        ],
+        [
+          "Red wine vinegar",
+          "50 g",
+          "3 tbsp + 1 tsp"
+        ],
+        [
+          "Lemon juice",
+          "15 g",
+          "1 tbsp"
+        ],
+        [
+          "Dried oregano",
+          "2 g",
+          "2 tsp"
+        ],
+        [
+          "Garlic clove, crushed",
+          "1",
+          "1"
+        ],
+        [
+          "Fine sea salt",
+          "3 g",
+          "½ tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Tomatoes, in chunks",
+          "to serve",
+          "to serve"
+        ],
+        [
+          "Cucumber, in chunks",
+          "to serve",
+          "to serve"
+        ],
+        [
+          "Feta cheese, in a slab",
+          "to serve",
+          "to serve"
+        ],
+        [
+          "Kalamata olives, pitted",
+          "to serve",
+          "to serve"
+        ]
+      ],
+      "sauce_label": "To serve",
+      "method": [
+        "Rub the oregano between your fingers into the jar to wake it up.",
+        "Put the vinegar, lemon juice, garlic and salt in a jar; close the lid and shake until the salt dissolves.",
+        "Add the olive oil, close the lid tightly and shake hard 30 seconds, until thick and glossy.",
+        "Arrange the tomato and cucumber chunks on a plate; top with the feta and olives.",
+        "Drizzle over the salad just before serving; keep the rest in the fridge up to 4 days."
+      ],
+      "notes": [
+        "Dried oregano is right here: it is what Greek cooks use.",
+        "Salt the tomatoes lightly first so they release their juice.",
+        "Leave the feta in one slab and let everyone break it up."
+      ]
+    },
+    {
+      "n": "15",
+      "photo": "15_avocadolime.jpg",
+      "title": [
+        "Avocado",
+        "Lime"
+      ],
+      "short": "Avocado Lime",
+      "tagline": "Thick, smooth and zingy with lime and coriander.",
+      "base": [
+        [
+          "Ripe avocado",
+          "1",
+          "1"
+        ],
+        [
+          "Greek yogurt",
+          "60 g",
+          "¼ cup"
+        ],
+        [
+          "Lime juice",
+          "45 g",
+          "3 tbsp"
+        ],
+        [
+          "Fresh coriander",
+          "16 g",
+          "1 cup"
+        ],
+        [
+          "Cold water",
+          "30 g",
+          "2 tbsp"
+        ],
+        [
+          "Fine sea salt",
+          "3 g",
+          "½ tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Romaine lettuce",
+          "to serve",
+          "to serve"
+        ],
+        [
+          "Sweetcorn, drained",
+          "to serve",
+          "to serve"
+        ],
+        [
+          "Cherry tomatoes, halved",
+          "to serve",
+          "to serve"
+        ]
+      ],
+      "sauce_label": "To serve",
+      "method": [
+        "Halve the avocado, remove the stone and scoop the flesh into a blender.",
+        "Add the yogurt, lime juice, coriander (cilantro), water and salt.",
+        "Blend 1 minute, until smooth; add a splash more water to make it pour.",
+        "Arrange the romaine, sweetcorn and halved cherry tomatoes on a plate.",
+        "Drizzle over the salad just before serving; keep the rest in the fridge up to 1 day."
+      ],
+      "notes": [
+        "A ripe avocado gives a little when pressed near the stalk.",
+        "Lime juice keeps it green, but it still darkens after a day.",
+        "Spoon it on thickly: it coats the leaves like a dip."
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Which one will you make first?",
+    "save": "Save this post for later",
+    "follow": "for more easy recipes, made simple.",
+    "share": "Share it with someone who loves a good salad."
+  },
+  "accepted_warnings": [
+    {
+      "match": "E102 no dish + recipe-kind hashtag",
+      "reason": "#saladdressingrecipe is the dish + recipe tag; the dish slug is dressings"
+    }
+  ]
+}

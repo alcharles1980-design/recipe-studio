@@ -60,7 +60,7 @@ ALLERGEN_RULES = [
     # biryani post (8 Dec 2026): white fish fillets; shop-bought crispy onions are usually coated in wheat flour
     # Thai curry post (8 Dec 2026): fish sauce; soy sauce is usually wheat-brewed; tofu; pastes often hold shrimp paste
     ('fish sauce', ['fish']), ('soy sauce', ['soy_sauce', 'gluten']), ('tofu', ['soy_plain']),
-    ('curry paste', ['curry_paste']), ('panang', ['panang']), ('speculoos', ['speculoos']), ('raisin', ['sulphites_dried']), ('dried cranberr', ['sulphites_dried']),
+    ('curry paste', ['curry_paste']), ('panang', ['panang']), ('speculoos', ['speculoos']), ('miso', ['soy_plain']), ('honey', ['honey']), ('mayonnaise', ['mayo_mustard']), ('crouton', ['gluten']), ('worcestershire', ['fish', 'worcestershire']), ('raisin', ['sulphites_dried']), ('dried cranberr', ['sulphites_dried']),
     ('crystallised ginger', ['sulphites_dried']), ('food colouring', ['carmine']), ('caramel sweets', ['caramel_sweets']), ('massaman curry paste', ['massaman_paste']),
     ('white fish', ['fish']), ('fish fillet', ['fish']), ('crispy fried onions', ['gluten', 'gluten_onions']), ('fried shallots', ['gluten', 'gluten_shallots']), (' stock', ['celery_stock']), ('spice mix', ['spice_mix']),
     ('anchov', ['fish']), ('tuna', ['fish']), ('salmon', ['fish']), ('cod ', ['fish']),
@@ -89,7 +89,7 @@ def names_dish(text, dish):
     """Every word of the dish name appears, plural allowed (curry -> curries; Thai curry post, 8 Dec 2026)."""
     t = text.lower()
     for w in dish.lower().split():
-        stem = w[:-1] if w.endswith('y') and len(w) > 3 else w
+        stem = w[:-1] if w.endswith(('y', 's')) and len(w) > 4 else w   # curry -> curries, dressings -> dressing
         if not re.search(r'\b' + re.escape(stem), t):
             return False
     return True
@@ -184,6 +184,10 @@ def allergen_line(content):
         line += ' The gluten is in shop-bought crispy fried onions: check their label if you avoid gluten.'
     if 'celery_stock' in a:   # Thai curry r3#1: shop-bought stock usually contains celery (UK 14)
         line += f" Shop-bought stock often contains celery ({', '.join(dict.fromkeys(a['celery_stock']))}): check the label."
+    if 'mayo_mustard' in a:   # dressing post: UK shop mayonnaise usually contains mustard
+        line += f" Shop-bought mayonnaise often contains mustard ({', '.join(dict.fromkeys(a['mayo_mustard']))}): check the label."
+    if 'honey' in a:          # NHS: no honey for babies under 1 (infant botulism)
+        line += ' Honey is not suitable for babies under 1.'
     if 'sulphites_dried' in a:   # cookie r1#16: dried fruit and crystallised ginger are often sulphited
         line += f" Dried fruit and crystallised ginger can contain sulphites ({', '.join(dict.fromkeys(a['sulphites_dried']))}): check the label."
     if 'carmine' in a:

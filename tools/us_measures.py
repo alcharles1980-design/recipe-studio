@@ -105,6 +105,23 @@ DENSITY = [
     ('vanilla extract', ('tsp', 4.2)),        # USDA FoodData Central: 1 tsp = 4.2 g
     # cookie post (8 Dec 2026): King Arthur ingredient weight chart unless marked USDA or label
     ('plain (all-purpose) flour', ('cup', 120)),  # King Arthur all-purpose flour: 1 cup = 120 g
+    # salad dressing post (8 Dec 2026): USDA FoodData Central household measures
+    ('fine sea salt', ('tsp', 6.0)),          # USDA salt, table: 1 tsp = 6 g (fine salt, not flakes)
+    ('balsamic vinegar', ('tsp', 5.3)),       # USDA balsamic: 1 tbsp = 16 g
+    ('white wine vinegar', ('tsp', 5.0)), ('red wine vinegar', ('tsp', 5.0)), ('cider vinegar', ('tsp', 5.0)),
+    ('rice vinegar', ('tsp', 5.0)),           # USDA vinegar: 1 tbsp = 15 g
+    ('dijon mustard', ('tsp', 5.0)), ('wholegrain mustard', ('tsp', 5.0)),  # USDA mustard, prepared: 1 tsp = 5 g
+    ('mayonnaise', ('tsp', 4.6)),             # USDA mayonnaise: 1 tbsp = 13.8 g
+    ('worcestershire', ('tsp', 5.7)),         # USDA Worcestershire sauce: 1 tsp = 5.7 g
+    ('blue cheese', ('cup', 135)),            # USDA blue cheese, crumbled: 1 cup = 135 g
+    ('tomato ketchup', ('tsp', 5.67)),        # USDA catsup: 1 tbsp = 17 g
+    ('gherkins', ('cup', 143)),               # USDA pickles, chopped: 1 cup = 143 g
+    ('smoked paprika', ('tsp', 2.3)),         # USDA paprika: 1 tsp = 2.3 g
+    ('tahini', ('tsp', 5.0)),                 # USDA tahini: 1 tbsp = 15 g
+    ('maple syrup', ('tsp', 6.67)),           # USDA maple syrup: 1 tbsp = 20 g
+    ('toasted sesame oil', ('tsp', 4.5)),     # USDA sesame oil: 1 tbsp = 13.6 g
+    ('fresh ginger', ('tsp', 2.0)),           # USDA ginger root: 1 tsp = 2 g
+    ('white miso', ('tsp', 5.7)),             # USDA miso: 1 tbsp = 17 g
     ('light brown soft sugar', ('cup', 213, 'packed')), ('dark brown soft sugar', ('cup', 213, 'packed')),  # brown sugar, packed (cookie r1#1, r2#6)
     ('baking powder', ('tsp', 4.0)),          # King Arthur baking powder: 1 tsp = 4 g
     ('bicarbonate of soda', ('tsp', 6.0)),    # King Arthur baking soda: 1 tsp = 6 g

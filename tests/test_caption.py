@@ -271,3 +271,18 @@ def test_cookie_label_notes():   # E179, cookie r1#16: sulphites, carmine, caram
                      {'name': 'Car', 'short': 'Salted Caramel', 'base': [], 'sauce': [['Soft caramel sweets', '150 g', '5¼ oz']]}]}
     line = caption.allergen_line(c)
     assert 'sulphites (Oatmeal Raisin)' in line and 'carmine' in line and 'Caramel sweets can contain soy or gelatin (Salted Caramel)' in line
+
+
+def test_dressing_rules():   # dressing post: plural dish name, miso soy, croutons gluten, Worcestershire fish
+    assert caption.names_dish('Salad dressing: Caesar on romaine', 'Dressings')
+    c = {'recipes': [{'name': 'M', 'short': 'Miso', 'base': [['White miso paste', '60 g', '¼ cup']], 'sauce': []},
+                     {'name': 'C', 'short': 'Caesar', 'base': [['Worcestershire sauce', '6 g', '1 tsp']],
+                      'sauce': [['Croutons', 'to serve', 'to serve']]}]}
+    line = caption.allergen_line(c)
+    assert 'soy (Miso)' in line and 'gluten (Caesar)' in line and 'fish (Caesar)' in line
+
+
+def test_honey_and_mayo_notes():   # dressing post
+    c = {'recipes': [{'name': 'H', 'short': 'Honey Mustard', 'base': [['Runny honey', '40 g', '2 tbsp'], ['Mayonnaise', '50 g', '¼ cup']], 'sauce': []}]}
+    line = caption.allergen_line(c)
+    assert 'not suitable for babies under 1' in line and 'mayonnaise often contains mustard' in line

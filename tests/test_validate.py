@@ -33,3 +33,16 @@ def test_baked_cookie_egg_counts_as_cooked():   # E58 with a bake: oven 180 °C 
     method = ['Heat the oven to 180 °C (160 °C fan, 350 °F); line 2 trays.', 'Bake 10–12 minutes, until golden.']
     oven = any(int(t) >= 150 for st in method for t in re.findall(r'(\d{3})\s*°C', st) if re.search(r'oven', st.lower()))
     assert oven and any(re.search(r'\bbake \d+', st.lower()) for st in method)
+
+
+def test_vinegar_is_not_alcohol_and_to_serve_is_a_quantity():   # dressing post
+    import sys; sys.path.insert(0, 'tools')
+    import validate
+    assert not validate.has_alcohol('Red wine vinegar') and validate.has_alcohol('Red wine')
+    assert validate.QTY.match('to serve')
+
+
+def test_cherry_tomatoes_have_no_stone():   # E139 false positive (dressing post)
+    import re
+    pat = r'cherr(?!y tomato)|olive|\bdates?\b|lychee|apricot|plum'
+    assert not re.search(pat, 'cherry tomatoes, halved') and re.search(pat, 'cherries')

@@ -1,0 +1,31 @@
+{
+ "verdict": "PASS",
+ "content": "content/dressings.json",
+ "content_sha256": "e6f347b58e116515a8a518e9dcce984141b42b88220d74197fdb9cd82c808438",
+ "caption": "content/dressings_caption.json",
+ "caption_sha256": "c54bc6355cc49053135a784354d91e961015cfae5473f9b6e52780d5bfc5cb9d",
+ "checked_at": "2026-12-09T00:04:38+00:00",
+ "slides": [
+  "01_cover.png",
+  "02_french.png",
+  "03_balsamic.png",
+  "04_honeymustard.png",
+  "05_caesar.png",
+  "06_ranch.png",
+  "07_bluecheese.png",
+  "08_thousand.png",
+  "09_greengoddess.png",
+  "10_lemonherb.png",
+  "11_tahini.png",
+  "12_sesameginger.png",
+  "13_miso.png",
+  "14_raspberry.png",
+  "15_greek.png",
+  "16_avocadolime.png",
+  "17_closing.png"
+ ],
+ "fails": [],
+ "warnings": [
+  "caption: E102 no dish + recipe-kind hashtag (e.g. #dressingsrecipe) - two generic tags waste one of the five"
+ ]
+}

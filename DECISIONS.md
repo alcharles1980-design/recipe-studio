@@ -56,6 +56,7 @@ Review images for each step are in `docs/review/`.
 | D49 | 8 Dec 2026 18:44 | **15 dressings**: Classic French Vinaigrette, Balsamic, Honey Mustard, Caesar, Ranch, Blue Cheese, Thousand Island, Green Goddess, Lemon Herb, Tahini Lemon, Sesame Ginger, Miso, Raspberry Vinaigrette, Greek (red wine & oregano), Avocado Lime | Albert |
 | D50 | 8 Dec 2026 18:44 | Each recipe **makes about 250 ml** (dresses about 4 big salads); storage time on each card | Albert |
 | D51 | 8 Dec 2026 18:44 | **Caesar on a shop-bought mayonnaise base** (no raw egg) | Albert |
+| D52 | 8 Dec 2026 18:59 | Dressing photos (dressings_v1 seed 23) **approved**; cover: **a more colourful dressing** than the French vinaigrette (Greek and raspberry covers drawn to choose from) | Albert |
 
 ## Defaults chosen by Claude, not yet confirmed by Albert
 

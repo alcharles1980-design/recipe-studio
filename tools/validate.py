@@ -38,6 +38,9 @@ RULES = {  # per dish: dishes/<dish>.md explains each range
     # 150 g sugar / 200 g flour + 200 g chocolate = 16 ~44 g balls; delicious magazine 12 bigger ones)
     # portion and sugar are of the dough list only (add-ins are in the second list): 25-45 g a cookie, sugar 15-35%
     'cookies': {'portion_g': (25, 45), 'sugar_pct': (15, 35)},
+    # salad dressings (D48-D52, dishes/dressings.md): 'Makes 250 ml', so portion = grams of dressing per ml made
+    # (oil 0.92 g/ml, creamy bases about 1.0); the 'To serve' salad is not counted
+    'dressings': {'portion_g': (0.6, 1.5), 'sugar_pct': (0, 15)},   # counted lemons / avocado are not weighed
 }
 # UK / US / cook's synonyms: one card must use one name (round 3)
 SYNONYMS = [('vanilla bean', 'vanilla pod'), ('heavy cream', 'double cream'), ('icing sugar', 'powdered sugar'),
@@ -52,7 +55,7 @@ ALCOHOL = ['rum', 'brandy', 'cognac', 'marsala', 'liqueur', 'amaretto', 'kahlua'
            'mirin', 'calvados', 'armagnac', 'madeira', 'vermouth', 'sambuca', 'ouzo', 'tequila', 'mezcal']
 # whole words only: "rum" must not fire on "crumbs", "port" on "portion", "gin" on "ginger" (review r8 note)
 ALCOHOL_RE = re.compile(r'\b(' + '|'.join(re.escape(a) for a in ALCOHOL) + r')s?\b')   # plurals too
-NOT_ALCOHOL = ['brandy snap']                       # biscuits named after a drink (review r9 note)
+NOT_ALCOHOL = ['brandy snap', 'vinegar']   # wine and cider vinegars carry no meaningful alcohol (dressing post)                       # biscuits named after a drink (review r9 note)
 
 
 def has_alcohol(name):
@@ -63,7 +66,7 @@ ENZYME_FRUITS = ['pineapple', 'kiwi', 'mango', 'papaya', 'fig', 'guava', 'ginger
 SAFE_WORDS = ['tinned', 'canned', 'cooked', 'simmer', 'boil', 'heat the purée', 'heated']
 STOP = {'heavy', 'whole', 'fresh', 'dark', 'white', 'cold', 'warm', 'hot', 'full', 'fat', 'full-fat', 'culinary',
         'grade', 'bloom', 'sieved', 'split', 'chopped', 'toasted', 'flaky', 'sea', 'shards', 'curls', 'wild', 'pulp'}
-QTY = re.compile(r'^(\d+(\.\d+)?\s?(g|kg|ml)|\d+½?|½|\d+ (lime|lemon|orange|large|medium|small)s?|to finish)$')
+QTY = re.compile(r'^(\d+(\.\d+)?\s?(g|kg|ml)|\d+½?|½|\d+ (lime|lemon|orange|large|medium|small)s?|to finish|to serve)$')   # 'to serve': a salad listed under a dressing (dressing post)
 
 out = {'FAIL': [], 'WARN': [], 'OK': []}
 
@@ -307,11 +310,11 @@ def check(path):
             if items and not any('sieved' in i for i in items):
                 say('WARN', w, f"a step or tip sieves the {m.group(1)}, but its list line does not say ', sieved'")
         for x in sauce:
-            if x[1] == 'to finish' and re.search(r'cherr|olive|\bdates?\b|lychee|apricot|plum', x[0].lower()) \
+            if x[1] in ('to finish', 'to serve') and re.search(r'cherr(?!y tomato)|olive|\bdates?\b|lychee|apricot|plum', x[0].lower()) \
                     and 'pitted' not in x[0].lower() and not re.search(r'stone|pitted', ' '.join(method + notes).lower()):
                 say('WARN', w, f"'{x[0]}' on top keeps its stone: say so in a tip (stone in) or pit it (E139)")
         # a last step that says what goes on top also names the garnish (omelette post: 'top with the last pinch of cheddar')
-        if not any(x[1] == 'to finish' for x in sauce) and not any('top' in t.lower() for t in notes + method[-1:]):
+        if not any(x[1] in ('to finish', 'to serve') for x in sauce) and not any('top' in t.lower() for t in notes + method[-1:]):
             say('WARN', w, 'no garnish: no "to finish" line and no tip says what goes on top')
         base2 = [(x[0], x[1]) for x in base]
         sauce2 = [(x[0], x[1]) for x in sauce]
@@ -326,7 +329,7 @@ def check(path):
                 say('WARN', w, f"base item '{name}' not mentioned in the method or tips")
         for name, q in sauce2:
             ws = words(name)
-            if q != 'to finish' and ws and not any(x in text for x in ws):
+            if q not in ('to finish', 'to serve') and ws and not any(x in text for x in ws):
                 say('WARN', w, f"sauce item '{name}' not mentioned in the method or tips")
         # enzyme fruits
         names = ' '.join(n.lower() for n, _ in base2)
@@ -396,7 +399,8 @@ def check(path):
             if gel:
                 out['OK'][-1] += f", gelatin {100 * gel / total:.2f}%, sugar {100 * (sugar or 0) / total:.1f}%"
         # one serving (an omelette): the dish itself is the portion, so there is nothing to divide
-        if serves and serves > 1 and not any(re.search(rf'\b{serves}\b[^.]*?(mould|ramekin|glass|portion|serving|cup|bowl|plate|ball|cookie)', s) for s in method):
+        # a yield in ml (dressings) is not a count of portions to name in the method
+        if serves and serves > 1 and not re.search(r'\d+\s*ml', c['serves']) and not any(re.search(rf'\b{serves}\b[^.]*?(mould|ramekin|glass|portion|serving|cup|bowl|plate|ball|cookie)', s) for s in method):
             say('WARN', w, f'method never says {serves} (moulds/portions) to match "{c["serves"]}"')
     cores = {}
     for r in c['recipes']:
