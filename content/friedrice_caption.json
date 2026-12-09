@@ -6,8 +6,8 @@
  "tips_heading": "How to get them right:",
  "tips": [
   "Use cold cooked rice: cool it within 1 hour, chill it and use it within 24 hours. Reheat it once only, until steaming hot all through.",
-  "Keep the heat high and fry one batch for 2 at a time, so the rice fries instead of steaming.",
-  "Press out any clumps as the rice goes in, so every grain gets coated.",
+  "Once the rice goes in, keep the heat high and cook one batch for 2 at a time, so it fries instead of steaming.",
+  "Serve straight away: frying is the rice's one reheat, so chill any leftovers within 1 hour and don't reheat them again.",
   "To make the dome, pack half the rice into a small bowl and turn it out onto the plate."
  ],
  "save": "Save this for your next fakeaway night, and send it to the friend who always orders the fried rice.",
@@ -21,17 +21,17 @@
   "#easydinner"
  ],
  "alt_text": {
-  "01_cover.png": "Cover: 11 Fried Rice Dishes, easy, 15–25 min. Special fried rice with char siu and prawns.",
+  "01_cover.png": "Cover: 11 Fried Rice Dishes, easy, 15–30 min. Special fried rice with char siu and prawns.",
   "02_egg.png": "A dome of egg fried rice with soft egg and peas, topped with spring onion. Recipe card.",
   "03_chicken.png": "A dome of chicken fried rice with carrot and peas, topped with sesame seeds. Recipe card.",
   "04_special.png": "A dome of special fried rice with char siu pork, egg and peas, topped with prawns. Recipe card.",
   "05_yangzhou.png": "A dome of pale Yangzhou fried rice with ham, peas and sweetcorn, topped with chives. Recipe card.",
-  "06_pineapple.png": "A dome of yellow pineapple fried rice with red pepper, topped with cashews. Recipe card.",
-  "07_basil.png": "A dome of Thai basil fried rice with chicken and green beans, crispy basil on top. Recipe card.",
+  "06_pineapple.png": "A dome of yellow pineapple fried rice with red pepper, cashews and coriander on top. Recipe card.",
+  "07_basil.png": "A dome of Thai basil fried rice with chicken, crispy basil and red chilli on top. Recipe card.",
   "08_nasigoreng.png": "A dome of nasi goreng, Indonesian fried rice with chicken, a fried egg on top. Recipe card.",
   "09_kimchi.png": "A dome of red kimchi fried rice topped with thin strips of toasted seaweed. Recipe card.",
   "10_garlic.png": "A dome of pale garlic fried rice topped with crisp golden garlic chips. Recipe card.",
-  "11_sichuan.png": "A dome of red-brown Sichuan pork fried rice, dried chillies on top. Recipe card.",
+  "11_sichuan.png": "A dome of red-brown Sichuan pork fried rice, dried chillies and peppercorns on top. Recipe card.",
   "12_tofu.png": "A dome of fried rice with golden tofu cubes, peas and carrot, pea shoots on top. Recipe card.",
   "13_closing.png": "All 11 fried rice dishes in a grid. Which one will you cook first? Save and share this post."
  }

@@ -18,7 +18,12 @@ of every card makes that dome, so the photo and the method agree.
   within 24 hours; reheated only once and until steaming hot all the way through. Card 01 tip + the caption tip (E171);
   every method says "until steaming hot all through" (validator E189).
 - Chicken and pork: no pink left. Prawns: pink and opaque all through. Char siu and ham are bought cooked.
-- Eggs: scrambled until no liquid egg is left; nasi goreng's fried eggs until whites and yolks are firm (matches the photo).
+- Eggs: scrambled until no liquid egg is left. Nasi goreng's fried eggs (D63): British Lion eggs, whites fully set, yolk
+  runny (UK FSA 2017: Lion eggs are safe runny, even for vulnerable groups, except the severely immunocompromised); the
+  card tells readers with any other eggs to cook the yolk firm (validator E190). The eggs fry after the rice is plated, in
+  the wiped wok.
+- Leftovers: frying is the rice's one reheat, so serve straight away; chill leftovers within 1 hour, never reheat them
+  again (caption tip, E191).
 - Frozen peas, sweetcorn, peas and carrots go in straight from frozen and are stir-fried until steaming hot (E188).
 - Beansprouts: ready-to-eat (FSA). Kimchi often contains fish sauce or shrimp: tip on the card.
 
@@ -31,13 +36,15 @@ of every card makes that dome, so the photo and the method agree.
 | 04 | Yangzhou | ham, peas, sweetcorn, 3 eggs, salt not soy | pale, bright | chives |
 | 05 | Thai Pineapple | curry powder, fish sauce, pineapple, red pepper (no egg) | bright yellow | cashews, coriander |
 | 06 | Thai Basil | sliced chicken thigh (the photo shows slices), green beans, chilli, oyster + fish sauce (no egg) | deep golden brown | crispy basil, red chilli |
-| 07 | Nasi Goreng | chicken thigh, shallots, kecap manis, sambal oelek | dark caramel | fried egg, crispy shallots |
+| 07 | Nasi Goreng | chicken thigh, shallots, kecap manis, sambal oelek; British Lion egg, runny yolk (D63) | dark caramel | fried egg, crispy shallots |
 | 08 | Kimchi | kimchi + juice, gochujang, sesame oil (no egg) | orange-red | seaweed strips |
-| 09 | Japanese Garlic | garlic chips fried first, butter (no egg) | pale golden | garlic chips |
-| 10 | Spicy Sichuan Pork | pork mince, crispy chilli oil, Sichuan pepper (no egg) | reddish brown | dried chillies, peppercorns |
+| 09 | Japanese Garlic | garlic chips fried first and lifted out, half stirred back in, butter (no egg) | pale golden | garlic chips |
+| 10 | Spicy Sichuan Pork | pork mince, crispy chilli oil, Sichuan pepper (no egg) | reddish brown | 2 dried chillies each, peppercorns |
 | 11 | Vegetable & Tofu | tofu in cornflour, peas and carrots, red pepper (no egg) | golden | pea shoots |
 
 ## Sources (read 8 Dec 2026)
+- FSA, new advice on eating runny eggs (11 Oct 2017): British Lion eggs safe raw or lightly cooked for vulnerable
+  groups; non-Lion, non-hen and non-UK eggs cooked thoroughly for them.
 - Food Standards Scotland, Rice (foodstandards.gov.scot/consumers/food-safety/at-home/rice): chill within 1 hour, fridge,
   eat within 24 hours, reheat once until steaming hot. FSA Safer Food Better Business, Rice safe method (use within 24 hours).
 - Ratios: Morrisons Easy Egg Fried Rice (250 g cooked rice, 2 eggs); BHF Easy egg-fried rice (serves 2, 2 eggs,

@@ -320,3 +320,11 @@ def test_fried_rice_allergen_rules():   # fried rice post: oyster sauce, kecap m
     assert 'molluscs (Special)' in line and 'char siu often contains sesame' in line
     assert 'Nasi Goreng' in line.split('soy (')[1] and 'Kimchi often contains fish sauce or shrimp' in line
     assert 'crispy chilli oils contain peanuts or sesame (Pork)' in line and 'Curry powder can contain mustard or celery (Pork)' in line
+
+
+def test_e191_fried_rice_leftovers_line():   # E191, friedrice r1#3: frying is the rice's one reheat
+    import json
+    cap = json.load(open('content/friedrice_caption.json')); content = json.load(open('content/friedrice.json'))
+    assert not any('E191' in f for f in caption.check(cap, content)[0])
+    cap['tips'] = [t for t in cap['tips'] if 'leftover' not in t.lower()]
+    assert any('E191' in f for f in caption.check(cap, content)[0])

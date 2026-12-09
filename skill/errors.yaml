@@ -76,7 +76,7 @@
   rule: "no garnish: no"
   seen: [pannacotta r1#1, pannacotta r1#3, pannacotta r1#4, pannacotta r1#19, pannacotta r3#5, pannacotta r1#6,
     spaghetti r2#5, omelette r1#14, biryani r1#3, thaicurry r1#1, thaicurry r1#2, thaicurry r1#17, cookies r1#4,
-    cookies r1#5, burgers r1#7, burgers r1#10, burgers r1#12]
+    cookies r1#5, burgers r1#7, burgers r1#10, burgers r1#12, friedrice r1#9, friedrice r1#12]
   ref: 2_ingredients.md 2.4
 - id: E11
   stage: ingredients
@@ -97,7 +97,8 @@
   check: auto+review
   rule: two names for one ingredient
   seen: [pannacotta r2#8, pannacotta r3#11, mousse r2#4, mousse r2#8, spaghetti r1#16, spaghetti r1#17,
-    spaghetti r1#20, omelette r1#16, omelette r2#2, thaicurry r2#4, dressings r1#10, burgers r2#10, burgers r3#10]
+    spaghetti r1#20, omelette r1#16, omelette r2#2, thaicurry r2#4, dressings r1#10, burgers r2#10, burgers r3#10,
+    friedrice r1#13]
   ref: 4_method.md 4.1
 - id: E13
   stage: ingredients
@@ -110,7 +111,7 @@
   check: auto+review
   rule: "but its list line does not say ', sieved'"
   seen: [pannacotta r1#17, pannacotta r2#3, pannacotta r3#12, mousse r1#12, omelette r2#3, biryani r1#14,
-    thaicurry r1#24, burgers r1#5, burgers r3#10]
+    thaicurry r1#24, burgers r1#5, burgers r3#10, friedrice r1#10, friedrice r1#11]
   ref: 2_ingredients.md 2.1
 - id: E14
   stage: ingredients
@@ -369,7 +370,7 @@
   seen: [pannacotta r1#12, pannacotta r2#2, spaghetti r1#18, spaghetti r1#25, omelette r1#17, omelette r2#2,
     biryani r1#2, biryani r1#5, thaicurry r1#4, thaicurry r1#20, thaicurry r3#2, thaicurry r4#1, cookies r1#7,
     dressings r1#2, dressings r1#6, dressings r1#15, dressings r2#6, burgers r1#6, burgers r1#8, burgers r1#9,
-    burgers r1#10, burgers r2#4]
+    burgers r1#10, burgers r2#4, friedrice r1#2]
   ref: 4_method.md 4.4
 - id: E49
   stage: method
@@ -486,7 +487,8 @@
   prevent: Put the count in the prompt in words ("exactly four ...") and count at 2x before accepting.
   check: review
   seen: [pannacotta r1#2, mousse r1#13, spaghetti r1#4, spaghetti r1#24, omelette r1#9, omelette r2#1, biryani r1#4,
-    biryani r1#19, biryani r2#1, cookies r1#4, cookies r2#4, dressings r2#5, burgers r1#15]
+    biryani r1#19, biryani r2#1, cookies r1#4, cookies r2#4, dressings r2#5, burgers r1#15, friedrice r1#8,
+    friedrice r1#10]
   ref: 5_imagery.md 5.6
 - id: E61
   stage: imagery
@@ -502,7 +504,8 @@
     spaghetti r2#2, spaghetti r2#9, spaghetti r2#10, spaghetti r2#11, spaghetti r3#5, biryani r1#23, thaicurry r1#3,
     thaicurry r1#4, thaicurry r1#15, thaicurry r1#16, thaicurry r2#14, thaicurry r2#12, thaicurry r3#3,
     thaicurry r4#2, cookies r1#2, cookies r1#5, cookies r1#10, cookies r2#3, cookies r3#3, dressings r1#5,
-    dressings r1#7, dressings r1#8, dressings r1#9, dressings r1#10, dressings r1#11, burgers r1#14, burgers r2#12]
+    dressings r1#7, dressings r1#8, dressings r1#9, dressings r1#10, dressings r1#11, burgers r1#14, burgers r2#12,
+    friedrice r1#7]
   ref: 5_imagery.md 5.5
 - id: E62
   stage: imagery
@@ -538,7 +541,8 @@
   what: A heaped mound when the list gives a few grams a portion.
   prevent: '"a small scatter, about a teaspoon" / "a few"; compare with the listed amount per portion.'
   check: review
-  seen: [pannacotta r1#23, spaghetti r1#13, spaghetti r1#24, spaghetti r2#10, spaghetti r2#11, cookies r1#4]
+  seen: [pannacotta r1#23, spaghetti r1#13, spaghetti r1#24, spaghetti r2#10, spaghetti r2#11, cookies r1#4,
+    friedrice r1#7, friedrice r1#8]
   ref: 5_imagery.md 5.3
 - id: E66
   stage: imagery
@@ -547,7 +551,7 @@
   prevent: '"one clear, glassy amber caramel shard"; keep the caption''s allergen line exact (E100).'
   check: review
   seen: [pannacotta r3#10, pannacotta r4#7, spaghetti r1#22, spaghetti r2#9, omelette r1#8, dressings r1#7,
-    dressings r1#23, burgers r1#15]
+    dressings r1#23, burgers r1#15, friedrice r1#12]
   ref: 5_imagery.md 5.6
 - id: E67
   stage: imagery
@@ -794,7 +798,7 @@
   check: auto+review
   rule: no alt text for
   seen: [build, pannacotta r7#5, pannacotta r7#7, pannacotta r8#4, pannacotta r9#2, mousse r1#13, spaghetti r1#31,
-    omelette r1#30, biryani r2#11, thaicurry r1#28, thaicurry r2#15, dressings r1#20]
+    omelette r1#30, biryani r2#11, thaicurry r1#28, thaicurry r2#15, dressings r1#20, friedrice r1#17]
   ref: 8_caption.md
 - id: E104
   stage: caption
@@ -849,7 +853,7 @@
     "or simmer fresh purée first"); read it against the card and the photo before checking.
   check: review
   seen: [pannacotta r7#3, mousse r1#15, spaghetti r1#32, omelette r1#28, omelette r2#4, biryani r1#27, cookies r1#17,
-    cookies r2#8, dressings r1#18, dressings r2#4, burgers r1#23, burgers r2#14, burgers r3#7]
+    cookies r2#8, dressings r1#18, dressings r2#4, burgers r1#23, burgers r2#14, burgers r3#7, friedrice r1#15]
   ref: 8_caption.md
 - id: E109
   stage: caption
@@ -1230,7 +1234,7 @@
     eggplant, coriander / cilantro, double cream / heavy cream) - in the line or a tip.
   check: review
   seen: [spaghetti r1#26, spaghetti r2#8, omelette r1#15, biryani r1#15, thaicurry r1#23, thaicurry r2#7,
-    cookies r1#12, dressings r1#16, burgers r1#11, burgers r2#8]
+    cookies r1#12, dressings r1#16, burgers r1#11, burgers r2#8, friedrice r1#4]
   ref: 2_ingredients.md
 - id: E150
   stage: ingredients
@@ -1267,7 +1271,7 @@
   prevent: When a step works in batches, say how the fat is split ("half the butter each") and when the batches are
     combined ("return the rest").
   check: review
-  seen: [spaghetti r2#7, biryani r1#18, biryani r2#5, burgers r1#9]
+  seen: [spaghetti r2#7, biryani r1#18, biryani r2#5, burgers r1#9, friedrice r1#5]
   ref: 4_method.md 4.3
 - id: E154
   stage: process
@@ -1288,7 +1292,7 @@
   prevent: Every step that moves food names where it goes ("into the pan", "into the bowl").
   check: review
   seen: [spaghetti r3#3, spaghetti r4#3, omelette r1#19, thaicurry r1#11, thaicurry r1#19, thaicurry r2#2,
-    thaicurry r2#3, burgers r1#13]
+    thaicurry r2#3, burgers r1#13, friedrice r1#1]
   ref: 4_method.md 4.3
 - id: E156
   stage: process
@@ -1356,7 +1360,7 @@
   prevent: Every frying step gives a heat level or a visible cue ("until tender", "until golden", "until soft").
   check: review
   seen: [omelette r1#20, biryani r1#7, biryani r1#6, thaicurry r1#11, thaicurry r2#2, cookies r1#13, cookies r2#2,
-    burgers r1#6, burgers r2#5]
+    burgers r1#6, burgers r2#5, friedrice r1#6]
   ref: 4_method.md 4.1
 - id: E162
   stage: quantities
@@ -1398,7 +1402,7 @@
   prevent: Start long waits early (put the water on to boil in step 1) and say what happens to a finished component while
     the next one cooks ("off the heat", "keep warm on low").
   check: review
-  seen: [biryani r1#9, burgers r2#6]
+  seen: [biryani r1#9, burgers r2#6, friedrice r1#1]
   ref: 4_method.md 4.1
 - id: E166
   stage: quantities
@@ -1612,7 +1616,7 @@
   prevent: The cover's time range runs from the quickest card's hands-on time to the slowest card's total, waits
     included.
   check: review
-  seen: [dressings r1#21, dressings r3#2, burgers r1#21, burgers r1#20, burgers r2#2]
+  seen: [dressings r1#21, dressings r3#2, burgers r1#21, burgers r1#20, burgers r2#2, friedrice r1#14]
   ref: 6_content_file.md
 - id: E188
   stage: tips
@@ -1651,3 +1655,35 @@
   test: test_e190_runny_yolk_needs_british_lion
   seen: [build]
   ref: 5_imagery.md 5.5
+- id: E191
+  stage: caption
+  title: Fried rice with no leftovers line
+  what: Fried rice r1 - the caption said to reheat cooked rice once only, but frying IS that one reheat, so nothing told
+    readers what to do with leftover fried rice (rule 4.3).
+  prevent: A dish that reheats cooked rice (fried rice) carries a caption tip - serve straight away; chill any leftovers
+    within 1 hour and do not reheat them again.
+  check: auto
+  rule: "E191 fried rice"
+  test: test_e191_fried_rice_leftovers_line
+  seen: [friedrice r1#3]
+  ref: 4_method.md 4.3
+- id: E192
+  stage: tips
+  title: A gluten-free swap that is not always gluten-free
+  what: Fried rice r1 - "use tamari for a gluten-free version", but some tamari contains wheat.
+  prevent: Any gluten-free swap names the product "labelled gluten-free" (tamari, oats, stock, soy sauce).
+  check: auto
+  rule: "gluten-free swap"
+  test: test_e192_gluten_free_swap_says_labelled
+  seen: [friedrice r1#16]
+  ref: 2_ingredients.md 2.6
+- id: E193
+  stage: process
+  title: The dish brief contradicts a later decision
+  what: Fried rice r1 - D63 chose a runny yolk with British Lion eggs, but dishes/friedrice.md still said the yolks are
+    fried firm.
+  prevent: When Albert decides something that changes a card, update the dish brief's table and safety section in the
+    same commit as the DECISIONS row.
+  check: process
+  seen: [friedrice r1#18]
+  ref: 1_recipe_concept.md 1.2

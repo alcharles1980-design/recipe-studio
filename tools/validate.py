@@ -314,6 +314,10 @@ def check(path):
         # catalogue E189: fried rice reheats cooked rice - the method must take it to steaming hot all through (UK FSA)
         if RULES.get(c['dish'].lower(), {}).get('reheat_rice') and not any('steaming hot' in t.lower() for t in method):
             say('FAIL', w, 'reheated rice: a step must say "until steaming hot all through" (E189)')
+        # catalogue E192: a gluten-free swap must name a product labelled gluten-free (friedrice r1#16)
+        for t in notes:
+            if 'gluten-free' in t.lower() and 'labelled gluten-free' not in t.lower():
+                say('FAIL', w, f'gluten-free swap: say "labelled gluten-free" (E192): {t[:60]!r}')
         # catalogue E172: a time claim in a tagline (Thai curry r1#10) - times live on the cover badge and in the steps
         if re.search(r'\d+\s*(min|minutes|hours?|h)\b', r.get('tagline', '').lower()):
             say('FAIL', w, f"tagline gives a time: {r.get('tagline')!r} (times go on the cover badge and in the steps)")

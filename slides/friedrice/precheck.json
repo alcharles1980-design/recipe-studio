@@ -1,10 +1,10 @@
 {
  "verdict": "PASS",
  "content": "content/friedrice.json",
- "content_sha256": "1a8ee28c5520925b78828beacc05a910b592b91568b2f0ff8d76b5f40613dbad",
+ "content_sha256": "b4e0d815d55f7e9d741e9cf3d974d87c9517af519bd59f4321bbcadfe88cdb5d",
  "caption": "content/friedrice_caption.json",
- "caption_sha256": "4633accd7ba75d92151021e23b3ceaad59d38f6060c589fad36aa4426f2faa16",
- "checked_at": "2026-12-09T03:28:48+00:00",
+ "caption_sha256": "ea3c95369694f8002db08c65f13eed1c9fd8aa202a029329dd53e88ecb541ba9",
+ "checked_at": "2026-12-09T03:37:43+00:00",
  "slides": [
   "01_cover.png",
   "02_egg.png",

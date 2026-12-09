@@ -79,3 +79,12 @@ def test_e190_runny_yolk_needs_british_lion(tmp_path):   # E190, fried rice post
     f = tmp_path / 'c.json'; f.write_text(json.dumps(c, ensure_ascii=False))
     out = subprocess.run([sys.executable, 'tools/validate.py', str(f)], capture_output=True, text=True).stdout
     assert 'card 07: raw egg' in out
+
+
+def test_e192_gluten_free_swap_says_labelled(tmp_path):   # E192, friedrice r1#16: not all tamari is gluten-free
+    import json, subprocess, sys
+    c = json.load(open('content/friedrice.json'))
+    c['recipes'][10]['notes'][2] = 'Use tamari instead of the soy sauce for a gluten-free version.'
+    f = tmp_path / 'c.json'; f.write_text(json.dumps(c, ensure_ascii=False))
+    out = subprocess.run([sys.executable, 'tools/validate.py', str(f)], capture_output=True, text=True).stdout
+    assert 'E192' in out

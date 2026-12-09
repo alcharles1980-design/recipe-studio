@@ -290,6 +290,11 @@ def check(cap, content):
         tips = ' '.join(cap.get('tips', [])).lower()
         if not ('chill' in tips and 'reheat' in tips):
             fails.append('E171 cooked rice on the cards: add a leftover-rice tip (chill within 1 hour, reheat once until steaming hot)')
+    # E191: fried rice reheats cooked rice, so leftovers must not be reheated again (friedrice r1#3)
+    if 'fried rice' in content['dish'].lower():
+        tips = ' '.join(cap.get('tips', [])).lower()
+        if not ('leftover' in tips and re.search(r"(don't|do not|never) reheat (them|it) again", tips)):
+            fails.append('E191 fried rice: add a tip - serve straight away; chill leftovers within 1 hour, do not reheat them again')
     tags = re.findall(r'#\w+', text)
     if len(tags) > HASHTAG_MAX:
         fails.append(f'E102 {len(tags)} hashtags (Instagram allows {HASHTAG_MAX})')
