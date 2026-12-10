@@ -113,7 +113,7 @@
   rule: "but its list line does not say ', sieved'"
   seen: [pannacotta r1#17, pannacotta r2#3, pannacotta r3#12, mousse r1#12, omelette r2#3, biryani r1#14,
     thaicurry r1#24, burgers r1#5, burgers r3#10, friedrice r1#10, friedrice r1#11, friedrice r2#7, couscous r1#12,
-    couscous r1#18, couscous r2#4]
+    couscous r1#18, couscous r2#4, couscous r3#3]
   ref: 2_ingredients.md 2.1
 - id: E14
   stage: ingredients
@@ -491,7 +491,7 @@
   check: review
   seen: [pannacotta r1#2, mousse r1#13, spaghetti r1#4, spaghetti r1#24, omelette r1#9, omelette r2#1, biryani r1#4,
     biryani r1#19, biryani r2#1, cookies r1#4, cookies r2#4, dressings r2#5, burgers r1#15, friedrice r1#8,
-    friedrice r1#10, couscous r1#4, couscous r2#2]
+    friedrice r1#10, couscous r1#4, couscous r2#2, couscous r3#4]
   ref: 5_imagery.md 5.6
 - id: E61
   stage: imagery
@@ -1408,7 +1408,7 @@
   prevent: Start long waits early (put the water on to boil in step 1) and say what happens to a finished component while
     the next one cooks ("off the heat", "keep warm on low").
   check: review
-  seen: [biryani r1#9, burgers r2#6, friedrice r1#1, couscous r2#8]
+  seen: [biryani r1#9, burgers r2#6, friedrice r1#1, couscous r2#8, couscous r3#1]
   ref: 4_method.md 4.1
 - id: E166
   stage: quantities
@@ -1804,5 +1804,5 @@
   prevent: Any make-ahead or leftovers tip for cooked rice, couscous or pasta says "cool within 1 hour, chill, eat within
     24 hours".
   check: review
-  seen: [couscous r2#10]
+  seen: [couscous r2#10, couscous r3#2]
   ref: 4_method.md 4.3

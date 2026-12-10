@@ -69,3 +69,5 @@ what he is aiming for. Add each new request at the end.
 39. ~20:20 ET (8 Dec): burgers - Surf & Turf, Beef & Halloumi, Classic Cheeseburger, cover K7 (D57).
 40. 19:59 ET (8 Dec): "After this is done do 11 fried rice dishes" - DONE 8 Dec: domed on the gold-rim plate, serves 2, delivered after r3 PASS (D59-D64).
 41. ~22:00 ET (8 Dec): burger card 11 "Mushroom & Swiss beef" in place of salmon (D58).
+42. ~23:08 ET (8 Dec): "optimize the skill to have handoff instructions and pick up instructions for a new chat" - DONE: skill v0.9 Section S, tools/session.py.
+43. 02:19 ET (10 Dec): "next is 11 couscous recipes" - DONE 10 Dec: loose mound, serves 4, giant couscous (D69), diced lamb card 06 (D70), cover R7; r3 PASS.

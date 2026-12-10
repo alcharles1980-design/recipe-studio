@@ -28,7 +28,7 @@ top (D65). The last step of every card piles it onto a serving plate for 4 peopl
 | 04 | Jewelled | orange, cinnamon, apricots, pistachios | pale golden | pomegranate seeds, pistachios |
 | 05 | Harissa Chickpea | harissa, roasted chickpeas | orange-red | dollop of Greek yogurt |
 | 06 | Spiced Lamb & Apricot | diced lamb leg steak (D70), onion, cumin, apricots | browned lamb pieces | toasted pine nuts |
-| 07 | Garlic Chilli Prawn | prawns, garlic, chilli, lemon, parsley | pale golden, red flecks | 4 prawns, tails on |
+| 07 | Garlic Chilli Prawn | prawns, garlic, chilli, lemon, parsley | pale golden, red flecks | 5 prawns, tails on |
 | 08 | Halloumi & Mint | cucumber, mint, lemon | fresh | griddled halloumi, mint leaves |
 | 09 | Herby Tomato & Cucumber | tomato, cucumber, parsley | fresh, green | black olives |
 | 10 | Chorizo & Pepper | cooking chorizo, red and yellow pepper | orange-tinged | spring onion |

@@ -6,12 +6,14 @@ Albert to repeat anything.
 
 ## 0. Now (pick up here; rewrite this block at every stage gate and before you stop)
 
-- **Updated:** 8 Dec 2026, 23:20 ET, after the fried rice post was delivered (r3 PASS).
-- **Current post:** none in flight. Ten posts delivered (panna cotta to fried rice); `python tools/session.py start` confirms.
+- **Updated:** 10 Dec 2026, ~04:40 ET, after the couscous post was delivered (r3 PASS).
+- **Current post:** none in flight. Eleven posts delivered (panna cotta to couscous); `python tools/session.py start` confirms.
 - **Next action:** ask Albert for the next dish, then skill Section 1 (one AskUserQuestion: photo look, the list, yield).
 - **Waiting on Albert:** post links for the delivered posts (insights after 48 hours); open questions in 2a.
-- **Jobs in flight:** none (`jobs/JOBS.tsv`; anything listed and not in `results/` is unfetched).
-- **Last message to Albert:** the fried rice delivery (slides, caption, alt text, posting steps, skill package).
+- **Jobs in flight:** none (`jobs/JOBS.tsv`).
+- **Last message to Albert:** the couscous delivery (slides, caption, alt text, posting steps, skill package).
+- **Photo GPU:** use h200 when the A100 queue waits more than a few minutes (37 images in 4 min = $0.31). Jobs now
+  upgrade brotli (10 Dec download bug).
 - **Model and effort (recommended, 8 Dec):** Sonnet 5.5 Medium to build a post in a known serving form; Sonnet 5.5 High
   or Opus 5.5 Medium for a new serving form; the independent reviewer on Opus 5.5 High. One post per chat.
 
@@ -42,6 +44,7 @@ Albert works from an Android phone, often by voice. Keep messages short, show co
 | **Post 8: 15 salad dressings** | **DONE 8 Dec 2026: r1 FAIL (0/6/17), r2 FAIL (1/1/8: frozen produce eaten uncooked, E188), r3 PASS (0/0/3, fixed), confirmation r4 PASS (0/0/2); delivered to Albert; on Hugging Face `recipe/posts/dressings/`.** D48-D52: a small salad + glass jug on the gold-rim plate, the 15, makes 250 ml, Caesar on mayonnaise; cover R23, raspberry (D53). Photos: dressings_v1 (seed 23) + dressings_covers, under $1.25 in all | `content/dressings.json` (from `jobs/build_dressings_content.py`), `content/dressings_caption.json`, `slides/dressings/`, `assets/dressings/`, `dishes/dressings.md`, `jobs/spec_dressings*.py` |
 | **Post 9: 15 burger creations** | **DONE 8 Dec 2026: r1 FAIL (3/2/22), r2 FAIL (0/1/15), r3 PASS (0/0/10); delivered to Albert; on Hugging Face `recipe/posts/burgers/`.** D54-D57: open burger on the gold-rim plate, makes 4, patties cooked through (FSA); cards 01 / 12 / 14 renamed to match photos (Classic Cheeseburger, Surf & Turf, Beef & Halloumi); 11 Mushroom & Swiss (D58, salmon drew raw 3 times); cover K7. r1 FAIL (3/2/22). Photos: burgers_v1 + burgers_retake1, under $1.25 | `content/burgers.json` (from `jobs/build_burgers_content.py`), `content/burgers_caption.json`, `slides/burgers/`, `assets/burgers/`, `dishes/burgers.md`, `jobs/spec_burgers*.py` |
 | **Post 10: 11 fried rice dishes** | **DONE 8 Dec 2026: r1 FAIL (0/4/14), r2 FAIL (0/1/9), r3 PASS (0/0/7); delivered to Albert; on Hugging Face `recipe/posts/friedrice/`.** D59-D64: smooth dome on the gold-rim plate, serves 2, 400 g cold cooked rice to steaming hot (FSA), photos friedrice_v1 seed 23 approved, nasi goreng British Lion egg with a runny yolk, cover P23. Photos: friedrice_v1 + retake1, under $1.30 | `content/friedrice.json` (from `jobs/build_friedrice_content.py`), `content/friedrice_caption.json`, `slides/friedrice/`, `assets/friedrice/`, `dishes/friedrice.md`, `jobs/spec_friedrice*.py` |
+| **Post 11: 11 couscous recipes** | **DONE 10 Dec 2026: r1 FAIL (0/6/17), r2 FAIL (0/2/9), r3 PASS (0/0/4); delivered to Albert; on Hugging Face `recipe/posts/couscous/`.** D65-D70: loose mound on the gold-rim plate, serves 4, giant couscous simmered 250 g in 500 ml stock (D69), card 06 diced lamb (D70), cover R7. Photos: couscous_v1h (H200) + retake2c, about $0.75 | `content/couscous.json` (from `jobs/build_couscous_content.py`), `content/couscous_caption.json`, `slides/couscous/`, `assets/couscous/`, `dishes/couscous.md`, `jobs/spec_couscous*.py` |
 | Skill (dish -> post) | **v0.7 (7 Dec evening): pre-flight + sections 0-9 + reference files 0-8; caption pack, delivery, review stop rule; account copy sent to Albert as a package** | `skill/SKILL.md`, `skill/references/`, `dishes/`, `skill/easy-recipes-post.skill` |
 | Error catalogue (D16) | **Done: 130 errors, all 182 review findings classified (panna cotta + mousse rounds 1-4); every 'auto' / 'tool' entry proven by a test** | `skill/errors.yaml`, `skill/references/0_errors.md`, `tools/errors.py` |
 | Hand-over for any agent (D17) | **Done** | `AGENTS.md`, `docs/WORKFLOW.md`, `docs/PROMPTS.md` (generated), `docs/LEARNINGS.md`, `docs/ALBERT_REQUESTS.md`, `review/prompts/` |
@@ -117,6 +120,7 @@ Albert works from an Android phone, often by voice. Keep messages short, show co
 
 - Burgers r3 minors (backlog): mozzarella / brie unmelted in photos 06, 08; no visible burger sauce on 01; card 12 rest of the coriander unused; card 15 water not listed and buns not toasted; card 02 tip 2 repeats step 5; caption tip 3 'beef and lamb'; rennet notes on meat burgers; brief says fish; card 07 celery and Buffalo sauce wording.
 - Fried rice r3 minors (backlog): card 11 tofu never turned (tip 2 says leave it); 'half the oil' on card 11; 'one wok' vs dry-pan toasting tips (cards 02, 05); list order (first-fried items under Add-ins); card 07 step 4 words the dome differently; soy allergen names out of card order (E195, caption.py); toasted sesame oil 5 g = 1 tsp is 10% short.
+- Couscous r3 minors (backlog): card 02 chicken waits uncovered while the couscous cooks; card 03 tip 2 lacks 'eat within 24 hours'; card 10 spring onions not said to be sliced. Accepted: no salt and pepper line, cover's lone chickpea, list order.
 
 ## 4. Resume in a fresh workspace
 
