@@ -1709,3 +1709,27 @@
   check: pending
   seen: [friedrice r3#6]
   ref: 8_caption.md 8.3
+- id: E196
+  stage: quantities
+  title: Couscous with the wrong amount of stock
+  what: Couscous post (prevented before review) - instant couscous only cooks when the boiling liquid is about 1.2-1.5 x
+    its weight; too little leaves hard grains, too much makes it wet.
+  prevent: Every couscous card weighs the couscous and the boiling stock; stock 1.1-1.6 x the couscous by weight, 55-85 g
+    dry couscous a person (Saga, Taming Twins, Women's Weekly).
+  check: auto
+  rule: "couscous: liquid"
+  test: test_e196_couscous_liquid_ratio
+  seen: [build]
+  ref: 3_quantities.md 3.4
+- id: E197
+  stage: caption
+  title: A wheat grain missing from the gluten allergens
+  what: Couscous post (caught before review) - the allergen line had no gluten, though couscous is durum wheat semolina;
+    the caption rules knew flour, pasta and bread but not couscous.
+  prevent: Every wheat grain (couscous, bulgur, freekeh, semolina, orzo) maps to gluten in caption.py; check the
+    generated allergen line against the base grain of every new dish before review.
+  check: auto
+  rule: "('couscous', ['gluten'])"
+  test: test_e197_couscous_is_gluten
+  seen: [build]
+  ref: 8_caption.md 8.3

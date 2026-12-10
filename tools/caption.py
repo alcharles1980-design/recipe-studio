@@ -77,6 +77,11 @@ ALLERGEN_RULES = [
     ('oyster sauce', ['molluscs', 'gluten', 'soy_plain']), ('kecap manis', ['soy_plain', 'gluten']),
     ('char siu', ['soy_plain', 'gluten', 'char_siu']), ('kimchi', ['kimchi']), ('chilli oil', ['soy_plain', 'chilli_oil']),
     ('curry powder', ['curry_powder']),
+    # couscous post (10 Dec 2026): couscous is durum wheat (gluten, E197); dried apricots and sun-dried tomatoes are often
+    # sulphited; chorizo sometimes contains milk or sulphites
+    ('couscous', ['gluten']), ('bulgur', ['gluten']), ('freekeh', ['gluten']), ('semolina', ['gluten']), ('orzo', ['gluten']),
+    ('dried apricot', ['sulphites_dried']), ('sun-dried tomato', ['sulphites_dried']),
+    ('chorizo', ['chorizo']),
 ]
 # caffeine: coffee, tea and any chocolate with cocoa solids (not white chocolate or cocoa butter) - review r7 #1, r8 note
 CAFFEINE = ['espresso', 'coffee', 'matcha', 'green tea', 'black tea', 'chai', 'cocoa', 'chocolate', 'choc ']
@@ -203,7 +208,7 @@ def allergen_line(content):
     if 'honey' in a:          # NHS: no honey for babies under 1 (infant botulism)
         line += ' Honey is not suitable for babies under 1.'
     if 'sulphites_dried' in a:   # cookie r1#16: dried fruit and crystallised ginger are often sulphited
-        line += f" Dried fruit and crystallised ginger can contain sulphites ({', '.join(dict.fromkeys(a['sulphites_dried']))}): check the label."
+        line += f" Dried fruit (incl. sun-dried tomatoes) and crystallised ginger can contain sulphites ({', '.join(dict.fromkeys(a['sulphites_dried']))}): check the label."
     if 'carmine' in a:
         line += f" Some red food colourings use carmine (cochineal), which is not vegetarian ({', '.join(dict.fromkeys(a['carmine']))}): check the label."
     if 'caramel_sweets' in a:
@@ -223,6 +228,8 @@ def allergen_line(content):
         line += f" Kimchi often contains fish sauce or shrimp, so fish and crustaceans ({', '.join(dict.fromkeys(a['kimchi']))}): check the label."
     if 'chilli_oil' in a:
         line += f" Some crispy chilli oils contain peanuts or sesame ({', '.join(dict.fromkeys(a['chilli_oil']))}): check the label."
+    if 'chorizo' in a:
+        line += f" Some chorizo contains milk or sulphites ({', '.join(dict.fromkeys(a['chorizo']))}): check the label."
     if 'curry_powder' in a:
         line += f" Curry powder can contain mustard or celery ({', '.join(dict.fromkeys(a['curry_powder']))}): check the label."
     if 'spice_mix' in a:

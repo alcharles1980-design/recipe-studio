@@ -328,3 +328,8 @@ def test_e191_fried_rice_leftovers_line():   # E191, friedrice r1#3: frying is t
     assert not any('E191' in f for f in caption.check(cap, content)[0])
     cap['tips'] = [t for t in cap['tips'] if 'leftover' not in t.lower()]
     assert any('E191' in f for f in caption.check(cap, content)[0])
+
+
+def test_e197_couscous_is_gluten():   # E197: couscous is durum wheat
+    c = {'recipes': [{'name': 'L', 'short': 'Lemon', 'base': [['Couscous', '250 g', '1½ cups']], 'sauce': []}]}
+    assert 'gluten (every recipe)' in caption.allergen_line(c)

@@ -71,6 +71,8 @@ seed 7, 1792 x 896:
 Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the cookies, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A baked treat: chewy golden brown spiced speculoos biscuit cookies, served as a neat stack of three identical round cookies, each about 8 cm across and 1.5 cm thick, the top two set slightly off-centre, in the centre of a wide shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around the stack; homemade drop cookies with golden-brown edges, soft thick centres and a gently crackled top, every cookie whole. Ribbons of caramel-brown biscuit spread and crumbs of crisp spiced biscuit show across the tops. Finished with Michelin-star restraint, small and precise, yet easy to copy at home: one small rectangular crisp spiced caramel biscuit leaning against the stack. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.
 ```
 
+### couscous
+
 ### dressings
 
 ### friedrice

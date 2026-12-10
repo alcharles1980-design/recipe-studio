@@ -69,6 +69,10 @@ Review images for each step are in `docs/review/`.
 | D62 | 8 Dec 2026 ~23:10 | The 11 fried rice photos (friedrice_v1 seed 23) **approved**; cards written to match them (sliced chicken on 02 and 06, 2 dried chillies each on 10) | Albert |
 | D63 | 8 Dec 2026 ~23:10 | Nasi goreng: **runny yolk with British Lion eggs**, whites fully set; the card tells readers with other eggs to cook the yolk firm (two runs would not draw a firm yolk) | Albert |
 | D64 | 8 Dec 2026 ~23:10 | Fried rice cover **P23** (special fried rice with char siu and prawns) | Albert |
+| D65 | 10 Dec 2026 ~02:30 | Couscous photo look: **a loose, fluffy mound on the gold-rim plate** (cream background, house angle), toppings on top | Albert |
+| D66 | 10 Dec 2026 ~02:30 | **11 couscous recipes**: Lemon & Herb, Moroccan Spiced Chicken, Roasted Vegetable & Feta, Jewelled (pomegranate, pistachio, apricot), Harissa Chickpea, Spiced Lamb & Apricot, Garlic Chilli Prawn, Halloumi & Mint, Herby Tomato & Cucumber, Chorizo & Pepper, Pesto & Sun-dried Tomato (13 slides) | Albert |
+| D67 | 10 Dec 2026 ~02:30 | Each recipe **serves 4** | Albert |
+| D68 | 10 Dec 2026 ~03:10 | The 11 couscous photos (couscous_v1h seed 23) **approved**; cover **R7** (roasted vegetables and feta) | Albert |
 
 ## Defaults chosen by Claude, not yet confirmed by Albert
 

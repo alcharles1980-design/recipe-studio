@@ -46,6 +46,9 @@ RULES = {  # per dish: dishes/<dish>.md explains each range
     # fried rice (D59-D61, dishes/friedrice.md): serves 2; the base list carries 400 g COOKED, chilled rice (sources
     # 200-250 g cooked a person for a main); reheated rice must be steaming hot all through (UK FSA; E189)
     'fried rice': {'portion_g': (200, 450), 'rice_g_per_serving': (180, 250), 'reheat_rice': True},
+    # couscous (D65-D67, dishes/couscous.md): serves 4; 250 g dry couscous (sources 240-320 g for 4) soaked in boiling
+    # stock 1.1-1.6 x its weight (Saga 1:1.5, taming twins 1.25, the foodz table 1.2); E196
+    'couscous': {'portion_g': (110, 300), 'couscous_g_per_serving': (55, 85), 'couscous_liquid': (1.1, 1.6)},
 }
 # UK / US / cook's synonyms: one card must use one name (round 3)
 SYNONYMS = [('vanilla bean', 'vanilla pod'), ('heavy cream', 'double cream'), ('icing sugar', 'powdered sugar'),
@@ -399,6 +402,18 @@ def check(path):
                     say('FAIL', w, 'no weighed pasta line (e.g. "Spaghetti 400 g")')
                 elif not lo <= pasta / serves <= hi:
                     say('WARN', w, f'pasta {pasta / serves:.0f} g a person (range {lo}-{hi} g)')
+            if rules.get('couscous_g_per_serving') and serves:   # catalogue E196 (couscous post)
+                cc = next((grams(q) for n, q in base2 + sauce2 if re.match(r'couscous\b', n.lower())), None)
+                liq = next((grams(q) for n, q in base2 + sauce2 if re.search(r'\bstock\b|\bwater\b', n.lower())), None)
+                lo, hi = rules['couscous_g_per_serving']
+                if not cc or not liq:
+                    say('FAIL', w, 'couscous: needs a weighed couscous line and a weighed stock or water line (E196)')
+                else:
+                    if not lo <= cc / serves <= hi:
+                        say('WARN', w, f'couscous {cc / serves:.0f} g a person (range {lo}-{hi} g)')
+                    rlo, rhi = rules['couscous_liquid']
+                    if not rlo <= liq / cc <= rhi:
+                        say('FAIL', w, f'couscous: liquid {liq / cc:.2f} x the couscous (range {rlo}-{rhi}; E196)')
             if rules.get('rice_g_per_serving') and serves:
                 rice = next((grams(q) for n, q in base2 + sauce2 if re.search(r'\brice\b', n.lower())), None)
                 lo, hi = rules['rice_g_per_serving']
@@ -423,7 +438,7 @@ def check(path):
                 out['OK'][-1] += f", gelatin {100 * gel / total:.2f}%, sugar {100 * (sugar or 0) / total:.1f}%"
         # one serving (an omelette): the dish itself is the portion, so there is nothing to divide
         # a yield in ml (dressings) is not a count of portions to name in the method
-        if serves and serves > 1 and not re.search(r'\d+\s*ml', c['serves']) and not any(re.search(rf'\b{serves}\b[^.]*?(mould|ramekin|glass|portion|serving|cup|bowl|plate|ball|cookie|patt)', s) for s in method):
+        if serves and serves > 1 and not re.search(r'\d+\s*ml', c['serves']) and not any(re.search(rf'\b{serves}\b[^.]*?(mould|ramekin|glass|portion|serving|cup|bowl|plate|ball|cookie|patt|people)', s) for s in method):
             say('WARN', w, f'method never says {serves} (moulds/portions) to match "{c["serves"]}"')
     cores = {}
     for r in c['recipes']:

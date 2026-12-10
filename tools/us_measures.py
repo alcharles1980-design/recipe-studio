@@ -34,6 +34,20 @@ DENSITY = [
     ('mascarpone', ('cup', 227)),
     # fried rice post (8 Dec 2026); specific names first. Sources: USDA FoodData Central household measures (label
     # where USDA has none)
+    # couscous post (10 Dec 2026)
+    ('couscous', ('cup', 173)),                # USDA couscous, dry: 1 cup = 173 g
+    ('vegetable stock', ('cup', 240)),         # as USDA broth: 1 cup = 240 g
+    ('dried apricots', ('cup', 130)),          # USDA apricots, dried, halves: 1 cup = 130 g
+    ('mint leaves', ('cup', 25)),              # as fresh mint above
+    ('ras el hanout', ('tsp', 2.0)),           # label: 1 tsp = 2 g
+    ('golden raisins', ('cup', 145)),          # USDA raisins, golden: 1 cup packed = 165 g; loose 145 g
+    ('harissa', ('tsp', 5.0)),                 # label: 1 tsp = 5 g
+    ('pomegranate seeds', ('cup', 174)),       # USDA pomegranate arils: 1 cup = 174 g
+    ('pistachios', ('cup', 123)),              # USDA pistachios, shelled: 1 cup = 123 g
+    ('pine nuts', ('cup', 135)),               # USDA pine nuts: 1 cup = 135 g
+    ('sun-dried tomatoes', ('cup', 110)),      # USDA sun-dried tomatoes packed in oil, drained: 1 cup = 110 g
+    ('basil pesto', ('tsp', 5.3)),             # label: 1 tbsp = 16 g
+    ('chorizo', ('oz',)), ('halloumi', ('oz',)), ('lamb mince', ('oz',)),
     ('cooked jasmine rice', ('cup', 158)),     # USDA rice, white, long-grain, cooked: 1 cup = 158 g
     ('white pepper', ('tsp', 2.4)),            # USDA spices, pepper, white: 1 tsp = 2.4 g
     ('oyster sauce', ('tsp', 6.0)),            # USDA oyster sauce: 1 tbsp = 18 g

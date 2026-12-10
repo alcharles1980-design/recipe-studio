@@ -184,3 +184,15 @@ def fried_rice_master_prompt(dish, showing, garnish, extra=''):
     """dish: e.g. 'a classic egg fried rice'; showing: the rice colour and what shows in it; garnish: on top of the dome."""
     return (f'{CAMERA_FOOD} An Asian rice dish: {dish}, {FRIED_RICE_DOME}. {showing} {PLATING} {garnish} {extra} '
             f'{FORMAT}').replace('  ', ' ')
+
+
+# --- Serving form 11: couscous, a loose fluffy mound on the gold-rim plate (Albert, D65, 10 Dec 2026). Positive wording.
+COUSCOUS_MOUND = ('served as a generous, loose, fluffy mound of couscous, about 15 cm across, in the centre of a wide '
+                  'shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; light, '
+                  'separate, tiny grains with the other ingredients mixed through and showing on the surface')
+
+
+def couscous_master_prompt(dish, showing, garnish, extra=''):
+    """dish: e.g. 'a lemon and herb couscous'; showing: colour and what is mixed in; garnish: on top of the mound."""
+    return (f'{CAMERA_FOOD} A North African-style grain dish: {dish}, {COUSCOUS_MOUND}. {showing} {PLATING} {garnish} '
+            f'{extra} {FORMAT}').replace('  ', ' ')

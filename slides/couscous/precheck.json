@@ -1,0 +1,25 @@
+{
+ "verdict": "PASS",
+ "content": "content/couscous.json",
+ "content_sha256": "028d9a1c53bcf06084b910f814d92c3c544a232c7d141bee1dbe527fe719b080",
+ "caption": "content/couscous_caption.json",
+ "caption_sha256": "dd203f233db7504a2efa93394f0dd215f383d8cb95e64c4e8fa34925f1cf391e",
+ "checked_at": "2026-12-10T07:49:16+00:00",
+ "slides": [
+  "01_cover.png",
+  "02_lemonherb.png",
+  "03_chicken.png",
+  "04_roastveg.png",
+  "05_jewelled.png",
+  "06_harissa.png",
+  "07_lamb.png",
+  "08_prawn.png",
+  "09_halloumi.png",
+  "10_tomato.png",
+  "11_chorizo.png",
+  "12_pesto.png",
+  "13_closing.png"
+ ],
+ "fails": [],
+ "warnings": []
+}

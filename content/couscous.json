@@ -1,0 +1,753 @@
+{
+  "dish": "Couscous",
+  "series": "11 Couscous Recipes",
+  "serves": "Serves 4",
+  "photos": "assets/couscous",
+  "cover": {
+    "photo": "cover.jpg",
+    "number": "11",
+    "title": "Couscous Recipes",
+    "script": "Made Easy",
+    "subtitle": "Lemon & herb to spiced lamb, ready in minutes.",
+    "label": "Recipe Cards",
+    "meta": [
+      {
+        "icon": "hat",
+        "main": "Easy",
+        "sub": "No-cook grains"
+      },
+      {
+        "icon": "clock",
+        "main": "10–40 min",
+        "sub": "Hands-on + roasting"
+      },
+      {
+        "icon": "cards",
+        "main": "11 Recipes",
+        "sub": "Full recipe cards"
+      }
+    ],
+    "swipe": "Swipe for the full recipe cards"
+  },
+  "recipes": [
+    {
+      "n": "01",
+      "photo": "01_lemonherb.jpg",
+      "title": [
+        "Lemon",
+        "& Herb"
+      ],
+      "short": "Lemon & Herb",
+      "tagline": "Bright, zesty and full of fresh herbs.",
+      "base": [
+        [
+          "Couscous",
+          "250 g",
+          "1½ cups"
+        ],
+        [
+          "Vegetable stock, boiling",
+          "300 g",
+          "1¼ cups"
+        ],
+        [
+          "Olive oil",
+          "30 g",
+          "2 tbsp + ½ tsp"
+        ],
+        [
+          "Lemon, zest and juice",
+          "1",
+          "1"
+        ],
+        [
+          "Flat-leaf parsley, chopped",
+          "20 g",
+          "⅓ cup"
+        ],
+        [
+          "Mint leaves, chopped",
+          "10 g",
+          "⅓ cup + 1 tbsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Thin lemon slice",
+          "1",
+          "1"
+        ],
+        [
+          "Parsley sprig",
+          "1",
+          "1"
+        ]
+      ],
+      "sauce_label": "Add-ins & garnish",
+      "method": [
+        "Pour the boiling stock over the couscous in a large bowl; cover and leave 5 minutes.",
+        "Fluff with a fork; stir in the olive oil, lemon zest and lemon juice.",
+        "Stir in the parsley and mint until evenly green.",
+        "Leave 5 minutes for the flavours to soak in, then fluff again.",
+        "Pile into a loose mound on a serving plate for 4 people; top with the lemon slice and parsley sprig."
+      ],
+      "notes": [
+        "Cover the bowl tightly so the steam cooks every grain.",
+        "Fluff with a fork, not a spoon, so the grains stay separate.",
+        "Leftovers: cool within 1 hour, chill and eat within 24 hours."
+      ]
+    },
+    {
+      "n": "02",
+      "photo": "02_chicken.jpg",
+      "title": [
+        "Moroccan",
+        "Spiced Chicken"
+      ],
+      "short": "Spiced Chicken",
+      "tagline": "Warm spices, sweet raisins and crunchy almonds.",
+      "base": [
+        [
+          "Couscous",
+          "250 g",
+          "1½ cups"
+        ],
+        [
+          "Chicken stock, boiling",
+          "300 g",
+          "1¼ cups"
+        ],
+        [
+          "Olive oil",
+          "30 g",
+          "2 tbsp + ½ tsp"
+        ],
+        [
+          "Ras el hanout",
+          "6 g",
+          "1 tbsp"
+        ],
+        [
+          "Golden raisins",
+          "40 g",
+          "¼ cup + 1 tsp"
+        ],
+        [
+          "Lemon juice",
+          "15 g",
+          "1 tbsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Chicken breasts",
+          "2",
+          "2"
+        ],
+        [
+          "Flaked almonds, toasted",
+          "25 g",
+          "¼ cup + 1 tsp"
+        ]
+      ],
+      "sauce_label": "Add-ins & garnish",
+      "method": [
+        "Rub the chicken with half the oil and the ras el hanout; fry 6 minutes a side, until no pink is left.",
+        "Rest the chicken 5 minutes, then slice it.",
+        "Pour the boiling stock over the couscous and raisins in a bowl; cover and leave 5 minutes.",
+        "Fluff with a fork; stir in the rest of the olive oil and the lemon juice.",
+        "Pile into a loose mound on a serving plate for 4 people; top with the sliced chicken and almonds."
+      ],
+      "notes": [
+        "Ras el hanout is a Moroccan spice blend; find it with the spices.",
+        "Flatten the chicken to an even thickness so it cooks evenly.",
+        "Toast the almonds in a dry pan 3 minutes, shaking, until golden."
+      ]
+    },
+    {
+      "n": "03",
+      "photo": "03_roastveg.jpg",
+      "title": [
+        "Roasted Veg",
+        "& Feta"
+      ],
+      "short": "Roasted Veg",
+      "tagline": "Sweet, charred vegetables with salty feta.",
+      "base": [
+        [
+          "Couscous",
+          "250 g",
+          "1½ cups"
+        ],
+        [
+          "Vegetable stock, boiling",
+          "300 g",
+          "1¼ cups"
+        ],
+        [
+          "Olive oil",
+          "45 g",
+          "3 tbsp + 1 tsp"
+        ],
+        [
+          "Red pepper (bell)",
+          "1",
+          "1"
+        ],
+        [
+          "Courgette (zucchini)",
+          "1",
+          "1"
+        ],
+        [
+          "Red onion",
+          "1",
+          "1"
+        ]
+      ],
+      "sauce": [
+        [
+          "Feta, crumbled",
+          "100 g",
+          "⅔ cup"
+        ]
+      ],
+      "sauce_label": "Add-ins & garnish",
+      "method": [
+        "Heat the oven to 220 °C (200 °C fan, 425 °F). Cut the vegetables into 2 cm (¾ in) chunks.",
+        "Toss with most of the olive oil; roast 25 minutes, turning once, until charred at the edges.",
+        "Pour the boiling stock over the couscous in a large bowl; cover and leave 5 minutes.",
+        "Fluff with a fork; stir in the rest of the oil and the roasted vegetables.",
+        "Pile into a loose mound on a serving plate for 4 people; top with the crumbled feta."
+      ],
+      "notes": [
+        "Spread the pepper, courgette and onion in one layer so they roast, not steam.",
+        "Serve warm, or cool it within 1 hour and chill it as a packed-lunch salad.",
+        "Most feta is made with animal rennet: check the label if that matters."
+      ]
+    },
+    {
+      "n": "04",
+      "photo": "04_jewelled.jpg",
+      "title": [
+        "Jewelled",
+        "Couscous"
+      ],
+      "short": "Jewelled",
+      "tagline": "Sweet apricot, orange and pomegranate jewels.",
+      "base": [
+        [
+          "Couscous",
+          "250 g",
+          "1½ cups"
+        ],
+        [
+          "Vegetable stock, boiling",
+          "300 g",
+          "1¼ cups"
+        ],
+        [
+          "Olive oil",
+          "30 g",
+          "2 tbsp + ½ tsp"
+        ],
+        [
+          "Orange, zest and juice",
+          "1",
+          "1"
+        ],
+        [
+          "Ground cinnamon",
+          "3 g",
+          "1¼ tsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Dried apricots, chopped",
+          "75 g",
+          "½ cup + 1 tbsp"
+        ],
+        [
+          "Pistachios, chopped",
+          "50 g",
+          "⅓ cup + 1 tbsp"
+        ],
+        [
+          "Pomegranate seeds",
+          "80 g",
+          "⅓ cup + 2 tbsp"
+        ]
+      ],
+      "sauce_label": "Add-ins & garnish",
+      "method": [
+        "Pour the boiling stock over the couscous in a large bowl; cover and leave 5 minutes.",
+        "Fluff with a fork; stir in the olive oil, orange zest, orange juice and cinnamon.",
+        "Stir in the apricots and most of the pistachios.",
+        "Leave 5 minutes for the flavours to soak in, then fluff again.",
+        "Pile into a loose mound on a serving plate for 4 people; top with the pomegranate seeds and the last pistachios."
+      ],
+      "notes": [
+        "Pomegranate seeds come ready to use in tubs, or tap them out of a halved fruit.",
+        "Use shelled, unsalted pistachios.",
+        "Make it ahead, chill and eat within 24 hours; add the pomegranate to serve."
+      ]
+    },
+    {
+      "n": "05",
+      "photo": "05_harissa.jpg",
+      "title": [
+        "Harissa",
+        "Chickpea"
+      ],
+      "short": "Harissa Chickpea",
+      "tagline": "Smoky heat, crispy chickpeas and cool yogurt.",
+      "base": [
+        [
+          "Couscous",
+          "250 g",
+          "1½ cups"
+        ],
+        [
+          "Vegetable stock, boiling",
+          "300 g",
+          "1¼ cups"
+        ],
+        [
+          "Olive oil",
+          "30 g",
+          "2 tbsp + ½ tsp"
+        ],
+        [
+          "Harissa paste",
+          "30 g",
+          "2 tbsp"
+        ],
+        [
+          "Lemon juice",
+          "15 g",
+          "1 tbsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Tinned chickpeas, drained",
+          "240 g",
+          "1½ cups"
+        ],
+        [
+          "Greek yogurt",
+          "80 g",
+          "⅓ cup"
+        ]
+      ],
+      "sauce_label": "Add-ins & garnish",
+      "method": [
+        "Heat the oven to 200 °C (180 °C fan, 400 °F). Toss the chickpeas with half the oil and half the harissa.",
+        "Roast the chickpeas 20 minutes, shaking once, until golden and crisp.",
+        "Stir the rest of the harissa into the boiling stock; pour it over the couscous, cover, leave 5 minutes.",
+        "Fluff with a fork; stir in the rest of the olive oil, the lemon juice and the chickpeas.",
+        "Pile into a loose mound on a serving plate for 4 people; top with a dollop of the yogurt."
+      ],
+      "notes": [
+        "Harissa strength varies: taste yours and use less if it is fiery.",
+        "Pat the chickpeas dry before roasting so they crisp up.",
+        "Rose harissa is milder and slightly sweet."
+      ]
+    },
+    {
+      "n": "06",
+      "photo": "06_lamb.jpg",
+      "title": [
+        "Spiced Lamb",
+        "& Apricot"
+      ],
+      "short": "Lamb & Apricot",
+      "tagline": "Rich spiced lamb with sweet apricots.",
+      "base": [
+        [
+          "Couscous",
+          "250 g",
+          "1½ cups"
+        ],
+        [
+          "Chicken stock, boiling",
+          "300 g",
+          "1¼ cups"
+        ],
+        [
+          "Olive oil",
+          "15 g",
+          "1 tbsp + ¼ tsp"
+        ],
+        [
+          "Onion, finely chopped",
+          "1",
+          "1"
+        ],
+        [
+          "Ground cumin",
+          "4 g",
+          "2 tsp"
+        ],
+        [
+          "Garlic cloves, crushed",
+          "2",
+          "2"
+        ]
+      ],
+      "sauce": [
+        [
+          "Lamb mince (ground lamb)",
+          "400 g",
+          "14 oz"
+        ],
+        [
+          "Dried apricots, chopped",
+          "75 g",
+          "½ cup + 1 tbsp"
+        ],
+        [
+          "Pine nuts, toasted",
+          "30 g",
+          "3½ tbsp"
+        ]
+      ],
+      "sauce_label": "Add-ins & garnish",
+      "method": [
+        "Fry the onion in the olive oil over a medium heat 5 minutes, until soft.",
+        "Add the lamb; fry over a high heat 8 minutes, breaking it up, until browned with no pink left.",
+        "Add the garlic, cumin and apricots; cook 2 minutes, stirring.",
+        "Pour the boiling stock over the couscous in a large bowl; cover and leave 5 minutes.",
+        "Fluff with a fork and stir in the lamb; pile onto a serving plate for 4 people; top with the pine nuts."
+      ],
+      "notes": [
+        "Spoon off any excess fat from the lamb before adding the spices.",
+        "Toast the pine nuts in a dry pan 2 minutes; they burn fast.",
+        "Beef mince works instead of the lamb."
+      ]
+    },
+    {
+      "n": "07",
+      "photo": "07_prawn.jpg",
+      "title": [
+        "Garlic Chilli",
+        "Prawn"
+      ],
+      "short": "Garlic Prawn",
+      "tagline": "Juicy prawns in garlic, chilli and lemon.",
+      "base": [
+        [
+          "Couscous",
+          "250 g",
+          "1½ cups"
+        ],
+        [
+          "Vegetable stock, boiling",
+          "300 g",
+          "1¼ cups"
+        ],
+        [
+          "Olive oil",
+          "45 g",
+          "3 tbsp + 1 tsp"
+        ],
+        [
+          "Lemon, zest and juice",
+          "1",
+          "1"
+        ],
+        [
+          "Flat-leaf parsley, chopped",
+          "15 g",
+          "¼ cup"
+        ]
+      ],
+      "sauce": [
+        [
+          "Peeled king prawns, raw",
+          "300 g",
+          "10½ oz"
+        ],
+        [
+          "Garlic cloves, sliced",
+          "3",
+          "3"
+        ],
+        [
+          "Red chilli, chopped",
+          "1",
+          "1"
+        ]
+      ],
+      "sauce_label": "Add-ins & garnish",
+      "method": [
+        "Pour the boiling stock over the couscous in a large bowl; cover and leave 5 minutes.",
+        "Fluff with a fork; stir in the lemon zest, lemon juice and parsley.",
+        "Heat the olive oil in a frying pan over a medium-high heat; fry the garlic and chilli 1 minute.",
+        "Add the prawns; fry 3 minutes, turning, until pink and opaque all through.",
+        "Toss in most of the prawns and their oil; pile onto a serving plate for 4 people; top with the last 4."
+      ],
+      "notes": [
+        "Leave the tails on the peeled prawns (shrimp): they look neat on top.",
+        "Prawns cook fast: take them off as soon as they turn pink.",
+        "Frozen raw prawns work: thaw them in the fridge overnight, then cook as above."
+      ]
+    },
+    {
+      "n": "08",
+      "photo": "08_halloumi.jpg",
+      "title": [
+        "Halloumi",
+        "& Mint"
+      ],
+      "short": "Halloumi & Mint",
+      "tagline": "Golden, squeaky halloumi with fresh mint.",
+      "base": [
+        [
+          "Couscous",
+          "250 g",
+          "1½ cups"
+        ],
+        [
+          "Vegetable stock, boiling",
+          "300 g",
+          "1¼ cups"
+        ],
+        [
+          "Olive oil",
+          "30 g",
+          "2 tbsp + ½ tsp"
+        ],
+        [
+          "Lemon juice",
+          "15 g",
+          "1 tbsp"
+        ],
+        [
+          "Cucumber, diced",
+          "½",
+          "½"
+        ],
+        [
+          "Mint leaves",
+          "10 g",
+          "⅓ cup + 1 tbsp"
+        ]
+      ],
+      "sauce": [
+        [
+          "Halloumi, sliced",
+          "225 g",
+          "8 oz"
+        ]
+      ],
+      "sauce_label": "Add-ins & garnish",
+      "method": [
+        "Pour the boiling stock over the couscous in a large bowl; cover and leave 5 minutes.",
+        "Fluff with a fork; stir in most of the olive oil and the lemon juice.",
+        "Chop most of the mint, keeping a few leaves; stir it in with the cucumber.",
+        "Fry the halloumi in the rest of the oil on medium-high 2 minutes a side, until golden.",
+        "Pile into a loose mound on a serving plate for 4 people; top with the halloumi and mint leaves."
+      ],
+      "notes": [
+        "Fry the halloumi just before serving: it turns rubbery as it cools.",
+        "Pat the halloumi dry so it browns instead of steaming.",
+        "Halloumi is salty, so the couscous needs no extra salt."
+      ]
+    },
+    {
+      "n": "09",
+      "photo": "09_tomato.jpg",
+      "title": [
+        "Herby Tomato",
+        "& Cucumber"
+      ],
+      "short": "Herby Tomato",
+      "tagline": "Fresh, crunchy and packed with herbs.",
+      "base": [
+        [
+          "Couscous",
+          "250 g",
+          "1½ cups"
+        ],
+        [
+          "Vegetable stock, boiling",
+          "300 g",
+          "1¼ cups"
+        ],
+        [
+          "Extra virgin olive oil",
+          "45 g",
+          "3 tbsp + 1 tsp"
+        ],
+        [
+          "Lemon juice",
+          "30 g",
+          "2 tbsp"
+        ],
+        [
+          "Flat-leaf parsley, chopped",
+          "30 g",
+          "½ cup"
+        ]
+      ],
+      "sauce": [
+        [
+          "Tomatoes, diced",
+          "3",
+          "3"
+        ],
+        [
+          "Cucumber, diced",
+          "½",
+          "½"
+        ],
+        [
+          "Black olives",
+          "12",
+          "12"
+        ]
+      ],
+      "sauce_label": "Add-ins & garnish",
+      "method": [
+        "Pour the boiling stock over the couscous in a large bowl; cover and leave 5 minutes.",
+        "Fluff with a fork; spread it on a tray to cool 15 minutes.",
+        "Whisk the olive oil and lemon juice; stir them into the couscous.",
+        "Stir in the tomatoes, cucumber, parsley and most of the olives.",
+        "Pile into a loose mound on a serving plate for 4 people; top with the last 4 olives."
+      ],
+      "notes": [
+        "Cool the couscous first so the parsley stays bright green.",
+        "Chop the parsley with a sharp knife so it does not bruise.",
+        "Kalamata olives give the richest flavour."
+      ]
+    },
+    {
+      "n": "10",
+      "photo": "10_chorizo.jpg",
+      "title": [
+        "Chorizo",
+        "& Pepper"
+      ],
+      "short": "Chorizo & Pepper",
+      "tagline": "Smoky chorizo, sweet peppers and spring onion.",
+      "base": [
+        [
+          "Couscous",
+          "250 g",
+          "1½ cups"
+        ],
+        [
+          "Chicken stock, boiling",
+          "300 g",
+          "1¼ cups"
+        ],
+        [
+          "Olive oil",
+          "15 g",
+          "1 tbsp + ¼ tsp"
+        ],
+        [
+          "Red pepper (bell), diced",
+          "1",
+          "1"
+        ],
+        [
+          "Yellow pepper, diced",
+          "1",
+          "1"
+        ]
+      ],
+      "sauce": [
+        [
+          "Cooking chorizo, sliced",
+          "150 g",
+          "5¼ oz"
+        ],
+        [
+          "Spring onions, sliced",
+          "3",
+          "3"
+        ]
+      ],
+      "sauce_label": "Add-ins & garnish",
+      "method": [
+        "Fry the chorizo in the olive oil over a medium heat 5 minutes, until cooked through and crisp.",
+        "Add the peppers; cook 5 minutes, stirring, until soft.",
+        "Pour the boiling stock over the couscous in a large bowl; cover and leave 5 minutes.",
+        "Fluff with a fork; stir in the chorizo, peppers and all their red oil.",
+        "Pile into a loose mound on a serving plate for 4 people; top with the spring onions (scallions)."
+      ],
+      "notes": [
+        "Cooking chorizo is raw: fry it until cooked through and crisp.",
+        "Ready-to-eat chorizo works too; just crisp it 2 minutes.",
+        "The red oil from the chorizo flavours the couscous: scrape it all in."
+      ]
+    },
+    {
+      "n": "11",
+      "photo": "11_pesto.jpg",
+      "title": [
+        "Pesto &",
+        "Sun-dried Tomato"
+      ],
+      "short": "Pesto",
+      "tagline": "Basil pesto with sweet sun-dried tomatoes.",
+      "base": [
+        [
+          "Couscous",
+          "250 g",
+          "1½ cups"
+        ],
+        [
+          "Vegetable stock, boiling",
+          "300 g",
+          "1¼ cups"
+        ],
+        [
+          "Basil pesto",
+          "80 g",
+          "¼ cup + 1 tbsp"
+        ],
+        [
+          "Sun-dried tomatoes",
+          "80 g",
+          "¾ cup"
+        ]
+      ],
+      "sauce": [
+        [
+          "Basil leaves",
+          "to finish",
+          "to finish"
+        ],
+        [
+          "Parmesan, shaved",
+          "25 g",
+          "¼ cup"
+        ]
+      ],
+      "sauce_label": "Add-ins & garnish",
+      "method": [
+        "Pour the boiling stock over the couscous in a large bowl; cover and leave 5 minutes.",
+        "Fluff with a fork; stir in the pesto until the couscous is evenly green.",
+        "Chop the sun-dried tomatoes and stir them in.",
+        "Leave 5 minutes, then fluff again so the grains stay separate.",
+        "Pile into a loose mound on a serving plate for 4 people; top with the basil leaves and parmesan shavings."
+      ],
+      "notes": [
+        "Shave the parmesan with a vegetable peeler.",
+        "Parmesan is made with animal rennet; use a vegetarian hard cheese if needed.",
+        "Stir shop-bought pesto well before using it."
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Which one will you make first?",
+    "save": "Save this post for later",
+    "follow": "for more easy recipes, made simple.",
+    "share": "Share it with your lunchbox buddy."
+  },
+  "accepted_warnings": []
+}

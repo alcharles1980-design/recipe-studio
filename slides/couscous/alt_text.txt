@@ -1,0 +1,38 @@
+Pick 1 - cover (11 Couscous Recipes) (01_cover.png)
+Cover: 11 Couscous Recipes, easy, 10–40 min. Couscous with roasted vegetables and feta.
+
+Pick 2 - card 01 Lemon & Herb (02_lemonherb.png)
+A fluffy mound of lemon and herb couscous with a lemon slice and parsley on top. Recipe card.
+
+Pick 3 - card 02 Moroccan Spiced Chicken (03_chicken.png)
+A mound of spiced chicken couscous with raisins, sliced chicken and almonds on top. Recipe card.
+
+Pick 4 - card 03 Roasted Veg & Feta (04_roastveg.png)
+A mound of couscous with roasted pepper, courgette and onion, topped with feta. Recipe card.
+
+Pick 5 - card 04 Jewelled Couscous (05_jewelled.png)
+A mound of jewelled couscous with apricots and pistachios, pomegranate seeds on top. Recipe card.
+
+Pick 6 - card 05 Harissa Chickpea (06_harissa.png)
+A mound of orange harissa couscous with roasted chickpeas and a dollop of yogurt. Recipe card.
+
+Pick 7 - card 06 Spiced Lamb & Apricot (07_lamb.png)
+A mound of couscous with spiced lamb and apricots, toasted pine nuts on top. Recipe card.
+
+Pick 8 - card 07 Garlic Chilli Prawn (08_prawn.png)
+A mound of garlic chilli couscous with parsley, topped with 4 pink prawns. Recipe card.
+
+Pick 9 - card 08 Halloumi & Mint (09_halloumi.png)
+A mound of couscous with cucumber and mint, topped with golden halloumi slices. Recipe card.
+
+Pick 10 - card 09 Herby Tomato & Cucumber (10_tomato.png)
+A mound of herby couscous with tomato and cucumber, 4 black olives on top. Recipe card.
+
+Pick 11 - card 10 Chorizo & Pepper (11_chorizo.png)
+A mound of couscous with crisp chorizo and peppers, topped with spring onion. Recipe card.
+
+Pick 12 - card 11 Pesto & Sun-dried Tomato (12_pesto.png)
+A mound of green pesto couscous with sun-dried tomatoes, basil and parmesan. Recipe card.
+
+Pick 13 - closing slide (13_closing.png)
+All 11 couscous recipes in a grid. Which one will you make first? Save and share this post.

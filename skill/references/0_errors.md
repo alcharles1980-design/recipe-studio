@@ -70,7 +70,7 @@ It is how the skill learns: every review finding becomes a rule here, and where 
 
 Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - biryani: 2 rounds, first PASS in round 2; burgers: 3 rounds, first PASS in round 3; cookies: 3 rounds, first PASS in round 1; dressings: 4 rounds, first PASS in round 3; friedrice: 3 rounds, first PASS in round 3; mousse: 4 rounds, first PASS in round 3; omelette: 2 rounds, first PASS in round 2; pannacotta: 10 rounds, first PASS in round 4; spaghetti: 4 rounds, first PASS in round 2; thaicurry: 4 rounds, first PASS in round 4.
 
-## Coverage: 168 errors; 77 caught by a script or tool (57 auto, 8 auto + look, 2 precheck, 10 tool); 64 only by looking; 26 working rules; 1 for the caption stage still to build.
+## Coverage: 170 errors; 79 caught by a script or tool (59 auto, 8 auto + look, 2 precheck, 10 tool); 64 only by looking; 26 working rules; 1 for the caption stage still to build.
 
 **Most frequent so far:** E61 The garnish reads as something else at 2x (47); E56 The tip cannot make the garnish in the photo (46); E113 Docs out of step with the card (33); E48 A tip contradicts a step (24); E10 Something on top is in no list line (19); E95 Tagline repeats a word or promises a topping not shown (17); E12 Two names for one ingredient on one card (16); E50 The same action in different words (16).
 
@@ -126,6 +126,7 @@ Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - b
 - [ ] **E176 A gram figure that converts with a fiddly tail** (look). Pick the gram figure that converts to a clean US measure (14 g oil = 1 tbsp) unless the exact amount matters (setting agents, salt).
 - [ ] **E184 A raising agent with nothing to react with** (look). Bicarb needs an acid in the dough (brown sugar, treacle, natural cocoa, yogurt, lemon juice); without one use baking powder, or cream of tartar + bicarb as the source does.
 - [ ] **E185 A UK amount bent to fit a cup** (look). The UK amount comes from the sources; let the US column carry a small tail (half cup + 1 tbsp) rather than change the recipe, and record any deliberate change in the dish brief.
+- [ ] **E196 Couscous with the wrong amount of stock** (auto). Every couscous card weighs the couscous and the boiling stock; stock 1.1-1.6 x the couscous by weight, 55-85 g dry couscous a person (Saga, Taming Twins, Women's Weekly).
 
 ### Method and food safety (Section 4)
 - [ ] **E40 Hot caramel with no spitting warning** (auto). Every caramel step says "slowly whisk in ..." or a tip warns it spits.
@@ -242,6 +243,7 @@ Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - b
 - [ ] **E179 A shop-bought topping that hides an allergen** (auto). For every shop-bought topping or paste, check what the common brands contain (flour coating, peanuts, shrimp) and give it an allergen rule in tools/caption.py with a label note.
 - [ ] **E191 Fried rice with no leftovers line** (auto). A dish that reheats cooked rice (fried rice) carries a caption tip - serve straight away; chill any leftovers within 1 hour and do not reheat them again.
 - [ ] **E195 Allergen dishes listed out of card order** (to build). caption.allergen_line lists every group's dishes in card order (sort the merged soy list by card index).
+- [ ] **E197 A wheat grain missing from the gluten allergens** (auto). Every wheat grain (couscous, bulgur, freekeh, semolina, orzo) maps to gluten in caption.py; check the generated allergen line against the base grain of every new dish before review.
 
 ### Review loop (Section 7)
 - [ ] **E110 A passed post changed without a confirmation review** (rule). After any change to a passed post, run a confirmation review (round N+1). Proposed exception, awaiting Albert's OK - a reviewer's own MINOR fix applied word for word, with tests and precheck PASS.
@@ -441,3 +443,5 @@ Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - b
 | E193 | process | The dish brief contradicts a later decision | Fried rice r1 - D63 chose a runny yolk with British Lion eggs, but dishes/friedrice.md still said the yolks are fried firm. | friedrice r1#18 | MINOR | rule | 1_recipe_concept.md 1.2 |
 | E194 | method | Crushed garlic fried on high for the whole browning time | Fried rice r2 - 3 crushed garlic cloves went in with raw chicken over a high heat for 5 minutes; crushed garlic scorches and turns bitter in 1-2 minutes on high. | friedrice r2#4 | MINOR | look | 4_method.md 4.2 |
 | E195 | caption | Allergen dishes listed out of card order | Fried rice r3 - the soy group joined soy-sauce dishes and other soy dishes one after the other, so Veg & Tofu came before Thai Basil, Nasi Goreng and Kimchi. | friedrice r3#6 | MINOR | to build | 8_caption.md 8.3 |
+| E196 | quantities | Couscous with the wrong amount of stock | Couscous post (prevented before review) - instant couscous only cooks when the boiling liquid is about 1.2-1.5 x its weight; too little leaves hard grains, too much makes it wet. | build | build | auto: `couscous: liquid` / test `test_e196_couscous_liquid_ratio` | 3_quantities.md 3.4 |
+| E197 | caption | A wheat grain missing from the gluten allergens | Couscous post (caught before review) - the allergen line had no gluten, though couscous is durum wheat semolina; the caption rules knew flour, pasta and bread but not couscous. | build | build | auto: `('couscous', ['gluten'])` / test `test_e197_couscous_is_gluten` | 8_caption.md 8.3 |
