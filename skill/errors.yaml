@@ -1743,7 +1743,7 @@
   what: Couscous r1#1 - every photo showed round giant (pearl) couscous, but the cards soaked fine instant couscous for
     5 minutes, which would leave giant couscous hard. Albert chose giant couscous (D69) and the method changed to simmering.
   prevent: Check the base ingredient's variety at 2x on the first photo run (fine vs giant couscous, long vs short grain,
-    pasta shape, bone-in vs boneless: 'fried chicken' draws drumsticks, 'chicken bites' does not) and either word the prompt for the right variety or ask Albert which to follow before writing the method.
+    pasta shape, bone-in vs boneless - 'fried chicken' draws drumsticks, 'chicken bites' does not) and either word the prompt for the right variety or ask Albert which to follow before writing the method.
   check: review
   seen: [couscous r1#1, couscous r2#1, build]
   ref: 5_imagery.md 5.6
