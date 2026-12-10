@@ -13,3 +13,5 @@ ci_setup: |
   # rendered slides are gitignored, but the caption tests read them: render every post first
   for f in content/*.json; do case "$f" in *_caption.json) ;; *) python render.py "$f" >/dev/null ;; esac; done
 test: python -m pytest -q tests/
+# Albert, 10 Dec 2026: keep pushing straight to main (his post workflow: "push after every change")
+allow_main_push: true

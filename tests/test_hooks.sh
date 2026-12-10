@@ -231,6 +231,16 @@ rm -rf "$K"
 else
   echo "skip installer + adapter-install tests (they run only in the template repo; this repo was installed from it)"
 fi
+# --- direct-push setting saved in the repo + guardrails switched on every session ---
+M=$(mktemp -d); git -C "$M" init -q; cp -R .githooks scripts .claude "$M"/
+echo "refs/heads/main 1 refs/heads/main 0" | (cd "$M" && bash .githooks/pre-push >/dev/null 2>&1) && { echo "FAIL main push allowed without the setting"; FAIL=1; }
+echo "allow_main_push: true" > "$M/.agent-team.yaml"
+echo "refs/heads/main 1 refs/heads/main 0" | (cd "$M" && bash .githooks/pre-push >/dev/null 2>&1) \
+  && echo "ok   allow_main_push in .agent-team.yaml lets the pre-push hook allow main" || { echo "FAIL allow_main_push"; FAIL=1; }
+git -C "$M" config --unset core.hooksPath 2>/dev/null
+CLAUDE_PROJECT_DIR="$M" bash "$M/.claude/hooks/session-start.sh" >/dev/null 2>&1
+[ "$(git -C "$M" config --get core.hooksPath)" = ".githooks" ] && echo "ok   session start switches the git hooks on in a fresh clone" || { echo "FAIL hooksPath not set"; FAIL=1; }
+rm -rf "$M"
 rm -rf "$S" "$I" "$J" /tmp/lt_err
 
 rm -rf "$TMP"; rm -f sessions/logs/*.log

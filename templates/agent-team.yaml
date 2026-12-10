@@ -11,3 +11,4 @@ public: false          # true for public repos (install with --public)
 # ci_setup: |
 #   pip install -r requirements.txt
 # test: python -m pytest -q tests/
+# allow_main_push: true          # only if this repo's own workflow pushes straight to main

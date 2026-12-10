@@ -19,6 +19,7 @@ Keys (all optional):
   session_end      command that must pass before a hand-off
   ci_setup         shell lines run in CI before `test`
   test             the repo's own test command (run in CI by scripts/repo_ci.sh)
+  allow_main_push  true if this repo's workflow pushes straight to main (the pre-push hook then allows it)
 """
 import sys
 from pathlib import Path
@@ -26,7 +27,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 FILE = ROOT / ".agent-team.yaml"
 KEYS = {"project": str, "public": bool, "state_file": str, "decisions_file": str, "learnings_file": str,
-        "native_learning": str, "session_start": str, "session_end": str, "ci_setup": str, "test": str}
+        "native_learning": str, "session_start": str, "session_end": str, "ci_setup": str, "test": str,
+        "allow_main_push": bool}
 
 def load():
     if not FILE.exists():

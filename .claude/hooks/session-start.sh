@@ -4,6 +4,10 @@ source "$(dirname "$0")/lib.sh"
 show() { if [ -f "$1" ]; then echo "=== ${1#$ROOT/} ==="; head -n "${2:-80}" "$1"; echo; fi; }
 
 SF=$(session_file)
+# Git hooks are a per-computer setting: switch them on in every session, so no clone runs without guardrails
+if [ -d "$ROOT/.githooks" ] && [ "$(git -C "$ROOT" config --get core.hooksPath)" != ".githooks" ]; then
+  git -C "$ROOT" config core.hooksPath .githooks && echo "Guardrails: git hooks switched on for this clone (.githooks)."
+fi
 bash "$ROOT/scripts/fingerprint.sh" "$ROOT" > "$(marker_file)" 2>/dev/null   # baseline: work done after this needs a retro
 echo "Session started $(date -u +%Y-%m-%dT%H:%MZ) | branch: ${BRANCH:-?}"
 echo "Uncommitted changes: $(git -C "$ROOT" status --porcelain 2>/dev/null | wc -l | tr -d ' ')"
