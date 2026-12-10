@@ -24,7 +24,7 @@ VER=$(cat "$SRC/VERSION")
 SHARED_DIRS=".claude/agents .claude/hooks .claude/commands .githooks .github/ISSUE_TEMPLATE playbooks templates continuity tests"
 SHARED_FILES="GEMINI.md .claude/CLAUDE.md .claude/settings.json .gitattributes requirements-agent-team.txt
   .github/PULL_REQUEST_TEMPLATE.md .github/workflows/validate.yml .github/workflows/health.yml
-  .github/workflows/archive-session.yml .github/workflows/learn.yml
+  .github/workflows/archive-session.yml .github/workflows/learn.yml .github/workflows/secret-scan.yml
   scripts/__init__.py scripts/handoff.sh scripts/check_feeds.py scripts/package_skill.sh scripts/install.sh
   scripts/session.sh scripts/worktree.sh scripts/metrics.py scripts/manifest.py scripts/fingerprint.sh
   scripts/retro.py scripts/learn.py scripts/skill_lint.py scripts/upstream.sh scripts/ci_status.sh
@@ -97,6 +97,7 @@ if [ "$MODE" = update ]; then
   for s in "$SRC"/.claude/skills/*/; do copy_tree ".claude/skills/$(basename "$s")" 1; done
   for f in $SHARED_FILES; do copy_file "$f"; done
   [ "$PUBLIC" = 1 ] || copy_tree integrations 1
+  copy_new .gitleaks.toml
   merge_index; merge_agents
   echo "$VER" > "$DST/.agent-team-version"
   echo "Updated the shared files in $DST: $OLD → $VER (repo-specific state untouched)."
@@ -108,7 +109,7 @@ else
   [ -e "$DST/data/CATALOG.md" ] || { sed -n '1,4p' "$SRC/data/CATALOG.md"; printf '| Feed id | Source | What | Freshness | Contract | Consumers |\n|---|---|---|---|---|---|\n\n'; sed -n '/^## Rules for all data/,$p' "$SRC/data/CATALOG.md"; } > "$DST/data/CATALOG.md"
   copy_tree .github/ISSUE_TEMPLATE 0
   for f in .github/PULL_REQUEST_TEMPLATE.md .github/workflows/validate.yml .github/workflows/health.yml \
-           .github/workflows/archive-session.yml .github/workflows/learn.yml; do copy_new "$f"; done
+           .github/workflows/archive-session.yml .github/workflows/learn.yml .github/workflows/secret-scan.yml; do copy_new "$f"; done
   merge_index
   # Fresh per-repo state: templates only, never the template repo's own sessions, ledgers, retros or lessons
   mkdir -p "$DST/sessions/active" "$DST/sessions/logs" "$DST/learning/retros" "$DST/memory" "$DST/ops"
@@ -137,7 +138,7 @@ else
   else
     copy_new projects/REGISTRY.md; copy_tree integrations 0; copy_new .env.example; copy_new .mcp.json.example
   fi
-  for f in GEMINI.md .gitattributes requirements-agent-team.txt; do copy_new "$f"; done
+  for f in GEMINI.md .gitattributes requirements-agent-team.txt .gitleaks.toml; do copy_new "$f"; done
   merge_agents; make_adapter
   touch "$DST/.gitignore"
   while IFS= read -r line; do grep -qxF "$line" "$DST/.gitignore" || echo "$line" >> "$DST/.gitignore"; done < "$SRC/.gitignore"
