@@ -8,3 +8,5 @@ One line per learning, dated. Task status goes in sessions/. scripts/learn.py ad
 - 2026-12-10 · Z-Image draws couscous as giant pearls: check the grain variety at 2x before writing the method (E198) _(main, claude-opus-5-5)_
 - 2026-12-10 · HF job downloads broke on httpx2 2.13 + old brotli in the image: launch.py upgrades brotli _(main, claude-opus-5-5)_
 - 2026-12-10 · A100 queue can sit 10+ min; H200 ran 37 images in 224 s for $0.31 _(main, claude-opus-5-5)_
+- 2026-12-10 · Z-Image draws bone-in drumsticks for fried chicken; check bones at 2x before approval _(main, claude-opus-5-5)_
+- 2026-12-10 · errors.yaml values with a colon break YAML (again): use a dash _(main, claude-opus-5-5)_

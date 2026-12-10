@@ -71,4 +71,4 @@ what he is aiming for. Add each new request at the end.
 41. ~22:00 ET (8 Dec): burger card 11 "Mushroom & Swiss beef" in place of salmon (D58).
 42. ~23:08 ET (8 Dec): "optimize the skill to have handoff instructions and pick up instructions for a new chat" - DONE: skill v0.9 Section S, tools/session.py.
 43. 02:19 ET (10 Dec): "next is 11 couscous recipes" - DONE 10 Dec: loose mound, serves 4, giant couscous (D69), diced lamb card 06 (D70), cover R7; r3 PASS.
-44. 03:55 ET (10 Dec): "let's do 11 fried chicken recipes with accompanying dips" - in progress: pile + dip bowl on the plate, the 11 proposed, boneless thigh deep-fried, serves 4 (D71-D74).
+44. 03:55 ET (10 Dec): "let's do 11 fried chicken recipes with accompanying dips" - DONE 10 Dec: pile + dip bowl, serves 4, bone-in on 7 cards after the photos showed bones (D76), cover K23; r2 PASS.

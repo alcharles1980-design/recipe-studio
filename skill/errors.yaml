@@ -114,7 +114,7 @@
   rule: "but its list line does not say ', sieved'"
   seen: [pannacotta r1#17, pannacotta r2#3, pannacotta r3#12, mousse r1#12, omelette r2#3, biryani r1#14,
     thaicurry r1#24, burgers r1#5, burgers r3#10, friedrice r1#10, friedrice r1#11, friedrice r2#7, couscous r1#12,
-    couscous r1#18, couscous r2#4, couscous r3#3]
+    couscous r1#18, couscous r2#4, couscous r3#3, friedchicken r2#8]
   ref: 2_ingredients.md 2.1
 - id: E14
   stage: ingredients
@@ -392,7 +392,7 @@
   rule: (moulds/portions) to match
   seen: [pannacotta r1#12, mousse r1#8, mousse r1#20, mousse r2#1, spaghetti r1#9, spaghetti r1#17, omelette r1#18,
     omelette r2#9, biryani r1#11, biryani r2#1, cookies r1#14, cookies r2#2, burgers r1#13, burgers r3#6,
-    burgers r3#5, friedrice r3#5, couscous r2#7, friedchicken r1#16]
+    burgers r3#5, friedrice r3#5, couscous r2#7, friedchicken r1#16, friedchicken r2#3, friedchicken r2#7]
   ref: 4_method.md 4.2
 - id: E51
   stage: method
@@ -460,7 +460,8 @@
   what: '"keep a pinch back" in a tip about mixing the base, when the pinch comes from the sauce.'
   prevent: 'Name the component: "the sauce''s matcha", "the base''s cream".'
   check: review
-  seen: [pannacotta r4#3, mousse r2#6, spaghetti r1#13, spaghetti r1#16, biryani r2#3, cookies r1#13, cookies r3#2, burgers r2#11]
+  seen: [pannacotta r4#3, mousse r2#6, spaghetti r1#13, spaghetti r1#16, biryani r2#3, cookies r1#13, cookies r3#2,
+    burgers r2#11, friedchicken r2#13]
   ref: 4_method.md 4.4
 
 - id: E58
@@ -859,7 +860,7 @@
   check: review
   seen: [pannacotta r7#3, mousse r1#15, spaghetti r1#32, omelette r1#28, omelette r2#4, biryani r1#27, cookies r1#17,
     cookies r2#8, dressings r1#18, dressings r2#4, burgers r1#23, burgers r2#14, burgers r3#7, friedrice r1#15,
-    friedrice r3#3, couscous r1#9]
+    friedrice r3#3, couscous r1#9, friedchicken r2#11]
   ref: 8_caption.md
 - id: E109
   stage: caption
@@ -1104,7 +1105,7 @@
   prevent: An ingredient used in the base and on top is listed once with a section label that says both ("To season &
     finish"), or gets a line in each list.
   check: review
-  seen: [mousse r1#10, omelette r1#17, biryani r1#4, thaicurry r1#9]
+  seen: [mousse r1#10, omelette r1#17, biryani r1#4, thaicurry r1#9, friedchicken r2#5]
   ref: 2_ingredients.md 2.2
 - id: E137
   stage: caption
@@ -1300,7 +1301,8 @@
   prevent: Every step that moves food names where it goes ("into the pan", "into the bowl").
   check: review
   seen: [spaghetti r3#3, spaghetti r4#3, omelette r1#19, thaicurry r1#11, thaicurry r1#19, thaicurry r2#2,
-    thaicurry r2#3, burgers r1#13, friedrice r1#1, couscous r1#6, couscous r1#7, friedchicken r1#3]
+    thaicurry r2#3, burgers r1#13, friedrice r1#1, couscous r1#6, couscous r1#7, friedchicken r1#3,
+    friedchicken r2#1, friedchicken r2#7]
   ref: 4_method.md 4.3
 - id: E156
   stage: process
@@ -1369,7 +1371,7 @@
   check: review
   seen: [omelette r1#20, biryani r1#7, biryani r1#6, thaicurry r1#11, thaicurry r2#2, cookies r1#13, cookies r2#2,
     burgers r1#6, burgers r2#5, friedrice r1#6, friedrice r2#2, friedrice r2#3, couscous r1#6, friedchicken r1#3,
-    friedchicken r1#8]
+    friedchicken r1#8, friedchicken r2#1]
   ref: 4_method.md 4.1
 - id: E162
   stage: quantities
@@ -1431,7 +1433,7 @@
   prevent: A tip that adds an ingredient says how to prepare it and at which step it goes in ("soak...; drizzle on the
     rice before steaming").
   check: review
-  seen: [biryani r2#7, thaicurry r1#18, cookies r1#13, cookies r2#9, friedchicken r1#4]
+  seen: [biryani r2#7, thaicurry r1#18, cookies r1#13, cookies r2#9, friedchicken r1#4, friedchicken r2#3]
   ref: 4_method.md 4.4
 - id: E168
   stage: layout
@@ -1626,7 +1628,7 @@
     included.
   check: review
   seen: [dressings r1#21, dressings r3#2, burgers r1#21, burgers r1#20, burgers r2#2, friedrice r1#14,
-    couscous r1#21, friedchicken r1#9]
+    couscous r1#21, friedchicken r1#9, friedchicken r2#2]
   ref: 6_content_file.md
 - id: E188
   stage: tips
@@ -1838,5 +1840,37 @@
   what: Fried chicken r1#17 - the juice of a whole lemon in 100 g of mayonnaise makes a thin, sharp dip.
   prevent: For a mayonnaise or yogurt dip, keep lemon or lime juice to about 10 g per 100 g of base; weigh it.
   check: review
-  seen: [friedchicken r1#17]
+  seen: [friedchicken r1#17, friedchicken r2#4]
   ref: 3_quantities.md 3.4
+- id: E208
+  stage: tips
+  title: A tip changes the temperature without changing the time or cue
+  what: Fried chicken r2#6 - "lower the oil to 150 °C" with no word that the chicken then needs longer to reach 75 °C at the bone.
+  prevent: Any tip that changes a temperature restates the doneness cue (or the new time).
+  check: review
+  seen: [friedchicken r2#6]
+  ref: 4_method.md 4.3
+- id: E209
+  stage: ingredients
+  title: An ambiguous count for mixed pieces
+  what: Fried chicken r2#9 - "8 thighs and drumsticks" could mean 8 of each or 8 in all, and "bone-in pieces" never said halved.
+  prevent: Give each cut its own count ("4 thighs and 4 drumsticks") and put the preparation that the time depends on in the line.
+  check: review
+  seen: [friedchicken r2#9]
+  ref: 2_ingredients.md 2.2
+- id: E210
+  stage: tips
+  title: A food-science claim that is backwards
+  what: Fried chicken r2#10 - "make the aioli ahead; the garlic mellows", but raw garlic in mayonnaise gets stronger as it stands.
+  prevent: Check any "it mellows / it gets stronger / it thickens" claim against a source before it goes on a card.
+  check: review
+  seen: [friedchicken r2#10]
+  ref: 4_method.md 4.3
+- id: E211
+  stage: ingredients
+  title: A US name that means something else in the UK
+  what: Fried chicken r2#12 - "Passata (tomato purée)", but UK tomato purée is the concentrated paste.
+  prevent: Give the US name as the US calls it ("strained tomatoes") and check it does not collide with a UK name.
+  check: review
+  seen: [friedchicken r2#12]
+  ref: 2_ingredients.md 2.1

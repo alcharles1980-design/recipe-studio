@@ -173,3 +173,10 @@ been used on a post.
 - It draws braised chunks for lamb mince (2 runs): diced lamb works first time (D70). Ask for "slim, pale ivory,
   teardrop-shaped" pine nuts or they look like peanuts.
 - 10 Dec: jobs failed mid-download (httpx2 2.13 + the image's old brotli). launch.py now upgrades brotli in every job.
+
+## Fried chicken post (10 Dec 2026)
+- Z-Image draws drumsticks for "fried chicken" even with "boneless, no bones" wording; "bites" / "nuggets" gives rounder
+  pieces but bone ends still show at 2x. Check bones at 2x before asking Albert to approve (my first pick check missed
+  them; review r1#1). Strips ("tenders") and popcorn bites come out truly boneless.
+- Plan the frying card around two steps: heat (pan size, third full, temperature on a thermometer) and fry (batches,
+  turning, golden, no pink, 75 °C at the bone for bone-in, drain on kitchen paper).
