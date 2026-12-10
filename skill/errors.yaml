@@ -77,7 +77,7 @@
   seen: [pannacotta r1#1, pannacotta r1#3, pannacotta r1#4, pannacotta r1#19, pannacotta r3#5, pannacotta r1#6,
     spaghetti r2#5, omelette r1#14, biryani r1#3, thaicurry r1#1, thaicurry r1#2, thaicurry r1#17, cookies r1#4,
     cookies r1#5, burgers r1#7, burgers r1#10, burgers r1#12, friedrice r1#9, friedrice r1#12, couscous r1#2,
-    couscous r1#10]
+    couscous r1#10, friedchicken r1#11]
   ref: 2_ingredients.md 2.4
 - id: E11
   stage: ingredients
@@ -99,7 +99,8 @@
   rule: two names for one ingredient
   seen: [pannacotta r2#8, pannacotta r3#11, mousse r2#4, mousse r2#8, spaghetti r1#16, spaghetti r1#17,
     spaghetti r1#20, omelette r1#16, omelette r2#2, thaicurry r2#4, dressings r1#10, burgers r2#10, burgers r3#10,
-    friedrice r1#13, friedrice r2#5, friedrice r3#2, couscous r1#13, couscous r1#14, couscous r2#3, couscous r2#4]
+    friedrice r1#13, friedrice r2#5, friedrice r3#2, couscous r1#13, couscous r1#14, couscous r2#3, couscous r2#4,
+    friedchicken r1#18]
   ref: 4_method.md 4.1
 - id: E13
   stage: ingredients
@@ -361,7 +362,7 @@
   what: A split vanilla pod heated and strained keeps its seeds; the photo shows seed flecks the method never gets.
   prevent: '"vanilla bean and scraped seeds"; say what is strained out and what stays.'
   check: review
-  seen: [pannacotta r1#10, burgers r3#3]
+  seen: [pannacotta r1#10, burgers r3#3, friedchicken r1#5]
   ref: 4_method.md 4.1
 - id: E48
   stage: method
@@ -380,7 +381,7 @@
   what: '"Lemon keeps the lilac colour" when the lilac base has no lemon (copied from another card).'
   prevent: Write each card's tips from its own list; never copy tips between cards.
   check: review
-  seen: [pannacotta r1#9]
+  seen: [pannacotta r1#9, friedchicken r1#4]
   ref: 4_method.md 4.4
 - id: E50
   stage: method
@@ -391,7 +392,7 @@
   rule: (moulds/portions) to match
   seen: [pannacotta r1#12, mousse r1#8, mousse r1#20, mousse r2#1, spaghetti r1#9, spaghetti r1#17, omelette r1#18,
     omelette r2#9, biryani r1#11, biryani r2#1, cookies r1#14, cookies r2#2, burgers r1#13, burgers r3#6,
-    burgers r3#5, friedrice r3#5, couscous r2#7]
+    burgers r3#5, friedrice r3#5, couscous r2#7, friedchicken r1#16]
   ref: 4_method.md 4.2
 - id: E51
   stage: method
@@ -744,7 +745,7 @@
   what: '"Wild Blueberry" when the photo shows cultivated-size berries.'
   prevent: Name the card from the photo you have (E01).
   check: review
-  seen: [pannacotta r2#12, dressings r1#11, burgers r1#16]
+  seen: [pannacotta r2#12, dressings r1#11, burgers r1#16, friedchicken r1#12]
   ref: 1_recipe_concept.md
 - id: E97
   stage: copy
@@ -1240,7 +1241,7 @@
   check: review
   seen: [spaghetti r1#26, spaghetti r2#8, omelette r1#15, biryani r1#15, thaicurry r1#23, thaicurry r2#7,
     cookies r1#12, dressings r1#16, burgers r1#11, burgers r2#8, friedrice r1#4, couscous r1#14, couscous r1#15,
-    couscous r2#5]
+    couscous r2#5, friedchicken r1#6]
   ref: 2_ingredients.md
 - id: E150
   stage: ingredients
@@ -1258,7 +1259,8 @@
   prevent: Every cooked savoury sauce that gets no salt from cheese, cured meat or anchovy says "salt to taste" (from the
     listed salt) in a step or tip; never only "a pinch" for a large pot of sauce.
   check: review
-  seen: [spaghetti r2#3, spaghetti r3#1, spaghetti r3#4, spaghetti r4#1, spaghetti r4#2, couscous r1#10]
+  seen: [spaghetti r2#3, spaghetti r3#1, spaghetti r3#4, spaghetti r4#1, spaghetti r4#2, couscous r1#10,
+    friedchicken r1#7]
   ref: 4_method.md 4.3
 - id: E152
   stage: method
@@ -1298,7 +1300,7 @@
   prevent: Every step that moves food names where it goes ("into the pan", "into the bowl").
   check: review
   seen: [spaghetti r3#3, spaghetti r4#3, omelette r1#19, thaicurry r1#11, thaicurry r1#19, thaicurry r2#2,
-    thaicurry r2#3, burgers r1#13, friedrice r1#1, couscous r1#6, couscous r1#7]
+    thaicurry r2#3, burgers r1#13, friedrice r1#1, couscous r1#6, couscous r1#7, friedchicken r1#3]
   ref: 4_method.md 4.3
 - id: E156
   stage: process
@@ -1366,7 +1368,8 @@
   prevent: Every frying step gives a heat level or a visible cue ("until tender", "until golden", "until soft").
   check: review
   seen: [omelette r1#20, biryani r1#7, biryani r1#6, thaicurry r1#11, thaicurry r2#2, cookies r1#13, cookies r2#2,
-    burgers r1#6, burgers r2#5, friedrice r1#6, friedrice r2#2, friedrice r2#3, couscous r1#6]
+    burgers r1#6, burgers r2#5, friedrice r1#6, friedrice r2#2, friedrice r2#3, couscous r1#6, friedchicken r1#3,
+    friedchicken r1#8]
   ref: 4_method.md 4.1
 - id: E162
   stage: quantities
@@ -1388,7 +1391,7 @@
   check: tool
   rule: a step must give a doneness cue
   test: test_checker_catches
-  seen: [build, biryani r1#1, burgers r1#2]
+  seen: [build, biryani r1#1, burgers r1#2, friedchicken r1#4]
   ref: 4_method.md 4.3
 - id: E164
   stage: concept
@@ -1428,7 +1431,7 @@
   prevent: A tip that adds an ingredient says how to prepare it and at which step it goes in ("soak...; drizzle on the
     rice before steaming").
   check: review
-  seen: [biryani r2#7, thaicurry r1#18, cookies r1#13, cookies r2#9]
+  seen: [biryani r2#7, thaicurry r1#18, cookies r1#13, cookies r2#9, friedchicken r1#4]
   ref: 4_method.md 4.4
 - id: E168
   stage: layout
@@ -1499,7 +1502,7 @@
   prevent: The three tips cover success, ingredient and finish (rule 4.4); no two give the same reason.
   check: review
   seen: [thaicurry r1#21, thaicurry r2#8, thaicurry r2#9, thaicurry r3#5, dressings r3#3, dressings r4#1,
-    burgers r3#6]
+    burgers r3#6, friedchicken r1#14]
   ref: 4_method.md 4.4
 - id: E175
   stage: tips
@@ -1516,7 +1519,7 @@
   prevent: Pick the gram figure that converts to a clean US measure (14 g oil = 1 tbsp) unless the exact amount
     matters (setting agents, salt).
   check: review
-  seen: [thaicurry r1#25, couscous r1#8]
+  seen: [thaicurry r1#25, couscous r1#8, friedchicken r1#15]
   ref: 3_quantities.md 3.7
 - id: E177
   stage: ingredients
@@ -1623,7 +1626,7 @@
     included.
   check: review
   seen: [dressings r1#21, dressings r3#2, burgers r1#21, burgers r1#20, burgers r2#2, friedrice r1#14,
-    couscous r1#21]
+    couscous r1#21, friedchicken r1#9]
   ref: 6_content_file.md
 - id: E188
   stage: tips
@@ -1745,7 +1748,7 @@
   prevent: Check the base ingredient's variety at 2x on the first photo run (fine vs giant couscous, long vs short grain,
     pasta shape, bone-in vs boneless - 'fried chicken' draws drumsticks, 'chicken bites' does not) and either word the prompt for the right variety or ask Albert which to follow before writing the method.
   check: review
-  seen: [couscous r1#1, couscous r2#1, build]
+  seen: [couscous r1#1, couscous r2#1, build, friedchicken r1#1]
   ref: 5_imagery.md 5.6
 - id: E199
   stage: caption
@@ -1764,7 +1767,7 @@
   prevent: A vegetarian-swap tip names every rennet source on the card, including inside composite ingredients (pesto,
     Caesar dressing, some ready sauces).
   check: review
-  seen: [couscous r1#19]
+  seen: [couscous r1#19, friedchicken r1#13]
   ref: 2_ingredients.md 2.6
 - id: E201
   stage: caption
@@ -1818,3 +1821,22 @@
   test: test_e205_egg_coating_deep_fried
   seen: [build]
   ref: 2_ingredients.md 2.5
+- id: E206
+  stage: method
+  title: Deep-frying steps without the hot-oil safety basics
+  what: Fried chicken r1#2 and r1#10 - the frying step gave no pan size, no thermometer, no "never leave hot oil
+    unattended", and 1 litre of oil only 3 cm deep with no "turning" for 4 cm pieces.
+  prevent: Every deep-frying card names the pan size (3 litres for 1 l of oil), "a third full at most", the temperature
+    on a thermometer, frying in batches, turning, and a doneness cue (75 °C at the bone for bone-in); one card or the
+    caption says never leave hot oil unattended.
+  check: review
+  seen: [friedchicken r1#2, friedchicken r1#10]
+  ref: 4_method.md 4.2
+- id: E207
+  stage: quantities
+  title: A dip whose acid overwhelms its base
+  what: Fried chicken r1#17 - the juice of a whole lemon in 100 g of mayonnaise makes a thin, sharp dip.
+  prevent: For a mayonnaise or yogurt dip, keep lemon or lime juice to about 10 g per 100 g of base; weigh it.
+  check: review
+  seen: [friedchicken r1#17]
+  ref: 3_quantities.md 3.4

@@ -5,9 +5,9 @@
  "flavours_heading": "The recipes:",
  "tips_heading": "How to get them right:",
  "tips": [
-  "Use a deep, heavy pan no more than a third full of oil, and keep it at 170 °C (340 °F) with a thermometer.",
-  "Fry in small batches and let the oil come back to temperature in between.",
-  "Check the thickest piece: no pink inside, juices clear, or 75 °C (165 °F) on a thermometer.",
+  "Use a deep 3-litre pan no more than a third full of oil, a thermometer, and never leave hot oil unattended.",
+  "Bone-in pieces fry at 160 °C (325 °F) until 75 °C (165 °F) at the bone; boneless bites at 170 °C (340 °F) until no pink.",
+  "Fry in small batches, turning, and let the oil come back to temperature in between.",
   "No deep-fryer? Every card has an air-fryer option."
  ],
  "save": "Save this for your next fakeaway night, and send it to the friend who always orders the wings.",
@@ -21,18 +21,18 @@
   "#dippingsauce"
  ],
  "alt_text": {
-  "01_cover.png": "Cover: 11 Fried Chicken Recipes with dips, 30–60 min. Korean glazed chicken bites with a dip.",
-  "02_southern.png": "Crispy Southern fried chicken bites with thyme and a bowl of honey mustard dip. Recipe card.",
-  "03_korean.png": "Korean fried chicken bites in red glaze with sesame, spring onion and gochujang mayo. Recipe card.",
-  "04_nashville.png": "Nashville hot fried chicken bites with cayenne oil, 3 pickles and a ranch dip. Recipe card.",
+  "01_cover.png": "Cover: 11 Fried Chicken Recipes with dips, 45–90 min. Korean glazed fried chicken with a dip.",
+  "02_southern.png": "Crispy Southern fried chicken pieces with thyme and a bowl of honey mustard dip. Recipe card.",
+  "03_korean.png": "Korean fried chicken pieces in red glaze with sesame, spring onion and gochujang mayo. Recipe card.",
+  "04_nashville.png": "Nashville hot fried chicken pieces with cayenne oil, 3 pickles and a ranch dip. Recipe card.",
   "05_buffalo.png": "Buffalo fried chicken wings with 3 celery sticks and a blue cheese dip. Recipe card.",
-  "06_karaage.png": "Karaage fried chicken bites with a lemon wedge and a bowl of lemon mayo. Recipe card.",
+  "06_karaage.png": "Karaage fried chicken pieces with a lemon wedge and a bowl of lemon mayo. Recipe card.",
   "07_cajun.png": "Cajun popcorn fried chicken with parsley and a pink remoulade dip. Recipe card.",
-  "08_garlicherb.png": "Garlic and herb fried chicken bites with chives and a white aioli dip. Recipe card.",
+  "08_garlicherb.png": "Garlic and herb fried chicken pieces with chives and a white aioli dip. Recipe card.",
   "09_lemonpepper.png": "Lemon pepper fried chicken tenders with lemon zest and a garlic yogurt dip. Recipe card.",
   "10_parmesan.png": "Parmesan fried chicken bites with a basil sprig and a marinara dip. Recipe card.",
-  "11_coconut.png": "Coconut fried chicken bites with coriander and a sweet chilli dip. Recipe card.",
-  "12_peri.png": "Peri-peri fried chicken bites with a lime wedge and a lime crema dip. Recipe card.",
+  "11_coconut.png": "Coconut fried chicken pieces with coriander and a sweet chilli dip. Recipe card.",
+  "12_peri.png": "Peri-peri fried chicken pieces with a lime wedge and a lime crema dip. Recipe card.",
   "13_closing.png": "All 11 fried chicken recipes in a grid. Which one will you fry first? Save and share this post."
  }
 }

@@ -51,7 +51,7 @@ RULES = {  # per dish: dishes/<dish>.md explains each range
     # giant (pearl) couscous is simmered: 250 g in 500 ml stock (Pinch of Nom, Asda 300 g / 1 l, Siemens), 1.6-2.4 x (D69)
     # fried chicken (D71-D74, dishes/friedchicken.md): serves 4; 700 g boneless thigh (175 g a person; wings 1 kg = 250 g
     # on the bone); frying oil (ml) is not eaten and is not counted
-    'fried chicken': {'portion_g': (150, 450)},
+    'fried chicken': {'portion_g': (150, 550)},   # bone-in 1200 g for 4 (D76)
     'couscous': {'portion_g': (150, 350), 'couscous_g_per_serving': (55, 85), 'couscous_liquid': (1.1, 1.6),
                  'giant_couscous_liquid': (1.6, 2.4)},
 }
@@ -285,7 +285,8 @@ def check(path):
             oven = any(int(t) >= 150 for st in method for t in re.findall(r'(\d{3})\s*°C', st) if re.search(r'oven', st.lower()))
             cooked = cooked or (oven and any(re.search(r'\bbake \d+', st.lower()) for st in method))
             # egg-and-crumb coating deep-fried (fried chicken post, E205): frying at 150 °C+ cooks the thin egg layer through
-            fried = any(int(t) >= 150 for st in method for t in re.findall(r'(\d{3})\s*°C', st) if re.search(r'\bfry\b', st.lower()))
+            fried = (any(int(t) >= 150 for st in method for t in re.findall(r'(\d{3})\s*°C', st))
+                     and any(re.search(r'\bfry\b', st.lower()) for st in method))   # heat and fry may be separate steps
             cooked = cooked or (fried and any(re.search(r'\bthen (beaten )?egg\b', st.lower()) for st in method))
             if not cooked:
                 say('FAIL', w, "raw egg: say 'pasteurised' in the line, or cook the egg mixture to 70 °C (158 °F) in a step")

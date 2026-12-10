@@ -1,26 +1,26 @@
 Pick 1 - cover (11 Fried Chicken) (01_cover.png)
-Cover: 11 Fried Chicken Recipes with dips, 30–60 min. Korean glazed chicken bites with a dip.
+Cover: 11 Fried Chicken Recipes with dips, 45–90 min. Korean glazed fried chicken with a dip.
 
 Pick 2 - card 01 Southern Fried Chicken (02_southern.png)
-Crispy Southern fried chicken bites with thyme and a bowl of honey mustard dip. Recipe card.
+Crispy Southern fried chicken pieces with thyme and a bowl of honey mustard dip. Recipe card.
 
 Pick 3 - card 02 Korean Fried Chicken (03_korean.png)
-Korean fried chicken bites in red glaze with sesame, spring onion and gochujang mayo. Recipe card.
+Korean fried chicken pieces in red glaze with sesame, spring onion and gochujang mayo. Recipe card.
 
 Pick 4 - card 03 Nashville Hot Chicken (04_nashville.png)
-Nashville hot fried chicken bites with cayenne oil, 3 pickles and a ranch dip. Recipe card.
+Nashville hot fried chicken pieces with cayenne oil, 3 pickles and a ranch dip. Recipe card.
 
 Pick 5 - card 04 Buffalo Wings (05_buffalo.png)
 Buffalo fried chicken wings with 3 celery sticks and a blue cheese dip. Recipe card.
 
 Pick 6 - card 05 Japanese Karaage (06_karaage.png)
-Karaage fried chicken bites with a lemon wedge and a bowl of lemon mayo. Recipe card.
+Karaage fried chicken pieces with a lemon wedge and a bowl of lemon mayo. Recipe card.
 
 Pick 7 - card 06 Cajun Popcorn Chicken (07_cajun.png)
 Cajun popcorn fried chicken with parsley and a pink remoulade dip. Recipe card.
 
 Pick 8 - card 07 Garlic & Herb (08_garlicherb.png)
-Garlic and herb fried chicken bites with chives and a white aioli dip. Recipe card.
+Garlic and herb fried chicken pieces with chives and a white aioli dip. Recipe card.
 
 Pick 9 - card 08 Lemon Pepper Tenders (09_lemonpepper.png)
 Lemon pepper fried chicken tenders with lemon zest and a garlic yogurt dip. Recipe card.
@@ -29,10 +29,10 @@ Pick 10 - card 09 Parmesan Crusted (10_parmesan.png)
 Parmesan fried chicken bites with a basil sprig and a marinara dip. Recipe card.
 
 Pick 11 - card 10 Coconut Fried Chicken (11_coconut.png)
-Coconut fried chicken bites with coriander and a sweet chilli dip. Recipe card.
+Coconut fried chicken pieces with coriander and a sweet chilli dip. Recipe card.
 
 Pick 12 - card 11 Peri-Peri Fried Chicken (12_peri.png)
-Peri-peri fried chicken bites with a lime wedge and a lime crema dip. Recipe card.
+Peri-peri fried chicken pieces with a lime wedge and a lime crema dip. Recipe card.
 
 Pick 13 - closing slide (13_closing.png)
 All 11 fried chicken recipes in a grid. Which one will you fry first? Save and share this post.

@@ -3,7 +3,8 @@
 Z-Image-Turbo masters, house style `fried_chicken_master_prompt` (jobs/house_style.py); no edits. All on H200.
 - friedchicken_v1 (`jobs/spec_friedchicken.py`): drew bone-in drumsticks for every boneless card.
 - friedchicken_b (`jobs/spec_friedchicken_boneless.py`): "boneless, no bones" wording; still drumsticks.
-- friedchicken_n (`jobs/spec_friedchicken_bites.py`): dishes renamed as "bites" / "nuggets": boneless pieces (used).
+- friedchicken_n (`jobs/spec_friedchicken_bites.py`): dishes renamed as "bites" / "nuggets". At 2x (review r1#1) bone
+  ends still show on 01, 02, 03, 05, 07, 10, 11 and the cover, so those cards are bone-in (D76); 06, 08, 09 are boneless.
 
 | File | Job | Image |
 |---|---|---|

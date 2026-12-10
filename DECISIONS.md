@@ -80,6 +80,7 @@ Review images for each step are in `docs/review/`.
 | D73 | 10 Dec 2026 ~04:00 | **Boneless chicken thigh, deep-fried** (wings only for Buffalo); an air-fryer tip on each card | Albert |
 | D74 | 10 Dec 2026 ~04:00 | Each recipe **serves 4** | Albert |
 | D75 | 10 Dec 2026 ~05:00 | Fried chicken: boneless kept (two runs drew drumsticks; the third, worded as 'bites', worked); the 11 photos **approved**; cover **K23** (Korean glazed bites) | Albert |
+| D76 | 10 Dec 2026 ~06:30 | Fried chicken review r1#1: bone ends show at 2x on cards 01, 02, 03, 05, 07, 10, 11 and the cover, so those cards use **bone-in chicken pieces** (thighs and drumsticks) fried at 160 °C to 75 °C at the bone; 06 (popcorn bites), 08 (strips) and 09 (Parmesan) stay boneless; 04 stays wings | Albert |
 
 ## Defaults chosen by Claude, not yet confirmed by Albert
 

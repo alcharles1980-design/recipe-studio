@@ -2,16 +2,17 @@
 
 ## What it is
 Eleven fried chicken recipes, each with its own dip; each card **serves 4**. Photos: golden pieces piled on the gold-rim
-plate with a small gold-rim dip bowl on the plate (D71). Boneless chicken thigh cut into 4 cm pieces (3 cm karaage, 2 cm
-popcorn bites and strips); Buffalo uses jointed wings (D73). The photo model draws drumsticks for "fried chicken", so the
-photo prompts say "bites" / "nuggets" (friedchicken_n, D75).
+plate with a small gold-rim dip bowl on the plate (D71). Bone-in thighs and drumsticks chopped in half through the bone (1200 g for 4; matches the chunky pieces in the photos) on cards 01, 02,
+03, 05, 07, 10, 11 (D76: the photos show bone ends, review r1#1); boneless thigh on 06 (3 cm bites), 08 (2 cm strips),
+09 (4 cm pieces); jointed wings on 04. The photo model draws drumsticks for "fried chicken" even when told "boneless".
 
 ## Base formula
 - 700 g boneless thighs for 4 (175 g a person; 1000 g wings on the bone for Buffalo).
 - Buttermilk soak 250 g with half the salt, 30 minutes chilled; flour 120-150 g with spices; or egg-and-crumb coating;
   or soy-marinated with potato starch / cornflour (Korean, karaage).
-- Frying: a deep, heavy pan no more than a third full of vegetable oil (1 l), 170 °C (340 °F), in batches, 4-6 minutes
-  (wings 10) until no pink; drain on kitchen paper. Air-fryer alternative in a tip on every card (D73), each with "until
+- Frying: a deep 3-litre pan no more than a third full of vegetable oil (1 l), on a thermometer, in batches, turning.
+  Bone-in at 160 °C (325 °F) 14 minutes to 75 °C (165 °F) at the bone; boneless at 170 °C (340 °F) 4-6 minutes until no
+  pink; wings at 170 °C 10 minutes to 75 °C; drain on kitchen paper. Air-fryer alternative in a tip on every card (D73), each with "until
   no pink".
 
 ## Food safety
