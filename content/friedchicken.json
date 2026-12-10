@@ -1,0 +1,886 @@
+{
+  "dish": "Fried Chicken",
+  "series": "11 Fried Chicken Recipes",
+  "serves": "Serves 4",
+  "photos": "assets/friedchicken",
+  "cover": {
+    "photo": "cover.jpg",
+    "number": "11",
+    "title": "Fried Chicken",
+    "script": "With Dips",
+    "subtitle": "Southern to Korean, each with its own dip.",
+    "label": "Recipe Cards",
+    "meta": [
+      {
+        "icon": "hat",
+        "main": "Easy",
+        "sub": "Deep-fry or air-fry"
+      },
+      {
+        "icon": "clock",
+        "main": "30–60 min",
+        "sub": "Incl. marinating"
+      },
+      {
+        "icon": "cards",
+        "main": "11 Recipes",
+        "sub": "Full recipe cards"
+      }
+    ],
+    "swipe": "Swipe for the full recipe cards"
+  },
+  "recipes": [
+    {
+      "n": "01",
+      "photo": "01_southern.jpg",
+      "title": [
+        "Southern",
+        "Fried Chicken"
+      ],
+      "short": "Southern",
+      "tagline": "Craggy buttermilk crust with sweet honey mustard.",
+      "base": [
+        [
+          "Boneless chicken thighs",
+          "700 g",
+          "1 lb 9 oz"
+        ],
+        [
+          "Buttermilk",
+          "250 g",
+          "1 cup"
+        ],
+        [
+          "Plain flour",
+          "150 g",
+          "1¼ cups"
+        ],
+        [
+          "Paprika",
+          "4 g",
+          "1¾ tsp"
+        ],
+        [
+          "Fine sea salt",
+          "6 g",
+          "1 tsp"
+        ],
+        [
+          "Vegetable oil, for frying",
+          "1000 ml",
+          "4¼ cups"
+        ]
+      ],
+      "sauce": [
+        [
+          "Mayonnaise",
+          "100 g",
+          "⅓ cup + 2 tbsp"
+        ],
+        [
+          "Dijon mustard",
+          "30 g",
+          "2 tbsp"
+        ],
+        [
+          "Honey",
+          "30 g",
+          "1½ tbsp"
+        ],
+        [
+          "Thyme sprigs",
+          "2",
+          "2"
+        ]
+      ],
+      "sauce_label": "Dip & garnish",
+      "method": [
+        "Cut the chicken into 4 cm (1½ in) pieces; soak in the buttermilk with half the salt, 30 minutes, chilled.",
+        "Mix the flour, paprika and the rest of the salt; press each piece into it to coat.",
+        "Fry in batches in a deep pan a third full of vegetable oil at 170 °C (340 °F), 6 minutes, until no pink.",
+        "Mix the mayonnaise, mustard and honey for the dip.",
+        "Plate for 4 people with the dip; top with the thyme sprigs."
+      ],
+      "notes": [
+        "Drizzle a spoonful of buttermilk into the flour for extra craggy bits.",
+        "Drain on kitchen paper; a thick piece should reach 75 °C (165 °F) inside.",
+        "Air fryer: spray with oil; 200 °C (400 °F) 18 minutes, turning, until no pink."
+      ]
+    },
+    {
+      "n": "02",
+      "photo": "02_korean.jpg",
+      "title": [
+        "Korean",
+        "Fried Chicken"
+      ],
+      "short": "Korean",
+      "tagline": "Sticky sweet-spicy glaze with a creamy chilli dip.",
+      "base": [
+        [
+          "Boneless chicken thighs",
+          "700 g",
+          "1 lb 9 oz"
+        ],
+        [
+          "Cornflour",
+          "100 g",
+          "¾ cup + 2 tbsp"
+        ],
+        [
+          "Light soy sauce",
+          "15 g",
+          "2¾ tsp"
+        ],
+        [
+          "Fine sea salt",
+          "3 g",
+          "½ tsp"
+        ],
+        [
+          "Spring onions (scallions)",
+          "2",
+          "2"
+        ],
+        [
+          "Vegetable oil, for frying",
+          "1000 ml",
+          "4¼ cups"
+        ]
+      ],
+      "sauce": [
+        [
+          "Gochujang",
+          "50 g",
+          "2½ tbsp"
+        ],
+        [
+          "Honey",
+          "30 g",
+          "1½ tbsp"
+        ],
+        [
+          "Mayonnaise",
+          "100 g",
+          "⅓ cup + 2 tbsp"
+        ],
+        [
+          "Sesame seeds",
+          "to finish",
+          "to finish"
+        ]
+      ],
+      "sauce_label": "Dip & garnish",
+      "method": [
+        "Cut the chicken into 4 cm (1½ in) pieces; toss with the soy sauce and salt, then the cornflour.",
+        "Fry in batches in a deep pan a third full of vegetable oil at 170 °C (340 °F), 6 minutes, until no pink.",
+        "Warm most of the gochujang with the honey 1 minute; toss the chicken in it to glaze.",
+        "Mix the last of the gochujang into the mayonnaise for the dip.",
+        "Plate for 4 people with the dip; top with sesame and sliced spring onions."
+      ],
+      "notes": [
+        "Gochujang is a Korean chilli paste; find it in larger supermarkets.",
+        "Glaze just before serving so the crust stays crisp.",
+        "Air-fry the coated pieces at 200 °C (400 °F) 16 minutes, shaking, until no pink."
+      ]
+    },
+    {
+      "n": "03",
+      "photo": "03_nashville.jpg",
+      "title": [
+        "Nashville",
+        "Hot Chicken"
+      ],
+      "short": "Nashville Hot",
+      "tagline": "Fiery cayenne heat cooled with creamy ranch.",
+      "base": [
+        [
+          "Boneless chicken thighs",
+          "700 g",
+          "1 lb 9 oz"
+        ],
+        [
+          "Buttermilk",
+          "250 g",
+          "1 cup"
+        ],
+        [
+          "Plain flour",
+          "150 g",
+          "1¼ cups"
+        ],
+        [
+          "Cayenne pepper",
+          "6 g",
+          "1 tbsp + ¼ tsp"
+        ],
+        [
+          "Fine sea salt",
+          "6 g",
+          "1 tsp"
+        ],
+        [
+          "Vegetable oil, for frying",
+          "1000 ml",
+          "4¼ cups"
+        ]
+      ],
+      "sauce": [
+        [
+          "Sour cream",
+          "120 g",
+          "½ cup"
+        ],
+        [
+          "Mayonnaise",
+          "60 g",
+          "¼ cup + 1 tsp"
+        ],
+        [
+          "Flat-leaf parsley, chopped",
+          "5 g",
+          "1 tbsp + 1 tsp"
+        ],
+        [
+          "Dill pickle slices",
+          "3",
+          "3"
+        ]
+      ],
+      "sauce_label": "Dip & garnish",
+      "method": [
+        "Cut the chicken into 4 cm (1½ in) pieces; soak in the buttermilk with half the salt, 30 minutes, chilled.",
+        "Mix the flour, half the cayenne and the rest of the salt; press each piece into it to coat.",
+        "Fry in batches in a deep pan a third full of vegetable oil at 170 °C (340 °F), 6 minutes, until no pink.",
+        "Whisk 60 ml (¼ cup) of the hot oil with the last cayenne; brush it over the chicken.",
+        "Mix the sour cream, mayonnaise and parsley for the dip; plate for 4 people; top with the pickles."
+      ],
+      "notes": [
+        "Ladle the hot oil carefully into a heatproof bowl before adding the cayenne.",
+        "Use half the cayenne in the oil for a milder heat.",
+        "Air fryer: 200 °C (400 °F) 18 minutes, then brush with cayenne in olive oil."
+      ]
+    },
+    {
+      "n": "04",
+      "photo": "04_buffalo.jpg",
+      "title": [
+        "Buffalo",
+        "Wings"
+      ],
+      "short": "Buffalo Wings",
+      "tagline": "Tangy hot-sauce wings with a cool blue cheese dip.",
+      "base": [
+        [
+          "Chicken wings, jointed",
+          "1000 g",
+          "2 lb 3 oz"
+        ],
+        [
+          "Cornflour",
+          "40 g",
+          "⅓ cup + 1 tsp"
+        ],
+        [
+          "Fine sea salt",
+          "5 g",
+          "¾ tsp"
+        ],
+        [
+          "Hot sauce",
+          "100 g",
+          "¼ cup + 3 tbsp"
+        ],
+        [
+          "Butter",
+          "40 g",
+          "3 tbsp"
+        ],
+        [
+          "Vegetable oil, for frying",
+          "1000 ml",
+          "4¼ cups"
+        ]
+      ],
+      "sauce": [
+        [
+          "Blue cheese, crumbled",
+          "75 g",
+          "½ cup + 1 tbsp"
+        ],
+        [
+          "Sour cream",
+          "100 g",
+          "¼ cup + 3 tbsp"
+        ],
+        [
+          "Mayonnaise",
+          "50 g",
+          "3½ tbsp"
+        ],
+        [
+          "Celery sticks",
+          "3",
+          "3"
+        ]
+      ],
+      "sauce_label": "Dip & garnish",
+      "method": [
+        "Pat the wings dry; toss with the salt and cornflour.",
+        "Fry in batches in a deep pan a third full of vegetable oil at 170 °C (340 °F), 10 minutes, until no pink.",
+        "Melt the butter into the hot sauce; toss the wings in it.",
+        "Mash the blue cheese into the sour cream and mayonnaise for the dip.",
+        "Plate for 4 people with the dip and the celery sticks."
+      ],
+      "notes": [
+        "Joint the wings at the joints and discard the tips, or buy them ready jointed.",
+        "Use a vinegar-based hot sauce such as Louisiana style.",
+        "Air-fry the wings at 200 °C (400 °F) 25 minutes, turning, until no pink."
+      ]
+    },
+    {
+      "n": "05",
+      "photo": "05_karaage.jpg",
+      "title": [
+        "Japanese",
+        "Karaage"
+      ],
+      "short": "Karaage",
+      "tagline": "Light, crisp, juicy bites with zesty lemon mayo.",
+      "base": [
+        [
+          "Boneless chicken thighs",
+          "700 g",
+          "1 lb 9 oz"
+        ],
+        [
+          "Light soy sauce",
+          "30 g",
+          "2 tbsp"
+        ],
+        [
+          "Fresh ginger, grated",
+          "10 g",
+          "1 tbsp + 2 tsp"
+        ],
+        [
+          "Garlic cloves, crushed",
+          "2",
+          "2"
+        ],
+        [
+          "Potato starch",
+          "100 g",
+          "½ cup + 2 tbsp"
+        ],
+        [
+          "Vegetable oil, for frying",
+          "1000 ml",
+          "4¼ cups"
+        ]
+      ],
+      "sauce": [
+        [
+          "Mayonnaise",
+          "100 g",
+          "⅓ cup + 2 tbsp"
+        ],
+        [
+          "Lemon, zest and juice",
+          "1",
+          "1"
+        ],
+        [
+          "Lemon wedge",
+          "1",
+          "1"
+        ]
+      ],
+      "sauce_label": "Dip & garnish",
+      "method": [
+        "Cut the chicken into 3 cm (1¼ in) pieces; mix with the soy, ginger and garlic; chill 30 minutes.",
+        "Toss the pieces in the potato starch until coated and dry-looking.",
+        "Fry in batches in a deep pan a third full of vegetable oil at 170 °C (340 °F), 5 minutes, until no pink.",
+        "Mix the mayonnaise with the lemon zest and juice for the dip.",
+        "Plate for 4 people with the dip and the lemon wedge."
+      ],
+      "notes": [
+        "Potato starch gives the lightest crust; cornflour works too.",
+        "Shake off loose starch before frying so the oil stays clean.",
+        "Air fryer: spray well; 200 °C (400 °F) 14 minutes, shaking, until no pink."
+      ]
+    },
+    {
+      "n": "06",
+      "photo": "06_cajun.jpg",
+      "title": [
+        "Cajun",
+        "Popcorn Chicken"
+      ],
+      "short": "Cajun Popcorn",
+      "tagline": "Spicy crunchy bites with a tangy remoulade.",
+      "base": [
+        [
+          "Boneless chicken thighs",
+          "700 g",
+          "1 lb 9 oz"
+        ],
+        [
+          "Buttermilk",
+          "250 g",
+          "1 cup"
+        ],
+        [
+          "Plain flour",
+          "120 g",
+          "1 cup"
+        ],
+        [
+          "Cajun seasoning",
+          "10 g",
+          "1 tbsp + ¾ tsp"
+        ],
+        [
+          "Fine sea salt",
+          "3 g",
+          "½ tsp"
+        ],
+        [
+          "Vegetable oil, for frying",
+          "1000 ml",
+          "4¼ cups"
+        ]
+      ],
+      "sauce": [
+        [
+          "Mayonnaise",
+          "100 g",
+          "⅓ cup + 2 tbsp"
+        ],
+        [
+          "Capers, chopped",
+          "10 g",
+          "1 tbsp + ¼ tsp"
+        ],
+        [
+          "Dijon mustard",
+          "10 g",
+          "2 tsp"
+        ],
+        [
+          "Parsley, chopped",
+          "to finish",
+          "to finish"
+        ]
+      ],
+      "sauce_label": "Dip & garnish",
+      "method": [
+        "Cut the chicken into 2 cm (¾ in) bites; soak in the buttermilk with half the salt, 30 minutes, chilled.",
+        "Mix the flour with most of the Cajun seasoning; toss the bites in it to coat.",
+        "Fry in batches in a deep pan a third full of vegetable oil at 170 °C (340 °F), 4 minutes, until no pink.",
+        "Mix the mayonnaise, capers, mustard and the last Cajun seasoning for the remoulade.",
+        "Plate for 4 people with the dip; top with the parsley."
+      ],
+      "notes": [
+        "Small bites cook fast: fry them in small batches so the oil stays hot.",
+        "Cajun seasoning is often salty; taste a bite before adding more salt.",
+        "Air-fry the bites at 200 °C (400 °F) 12 minutes, shaking twice, until no pink."
+      ]
+    },
+    {
+      "n": "07",
+      "photo": "07_garlicherb.jpg",
+      "title": [
+        "Garlic",
+        "& Herb"
+      ],
+      "short": "Garlic & Herb",
+      "tagline": "Golden herby crust with a punchy garlic aioli.",
+      "base": [
+        [
+          "Boneless chicken thighs",
+          "700 g",
+          "1 lb 9 oz"
+        ],
+        [
+          "Buttermilk",
+          "250 g",
+          "1 cup"
+        ],
+        [
+          "Plain flour",
+          "150 g",
+          "1¼ cups"
+        ],
+        [
+          "Garlic granules",
+          "4 g",
+          "1¼ tsp"
+        ],
+        [
+          "Fine sea salt",
+          "6 g",
+          "1 tsp"
+        ],
+        [
+          "Vegetable oil, for frying",
+          "1000 ml",
+          "4¼ cups"
+        ]
+      ],
+      "sauce": [
+        [
+          "Mayonnaise",
+          "100 g",
+          "⅓ cup + 2 tbsp"
+        ],
+        [
+          "Garlic clove, crushed",
+          "1",
+          "1"
+        ],
+        [
+          "Lemon juice",
+          "10 g",
+          "2 tsp"
+        ],
+        [
+          "Chives, snipped",
+          "15 g",
+          "¼ cup + 1 tbsp"
+        ]
+      ],
+      "sauce_label": "Dip & garnish",
+      "method": [
+        "Cut the chicken into 4 cm (1½ in) pieces; soak in the buttermilk with half the salt, 30 minutes, chilled.",
+        "Mix the flour, garlic granules, half the chives and the rest of the salt; press the chicken in to coat.",
+        "Fry in batches in a deep pan a third full of vegetable oil at 170 °C (340 °F), 6 minutes, until no pink.",
+        "Mix the mayonnaise, garlic and lemon juice for the aioli.",
+        "Plate for 4 people with the dip; top with the rest of the chives."
+      ],
+      "notes": [
+        "Rest the coated pieces 10 minutes so the crust sticks.",
+        "Make the aioli an hour ahead and chill it; the garlic mellows.",
+        "Air-fry at 200 °C (400 °F) 18 minutes, spraying with oil halfway, until no pink."
+      ]
+    },
+    {
+      "n": "08",
+      "photo": "08_lemonpepper.jpg",
+      "title": [
+        "Lemon Pepper",
+        "Tenders"
+      ],
+      "short": "Lemon Pepper",
+      "tagline": "Crunchy strips with a cool garlic yogurt dip.",
+      "base": [
+        [
+          "Boneless chicken thighs",
+          "700 g",
+          "1 lb 9 oz"
+        ],
+        [
+          "Large eggs, beaten",
+          "2",
+          "2"
+        ],
+        [
+          "Plain flour",
+          "80 g",
+          "⅔ cup"
+        ],
+        [
+          "Panko breadcrumbs",
+          "120 g",
+          "2⅓ cups"
+        ],
+        [
+          "Lemon pepper seasoning",
+          "8 g",
+          "1 tbsp"
+        ],
+        [
+          "Vegetable oil, for frying",
+          "1000 ml",
+          "4¼ cups"
+        ]
+      ],
+      "sauce": [
+        [
+          "Greek yogurt",
+          "150 g",
+          "½ cup + 2 tbsp"
+        ],
+        [
+          "Garlic clove, crushed",
+          "1",
+          "1"
+        ],
+        [
+          "Flat-leaf parsley, chopped",
+          "5 g",
+          "1 tbsp + 1 tsp"
+        ],
+        [
+          "Lemon",
+          "1",
+          "1"
+        ]
+      ],
+      "sauce_label": "Dip & garnish",
+      "method": [
+        "Cut the chicken into 2 cm (¾ in) strips; season with half the lemon pepper.",
+        "Coat each strip in flour, then egg, then panko mixed with the last lemon pepper.",
+        "Fry in batches in a deep pan a third full of vegetable oil at 170 °C (340 °F), 5 minutes, until no pink.",
+        "Mix the yogurt, garlic and parsley for the dip.",
+        "Plate for 4 people with the dip; top with curls of lemon zest."
+      ],
+      "notes": [
+        "Use one hand for the flour and crumbs and the other for the egg.",
+        "Zest the lemon with a peeler for curls, or a fine grater for flecks.",
+        "Air-fry the strips at 200 °C (400 °F) 14 minutes, turning, until no pink."
+      ]
+    },
+    {
+      "n": "09",
+      "photo": "09_parmesan.jpg",
+      "title": [
+        "Parmesan",
+        "Crusted"
+      ],
+      "short": "Parmesan",
+      "tagline": "Cheesy crumb crust with a rich marinara dip.",
+      "base": [
+        [
+          "Boneless chicken thighs",
+          "700 g",
+          "1 lb 9 oz"
+        ],
+        [
+          "Large eggs, beaten",
+          "2",
+          "2"
+        ],
+        [
+          "Plain flour",
+          "80 g",
+          "⅔ cup"
+        ],
+        [
+          "Panko breadcrumbs",
+          "80 g",
+          "1⅔ cups"
+        ],
+        [
+          "Parmesan, finely grated",
+          "60 g",
+          "½ cup + 2 tbsp"
+        ],
+        [
+          "Vegetable oil, for frying",
+          "1000 ml",
+          "4¼ cups"
+        ]
+      ],
+      "sauce": [
+        [
+          "Passata",
+          "200 g",
+          "¾ cup + 1 tbsp"
+        ],
+        [
+          "Olive oil",
+          "14 g",
+          "1 tbsp"
+        ],
+        [
+          "Garlic clove, crushed",
+          "1",
+          "1"
+        ],
+        [
+          "Basil sprig",
+          "1",
+          "1"
+        ]
+      ],
+      "sauce_label": "Dip & garnish",
+      "method": [
+        "Cut the chicken into 4 cm (1½ in) pieces; mix the panko with most of the parmesan.",
+        "Coat each piece in flour, then egg, then the parmesan crumbs.",
+        "Fry in batches in a deep pan a third full of vegetable oil at 170 °C (340 °F), 6 minutes, until no pink.",
+        "Simmer the passata with the olive oil and garlic 10 minutes for the dip.",
+        "Plate for 4 people with the dip; top with the last parmesan and the basil sprig."
+      ],
+      "notes": [
+        "Grate the parmesan finely so it sticks to the crumbs.",
+        "Parmesan is made with animal rennet; use a vegetarian hard cheese if needed.",
+        "Air fryer: spray well; 190 °C (375 °F) 18 minutes, turning, until no pink."
+      ]
+    },
+    {
+      "n": "10",
+      "photo": "10_coconut.jpg",
+      "title": [
+        "Coconut",
+        "Fried Chicken"
+      ],
+      "short": "Coconut",
+      "tagline": "Crunchy toasted coconut with sweet chilli.",
+      "base": [
+        [
+          "Boneless chicken thighs",
+          "700 g",
+          "1 lb 9 oz"
+        ],
+        [
+          "Large eggs, beaten",
+          "2",
+          "2"
+        ],
+        [
+          "Plain flour",
+          "80 g",
+          "⅔ cup"
+        ],
+        [
+          "Desiccated coconut",
+          "100 g",
+          "1 cup + 3 tbsp"
+        ],
+        [
+          "Panko breadcrumbs",
+          "50 g",
+          "1 cup"
+        ],
+        [
+          "Vegetable oil, for frying",
+          "1000 ml",
+          "4¼ cups"
+        ]
+      ],
+      "sauce": [
+        [
+          "Sweet chilli sauce",
+          "120 g",
+          "¼ cup + 2 tbsp"
+        ],
+        [
+          "Lime juice",
+          "10 g",
+          "2 tsp"
+        ],
+        [
+          "Coriander leaves",
+          "to finish",
+          "to finish"
+        ]
+      ],
+      "sauce_label": "Dip & garnish",
+      "method": [
+        "Cut the chicken into 4 cm (1½ in) pieces; mix the coconut with the panko.",
+        "Coat each piece in flour, then egg, then the coconut crumbs.",
+        "Fry in batches in a deep pan a third full of vegetable oil at 170 °C (340 °F), 6 minutes, until no pink.",
+        "Stir the lime juice into the sweet chilli sauce for the dip.",
+        "Plate for 4 people with the dip; top with coriander (cilantro) leaves."
+      ],
+      "notes": [
+        "Watch the coconut: if it browns too fast, lower the oil to 160 °C (320 °F).",
+        "Press the coconut on firmly so it does not fall off in the oil.",
+        "Air-fry at 190 °C (375 °F) 16 minutes, spraying with oil, until no pink."
+      ]
+    },
+    {
+      "n": "11",
+      "photo": "11_peri.jpg",
+      "title": [
+        "Peri-Peri",
+        "Fried Chicken"
+      ],
+      "short": "Peri-Peri",
+      "tagline": "Smoky chilli heat with a cooling lime crema.",
+      "base": [
+        [
+          "Boneless chicken thighs",
+          "700 g",
+          "1 lb 9 oz"
+        ],
+        [
+          "Buttermilk",
+          "250 g",
+          "1 cup"
+        ],
+        [
+          "Plain flour",
+          "150 g",
+          "1¼ cups"
+        ],
+        [
+          "Peri-peri seasoning",
+          "10 g",
+          "1 tbsp + ¾ tsp"
+        ],
+        [
+          "Fine sea salt",
+          "3 g",
+          "½ tsp"
+        ],
+        [
+          "Vegetable oil, for frying",
+          "1000 ml",
+          "4¼ cups"
+        ]
+      ],
+      "sauce": [
+        [
+          "Sour cream",
+          "150 g",
+          "⅔ cup"
+        ],
+        [
+          "Lime, zest and juice",
+          "1",
+          "1"
+        ],
+        [
+          "Lime wedge",
+          "1",
+          "1"
+        ]
+      ],
+      "sauce_label": "Dip & garnish",
+      "method": [
+        "Cut the chicken into 4 cm (1½ in) pieces; soak in the buttermilk with half the salt, 30 minutes, chilled.",
+        "Mix the flour, most of the peri-peri seasoning and the rest of the salt; press each piece in to coat.",
+        "Fry in batches in a deep pan a third full of vegetable oil at 170 °C (340 °F), 6 minutes, until no pink.",
+        "Mix the sour cream, lime zest and lime juice for the crema.",
+        "Dust with the last peri-peri. Plate for 4 people with the dip and the lime wedge."
+      ],
+      "notes": [
+        "Peri-peri seasoning varies in heat: check the label for mild or hot.",
+        "Let the oil come back to 170 °C (340 °F) between batches.",
+        "Air fryer: oil spray; 200 °C (400 °F) 18 minutes, turning once, until no pink."
+      ]
+    }
+  ],
+  "closing": {
+    "heading": "Which one will you fry first?",
+    "save": "Save this post for later",
+    "follow": "for more easy recipes, made simple.",
+    "share": "Share it with your fakeaway buddy."
+  },
+  "accepted_warnings": [
+    {
+      "match": "card 04: no garnish",
+      "reason": "the celery sticks sit beside the wings (listed, counted, in step 5)"
+    },
+    {
+      "match": "card 05: no garnish",
+      "reason": "the lemon wedge sits beside the chicken (listed, counted, in step 5)"
+    },
+    {
+      "match": "card 11: no garnish",
+      "reason": "the lime wedge sits beside the chicken; step 5 dusts the last peri-peri on top"
+    }
+  ]
+}

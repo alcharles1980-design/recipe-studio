@@ -1,0 +1,171 @@
+"""Writes content/friedchicken.json (D71-D74): 11 fried chicken recipes with dips, each serves 4, shown as a pile of
+pieces on the gold-rim plate with a small dip bowl. Boneless thigh (wings for Buffalo), deep-fried in a pan no more than
+a third full of oil at 170 C, in batches, until no pink is left; an air-fryer tip on each card (D73).
+US measures: tools/us_measures.py fill."""
+import json
+from pathlib import Path
+
+CHK = ['Boneless chicken thighs', '700 g', '']
+OILF = ['Vegetable oil, for frying', '1000 ml', '']
+BUTTERMILK = ['Buttermilk', '250 g', '']
+FLOUR = lambda g=150: ['Plain flour', f'{g} g', '']
+SALT = lambda g=6: ['Fine sea salt', f'{g} g', '']
+EGGS = ['Large eggs, beaten', '2', '2']
+MAYO = lambda g=100: ['Mayonnaise', f'{g} g', '']
+FRY = lambda mins=6: (f'Fry in batches in a deep pan a third full of vegetable oil at 170 °C (340 °F), {mins} minutes, '
+                      'until no pink.')
+SOAK = lambda cut='4 cm (1½ in) pieces': f'Cut the chicken into {cut}; soak in the buttermilk with half the salt, 30 minutes, chilled.'
+PLATE = lambda top: f'Plate for 4 people with the dip; top with {top}.'
+
+
+def card(n, photo, title, short, tagline, base, dip, method, notes):
+    return {'n': n, 'photo': photo, 'title': list(title), 'short': short, 'tagline': tagline, 'base': base,
+            'sauce': dip, 'sauce_label': 'Dip & garnish', 'method': method, 'notes': notes}
+
+
+R = [
+    card('01', '01_southern.jpg', ('Southern', 'Fried Chicken'), 'Southern', 'Craggy buttermilk crust with sweet honey mustard.',
+         [CHK, BUTTERMILK, FLOUR(), ['Paprika', '4 g', ''], SALT(), OILF],
+         [MAYO(), ['Dijon mustard', '30 g', ''], ['Honey', '30 g', ''], ['Thyme sprigs', '2', '2']],
+         [SOAK(),
+          'Mix the flour, paprika and the rest of the salt; press each piece into it to coat.',
+          FRY(),
+          'Mix the mayonnaise, mustard and honey for the dip.',
+          PLATE('the thyme sprigs')],
+         ['Drizzle a spoonful of buttermilk into the flour for extra craggy bits.',
+          'Drain on kitchen paper; a thick piece should reach 75 °C (165 °F) inside.',
+          'Air fryer: spray with oil; 200 °C (400 °F) 18 minutes, turning, until no pink.']),
+    card('02', '02_korean.jpg', ('Korean', 'Fried Chicken'), 'Korean', 'Sticky sweet-spicy glaze with a creamy chilli dip.',
+         [CHK, ['Cornflour', '100 g', ''], ['Light soy sauce', '15 g', ''], SALT(3), ['Spring onions (scallions)', '2', '2'], OILF],
+         [['Gochujang', '50 g', ''], ['Honey', '30 g', ''], MAYO(), ['Sesame seeds', 'to finish', 'to finish']],
+         ['Cut the chicken into 4 cm (1½ in) pieces; toss with the soy sauce and salt, then the cornflour.',
+          FRY(),
+          'Warm most of the gochujang with the honey 1 minute; toss the chicken in it to glaze.',
+          'Mix the last of the gochujang into the mayonnaise for the dip.',
+          PLATE('sesame and sliced spring onions')],
+         ['Gochujang is a Korean chilli paste; find it in larger supermarkets.',
+          'Glaze just before serving so the crust stays crisp.',
+          'Air-fry the coated pieces at 200 °C (400 °F) 16 minutes, shaking, until no pink.']),
+    card('03', '03_nashville.jpg', ('Nashville', 'Hot Chicken'), 'Nashville Hot', 'Fiery cayenne heat cooled with creamy ranch.',
+         [CHK, BUTTERMILK, FLOUR(), ['Cayenne pepper', '6 g', ''], SALT(), OILF],
+         [['Sour cream', '120 g', ''], MAYO(60), ['Flat-leaf parsley, chopped', '5 g', ''], ['Dill pickle slices', '3', '3']],
+         [SOAK(),
+          'Mix the flour, half the cayenne and the rest of the salt; press each piece into it to coat.',
+          FRY(),
+          'Whisk 60 ml (¼ cup) of the hot oil with the last cayenne; brush it over the chicken.',
+          'Mix the sour cream, mayonnaise and parsley for the dip; plate for 4 people; top with the pickles.'],
+         ['Ladle the hot oil carefully into a heatproof bowl before adding the cayenne.',
+          'Use half the cayenne in the oil for a milder heat.',
+          'Air fryer: 200 °C (400 °F) 18 minutes, then brush with cayenne in olive oil.']),
+    card('04', '04_buffalo.jpg', ('Buffalo', 'Wings'), 'Buffalo Wings', 'Tangy hot-sauce wings with a cool blue cheese dip.',
+         [['Chicken wings, jointed', '1000 g', ''], ['Cornflour', '40 g', ''], SALT(5), ['Hot sauce', '100 g', ''], ['Butter', '40 g', ''], OILF],
+         [['Blue cheese, crumbled', '75 g', ''], ['Sour cream', '100 g', ''], MAYO(50), ['Celery sticks', '3', '3']],
+         ['Pat the wings dry; toss with the salt and cornflour.',
+          FRY(10),
+          'Melt the butter into the hot sauce; toss the wings in it.',
+          'Mash the blue cheese into the sour cream and mayonnaise for the dip.',
+          'Plate for 4 people with the dip and the celery sticks.'],
+         ['Joint the wings at the joints and discard the tips, or buy them ready jointed.',
+          'Use a vinegar-based hot sauce such as Louisiana style.',
+          'Air-fry the wings at 200 °C (400 °F) 25 minutes, turning, until no pink.']),
+    card('05', '05_karaage.jpg', ('Japanese', 'Karaage'), 'Karaage', 'Light, crisp, juicy bites with zesty lemon mayo.',
+         [CHK, ['Light soy sauce', '30 g', ''], ['Fresh ginger, grated', '10 g', ''], ['Garlic cloves, crushed', '2', '2'],
+          ['Potato starch', '100 g', ''], OILF],
+         [MAYO(), ['Lemon, zest and juice', '1', '1'], ['Lemon wedge', '1', '1']],
+         ['Cut the chicken into 3 cm (1¼ in) pieces; mix with the soy, ginger and garlic; chill 30 minutes.',
+          'Toss the pieces in the potato starch until coated and dry-looking.',
+          FRY(5),
+          'Mix the mayonnaise with the lemon zest and juice for the dip.',
+          'Plate for 4 people with the dip and the lemon wedge.'],
+         ['Potato starch gives the lightest crust; cornflour works too.',
+          'Shake off loose starch before frying so the oil stays clean.',
+          'Air fryer: spray well; 200 °C (400 °F) 14 minutes, shaking, until no pink.']),
+    card('06', '06_cajun.jpg', ('Cajun', 'Popcorn Chicken'), 'Cajun Popcorn', 'Spicy crunchy bites with a tangy remoulade.',
+         [CHK, BUTTERMILK, FLOUR(120), ['Cajun seasoning', '10 g', ''], SALT(3), OILF],
+         [MAYO(), ['Capers, chopped', '10 g', ''], ['Dijon mustard', '10 g', ''], ['Parsley, chopped', 'to finish', 'to finish']],
+         [SOAK('2 cm (¾ in) bites'),
+          'Mix the flour with most of the Cajun seasoning; toss the bites in it to coat.',
+          FRY(4),
+          'Mix the mayonnaise, capers, mustard and the last Cajun seasoning for the remoulade.',
+          PLATE('the parsley')],
+         ['Small bites cook fast: fry them in small batches so the oil stays hot.',
+          'Cajun seasoning is often salty; taste a bite before adding more salt.',
+          'Air-fry the bites at 200 °C (400 °F) 12 minutes, shaking twice, until no pink.']),
+    card('07', '07_garlicherb.jpg', ('Garlic', '& Herb'), 'Garlic & Herb', 'Golden herby crust with a punchy garlic aioli.',
+         [CHK, BUTTERMILK, FLOUR(), ['Garlic granules', '4 g', ''], SALT(), OILF],
+         [MAYO(), ['Garlic clove, crushed', '1', '1'], ['Lemon juice', '10 g', ''], ['Chives, snipped', '15 g', '']],
+         [SOAK(),
+          'Mix the flour, garlic granules, half the chives and the rest of the salt; press the chicken in to coat.',
+          FRY(),
+          'Mix the mayonnaise, garlic and lemon juice for the aioli.',
+          PLATE('the rest of the chives')],
+         ['Rest the coated pieces 10 minutes so the crust sticks.',
+          'Make the aioli an hour ahead and chill it; the garlic mellows.',
+          'Air-fry at 200 °C (400 °F) 18 minutes, spraying with oil halfway, until no pink.']),
+    card('08', '08_lemonpepper.jpg', ('Lemon Pepper', 'Tenders'), 'Lemon Pepper', 'Crunchy strips with a cool garlic yogurt dip.',
+         [CHK, EGGS, FLOUR(80), ['Panko breadcrumbs', '120 g', ''], ['Lemon pepper seasoning', '8 g', ''], OILF],
+         [['Greek yogurt', '150 g', ''], ['Garlic clove, crushed', '1', '1'], ['Flat-leaf parsley, chopped', '5 g', ''],
+          ['Lemon', '1', '1']],
+         ['Cut the chicken into 2 cm (¾ in) strips; season with half the lemon pepper.',
+          'Coat each strip in flour, then egg, then panko mixed with the last lemon pepper.',
+          FRY(5),
+          'Mix the yogurt, garlic and parsley for the dip.',
+          PLATE('curls of lemon zest')],
+         ['Use one hand for the flour and crumbs and the other for the egg.',
+          'Zest the lemon with a peeler for curls, or a fine grater for flecks.',
+          'Air-fry the strips at 200 °C (400 °F) 14 minutes, turning, until no pink.']),
+    card('09', '09_parmesan.jpg', ('Parmesan', 'Crusted'), 'Parmesan', 'Cheesy crumb crust with a rich marinara dip.',
+         [CHK, EGGS, FLOUR(80), ['Panko breadcrumbs', '80 g', ''], ['Parmesan, finely grated', '60 g', ''], OILF],
+         [['Passata', '200 g', ''], ['Olive oil', '14 g', ''], ['Garlic clove, crushed', '1', '1'], ['Basil sprig', '1', '1']],
+         ['Cut the chicken into 4 cm (1½ in) pieces; mix the panko with most of the parmesan.',
+          'Coat each piece in flour, then egg, then the parmesan crumbs.',
+          FRY(),
+          'Simmer the passata with the olive oil and garlic 10 minutes for the dip.',
+          PLATE('the last parmesan and the basil sprig')],
+         ['Grate the parmesan finely so it sticks to the crumbs.',
+          'Parmesan is made with animal rennet; use a vegetarian hard cheese if needed.',
+          'Air fryer: spray well; 190 °C (375 °F) 18 minutes, turning, until no pink.']),
+    card('10', '10_coconut.jpg', ('Coconut', 'Fried Chicken'), 'Coconut', 'Crunchy toasted coconut with sweet chilli.',
+         [CHK, EGGS, FLOUR(80), ['Desiccated coconut', '100 g', ''], ['Panko breadcrumbs', '50 g', ''], OILF],
+         [['Sweet chilli sauce', '120 g', ''], ['Lime juice', '10 g', ''], ['Coriander leaves', 'to finish', 'to finish']],
+         ['Cut the chicken into 4 cm (1½ in) pieces; mix the coconut with the panko.',
+          'Coat each piece in flour, then egg, then the coconut crumbs.',
+          FRY(),
+          'Stir the lime juice into the sweet chilli sauce for the dip.',
+          PLATE('coriander (cilantro) leaves')],
+         ['Watch the coconut: if it browns too fast, lower the oil to 160 °C (320 °F).',
+          'Press the coconut on firmly so it does not fall off in the oil.',
+          'Air-fry at 190 °C (375 °F) 16 minutes, spraying with oil, until no pink.']),
+    card('11', '11_peri.jpg', ('Peri-Peri', 'Fried Chicken'), 'Peri-Peri', 'Smoky chilli heat with a cooling lime crema.',
+         [CHK, BUTTERMILK, FLOUR(), ['Peri-peri seasoning', '10 g', ''], SALT(3), OILF],
+         [['Sour cream', '150 g', ''], ['Lime, zest and juice', '1', '1'], ['Lime wedge', '1', '1']],
+         [SOAK(),
+          'Mix the flour, most of the peri-peri seasoning and the rest of the salt; press each piece in to coat.',
+          FRY(),
+          'Mix the sour cream, lime zest and lime juice for the crema.',
+          'Dust with the last peri-peri. Plate for 4 people with the dip and the lime wedge.'],
+         ['Peri-peri seasoning varies in heat: check the label for mild or hot.',
+          'Let the oil come back to 170 °C (340 °F) between batches.',
+          'Air fryer: oil spray; 200 °C (400 °F) 18 minutes, turning once, until no pink.']),
+]
+
+content = {
+    'dish': 'Fried Chicken', 'series': '11 Fried Chicken Recipes', 'serves': 'Serves 4', 'photos': 'assets/friedchicken',
+    'cover': {'photo': 'cover.jpg', 'number': '11', 'title': 'Fried Chicken', 'script': 'With Dips',
+              'subtitle': 'Southern to Korean, each with its own dip.', 'label': 'Recipe Cards',
+              'meta': [{'icon': 'hat', 'main': 'Easy', 'sub': 'Deep-fry or air-fry'},
+                       {'icon': 'clock', 'main': '30–60 min', 'sub': 'Incl. marinating'},
+                       {'icon': 'cards', 'main': '11 Recipes', 'sub': 'Full recipe cards'}],
+              'swipe': 'Swipe for the full recipe cards'},
+    'recipes': R,
+    'closing': {'heading': 'Which one will you fry first?', 'save': 'Save this post for later',
+                'follow': 'for more easy recipes, made simple.', 'share': 'Share it with your fakeaway buddy.'},
+    'accepted_warnings': [
+        {'match': 'card 04: no garnish', 'reason': 'the celery sticks sit beside the wings (listed, counted, in step 5)'},
+        {'match': 'card 05: no garnish', 'reason': 'the lemon wedge sits beside the chicken (listed, counted, in step 5)'},
+        {'match': 'card 11: no garnish', 'reason': 'the lime wedge sits beside the chicken; step 5 dusts the last peri-peri on top'},
+    ],
+}
+out = Path(__file__).resolve().parents[1] / 'content' / 'friedchicken.json'
+out.write_text(json.dumps(content, ensure_ascii=False, indent=1) + '\n')
+print('wrote', out, len(R), 'cards')

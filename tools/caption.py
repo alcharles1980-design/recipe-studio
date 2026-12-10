@@ -82,6 +82,9 @@ ALLERGEN_RULES = [
     ('couscous', ['gluten']), ('bulgur', ['gluten']), ('freekeh', ['gluten']), ('semolina', ['gluten']), ('orzo', ['gluten']),
     ('dried apricot', ['sulphites_dried']), ('sun-dried tomato', ['sulphites_dried']),
     ('chorizo', ['chorizo']),
+    # fried chicken post (10 Dec 2026): spice blends can hold mustard or celery; desiccated coconut is often sulphited
+    ('cajun seasoning', ['spice_mix']), ('peri-peri seasoning', ['spice_mix']), ('lemon pepper', ['spice_mix']),
+    ('desiccated coconut', ['sulphites_dried']),
 ]
 # caffeine: coffee, tea and any chocolate with cocoa solids (not white chocolate or cocoa butter) - review r7 #1, r8 note
 CAFFEINE = ['espresso', 'coffee', 'matcha', 'green tea', 'black tea', 'chai', 'cocoa', 'chocolate', 'choc ']
@@ -211,7 +214,7 @@ def allergen_line(content):
         line += ' Honey is not suitable for babies under 1.'
     if 'sulphites_dried' in a:   # cookie r1#16: dried fruit and crystallised ginger are often sulphited
         txt = ' '.join(x[0].lower() for r in content['recipes'] for x in r.get('base', []) + r.get('sauce', []))
-        kinds = [k for k, w in (('Dried fruit', 'raisin|sultana|apricot|cranberr|date'), ('sun-dried tomatoes', 'sun-dried tomato'),
+        kinds = [k for k, w in (('Dried fruit', 'raisin|sultana|apricot|cranberr|date'), ('sun-dried tomatoes', 'sun-dried tomato'), ('desiccated coconut', 'desiccated coconut'),
                  ('crystallised ginger', 'crystallised ginger')) if re.search(w, txt)]
         kinds = kinds or ['Dried fruit']
         names = kinds[0] if len(kinds) == 1 else ', '.join(kinds[:-1]) + ' and ' + kinds[-1]
@@ -241,7 +244,7 @@ def allergen_line(content):
     if 'curry_powder' in a:
         line += f" Curry powder can contain mustard or celery ({', '.join(dict.fromkeys(a['curry_powder']))}): check the label."
     if 'spice_mix' in a:
-        line += ' Shop-bought spice mixes can contain mustard or celery: check the label.'
+        line += f" Shop-bought spice mixes can contain mustard or celery ({', '.join(dict.fromkeys(a['spice_mix']))}): check the label."
     if 'rennet_often' in a:   # dressing r1#19: name each such cheese on the cards
         text = ' '.join(x[0].lower() for r in content['recipes'] for x in r.get('base', []) + r.get('sauce', []))
         cheeses = [n for k, n in (('feta', 'Feta'), ('blue cheese', 'Blue cheese'), ("goat's cheese", "Goat's cheese"), ('halloumi', 'Halloumi')) if k in text]

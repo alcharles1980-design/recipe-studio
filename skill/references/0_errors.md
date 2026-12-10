@@ -73,7 +73,7 @@ It is how the skill learns: every review finding becomes a rule here, and where 
 
 Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - biryani: 2 rounds, first PASS in round 2; burgers: 3 rounds, first PASS in round 3; cookies: 3 rounds, first PASS in round 1; couscous: 3 rounds, first PASS in round 3; dressings: 4 rounds, first PASS in round 3; friedrice: 3 rounds, first PASS in round 3; mousse: 4 rounds, first PASS in round 3; omelette: 2 rounds, first PASS in round 2; pannacotta: 10 rounds, first PASS in round 4; spaghetti: 4 rounds, first PASS in round 2; thaicurry: 4 rounds, first PASS in round 4.
 
-## Coverage: 177 errors; 80 caught by a script or tool (60 auto, 8 auto + look, 2 precheck, 10 tool); 70 only by looking; 26 working rules; 1 for the caption stage still to build.
+## Coverage: 178 errors; 81 caught by a script or tool (61 auto, 8 auto + look, 2 precheck, 10 tool); 70 only by looking; 26 working rules; 1 for the caption stage still to build.
 
 **Most frequent so far:** E61 The garnish reads as something else at 2x (50); E56 The tip cannot make the garnish in the photo (46); E113 Docs out of step with the card (33); E48 A tip contradicts a step (26); E10 Something on top is in no list line (21); E12 Two names for one ingredient on one card (20); E95 Tagline repeats a word or promises a topping not shown (19); E60 Garnish count in the photo differs from the tip (18).
 
@@ -106,6 +106,7 @@ Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - b
 - [ ] **E169 A vegan or plant-based claim the list cannot back** (auto). A card that claims vegan or plant-based lists every risky item in its vegan form ("Vegan green curry paste"), and the cards and caption use one word for it.
 - [ ] **E173 An ingredient name that is a slur somewhere** (auto). Say "makrut lime leaves" (UK and US shops use it); check any regional ingredient name for an offensive sense.
 - [ ] **E177 Cooking water only in the steps** (look). Accepted house pattern - water for cooking rice or loosening a braise is given in the step with its US measure; list it only when it is part of a recipe's formula (bloom water, a brine).
+- [ ] **E205 An egg-and-crumb coating flagged as raw egg** (auto). validate.py accepts an egg used as a coating ("then egg") when a step deep-fries at 150 °C or more; any other raw egg still needs pasteurised eggs or a 70 °C step.
 
 ### Quantities and US measures (Section 3)
 - [ ] **E20 Gelatin outside the dish's range** (auto). Work the gelatin from the dish brief's % of the base; when a flavour needs less, add a set_note saying why.
@@ -462,3 +463,4 @@ Goal: the first review of a new dish passes with no BLOCKER or MAJOR. So far - b
 | E202 | method | A metric-to-inch size conversion that is off | Couscous r2#6 - "1.5 cm (½ in)" is about 15% off (1.5 cm = 0.6 in). | couscous r2#6 | MINOR | look | 3_quantities.md 3.2 |
 | E203 | method | An absorption step with no absorption cue | Couscous r2#9 - every simmer ended "until tender" but never told the cook the stock should be absorbed, or what to do if some is left. | couscous r2#9 | MINOR | look | 4_method.md 4.2 |
 | E204 | tips | A make-ahead tip without the cooling time | Couscous r2#10 - "Make it ahead, chill..." left out "cool within 1 hour", which the other cards and the caption give for cooked grains (Bacillus cereus). | couscous r2#10, couscous r3#2 | MINOR | look | 4_method.md 4.3 |
+| E205 | ingredients | An egg-and-crumb coating flagged as raw egg | Fried chicken post (build) - the raw-egg rule failed cards whose beaten egg is only a thin coating under crumbs, deep-fried at 170 °C, which cooks it through. | build | build | auto: `egg-and-crumb coating deep-fried` / test `test_e205_egg_coating_deep_fried` | 2_ingredients.md 2.5 |

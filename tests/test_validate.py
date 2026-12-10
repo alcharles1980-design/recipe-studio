@@ -99,3 +99,15 @@ def test_e196_couscous_liquid_ratio(tmp_path):   # E196: boiling stock 1.1-1.6 x
     f = tmp_path / 'c.json'; f.write_text(json.dumps(c, ensure_ascii=False))
     out = subprocess.run([sys.executable, 'tools/validate.py', str(f)], capture_output=True, text=True).stdout
     assert 'E196' in out and 'card 01' in out
+
+
+def test_e205_egg_coating_deep_fried(tmp_path):   # E205: crumbed and deep-fried at 170 C counts as cooked; without frying it fails
+    import json, subprocess, sys
+    c = json.load(open('content/friedchicken.json'))
+    f = tmp_path / 'c.json'; f.write_text(json.dumps(c, ensure_ascii=False))
+    out = subprocess.run([sys.executable, 'tools/validate.py', str(f)], capture_output=True, text=True).stdout
+    assert 'card 08: raw egg' not in out
+    c['recipes'][7]['method'][2] = 'Bake the strips 20 minutes until golden with no pink.'
+    f.write_text(json.dumps(c, ensure_ascii=False))
+    out = subprocess.run([sys.executable, 'tools/validate.py', str(f)], capture_output=True, text=True).stdout
+    assert 'card 08: raw egg' in out

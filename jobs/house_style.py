@@ -198,3 +198,15 @@ def couscous_master_prompt(dish, showing, garnish, extra=''):
     """dish: e.g. 'a lemon and herb couscous'; showing: colour and what is mixed in; garnish: on top of the mound."""
     return (f'{CAMERA_FOOD} A North African-style grain dish: {dish}, {COUSCOUS_MOUND}. {showing} {PLATING} {garnish} '
             f'{extra} {FORMAT}').replace('  ', ' ')
+
+
+# --- Serving form 12: fried chicken with a dip (Albert, D71, 10 Dec 2026). Positive wording only.
+FRIED_CHICKEN = ('served as a generous pile of crisp fried chicken pieces on the left and centre of a wide shallow ivory '
+                 'porcelain coupe plate with a thin gold rim, with a small round ivory dip bowl with a thin gold rim, '
+                 'filled with the dip, sitting on the plate at the front right; clean ivory plate around them')
+
+
+def fried_chicken_master_prompt(dish, chicken, dip, garnish, extra=''):
+    """dish: e.g. 'Southern fried chicken'; chicken: look of the pieces; dip: what fills the bowl; garnish: on top."""
+    return (f'{CAMERA_FOOD} A fried chicken dish: {dish}, {FRIED_CHICKEN}. {chicken} The dip bowl holds {dip} {PLATING} '
+            f'{garnish} {extra} {FORMAT}').replace('  ', ' ')

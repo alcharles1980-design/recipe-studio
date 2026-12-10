@@ -1,0 +1,29 @@
+{
+ "verdict": "PASS",
+ "content": "content/friedchicken.json",
+ "content_sha256": "61795d89a984f4278ac7253e5c64b93b634874fefb38ddeb8325e785e16cc282",
+ "caption": "content/friedchicken_caption.json",
+ "caption_sha256": "aaacbabd3c1a3d3bdcc37a78008f171f3140c51e38ad0ce5fd557d6329909c62",
+ "checked_at": "2026-12-10T09:16:25+00:00",
+ "slides": [
+  "01_cover.png",
+  "02_southern.png",
+  "03_korean.png",
+  "04_nashville.png",
+  "05_buffalo.png",
+  "06_karaage.png",
+  "07_cajun.png",
+  "08_garlicherb.png",
+  "09_lemonpepper.png",
+  "10_parmesan.png",
+  "11_coconut.png",
+  "12_peri.png",
+  "13_closing.png"
+ ],
+ "fails": [],
+ "warnings": [
+  "content: card 04: no garnish: no \"to finish\" line and no tip says what goes on top",
+  "content: card 05: no garnish: no \"to finish\" line and no tip says what goes on top",
+  "content: card 11: no garnish: no \"to finish\" line and no tip says what goes on top"
+ ]
+}

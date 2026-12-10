@@ -35,6 +35,22 @@ DENSITY = [
     # fried rice post (8 Dec 2026); specific names first. Sources: USDA FoodData Central household measures (label
     # where USDA has none)
     # couscous post (10 Dec 2026)
+    # fried chicken post (10 Dec 2026)
+    ('paprika', ('tsp', 2.3)),                 # USDA paprika: 1 tsp = 2.3 g
+    ('panko', ('cup', 50)),                    # USDA panko: 1 cup = 50 g (label 1/2 cup = 25 g)
+    ('potato starch', ('cup', 160)),           # label: 1/4 cup = 40 g
+    ('hot sauce', ('tsp', 5.0)),               # USDA hot sauce: 1 tsp = 4.7 g; label 1 tsp = 5 g
+    ('cayenne', ('tsp', 1.8)),                 # USDA cayenne pepper: 1 tsp = 1.8 g
+    ('garlic granules', ('tsp', 3.1)), ('garlic powder', ('tsp', 3.1)),   # USDA garlic powder: 1 tsp = 3.1 g
+    ('onion powder', ('tsp', 2.4)),            # USDA onion powder: 1 tsp = 2.4 g
+    ('cajun seasoning', ('tsp', 2.7)), ('peri-peri seasoning', ('tsp', 2.7)),   # label: 1 tsp = 2.7 g
+    ('blue cheese', ('cup', 135)),             # USDA blue cheese, crumbled: 1 cup = 135 g
+    ('sour cream', ('cup', 230)),              # USDA sour cream: 1 cup = 230 g
+    ('sweet chilli sauce', ('tsp', 6.7)),      # label: 1 tbsp = 20 g
+    ('passata', ('cup', 245)),                 # as USDA tomato puree: 1 cup = 250 g
+    ('lemon pepper', ('tsp', 2.5)),            # label: 1 tsp = 2.5 g
+    ('capers', ('tsp', 3.0)),                  # USDA capers, canned: 1 tbsp = 8.6 g
+    ('cornichons', ('oz',)), ('gherkins', ('oz',)),
     ('giant couscous', ('cup', 168)),          # label (pearl couscous): 1/3 cup = 56 g
     ('couscous', ('cup', 173)),                # USDA couscous, dry: 1 cup = 173 g
     ('vegetable stock', ('cup', 240)),         # as USDA broth: 1 cup = 240 g
@@ -293,6 +309,9 @@ def spoons(tsp_total):
 
 def us_measure(name, uk):
     """US measure for one ingredient line, or the UK text itself for counts and 'to finish'."""
+    ml = re.match(r'^(\d+(\.\d+)?)\s?ml$', uk.strip())
+    if ml:                                # a volume (frying oil, fried chicken post): US cups by volume, 1 cup = 236.6 ml
+        return us_measure('water', f'{float(ml.group(1)) * 237 / 236.6:.0f} g')
     m = re.match(r'^(\d+(\.\d+)?)\s?g$', uk.strip())
     if not m:
         return uk, 0.0

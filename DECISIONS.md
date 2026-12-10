@@ -75,6 +75,11 @@ Review images for each step are in `docs/review/`.
 | D68 | 10 Dec 2026 ~03:10 | The 11 couscous photos (couscous_v1h seed 23) **approved**; cover **R7** (roasted vegetables and feta) | Albert |
 | D69 | 10 Dec 2026 ~03:45 | **Giant (pearl) couscous** for every card, to match the approved photos (review r1#1): 250 g simmered in 500 ml stock, covered, on low 8 minutes | Albert |
 | D70 | 10 Dec 2026 ~04:00 | Couscous card 06: **diced lamb leg steak** instead of mince (two photo runs would not draw mince); one more photo run | Albert |
+| D71 | 10 Dec 2026 ~04:00 | Fried chicken photo look: **golden pieces piled on the gold-rim plate with a small gold-rim bowl of the dip on the plate** | Albert |
+| D72 | 10 Dec 2026 ~04:00 | **11 fried chicken recipes with dips**: Southern + Honey Mustard, Korean + Gochujang Mayo, Nashville Hot + Ranch, Buffalo Wings + Blue Cheese, Karaage + Lemon Mayo, Cajun Popcorn + Remoulade, Garlic & Herb + Aioli, Lemon Pepper Tenders + Garlic Yogurt, Parmesan + Marinara, Coconut + Sweet Chilli, Peri-Peri + Lime Crema | Albert |
+| D73 | 10 Dec 2026 ~04:00 | **Boneless chicken thigh, deep-fried** (wings only for Buffalo); an air-fryer tip on each card | Albert |
+| D74 | 10 Dec 2026 ~04:00 | Each recipe **serves 4** | Albert |
+| D75 | 10 Dec 2026 ~05:00 | Fried chicken: boneless kept (two runs drew drumsticks; the third, worded as 'bites', worked); the 11 photos **approved**; cover **K23** (Korean glazed bites) | Albert |
 
 ## Defaults chosen by Claude, not yet confirmed by Albert
 
