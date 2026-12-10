@@ -1,0 +1,15 @@
+# .agent-team.yaml: where recipe-studio already keeps things (the agent-team template uses these; it adds no copies).
+project: recipe-studio
+public: true
+state_file: HANDOVER.md                 # section 0 "Now" is the project's current truth
+decisions_file: DECISIONS.md            # D-numbered decisions; never change one without asking Albert
+learnings_file: docs/LEARNINGS.md       # fastest known way to do each step
+native_learning: "Post-review findings go to skill/errors.yaml via `python tools/errors.py ingest` (D16). The agent-team retro takes workflow and agent lessons."
+session_start: python tools/session.py start
+session_end: python tools/session.py end
+ci_setup: |
+  pip install -q -r requirements.txt
+  python -m playwright install --with-deps chromium
+  # rendered slides are gitignored, but the caption tests read them: render every post first
+  for f in content/*.json; do case "$f" in *_caption.json) ;; *) python render.py "$f" >/dev/null ;; esac; done
+test: python -m pytest -q tests/

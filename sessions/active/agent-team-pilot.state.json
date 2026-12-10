@@ -1,0 +1,23 @@
+{
+  "objective": "Pilot the agent-team template on recipe-studio",
+  "current_task": "Install on branch agent-team-pilot, test everything, open the PR",
+  "project": "recipe-studio",
+  "branch": "agent-team-pilot",
+  "last_commit": "",
+  "status": "verifying",
+  "plan": [],
+  "results": [],
+  "next_step": "Merge template PR #2, then this pilot PR; make the next post with a retro after each stage",
+  "blockers": [],
+  "needs_albert": [
+    "Review and merge the pilot PR"
+  ],
+  "integrations_used": [
+    "github",
+    "huggingface"
+  ],
+  "feeds_used": [],
+  "skill_candidates": [],
+  "updated_utc": "2026-12-10T04:51:32Z",
+  "updated_by": "claude-opus-5-5"
+}
