@@ -3,3 +3,11 @@ cards/
 __pycache__/
 *.tar.gz
 slides/**/*.png
+.env
+.mcp.json
+.claude/settings.local.json
+sessions/logs/*.log
+HANDOFF_BUNDLE.md
+dist/
+learning/QUEUE.md
+learning/REPORT.md
