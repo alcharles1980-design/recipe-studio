@@ -99,7 +99,7 @@
   rule: two names for one ingredient
   seen: [pannacotta r2#8, pannacotta r3#11, mousse r2#4, mousse r2#8, spaghetti r1#16, spaghetti r1#17,
     spaghetti r1#20, omelette r1#16, omelette r2#2, thaicurry r2#4, dressings r1#10, burgers r2#10, burgers r3#10,
-    friedrice r1#13, friedrice r2#5, friedrice r3#2, couscous r1#13, couscous r1#14]
+    friedrice r1#13, friedrice r2#5, friedrice r3#2, couscous r1#13, couscous r1#14, couscous r2#3, couscous r2#4]
   ref: 4_method.md 4.1
 - id: E13
   stage: ingredients
@@ -113,7 +113,7 @@
   rule: "but its list line does not say ', sieved'"
   seen: [pannacotta r1#17, pannacotta r2#3, pannacotta r3#12, mousse r1#12, omelette r2#3, biryani r1#14,
     thaicurry r1#24, burgers r1#5, burgers r3#10, friedrice r1#10, friedrice r1#11, friedrice r2#7, couscous r1#12,
-    couscous r1#18]
+    couscous r1#18, couscous r2#4]
   ref: 2_ingredients.md 2.1
 - id: E14
   stage: ingredients
@@ -372,7 +372,7 @@
   seen: [pannacotta r1#12, pannacotta r2#2, spaghetti r1#18, spaghetti r1#25, omelette r1#17, omelette r2#2,
     biryani r1#2, biryani r1#5, thaicurry r1#4, thaicurry r1#20, thaicurry r3#2, thaicurry r4#1, cookies r1#7,
     dressings r1#2, dressings r1#6, dressings r1#15, dressings r2#6, burgers r1#6, burgers r1#8, burgers r1#9,
-    burgers r1#10, burgers r2#4, friedrice r1#2, friedrice r3#1, couscous r1#9]
+    burgers r1#10, burgers r2#4, friedrice r1#2, friedrice r3#1, couscous r1#9, couscous r2#1]
   ref: 4_method.md 4.4
 - id: E49
   stage: method
@@ -391,7 +391,7 @@
   rule: (moulds/portions) to match
   seen: [pannacotta r1#12, mousse r1#8, mousse r1#20, mousse r2#1, spaghetti r1#9, spaghetti r1#17, omelette r1#18,
     omelette r2#9, biryani r1#11, biryani r2#1, cookies r1#14, cookies r2#2, burgers r1#13, burgers r3#6,
-    burgers r3#5, friedrice r3#5]
+    burgers r3#5, friedrice r3#5, couscous r2#7]
   ref: 4_method.md 4.2
 - id: E51
   stage: method
@@ -491,7 +491,7 @@
   check: review
   seen: [pannacotta r1#2, mousse r1#13, spaghetti r1#4, spaghetti r1#24, omelette r1#9, omelette r2#1, biryani r1#4,
     biryani r1#19, biryani r2#1, cookies r1#4, cookies r2#4, dressings r2#5, burgers r1#15, friedrice r1#8,
-    friedrice r1#10, couscous r1#4]
+    friedrice r1#10, couscous r1#4, couscous r2#2]
   ref: 5_imagery.md 5.6
 - id: E61
   stage: imagery
@@ -508,7 +508,7 @@
     thaicurry r1#4, thaicurry r1#15, thaicurry r1#16, thaicurry r2#14, thaicurry r2#12, thaicurry r3#3,
     thaicurry r4#2, cookies r1#2, cookies r1#5, cookies r1#10, cookies r2#3, cookies r3#3, dressings r1#5,
     dressings r1#7, dressings r1#8, dressings r1#9, dressings r1#10, dressings r1#11, burgers r1#14, burgers r2#12,
-    friedrice r1#7, couscous r1#3, couscous r1#22]
+    friedrice r1#7, couscous r1#3, couscous r1#22, couscous r2#4]
   ref: 5_imagery.md 5.5
 - id: E62
   stage: imagery
@@ -736,7 +736,7 @@
   rule: tagline repeats the word
   seen: [pannacotta r4#10, mousse r1#5, mousse r1#6, spaghetti r1#18, omelette r1#7, omelette r1#22, biryani r1#3,
     biryani r1#16, biryani r1#20, biryani r1#26, biryani r2#4, thaicurry r1#5, thaicurry r3#4, cookies r1#8,
-    dressings r3#3, dressings r4#2, burgers r2#1, couscous r1#23]
+    dressings r3#3, dressings r4#2, burgers r2#1, couscous r1#23, couscous r2#3]
   ref: 6_content_file.md
 - id: E96
   stage: copy
@@ -802,7 +802,7 @@
   rule: no alt text for
   seen: [build, pannacotta r7#5, pannacotta r7#7, pannacotta r8#4, pannacotta r9#2, mousse r1#13, spaghetti r1#31,
     omelette r1#30, biryani r2#11, thaicurry r1#28, thaicurry r2#15, dressings r1#20, friedrice r1#17,
-    friedrice r2#10, couscous r1#4]
+    friedrice r2#10, couscous r1#4, couscous r2#2]
   ref: 8_caption.md
 - id: E104
   stage: caption
@@ -1239,7 +1239,8 @@
     eggplant, coriander / cilantro, double cream / heavy cream) - in the line or a tip.
   check: review
   seen: [spaghetti r1#26, spaghetti r2#8, omelette r1#15, biryani r1#15, thaicurry r1#23, thaicurry r2#7,
-    cookies r1#12, dressings r1#16, burgers r1#11, burgers r2#8, friedrice r1#4, couscous r1#14, couscous r1#15]
+    cookies r1#12, dressings r1#16, burgers r1#11, burgers r2#8, friedrice r1#4, couscous r1#14, couscous r1#15,
+    couscous r2#5]
   ref: 2_ingredients.md
 - id: E150
   stage: ingredients
@@ -1407,7 +1408,7 @@
   prevent: Start long waits early (put the water on to boil in step 1) and say what happens to a finished component while
     the next one cooks ("off the heat", "keep warm on low").
   check: review
-  seen: [biryani r1#9, burgers r2#6, friedrice r1#1]
+  seen: [biryani r1#9, burgers r2#6, friedrice r1#1, couscous r2#8]
   ref: 4_method.md 4.1
 - id: E166
   stage: quantities
@@ -1744,7 +1745,7 @@
   prevent: Check the base ingredient's variety at 2x on the first photo run (fine vs giant couscous, long vs short grain,
     pasta shape) and either word the prompt for the right variety or ask Albert which to follow before writing the method.
   check: review
-  seen: [couscous r1#1]
+  seen: [couscous r1#1, couscous r2#1]
   ref: 5_imagery.md 5.6
 - id: E199
   stage: caption
@@ -1775,5 +1776,33 @@
   check: auto
   rule: "kinds = [k for k, w in"
   test: test_e201_sulphite_note_names_only_what_is_used
-  seen: [couscous r1#20]
+  seen: [couscous r1#20, couscous r2#11]
   ref: 8_caption.md 8.3
+- id: E202
+  stage: method
+  title: A metric-to-inch size conversion that is off
+  what: Couscous r2#6 - "1.5 cm (½ in)" is about 15% off (1.5 cm = 0.6 in).
+  prevent: Use sizes that convert cleanly (1 cm = ⅜ in, 2 cm = ¾ in, 2.5 cm = 1 in, 5 cm = 2 in); never ½ in for 1.5 cm.
+  check: review
+  seen: [couscous r2#6]
+  ref: 3_quantities.md 3.2
+- id: E203
+  stage: method
+  title: An absorption step with no absorption cue
+  what: Couscous r2#9 - every simmer ended "until tender" but never told the cook the stock should be absorbed, or what
+    to do if some is left.
+  prevent: An absorption-method grain step (giant couscous, risotto-style, pilaf) ends "until the stock is absorbed"
+    (or "drain any left").
+  check: review
+  seen: [couscous r2#9]
+  ref: 4_method.md 4.2
+- id: E204
+  stage: tips
+  title: A make-ahead tip without the cooling time
+  what: Couscous r2#10 - "Make it ahead, chill..." left out "cool within 1 hour", which the other cards and the caption
+    give for cooked grains (Bacillus cereus).
+  prevent: Any make-ahead or leftovers tip for cooked rice, couscous or pasta says "cool within 1 hour, chill, eat within
+    24 hours".
+  check: review
+  seen: [couscous r2#10]
+  ref: 4_method.md 4.3

@@ -15,7 +15,7 @@ top (D65). The last step of every card piles it onto a serving plate for 4 peopl
 ## Food safety (every card)
 - Couscous, like rice and pasta, can carry Bacillus cereus spores. Serve it fresh; leftovers cooled within 1 hour,
   chilled and eaten within 24 hours (card 01 tip, the caption; conservative, as in the fried rice post).
-- Chicken: no pink left. Diced lamb: browned and cooked through. Raw cooking chorizo: cooked through and crisp. Prawns: pink and
+- Chicken: no pink left. Diced lamb: browned with no pink left. Raw cooking chorizo: cooked through and crisp. Prawns: pink and
   opaque all through. Halloumi is fried until golden.
 - Card 09 cools the couscous 15 minutes before raw vegetables go in.
 

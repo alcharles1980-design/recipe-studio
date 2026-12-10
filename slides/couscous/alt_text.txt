@@ -5,7 +5,7 @@ Pick 2 - card 01 Lemon & Herb (02_lemonherb.png)
 A fluffy mound of lemon and herb couscous with a lemon slice and parsley on top. Recipe card.
 
 Pick 3 - card 02 Moroccan Spiced Chicken (03_chicken.png)
-A mound of spiced chicken couscous with raisins, sliced chicken and almonds on top. Recipe card.
+A mound of spiced chicken couscous with sultanas, sliced chicken and almonds on top. Recipe card.
 
 Pick 4 - card 03 Roasted Veg & Feta (04_roastveg.png)
 A mound of couscous with roasted pepper, courgette and onion, topped with feta. Recipe card.
@@ -20,7 +20,7 @@ Pick 7 - card 06 Spiced Lamb & Apricot (07_lamb.png)
 A mound of couscous with diced spiced lamb and apricots, toasted pine nuts on top. Recipe card.
 
 Pick 8 - card 07 Garlic Chilli Prawn (08_prawn.png)
-A mound of garlic chilli couscous with parsley, topped with 4 pink prawns. Recipe card.
+A mound of garlic chilli couscous with parsley, topped with 5 pink prawns. Recipe card.
 
 Pick 9 - card 08 Halloumi & Mint (09_halloumi.png)
 A mound of couscous with cucumber and mint, topped with golden halloumi slices. Recipe card.

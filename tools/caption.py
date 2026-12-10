@@ -200,7 +200,9 @@ def allergen_line(content):
     if 'celery_stock' in a:   # Thai curry r3#1: shop-bought stock usually contains celery (UK 14)
         line += f" Shop-bought stock often contains celery ({', '.join(dict.fromkeys(a['celery_stock']))}): check the label."
     if 'pesto_nuts' in a:   # burger post: pesto has pine nuts and often cashews, and parmesan (animal rennet)
-        line += f" Pesto contains pine nuts (often cashews too) and usually Parmesan made with animal rennet ({', '.join(dict.fromkeys(a['pesto_nuts']))}): check the label."
+        rennet_said = 'rennet' in a and set(a['pesto_nuts']) <= set(a['rennet'])   # couscous r2#11: say it once
+        line += (f" Pesto contains pine nuts (often cashews too)" + ('' if rennet_said else ' and usually Parmesan made with animal rennet')
+                 + f" ({', '.join(dict.fromkeys(a['pesto_nuts']))}): check the label.")
     if 'miso_gluten' in a:   # dressings r2#9: some miso is made with barley
         line += f" Some miso is made with barley, which contains gluten ({', '.join(dict.fromkeys(a['miso_gluten']))}): check the label."
     if 'mayo_mustard' in a:   # dressing post: UK shop mayonnaise usually contains mustard
