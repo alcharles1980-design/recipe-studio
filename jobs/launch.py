@@ -32,7 +32,9 @@ def launch(tag, script, timeout, flavor, *extras):
         names.append(dest)
     # diffusers pinned to the version every published photo was made with (0.43.0, logged 7 Dec 2026); the other
     # versions are printed into the job log - copy them into jobs/GPU_VERSIONS.md when they change.
-    setup = ('pip install -q -U huggingface_hub "diffusers==0.43.0" transformers accelerate peft sentencepiece protobuf pillow '
+    # 10 Dec 2026: httpx2 2.13 (pulled in by huggingface_hub) calls brotli's Decompressor.process(output_buffer_limit=...),
+    # which the image's old brotli lacks -> TypeError mid-download. Upgrade brotli in every job (couscous_retake2/2b).
+    setup = ('pip install -q -U "brotli>=1.2" huggingface_hub "diffusers==0.43.0" transformers accelerate peft sentencepiece protobuf pillow '
              '"jinja2>=3.1.6" && python -c "import diffusers, transformers, accelerate, peft, torch; print(\'versions\', '
              'diffusers.__version__, transformers.__version__, accelerate.__version__, peft.__version__, torch.__version__)"')
     cmd = ['bash', '-c', f'{setup} && hf download "$REPO" {" ".join(names)} --repo-type dataset --local-dir /work '

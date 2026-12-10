@@ -35,6 +35,7 @@ DENSITY = [
     # fried rice post (8 Dec 2026); specific names first. Sources: USDA FoodData Central household measures (label
     # where USDA has none)
     # couscous post (10 Dec 2026)
+    ('giant couscous', ('cup', 168)),          # label (pearl couscous): 1/3 cup = 56 g
     ('couscous', ('cup', 173)),                # USDA couscous, dry: 1 cup = 173 g
     ('vegetable stock', ('cup', 240)),         # as USDA broth: 1 cup = 240 g
     ('dried apricots', ('cup', 130)),          # USDA apricots, dried, halves: 1 cup = 130 g

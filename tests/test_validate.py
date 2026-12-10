@@ -95,7 +95,7 @@ def test_e196_couscous_liquid_ratio(tmp_path):   # E196: boiling stock 1.1-1.6 x
     c = json.load(open('content/couscous.json'))
     for line in c['recipes'][0]['base']:
         if line[0].startswith('Vegetable stock'):
-            line[1] = '500 g'
+            line[1] = '900 g'
     f = tmp_path / 'c.json'; f.write_text(json.dumps(c, ensure_ascii=False))
     out = subprocess.run([sys.executable, 'tools/validate.py', str(f)], capture_output=True, text=True).stdout
     assert 'E196' in out and 'card 01' in out

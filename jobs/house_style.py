@@ -190,6 +190,8 @@ def fried_rice_master_prompt(dish, showing, garnish, extra=''):
 COUSCOUS_MOUND = ('served as a generous, loose, fluffy mound of couscous, about 15 cm across, in the centre of a wide '
                   'shallow ivory porcelain coupe plate with a thin gold rim, with clean ivory plate all around it; light, '
                   'separate, tiny grains with the other ingredients mixed through and showing on the surface')
+# Note (10 Dec 2026): this wording draws even, round pearl-sized beads (giant couscous, D69). Naming 'giant couscous'
+# pearls in the prompt drew a mix of fine grains and large balls (couscous_retake1), so keep this wording.
 
 
 def couscous_master_prompt(dish, showing, garnish, extra=''):

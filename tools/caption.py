@@ -38,9 +38,9 @@ ALLERGEN_RULES = [
     ('buttermilk', ['milk']), ('butter', ['milk']), ('ghee', ['milk']), ('cream cheese', ['milk']),
     ('mascarpone', ['milk']), ('ricotta', ['milk']), ('crème fraîche', ['milk']), ('creme fraiche', ['milk']),
     ('quark', ['milk']), ('kefir', ['milk']), ('whey', ['milk']), ('custard', ['milk', 'eggs']),
-    ('cream', ['milk']), ('milk', ['milk']), ('yogurt', ['milk']), ('yoghurt', ['milk']), ('cheese', ['milk']), ('cheddar', ['milk']), ('mozzarella', ['milk']), ('brie', ['milk']), ('halloumi', ['milk']),
+    ('cream', ['milk']), ('milk', ['milk']), ('yogurt', ['milk']), ('yoghurt', ['milk']), ('cheese', ['milk']), ('cheddar', ['milk']), ('mozzarella', ['milk']), ('brie', ['milk']), ('halloumi', ['milk', 'rennet_often']),
     ('parmesan', ['milk']), ('brioche', ['gluten', 'eggs', 'milk']), ('burger sauce', ['eggs', 'mustard']),
-    ('pesto', ['milk', 'pesto_nuts']), ('gochujang', ['gluten', 'soy_plain']),
+    ('pesto', ['milk', 'pesto_nuts', 'pine nuts']), ('gochujang', ['gluten', 'soy_plain']),
     ('pistachio', ['pistachio']), ('almond', ['almond']), ('marzipan', ['almond']), ('frangipane', ['almond', 'eggs', 'milk', 'gluten']),
     ('hazelnut', ['hazelnut']), ('walnut', ['walnut']), ('pecan', ['pecan']), ('cashew', ['cashew']),
     ('macadamia', ['macadamia']), ('brazil nut', ['brazil nut']), ('peanut', ['peanuts']),
@@ -208,7 +208,13 @@ def allergen_line(content):
     if 'honey' in a:          # NHS: no honey for babies under 1 (infant botulism)
         line += ' Honey is not suitable for babies under 1.'
     if 'sulphites_dried' in a:   # cookie r1#16: dried fruit and crystallised ginger are often sulphited
-        line += f" Dried fruit (incl. sun-dried tomatoes) and crystallised ginger can contain sulphites ({', '.join(dict.fromkeys(a['sulphites_dried']))}): check the label."
+        txt = ' '.join(x[0].lower() for r in content['recipes'] for x in r.get('base', []) + r.get('sauce', []))
+        kinds = [k for k, w in (('Dried fruit', 'raisin|sultana|apricot|cranberr|date'), ('sun-dried tomatoes', 'sun-dried tomato'),
+                 ('crystallised ginger', 'crystallised ginger')) if re.search(w, txt)]
+        kinds = kinds or ['Dried fruit']
+        names = kinds[0] if len(kinds) == 1 else ', '.join(kinds[:-1]) + ' and ' + kinds[-1]
+        names = names[0].upper() + names[1:]
+        line += f" {names} can contain sulphites ({', '.join(dict.fromkeys(a['sulphites_dried']))}): check the label."
     if 'carmine' in a:
         line += f" Some red food colourings use carmine (cochineal), which is not vegetarian ({', '.join(dict.fromkeys(a['carmine']))}): check the label."
     if 'caramel_sweets' in a:
@@ -236,7 +242,7 @@ def allergen_line(content):
         line += ' Shop-bought spice mixes can contain mustard or celery: check the label.'
     if 'rennet_often' in a:   # dressing r1#19: name each such cheese on the cards
         text = ' '.join(x[0].lower() for r in content['recipes'] for x in r.get('base', []) + r.get('sauce', []))
-        cheeses = [n for k, n in (('feta', 'Feta'), ('blue cheese', 'Blue cheese'), ("goat's cheese", "Goat's cheese")) if k in text]
+        cheeses = [n for k, n in (('feta', 'Feta'), ('blue cheese', 'Blue cheese'), ("goat's cheese", "Goat's cheese"), ('halloumi', 'Halloumi')) if k in text]
         rest = [n.lower() for n in cheeses[1:]]
         names = cheeses[0] if not rest else cheeses[0] + (', ' + ', '.join(rest[:-1]) if len(rest) > 1 else '') + ' and ' + rest[-1]
         verb = 'is' if len(cheeses) == 1 else 'are'

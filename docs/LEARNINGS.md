@@ -164,3 +164,12 @@ been used on a post.
   again - E191); crushed garlic goes in for the last minute on high heat (E194); a step that cooks something in a full wok
   must say where the rice goes first.
 - Method boxes shrink when the 5 steps wrap to more than about 9 lines: one-line steps (under ~58 characters) buy room.
+
+## Couscous post (10 Dec 2026)
+- H200 beats A100 on cost when the A100 queue is busy: 37 images in 224 s = $0.31 (couscous_v1h).
+- Z-Image draws couscous as round pearl-sized beads whatever the wording: plan giant couscous (D69), or check the grain
+  variety at 2x before writing any method (E198). Naming "giant couscous pearls" made a mix of fine grains and big balls;
+  the original "tiny grains" wording draws even pearls.
+- It draws braised chunks for lamb mince (2 runs): diced lamb works first time (D70). Ask for "slim, pale ivory,
+  teardrop-shaped" pine nuts or they look like peanuts.
+- 10 Dec: jobs failed mid-download (httpx2 2.13 + the image's old brotli). launch.py now upgrades brotli in every job.

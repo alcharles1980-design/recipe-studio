@@ -76,7 +76,8 @@
   rule: "no garnish: no"
   seen: [pannacotta r1#1, pannacotta r1#3, pannacotta r1#4, pannacotta r1#19, pannacotta r3#5, pannacotta r1#6,
     spaghetti r2#5, omelette r1#14, biryani r1#3, thaicurry r1#1, thaicurry r1#2, thaicurry r1#17, cookies r1#4,
-    cookies r1#5, burgers r1#7, burgers r1#10, burgers r1#12, friedrice r1#9, friedrice r1#12]
+    cookies r1#5, burgers r1#7, burgers r1#10, burgers r1#12, friedrice r1#9, friedrice r1#12, couscous r1#2,
+    couscous r1#10]
   ref: 2_ingredients.md 2.4
 - id: E11
   stage: ingredients
@@ -98,7 +99,7 @@
   rule: two names for one ingredient
   seen: [pannacotta r2#8, pannacotta r3#11, mousse r2#4, mousse r2#8, spaghetti r1#16, spaghetti r1#17,
     spaghetti r1#20, omelette r1#16, omelette r2#2, thaicurry r2#4, dressings r1#10, burgers r2#10, burgers r3#10,
-    friedrice r1#13, friedrice r2#5, friedrice r3#2]
+    friedrice r1#13, friedrice r2#5, friedrice r3#2, couscous r1#13, couscous r1#14]
   ref: 4_method.md 4.1
 - id: E13
   stage: ingredients
@@ -111,7 +112,8 @@
   check: auto+review
   rule: "but its list line does not say ', sieved'"
   seen: [pannacotta r1#17, pannacotta r2#3, pannacotta r3#12, mousse r1#12, omelette r2#3, biryani r1#14,
-    thaicurry r1#24, burgers r1#5, burgers r3#10, friedrice r1#10, friedrice r1#11, friedrice r2#7]
+    thaicurry r1#24, burgers r1#5, burgers r3#10, friedrice r1#10, friedrice r1#11, friedrice r2#7, couscous r1#12,
+    couscous r1#18]
   ref: 2_ingredients.md 2.1
 - id: E14
   stage: ingredients
@@ -266,7 +268,7 @@
   what: '"to finish" used for a garnish with a set number (24 beans, 4 shards each) without saying how many.'
   prevent: '"to finish" only for to-taste garnish; a counted garnish gets its count in a tip ("4 on each").'
   check: review
-  seen: [pannacotta r2#7, pannacotta r4#1]
+  seen: [pannacotta r2#7, pannacotta r4#1, couscous r1#18]
   ref: 3_quantities.md 3.1
 - id: E31
   stage: quantities
@@ -370,7 +372,7 @@
   seen: [pannacotta r1#12, pannacotta r2#2, spaghetti r1#18, spaghetti r1#25, omelette r1#17, omelette r2#2,
     biryani r1#2, biryani r1#5, thaicurry r1#4, thaicurry r1#20, thaicurry r3#2, thaicurry r4#1, cookies r1#7,
     dressings r1#2, dressings r1#6, dressings r1#15, dressings r2#6, burgers r1#6, burgers r1#8, burgers r1#9,
-    burgers r1#10, burgers r2#4, friedrice r1#2, friedrice r3#1]
+    burgers r1#10, burgers r2#4, friedrice r1#2, friedrice r3#1, couscous r1#9]
   ref: 4_method.md 4.4
 - id: E49
   stage: method
@@ -489,7 +491,7 @@
   check: review
   seen: [pannacotta r1#2, mousse r1#13, spaghetti r1#4, spaghetti r1#24, omelette r1#9, omelette r2#1, biryani r1#4,
     biryani r1#19, biryani r2#1, cookies r1#4, cookies r2#4, dressings r2#5, burgers r1#15, friedrice r1#8,
-    friedrice r1#10]
+    friedrice r1#10, couscous r1#4]
   ref: 5_imagery.md 5.6
 - id: E61
   stage: imagery
@@ -506,7 +508,7 @@
     thaicurry r1#4, thaicurry r1#15, thaicurry r1#16, thaicurry r2#14, thaicurry r2#12, thaicurry r3#3,
     thaicurry r4#2, cookies r1#2, cookies r1#5, cookies r1#10, cookies r2#3, cookies r3#3, dressings r1#5,
     dressings r1#7, dressings r1#8, dressings r1#9, dressings r1#10, dressings r1#11, burgers r1#14, burgers r2#12,
-    friedrice r1#7]
+    friedrice r1#7, couscous r1#3, couscous r1#22]
   ref: 5_imagery.md 5.5
 - id: E62
   stage: imagery
@@ -552,7 +554,7 @@
   prevent: '"one clear, glassy amber caramel shard"; keep the caption''s allergen line exact (E100).'
   check: review
   seen: [pannacotta r3#10, pannacotta r4#7, spaghetti r1#22, spaghetti r2#9, omelette r1#8, dressings r1#7,
-    dressings r1#23, burgers r1#15, friedrice r1#12]
+    dressings r1#23, burgers r1#15, friedrice r1#12, couscous r1#3, couscous r1#11]
   ref: 5_imagery.md 5.6
 - id: E67
   stage: imagery
@@ -560,7 +562,7 @@
   what: A crumb on the tabletop, a spoon, a hand, a camera.
   prevent: Check the whole frame at 2x, not just the dessert; inpaint small crumbs.
   check: review
-  seen: [pannacotta r4#7, mousse r1#17, omelette r1#9, burgers r1#12, burgers r1#17, burgers r2#13]
+  seen: [pannacotta r4#7, mousse r1#17, omelette r1#9, burgers r1#12, burgers r1#17, burgers r2#13, couscous r1#11]
   ref: 5_imagery.md 5.6
 - id: E68
   stage: imagery
@@ -734,7 +736,7 @@
   rule: tagline repeats the word
   seen: [pannacotta r4#10, mousse r1#5, mousse r1#6, spaghetti r1#18, omelette r1#7, omelette r1#22, biryani r1#3,
     biryani r1#16, biryani r1#20, biryani r1#26, biryani r2#4, thaicurry r1#5, thaicurry r3#4, cookies r1#8,
-    dressings r3#3, dressings r4#2, burgers r2#1]
+    dressings r3#3, dressings r4#2, burgers r2#1, couscous r1#23]
   ref: 6_content_file.md
 - id: E96
   stage: copy
@@ -800,7 +802,7 @@
   rule: no alt text for
   seen: [build, pannacotta r7#5, pannacotta r7#7, pannacotta r8#4, pannacotta r9#2, mousse r1#13, spaghetti r1#31,
     omelette r1#30, biryani r2#11, thaicurry r1#28, thaicurry r2#15, dressings r1#20, friedrice r1#17,
-    friedrice r2#10]
+    friedrice r2#10, couscous r1#4]
   ref: 8_caption.md
 - id: E104
   stage: caption
@@ -856,7 +858,7 @@
   check: review
   seen: [pannacotta r7#3, mousse r1#15, spaghetti r1#32, omelette r1#28, omelette r2#4, biryani r1#27, cookies r1#17,
     cookies r2#8, dressings r1#18, dressings r2#4, burgers r1#23, burgers r2#14, burgers r3#7, friedrice r1#15,
-    friedrice r3#3]
+    friedrice r3#3, couscous r1#9]
   ref: 8_caption.md
 - id: E109
   stage: caption
@@ -1237,7 +1239,7 @@
     eggplant, coriander / cilantro, double cream / heavy cream) - in the line or a tip.
   check: review
   seen: [spaghetti r1#26, spaghetti r2#8, omelette r1#15, biryani r1#15, thaicurry r1#23, thaicurry r2#7,
-    cookies r1#12, dressings r1#16, burgers r1#11, burgers r2#8, friedrice r1#4]
+    cookies r1#12, dressings r1#16, burgers r1#11, burgers r2#8, friedrice r1#4, couscous r1#14, couscous r1#15]
   ref: 2_ingredients.md
 - id: E150
   stage: ingredients
@@ -1245,7 +1247,7 @@
   what: Puttanesca, cacio e pepe and pesto listed ingredients in a different order from the steps that use them.
   prevent: Savoury lists follow the order of use in the method (dessert bases keep the fixed order of rule 2.2).
   check: review
-  seen: [spaghetti r1#28, biryani r1#13, thaicurry r2#6, burgers r2#7, friedrice r3#4]
+  seen: [spaghetti r1#28, biryani r1#13, thaicurry r2#6, burgers r2#7, friedrice r3#4, couscous r1#17]
   ref: 2_ingredients.md 2.2
 - id: E151
   stage: method
@@ -1255,7 +1257,7 @@
   prevent: Every cooked savoury sauce that gets no salt from cheese, cured meat or anchovy says "salt to taste" (from the
     listed salt) in a step or tip; never only "a pinch" for a large pot of sauce.
   check: review
-  seen: [spaghetti r2#3, spaghetti r3#1, spaghetti r3#4, spaghetti r4#1, spaghetti r4#2]
+  seen: [spaghetti r2#3, spaghetti r3#1, spaghetti r3#4, spaghetti r4#1, spaghetti r4#2, couscous r1#10]
   ref: 4_method.md 4.3
 - id: E152
   stage: method
@@ -1295,7 +1297,7 @@
   prevent: Every step that moves food names where it goes ("into the pan", "into the bowl").
   check: review
   seen: [spaghetti r3#3, spaghetti r4#3, omelette r1#19, thaicurry r1#11, thaicurry r1#19, thaicurry r2#2,
-    thaicurry r2#3, burgers r1#13, friedrice r1#1]
+    thaicurry r2#3, burgers r1#13, friedrice r1#1, couscous r1#6, couscous r1#7]
   ref: 4_method.md 4.3
 - id: E156
   stage: process
@@ -1363,7 +1365,7 @@
   prevent: Every frying step gives a heat level or a visible cue ("until tender", "until golden", "until soft").
   check: review
   seen: [omelette r1#20, biryani r1#7, biryani r1#6, thaicurry r1#11, thaicurry r2#2, cookies r1#13, cookies r2#2,
-    burgers r1#6, burgers r2#5, friedrice r1#6, friedrice r2#2, friedrice r2#3]
+    burgers r1#6, burgers r2#5, friedrice r1#6, friedrice r2#2, friedrice r2#3, couscous r1#6]
   ref: 4_method.md 4.1
 - id: E162
   stage: quantities
@@ -1513,7 +1515,7 @@
   prevent: Pick the gram figure that converts to a clean US measure (14 g oil = 1 tbsp) unless the exact amount
     matters (setting agents, salt).
   check: review
-  seen: [thaicurry r1#25]
+  seen: [thaicurry r1#25, couscous r1#8]
   ref: 3_quantities.md 3.7
 - id: E177
   stage: ingredients
@@ -1619,7 +1621,8 @@
   prevent: The cover's time range runs from the quickest card's hands-on time to the slowest card's total, waits
     included.
   check: review
-  seen: [dressings r1#21, dressings r3#2, burgers r1#21, burgers r1#20, burgers r2#2, friedrice r1#14]
+  seen: [dressings r1#21, dressings r3#2, burgers r1#21, burgers r1#20, burgers r2#2, friedrice r1#14,
+    couscous r1#21]
   ref: 6_content_file.md
 - id: E188
   stage: tips
@@ -1698,7 +1701,7 @@
   prevent: On a high heat, crushed or chopped garlic goes in for the last minute of browning (or with the vegetables),
     never with raw meat for the full time.
   check: review
-  seen: [friedrice r2#4]
+  seen: [friedrice r2#4, couscous r1#16]
   ref: 4_method.md 4.2
 - id: E195
   stage: caption
@@ -1732,4 +1735,45 @@
   rule: "('couscous', ['gluten'])"
   test: test_e197_couscous_is_gluten
   seen: [build]
+  ref: 8_caption.md 8.3
+- id: E198
+  stage: imagery
+  title: The photo shows a different variety of the main ingredient
+  what: Couscous r1#1 - every photo showed round giant (pearl) couscous, but the cards soaked fine instant couscous for
+    5 minutes, which would leave giant couscous hard. Albert chose giant couscous (D69) and the method changed to simmering.
+  prevent: Check the base ingredient's variety at 2x on the first photo run (fine vs giant couscous, long vs short grain,
+    pasta shape) and either word the prompt for the right variety or ask Albert which to follow before writing the method.
+  check: review
+  seen: [couscous r1#1]
+  ref: 5_imagery.md 5.6
+- id: E199
+  stage: caption
+  title: A caption hook that promises something most cards do not deliver
+  what: Couscous r1#5 - "ready in minutes with just a kettle" while two cards roast in the oven and five use a frying pan.
+  prevent: Before writing the hook, list each card's equipment and total time; the hook may only claim what every card
+    shares (the grain's own cooking time, the yield).
+  check: review
+  seen: [couscous r1#5]
+  ref: 8_caption.md 8.1
+- id: E200
+  stage: tips
+  title: A vegetarian swap that covers only part of the rennet
+  what: Couscous r1#19 - the pesto card said to swap the Parmesan on top for a vegetarian cheese, but shop pesto itself
+    usually contains Parmesan too.
+  prevent: A vegetarian-swap tip names every rennet source on the card, including inside composite ingredients (pesto,
+    Caesar dressing, some ready sauces).
+  check: review
+  seen: [couscous r1#19]
+  ref: 2_ingredients.md 2.6
+- id: E201
+  stage: caption
+  title: Generated allergen note names an ingredient the post does not use
+  what: Couscous r1#20 - the sulphite note said "Dried fruit and crystallised ginger" (wording from the cookie post), and
+    halloumi rennet and pesto's pine nuts were missing from their groups.
+  prevent: caption.py builds every note's names from the ingredients actually on the cards (sulphites now does); every new
+    cheese or composite sauce gets its rennet and nut tags.
+  check: auto
+  rule: "kinds = [k for k, w in"
+  test: test_e201_sulphite_note_names_only_what_is_used
+  seen: [couscous r1#20]
   ref: 8_caption.md 8.3

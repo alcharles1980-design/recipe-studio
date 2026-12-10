@@ -1,10 +1,10 @@
 {
  "verdict": "PASS",
  "content": "content/couscous.json",
- "content_sha256": "028d9a1c53bcf06084b910f814d92c3c544a232c7d141bee1dbe527fe719b080",
+ "content_sha256": "6987562633cbf7115fad9f97354e1dd87b0d79b3dcc0978ec9b1860f04b1d8af",
  "caption": "content/couscous_caption.json",
- "caption_sha256": "dd203f233db7504a2efa93394f0dd215f383d8cb95e64c4e8fa34925f1cf391e",
- "checked_at": "2026-12-10T07:49:16+00:00",
+ "caption_sha256": "42b933030ced60a8890e193f3b9ef1a6a8b2df6d2c6ce4a02e23f39fb47aae58",
+ "checked_at": "2026-12-10T08:21:46+00:00",
  "slides": [
   "01_cover.png",
   "02_lemonherb.png",

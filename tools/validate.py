@@ -48,7 +48,9 @@ RULES = {  # per dish: dishes/<dish>.md explains each range
     'fried rice': {'portion_g': (200, 450), 'rice_g_per_serving': (180, 250), 'reheat_rice': True},
     # couscous (D65-D67, dishes/couscous.md): serves 4; 250 g dry couscous (sources 240-320 g for 4) soaked in boiling
     # stock 1.1-1.6 x its weight (Saga 1:1.5, taming twins 1.25, the foodz table 1.2); E196
-    'couscous': {'portion_g': (110, 300), 'couscous_g_per_serving': (55, 85), 'couscous_liquid': (1.1, 1.6)},
+    # giant (pearl) couscous is simmered: 250 g in 500 ml stock (Pinch of Nom, Asda 300 g / 1 l, Siemens), 1.6-2.4 x (D69)
+    'couscous': {'portion_g': (150, 350), 'couscous_g_per_serving': (55, 85), 'couscous_liquid': (1.1, 1.6),
+                 'giant_couscous_liquid': (1.6, 2.4)},
 }
 # UK / US / cook's synonyms: one card must use one name (round 3)
 SYNONYMS = [('vanilla bean', 'vanilla pod'), ('heavy cream', 'double cream'), ('icing sugar', 'powdered sugar'),
@@ -403,7 +405,7 @@ def check(path):
                 elif not lo <= pasta / serves <= hi:
                     say('WARN', w, f'pasta {pasta / serves:.0f} g a person (range {lo}-{hi} g)')
             if rules.get('couscous_g_per_serving') and serves:   # catalogue E196 (couscous post)
-                cc = next((grams(q) for n, q in base2 + sauce2 if re.match(r'couscous\b', n.lower())), None)
+                cc = next((grams(q) for n, q in base2 + sauce2 if re.match(r'(giant )?couscous\b', n.lower())), None)
                 liq = next((grams(q) for n, q in base2 + sauce2 if re.search(r'\bstock\b|\bwater\b', n.lower())), None)
                 lo, hi = rules['couscous_g_per_serving']
                 if not cc or not liq:
@@ -411,7 +413,8 @@ def check(path):
                 else:
                     if not lo <= cc / serves <= hi:
                         say('WARN', w, f'couscous {cc / serves:.0f} g a person (range {lo}-{hi} g)')
-                    rlo, rhi = rules['couscous_liquid']
+                    giant = any('giant' in n.lower() for n, q in base2)
+                    rlo, rhi = rules['giant_couscous_liquid' if giant else 'couscous_liquid']
                     if not rlo <= liq / cc <= rhi:
                         say('FAIL', w, f'couscous: liquid {liq / cc:.2f} x the couscous (range {rlo}-{rhi}; E196)')
             if rules.get('rice_g_per_serving') and serves:

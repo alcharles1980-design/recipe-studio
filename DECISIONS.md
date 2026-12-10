@@ -73,6 +73,8 @@ Review images for each step are in `docs/review/`.
 | D66 | 10 Dec 2026 ~02:30 | **11 couscous recipes**: Lemon & Herb, Moroccan Spiced Chicken, Roasted Vegetable & Feta, Jewelled (pomegranate, pistachio, apricot), Harissa Chickpea, Spiced Lamb & Apricot, Garlic Chilli Prawn, Halloumi & Mint, Herby Tomato & Cucumber, Chorizo & Pepper, Pesto & Sun-dried Tomato (13 slides) | Albert |
 | D67 | 10 Dec 2026 ~02:30 | Each recipe **serves 4** | Albert |
 | D68 | 10 Dec 2026 ~03:10 | The 11 couscous photos (couscous_v1h seed 23) **approved**; cover **R7** (roasted vegetables and feta) | Albert |
+| D69 | 10 Dec 2026 ~03:45 | **Giant (pearl) couscous** for every card, to match the approved photos (review r1#1): 250 g simmered in 500 ml stock, covered, on low 8 minutes | Albert |
+| D70 | 10 Dec 2026 ~04:00 | Couscous card 06: **diced lamb leg steak** instead of mince (two photo runs would not draw mince); one more photo run | Albert |
 
 ## Defaults chosen by Claude, not yet confirmed by Albert
 

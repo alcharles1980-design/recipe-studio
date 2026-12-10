@@ -333,3 +333,11 @@ def test_e191_fried_rice_leftovers_line():   # E191, friedrice r1#3: frying is t
 def test_e197_couscous_is_gluten():   # E197: couscous is durum wheat
     c = {'recipes': [{'name': 'L', 'short': 'Lemon', 'base': [['Couscous', '250 g', '1½ cups']], 'sauce': []}]}
     assert 'gluten (every recipe)' in caption.allergen_line(c)
+
+
+def test_e201_sulphite_note_names_only_what_is_used():   # E201, couscous r1#20
+    c = {'recipes': [{'name': 'J', 'short': 'Jewelled', 'base': [['Dried apricots, chopped', '75 g', '½ cup']], 'sauce': []},
+                     {'name': 'H', 'short': 'Halloumi', 'base': [['Halloumi, sliced', '225 g', '8 oz']], 'sauce': []}]}
+    line = caption.allergen_line(c)
+    assert 'crystallised ginger' not in line and 'Dried fruit can contain sulphites (Jewelled)' in line
+    assert 'Halloumi is often made with animal rennet' in line
