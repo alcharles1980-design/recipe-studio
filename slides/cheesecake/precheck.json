@@ -1,0 +1,28 @@
+{
+ "verdict": "PASS",
+ "content": "content/cheesecake.json",
+ "content_sha256": "025a34b77918f44b66a75e131d39c1a78cc60a032a8200e1800b1f78323b7924",
+ "caption": "content/cheesecake_caption.json",
+ "caption_sha256": "e934700f99e6df012b9afcb1caca2cfa76c0c76ca7508ba0fb63f5a3a7560298",
+ "checked_at": "2026-12-11T02:39:28+00:00",
+ "slides": [
+  "01_cover.png",
+  "02_newyork.png",
+  "03_basque.png",
+  "04_japanese.png",
+  "05_ricotta.png",
+  "06_berry.png",
+  "07_chocolate.png",
+  "08_speculoos.png",
+  "09_caramel.png",
+  "10_lemon.png",
+  "11_closing.png"
+ ],
+ "fails": [],
+ "warnings": [
+  "content: card 01: no garnish: no \"to finish\" line and no tip says what goes on top",
+  "content: card 02: no garnish: no \"to finish\" line and no tip says what goes on top",
+  "content: card 03: portion 56 g (range 70-170 g)",
+  "content: card 07: no garnish: no \"to finish\" line and no tip says what goes on top"
+ ]
+}

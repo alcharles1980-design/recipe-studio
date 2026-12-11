@@ -1,0 +1,44 @@
+{
+ "edits": {
+  "from": "02_basque_nb2",
+  "keep": "Keep everything else exactly the same: the cheesecake slice, its dark caramelised top, the plate rim, the background, the lighting and the camera angle.",
+  "items": [
+   {
+    "name": "02_basque_c20",
+    "src": "02_basque_nb2",
+    "seed": 0,
+    "prompt": "Replace the pool of cream around the base of the slice with clean, smooth, empty ivory plate, so the slice stands neatly on a clean plate."
+   },
+   {
+    "name": "02_basque_c21",
+    "src": "02_basque_nb2",
+    "seed": 1,
+    "prompt": "Replace the pool of cream around the base of the slice with clean, smooth, empty ivory plate, so the slice stands neatly on a clean plate."
+   },
+   {
+    "name": "02_basque_c22",
+    "src": "02_basque_nb2",
+    "seed": 2,
+    "prompt": "Replace the pool of cream around the base of the slice with clean, smooth, empty ivory plate, so the slice stands neatly on a clean plate."
+   },
+   {
+    "name": "02_basque_c10",
+    "src": "02_basque_nb1",
+    "seed": 0,
+    "prompt": "Replace the pool of cream around the base of the slice with clean, smooth, empty ivory plate, so the slice stands neatly on a clean plate."
+   },
+   {
+    "name": "02_basque_c11",
+    "src": "02_basque_nb1",
+    "seed": 1,
+    "prompt": "Replace the pool of cream around the base of the slice with clean, smooth, empty ivory plate, so the slice stands neatly on a clean plate."
+   },
+   {
+    "name": "02_basque_c12",
+    "src": "02_basque_nb1",
+    "seed": 2,
+    "prompt": "Replace the pool of cream around the base of the slice with clean, smooth, empty ivory plate, so the slice stands neatly on a clean plate."
+   }
+  ]
+ }
+}

@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 
 CC = lambda g=600: ['Full-fat cream cheese', f'{g} g', '']
-SUGAR = lambda g=150: ['Caster sugar', f'{g} g', '']
+SUGAR = lambda g=150: ['Caster (superfine) sugar', f'{g} g', '']
 EGGS = lambda n=3: ['Large eggs', str(n), str(n)]
 SOUR = ['Soured cream', '150 g', '']
 FLOUR = lambda g=15: ['Plain (all-purpose) flour', f'{g} g', '']
@@ -14,9 +14,9 @@ DIG = lambda g=150: ['Digestives, crushed', f'{g} g', '']
 BUTTER = lambda g=60: ['Butter, melted', f'{g} g', '']
 HEAT = '160 °C (140 °C fan, 325 °F)'
 BASE = lambda heat=HEAT: f'Heat the oven to {heat}; press the digestives and butter into a lined 20 cm (8 in) tin.'
-BEAT = lambda extra: f'Beat the cream cheese and sugar smooth; add {extra}, then the eggs one by one.'
-BAKE = lambda m=55, pre='Pour onto the base; bake': f'{pre} {m} minutes, until set at the edge with a slight wobble in the centre.'
-COOL = 'Turn off the oven; cool 1 hour inside, door ajar, then chill at least 4 hours.'
+BEAT = lambda extra: f'Beat the cream cheese and sugar; add {extra}, then the eggs one by one.'
+BAKE = lambda m=55, pre='Pour onto the base; bake': f'{pre} {m} minutes, until set with a slight wobble in the centre.'
+COOL = 'Turn off the oven; cool 1 hour inside, door ajar; chill 4 hours or more.'
 
 
 def card(n, photo, title, short, tagline, base, extra, method, notes):
@@ -32,28 +32,28 @@ R = [
           BEAT('the soured cream, vanilla and flour'),
           BAKE(),
           COOL,
-          'Blend the strawberries with the icing sugar; cut into 10 portions and spoon the sauce over each.'],
+          'Blend the strawberries and icing sugar; cut into 10 portions and spoon over the sauce.'],
          ['Have the cream cheese and eggs at room temperature for a smooth, lump-free filling.',
           'Beat on low once the eggs go in: air bubbles make cracks.',
           'Wipe the knife with a hot, damp cloth between slices for clean cuts.']),
     card('02', '02_basque.jpg', ('Basque', 'Burnt Cheesecake'), 'Basque Burnt', 'Caramelised outside, soft and creamy inside.',
-         [CC(), SUGAR(180), ['Large eggs, British Lion', '4', '4'], ['Double cream', '250 g', ''], FLOUR(), ['Fine sea salt', '1.5 g', '']],
-         [],
-         ['Heat the oven to 220 °C (200 °C fan, 425 °F). Line a 20 cm (8 in) tin with two sheets of crumpled baking paper.',
-          'Beat the cream cheese, sugar and salt smooth; beat in the eggs one at a time, then the cream.',
+         [CC(), SUGAR(180), ['Large eggs, British Lion', '4', '4'], ['Double cream', '250 g', ''], FLOUR()],
+         [['Fine sea salt', '1.5 g', '']],
+         ['Heat the oven to 220 °C (200 °C fan, 425 °F); line a 20 cm (8 in) tin with crumpled baking paper.',
+          'Beat the cream cheese, sugar and salt; beat in the eggs one by one, then the cream.',
           'Sift in the flour and whisk until just smooth; pour into the tin.',
           'Bake 35 minutes, until deep brown on top with a loose wobble in the centre.',
-          'Cool in the tin 2 hours, then chill at least 4 hours; cut into 10 portions.'],
+          'Cool 2 hours in the tin, then chill 4 hours or more; cut into 10 portions.'],
          ['Let the paper stand 5 cm (2 in) above the rim: the cake rises, then sinks.',
           'The centre stays soft and creamy; British Lion eggs are safe this way.',
           'For a softer middle, serve it at room temperature after chilling.']),
     card('03', '03_japanese.jpg', ('Japanese', 'Soufflé Cheesecake'), 'Japanese Soufflé', 'Light, airy and jiggly, like a cloud.',
          [CC(250), ['Whole milk', '100 g', ''], ['Butter', '50 g', ''], ['Large eggs, separated', '6', '6'], SUGAR(100), FLOUR(60)],
          [['Cornflour', '20 g', ''], ['Lemon juice', '10 g', ''], ['Icing sugar', 'to finish', 'to finish']],
-         [f'Heat the oven to {HEAT}. Line a deep 20 cm (8 in) round tin and wrap the outside in foil.',
-          'Melt the cream cheese, milk and butter on low; whisk in the yolks, flour, cornflour and lemon juice.',
-          'Whisk the whites to soft peaks, adding the sugar gradually; fold into the batter in 3 parts.',
-          'Pour into the tin; bake 70 minutes in a tray of just-boiled water, until risen, golden and set.',
+         [f'Heat the oven to {HEAT}; line a deep 20 cm (8 in) tin and wrap it in foil.',
+          'Melt the cream cheese, milk and butter on low; whisk in the yolks, flour, cornflour (cornstarch), lemon juice.',
+          'Whisk the whites to soft peaks, adding the sugar slowly; fold in, in 3 parts; pour into the tin.',
+          'Bake 70 minutes in a tray of just-boiled water, until risen, golden and set.',
           'Cool 30 minutes in the oven, door ajar; dust with icing sugar and cut into 10 portions.'],
          ['Stop whisking at soft peaks: stiff whites make the cake crack and sink.',
           'Separate the eggs cold, then let the whites reach room temperature.',
@@ -85,9 +85,9 @@ R = [
          [['Choc digestives, crushed', '180 g', ''], BUTTER()],
          [BASE(),
           'Melt 150 g (5¼ oz) of the chocolate; cool 10 minutes. Beat the cream cheese and sugar smooth.',
-          'Beat in the soured cream, vanilla and melted chocolate, then the eggs one by one; pour onto the base.',
-          'Bake 55 minutes, until set at the edge with a slight wobble; cool 1 hour in the oven, door ajar.',
-          'Chill at least 4 hours; cut into 10 portions and shave the rest of the chocolate over the top.'],
+          'Beat in the soured cream, vanilla and chocolate, then the eggs one by one; pour onto the base.',
+          'Bake 55 minutes, until set with a slight wobble; cool 1 hour in the oven, door ajar.',
+          'Chill 4 hours or more; cut into 10 portions and shave the rest of the chocolate on top.'],
          ['Cool the melted chocolate so it does not cook the eggs or seize.',
           'A warm knife gives the cleanest slices through the dense filling.',
           'Use chocolate with 70% cocoa for a rich, not-too-sweet flavour.']),
@@ -117,14 +117,18 @@ R = [
          [CC(), SUGAR(), EGGS(), SOUR, ['Lemon, zest and juice', '1', '1'], FLOUR()],
          [DIG(), BUTTER(), ['Lemon curd', '150 g', '']],
          [BASE(),
-          'Beat the cream cheese, sugar and lemon zest smooth; add the soured cream, juice and flour, then the eggs.',
-          'Pour onto the base; swirl in most of the curd with a skewer. Bake 55 minutes, until set with a slight wobble.',
+          'Beat the cream cheese, sugar and zest; add the soured cream, lemon juice and flour, then the eggs.',
+          'Pour onto the base; swirl in most of the curd. Bake 55 minutes, until set with a slight wobble.',
           COOL,
           'Swirl the rest of the lemon curd on top; cut into 10 portions.'],
          ['Swirl the curd lightly: a few passes give the prettiest ripples.',
           'Zest the lemon before you juice it.',
           'Shop-bought or homemade lemon curd both work.']),
 ]
+
+LABELS = {'02': 'Seasoning', '03': 'Filling & topping', '04': 'Base', '05': 'Topping', '06': 'Base'}
+for r in R:
+    r['sauce_label'] = LABELS.get(r['n'], r['sauce_label'])
 
 content = {
     'dish': 'Cheesecake', 'series': '9 Cheesecake Styles', 'serves': 'Serves 10', 'photos': 'assets/cheesecake',

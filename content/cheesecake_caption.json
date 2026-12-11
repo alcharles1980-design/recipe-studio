@@ -1,0 +1,30 @@
+{
+ "content": "content/cheesecake.json",
+ "hook": "9 Cheesecake Styles 🍰 From New York to Basque burnt, baked and no-bake. Save these for your next bake.",
+ "intro": "Swipe for all 9 recipe cards, with UK and US measures side by side. Each one fills a 20 cm (8 in) tin and serves 10.",
+ "flavours_heading": "The styles:",
+ "tips_heading": "How to get them right:",
+ "tips": [
+  "Have the cream cheese and eggs at room temperature for a smooth, lump-free filling.",
+  "Bake until set at the edge with a slight wobble in the centre, then cool in the oven with the door ajar.",
+  "No-bake styles use no eggs: chill them at least 6 hours, or overnight, until set.",
+  "Wipe the knife with a hot, damp cloth between slices for clean cuts."
+ ],
+ "save": "Save this for your next bake, and send it to the friend who always saves room for dessert.",
+ "question": "Which style are you baking first? Tell me in the comments 👇",
+ "ai_note": "Photos are AI-generated.",
+ "hashtags": ["#cheesecake", "#cheesecakerecipe", "#dessertrecipes", "#nobakedessert", "#homebaking"],
+ "alt_text": {
+  "01_cover.png": "Cover: 9 Cheesecake Styles, 30 min plus bake and chill. Whole New York cheesecake, strawberry sauce.",
+  "02_newyork.png": "A slice of New York cheesecake on a biscuit base with strawberry sauce on top. Recipe card.",
+  "03_basque.png": "A slice of Basque burnt cheesecake with a dark caramelised top and creamy centre. Recipe card.",
+  "04_japanese.png": "A tall, airy slice of Japanese soufflé cheesecake dusted with icing sugar. Recipe card.",
+  "05_ricotta.png": "A slice of Italian ricotta cheesecake on a biscuit base with orange zest curls. Recipe card.",
+  "06_berry.png": "A slice of no-bake vanilla cheesecake topped with raspberries and blueberries. Recipe card.",
+  "07_chocolate.png": "A slice of dark chocolate cheesecake on a chocolate base with chocolate shavings. Recipe card.",
+  "08_speculoos.png": "A slice of speculoos cheesecake with a biscuit-spread top and a whole spiced biscuit. Recipe card.",
+  "09_caramel.png": "A slice of cheesecake with salted caramel dripping down the side and salt flakes. Recipe card.",
+  "10_lemon.png": "A slice of baked cheesecake rippled with lemon curd, with a swirl of curd on top. Recipe card.",
+  "11_closing.png": "All 9 cheesecake styles in a grid. Which one will you bake first? Save and share this post."
+ }
+}

@@ -1,0 +1,32 @@
+Pick 1 - cover (9 Cheesecake Styles) (01_cover.png)
+Cover: 9 Cheesecake Styles, 30 min plus bake and chill. Whole New York cheesecake, strawberry sauce.
+
+Pick 2 - card 01 New York Cheesecake (02_newyork.png)
+A slice of New York cheesecake on a biscuit base with strawberry sauce on top. Recipe card.
+
+Pick 3 - card 02 Basque Burnt Cheesecake (03_basque.png)
+A slice of Basque burnt cheesecake with a dark caramelised top and creamy centre. Recipe card.
+
+Pick 4 - card 03 Japanese Soufflé Cheesecake (04_japanese.png)
+A tall, airy slice of Japanese soufflé cheesecake dusted with icing sugar. Recipe card.
+
+Pick 5 - card 04 Italian Ricotta (05_ricotta.png)
+A slice of Italian ricotta cheesecake on a biscuit base with orange zest curls. Recipe card.
+
+Pick 6 - card 05 No-Bake Vanilla Berry (06_berry.png)
+A slice of no-bake vanilla cheesecake topped with raspberries and blueberries. Recipe card.
+
+Pick 7 - card 06 Chocolate Cheesecake (07_chocolate.png)
+A slice of dark chocolate cheesecake on a chocolate base with chocolate shavings. Recipe card.
+
+Pick 8 - card 07 Speculoos No-Bake (08_speculoos.png)
+A slice of speculoos cheesecake with a biscuit-spread top and a whole spiced biscuit. Recipe card.
+
+Pick 9 - card 08 Salted Caramel (09_caramel.png)
+A slice of cheesecake with salted caramel dripping down the side and salt flakes. Recipe card.
+
+Pick 10 - card 09 Lemon Swirl (10_lemon.png)
+A slice of baked cheesecake rippled with lemon curd, with a swirl of curd on top. Recipe card.
+
+Pick 11 - closing slide (11_closing.png)
+All 9 cheesecake styles in a grid. Which one will you bake first? Save and share this post.

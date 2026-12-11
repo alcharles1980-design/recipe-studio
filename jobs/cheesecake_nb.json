@@ -1,0 +1,44 @@
+{
+ "edits": {
+  "from": "02_basque_r3",
+  "keep": "Keep everything else exactly the same: the plate, the background, the lighting, the camera angle, the top of the slice and its colour.",
+  "items": [
+   {
+    "name": "02_basque_nb0",
+    "src": "02_basque_r3",
+    "seed": 0,
+    "prompt": "Replace the biscuit crumb layer at the bottom of the cheesecake slice with more of the same creamy pale filling, so the creamy pale filling reaches all the way down to the plate with a thin, smooth, lightly browned bottom edge."
+   },
+   {
+    "name": "02_basque_nb1",
+    "src": "02_basque_r3",
+    "seed": 1,
+    "prompt": "Replace the biscuit crumb layer at the bottom of the cheesecake slice with more of the same creamy pale filling, so the creamy pale filling reaches all the way down to the plate with a thin, smooth, lightly browned bottom edge."
+   },
+   {
+    "name": "02_basque_nb2",
+    "src": "02_basque_r3",
+    "seed": 2,
+    "prompt": "Replace the biscuit crumb layer at the bottom of the cheesecake slice with more of the same creamy pale filling, so the creamy pale filling reaches all the way down to the plate with a thin, smooth, lightly browned bottom edge."
+   },
+   {
+    "name": "03_japanese_nb0",
+    "src": "03_japanese_r3",
+    "seed": 0,
+    "prompt": "Replace the biscuit crumb layer at the bottom of the cheesecake slice with more of the same airy pale golden sponge, so the airy pale golden sponge reaches all the way down to the plate with a thin, smooth, lightly browned bottom edge."
+   },
+   {
+    "name": "03_japanese_nb1",
+    "src": "03_japanese_r3",
+    "seed": 1,
+    "prompt": "Replace the biscuit crumb layer at the bottom of the cheesecake slice with more of the same airy pale golden sponge, so the airy pale golden sponge reaches all the way down to the plate with a thin, smooth, lightly browned bottom edge."
+   },
+   {
+    "name": "03_japanese_nb2",
+    "src": "03_japanese_r3",
+    "seed": 2,
+    "prompt": "Replace the biscuit crumb layer at the bottom of the cheesecake slice with more of the same airy pale golden sponge, so the airy pale golden sponge reaches all the way down to the plate with a thin, smooth, lightly browned bottom edge."
+   }
+  ]
+ }
+}

@@ -84,6 +84,7 @@ Review images for each step are in `docs/review/`.
 | D77 | 10 Dec 2026 ~19:20 | Cheesecake photo look: **one neat slice on the gold-rim plate** showing its layers, small topping; the cover shows a **whole uncut cheesecake** | Albert |
 | D78 | 10 Dec 2026 ~19:20 | **9 cheesecake styles**: New York, Basque Burnt, Japanese Soufflé, Italian Ricotta, No-Bake Vanilla Berry, Chocolate, Speculoos (Biscoff-style) No-Bake, Salted Caramel, Lemon Swirl (11 slides) | Albert |
 | D79 | 10 Dec 2026 ~19:20 | Each recipe: **20 cm (8 in) springform tin, serves 10** | Albert |
+| D80 | 10 Dec 2026 ~21:30 | Cheesecake photos approved: 01 s23, 04 s7, 05 s51, 06 s51, 07 r3, 08 s51, 09 s51; cover **New York s23**. Basque (02) and Japanese (03) drew a biscuit base in both runs: **edit the base out** of the r3 photos (Qwen edit) | Albert |
 
 ## Defaults chosen by Claude, not yet confirmed by Albert
 

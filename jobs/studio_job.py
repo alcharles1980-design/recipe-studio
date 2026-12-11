@@ -80,7 +80,10 @@ def edit_all():
     d.mkdir(parents=True, exist_ok=True)
     for it in ed['items']:
         t = time.time()
-        src_img = Image.open(d / f"{it['from']}.png").convert('RGB') if it.get('from') else master
+        if it.get('src'):  # per-item source photo uploaded beside the spec (cheesecake post, 10 Dec 2026)
+            src_img = Image.open(f"/work/recipe/{TAG}_{it['src']}.png").convert('RGB')
+        else:
+            src_img = Image.open(d / f"{it['from']}.png").convert('RGB') if it.get('from') else master
         with torch.inference_mode():
             img = pipe(image=[src_img], prompt=it['prompt'] + ' ' + ed['keep'], generator=torch.manual_seed(it.get('seed', 0)),
                        true_cfg_scale=1.0, negative_prompt=' ', num_inference_steps=8, guidance_scale=1.0,
