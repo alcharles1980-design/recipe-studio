@@ -37,7 +37,7 @@ DENSITY = [
     ('chocolate digestives', ('cup', 99)),     # crushed biscuit crumbs, as King Arthur graham cracker crumbs
     ('digestive biscuits', ('cup', 99)),
     ('speculoos biscuit spread', ('cup', 258)),# USDA cookie butter / nut spreads: 2 tbsp = 32 g
-    ('speculoos biscuits', ('cup', 99)),
+    ('speculoos biscuits', ('each', 7.8)),   # Lotus label: 250 g pack = 32 biscuits; used whole (E214)
     ('soured cream', ('cup', 230)),            # USDA sour cream: 1 cup = 230 g
     ('ricotta', ('cup', 246)),                 # USDA ricotta: 1 cup = 246 g
     ('strawberries', ('cup', 152)),            # USDA strawberries, halves: 1 cup = 152 g
@@ -356,6 +356,8 @@ def us_measure(name, uk):
         return f'{num(Fraction(q).limit_denominator(4))} oz', abs(q - oz) / oz
     # catalogue E212 (cheesecake r1#1-3): every unit has its own branch; an unknown unit raises instead of being read as
     # grams per cup (a 'tbsp' row was read as per cup: 150 g lemon curd came out as 7½ cups)
+    if rule[0] == 'each':                 # E214 (cheesecake r2#1): items kept whole get a count, not a volume
+        return f'about {round(g / rule[1])}', 0.0
     per_tsp = {'tsp': 1, 'tbsp': 3, 'cup': TSP_PER_CUP}
     if rule[0] not in per_tsp:
         raise ValueError(f'unknown density unit {rule[0]!r} for {name!r}')

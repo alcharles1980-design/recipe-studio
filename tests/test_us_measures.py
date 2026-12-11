@@ -29,4 +29,9 @@ def test_tbsp_density_rows_E212():
     from us_measures import DENSITY, us_measure
     assert us_measure('Lemon curd', '150 g')[0] == '½ cup'
     for _, rule in DENSITY:
-        assert rule is None or rule[0] in ('tsp', 'tbsp', 'cup', 'oz'), rule
+        assert rule is None or rule[0] in ('tsp', 'tbsp', 'cup', 'oz', 'each'), rule
+
+
+def test_whole_items_get_a_count_E214():
+    from us_measures import us_measure
+    assert us_measure('Speculoos biscuits', '250 g')[0] == 'about 32'

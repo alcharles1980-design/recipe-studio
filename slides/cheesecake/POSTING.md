@@ -1,6 +1,6 @@
 # Posting checklist: 9 Cheesecake Styles
 
-Post from the Instagram app: the official API cannot publish a 11-slide 3:4 carousel (max 10 items, 4:5).
+Post from the Instagram app: the official API cannot publish an 11-slide 3:4 carousel (max 10 items, 4:5).
 
 0. Save the 11 slide PNGs to the phone's gallery (from the chat's file cards, or the Hugging Face dataset Greattests/qrl-exp0070-job, folder recipe/posts/cheesecake/, which also holds caption.txt, alt_text.txt and this file).
 1. Tap + -> Post -> the select-multiple icon, then tap the slides in this order, going by what each one shows (the picker shows pictures, not file names): the cover (big "9 Cheesecake Styles"), then the recipe cards by the big number printed at the top of each - 01 New York Cheesecake; 02 Basque Burnt Cheesecake; 03 Japanese Soufflé Cheesecake; 04 Italian Ricotta; 05 No-Bake Vanilla Berry; 06 Chocolate Cheesecake; 07 Speculoos No-Bake; 08 Salted Caramel; 09 Lemon Swirl - then the closing slide ("Which one will you bake first?"). If a square thumbnail hides the number, tap it to see it full size. Instagram numbers your picks 1-11. Before Next, check the preview is 3:4, not cropped (tap the expand icon if it shows 4:5 or square): a 4:5 crop cuts the header line and the @ handle.

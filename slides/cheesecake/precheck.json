@@ -1,10 +1,10 @@
 {
  "verdict": "PASS",
  "content": "content/cheesecake.json",
- "content_sha256": "573f4b6488ce251021e4947c2eb198d3070256f91c164ecebbbffeb3cb6e3ae9",
+ "content_sha256": "e17d65fee121385bae6209a6d6df084178c5c4fcc40471f8f6a98b02a3a2b5f3",
  "caption": "content/cheesecake_caption.json",
- "caption_sha256": "c79565837aee9895149fe9c23d02830fd85f6cf107edc9f3c43801abb4c0b7cd",
- "checked_at": "2026-12-11T02:50:07+00:00",
+ "caption_sha256": "472424718cce39e4336eaee1c16ca54a9f795a06e8870c1706f9cfb0327102bf",
+ "checked_at": "2026-12-11T02:55:40+00:00",
  "slides": [
   "01_cover.png",
   "02_newyork.png",

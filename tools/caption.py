@@ -380,7 +380,7 @@ def posting_md(cap, content):
     return '\n'.join([
         f"# Posting checklist: {content['series']}", '',
         # slide counts come from the slides on disk, never typed (E109: the omelette post has 14, not 12)
-        f'Post from the Instagram app: the official API cannot publish a {len(names)}-slide 3:4 carousel (max 10 items, 4:5).', '',
+        f'Post from the Instagram app: the official API cannot publish {'an' if str(len(names)).startswith(('8', '11', '18')) else 'a'} {len(names)}-slide 3:4 carousel (max 10 items, 4:5).', '',
         f"0. Save the {len(names)} slide PNGs to the phone's gallery (from the chat's file cards, or the "
         f"{HF_POSTS}/{slug}/, which also holds caption.txt, alt_text.txt and this file).",
         f"1. Tap + -> Post -> the select-multiple icon, then tap the slides in this order, going by what each one "

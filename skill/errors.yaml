@@ -114,7 +114,8 @@
   rule: "but its list line does not say ', sieved'"
   seen: [pannacotta r1#17, pannacotta r2#3, pannacotta r3#12, mousse r1#12, omelette r2#3, biryani r1#14,
     thaicurry r1#24, burgers r1#5, burgers r3#10, friedrice r1#10, friedrice r1#11, friedrice r2#7, couscous r1#12,
-    couscous r1#18, couscous r2#4, couscous r3#3, friedchicken r2#8, cheesecake r1#7, cheesecake r1#12]
+    couscous r1#18, couscous r2#4, couscous r3#3, friedchicken r2#8, cheesecake r1#7, cheesecake r1#12,
+    cheesecake r2#4]
   ref: 2_ingredients.md 2.1
 - id: E14
   stage: ingredients
@@ -394,7 +395,8 @@
   rule: (moulds/portions) to match
   seen: [pannacotta r1#12, mousse r1#8, mousse r1#20, mousse r2#1, spaghetti r1#9, spaghetti r1#17, omelette r1#18,
     omelette r2#9, biryani r1#11, biryani r2#1, cookies r1#14, cookies r2#2, burgers r1#13, burgers r3#6,
-    burgers r3#5, friedrice r3#5, couscous r2#7, friedchicken r1#16, friedchicken r2#3, friedchicken r2#7]
+    burgers r3#5, friedrice r3#5, couscous r2#7, friedchicken r1#16, friedchicken r2#3, friedchicken r2#7,
+    cheesecake r2#3]
   ref: 4_method.md 4.2
 - id: E51
   stage: method
@@ -454,7 +456,7 @@
     omelette r2#8, biryani r1#3, biryani r1#16, biryani r1#17, biryani r1#24, biryani r2#4, biryani r2#8,
     biryani r2#9, thaicurry r4#1, thaicurry r4#2, cookies r1#2, cookies r1#3, cookies r1#8, cookies r1#9,
     cookies r2#3, cookies r3#1, cookies r3#3, dressings r1#5, dressings r1#6, dressings r2#5, burgers r1#7,
-    burgers r1#10, burgers r1#27, burgers r3#1, burgers r3#2, cheesecake r1#20]
+    burgers r1#10, burgers r1#27, burgers r3#1, burgers r3#2, cheesecake r1#20, cheesecake r2#4, cheesecake r2#5]
   ref: 4_method.md 4.4
 - id: E57
   stage: tips
@@ -495,7 +497,7 @@
   check: review
   seen: [pannacotta r1#2, mousse r1#13, spaghetti r1#4, spaghetti r1#24, omelette r1#9, omelette r2#1, biryani r1#4,
     biryani r1#19, biryani r2#1, cookies r1#4, cookies r2#4, dressings r2#5, burgers r1#15, friedrice r1#8,
-    friedrice r1#10, couscous r1#4, couscous r2#2, couscous r3#4, cheesecake r1#13]
+    friedrice r1#10, couscous r1#4, couscous r2#2, couscous r3#4, cheesecake r1#13, cheesecake r2#2]
   ref: 5_imagery.md 5.6
 - id: E61
   stage: imagery
@@ -549,7 +551,7 @@
   prevent: '"a small scatter, about a teaspoon" / "a few"; compare with the listed amount per portion.'
   check: review
   seen: [pannacotta r1#23, spaghetti r1#13, spaghetti r1#24, spaghetti r2#10, spaghetti r2#11, cookies r1#4,
-    friedrice r1#7, friedrice r1#8, cheesecake r1#13]
+    friedrice r1#7, friedrice r1#8, cheesecake r1#13, cheesecake r2#2]
   ref: 5_imagery.md 5.3
 - id: E66
   stage: imagery
@@ -862,7 +864,7 @@
   check: review
   seen: [pannacotta r7#3, mousse r1#15, spaghetti r1#32, omelette r1#28, omelette r2#4, biryani r1#27, cookies r1#17,
     cookies r2#8, dressings r1#18, dressings r2#4, burgers r1#23, burgers r2#14, burgers r3#7, friedrice r1#15,
-    friedrice r3#3, couscous r1#9, friedchicken r2#11, cheesecake r1#21]
+    friedrice r3#3, couscous r1#9, friedchicken r2#11, cheesecake r1#21, cheesecake r2#8]
   ref: 8_caption.md
 - id: E109
   stage: caption
@@ -1305,7 +1307,7 @@
   check: review
   seen: [spaghetti r3#3, spaghetti r4#3, omelette r1#19, thaicurry r1#11, thaicurry r1#19, thaicurry r2#2,
     thaicurry r2#3, burgers r1#13, friedrice r1#1, couscous r1#6, couscous r1#7, friedchicken r1#3,
-    friedchicken r2#1, friedchicken r2#7, cheesecake r1#16]
+    friedchicken r2#1, friedchicken r2#7, cheesecake r1#16, cheesecake r2#6]
   ref: 4_method.md 4.3
 - id: E156
   stage: process
@@ -1524,7 +1526,7 @@
   prevent: Pick the gram figure that converts to a clean US measure (14 g oil = 1 tbsp) unless the exact amount
     matters (setting agents, salt).
   check: review
-  seen: [thaicurry r1#25, couscous r1#8, friedchicken r1#15]
+  seen: [thaicurry r1#25, couscous r1#8, friedchicken r1#15, cheesecake r2#7]
   ref: 3_quantities.md 3.7
 - id: E177
   stage: ingredients
@@ -1893,15 +1895,17 @@
   what: Cheesecake r1#4 - D79 says a springform tin but the cards said only "a lined 20 cm tin"; a crumb-base cake cannot come out of a fixed-base tin.
   prevent: Put the decided vessel by name in the first step of every card.
   check: review
-  seen: [cheesecake r1#4]
+  seen: [cheesecake r1#4, cheesecake r2#8]
   ref: 4_method.md 4.1
 - id: E214
   stage: quantities
   title: Whole items measured by a crumb volume
-  what: Cheesecake r1#6 - speculoos biscuits as 2½ cups (crumb density) when 10 must stay whole.
-  prevent: Items used whole get a count in the US column ("about 32"), not a volume.
-  check: review
-  seen: [cheesecake r1#6]
+  what: Cheesecake r1#6 - speculoos biscuits as 2½ cups (crumb density) when 10 must stay whole; r2#1 the hand-set count was overwritten by us_measures fill.
+  prevent: Items used whole get an ('each', grams) density row so fill writes a count ("about 32"), never a hand edit.
+  check: tool
+  rule: "items kept whole get a count"
+  test: test_whole_items_get_a_count_E214
+  seen: [cheesecake r1#6, cheesecake r2#1]
   ref: 3_quantities.md 3.2
 - id: E215
   stage: imagery
@@ -1927,3 +1931,11 @@
   check: review
   seen: [cheesecake r1#22]
   ref: 2_ingredients.md 2.5
+- id: E218
+  stage: caption
+  title: A generated sentence with the wrong article before a number
+  what: Cheesecake r2#9 - POSTING.md said "a 11-slide carousel" (an 8-, 11- or 18-slide needs "an").
+  prevent: caption.py picks "an" before 8, 11 and 18; read every generated sentence once for grammar.
+  check: review
+  seen: [cheesecake r2#9]
+  ref: 8_caption.md 8.4
