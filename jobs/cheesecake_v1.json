@@ -1,0 +1,223 @@
+{
+ "masters": [
+  {
+   "name": "01_newyork_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A dessert: a New York baked cheesecake, served as one neat triangular slice of cheesecake, about 8 cm tall at the back, standing on a wide shallow ivory porcelain coupe plate with a thin gold rim, its cut side facing the camera to show the clean layers; clean ivory plate around it. A dense, creamy pale ivory filling with a smooth golden top and a thin golden digestive biscuit base. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: On top: a small pool of glossy bright red strawberry sauce running down the back of the slice. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "01_newyork_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A dessert: a New York baked cheesecake, served as one neat triangular slice of cheesecake, about 8 cm tall at the back, standing on a wide shallow ivory porcelain coupe plate with a thin gold rim, its cut side facing the camera to show the clean layers; clean ivory plate around it. A dense, creamy pale ivory filling with a smooth golden top and a thin golden digestive biscuit base. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: On top: a small pool of glossy bright red strawberry sauce running down the back of the slice. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "01_newyork_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A dessert: a New York baked cheesecake, served as one neat triangular slice of cheesecake, about 8 cm tall at the back, standing on a wide shallow ivory porcelain coupe plate with a thin gold rim, its cut side facing the camera to show the clean layers; clean ivory plate around it. A dense, creamy pale ivory filling with a smooth golden top and a thin golden digestive biscuit base. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: On top: a small pool of glossy bright red strawberry sauce running down the back of the slice. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "02_basque_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A dessert: a Basque burnt cheesecake, served as one neat triangular slice of cheesecake, about 8 cm tall at the back, standing on a wide shallow ivory porcelain coupe plate with a thin gold rim, its cut side facing the camera to show the clean layers; clean ivory plate around it. No base; a deeply caramelised dark brown, almost black top and edges with rippled parchment folds, and a soft creamy pale centre. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: On top: nothing; the burnt top is the finish. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "02_basque_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A dessert: a Basque burnt cheesecake, served as one neat triangular slice of cheesecake, about 8 cm tall at the back, standing on a wide shallow ivory porcelain coupe plate with a thin gold rim, its cut side facing the camera to show the clean layers; clean ivory plate around it. No base; a deeply caramelised dark brown, almost black top and edges with rippled parchment folds, and a soft creamy pale centre. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: On top: nothing; the burnt top is the finish. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "02_basque_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A dessert: a Basque burnt cheesecake, served as one neat triangular slice of cheesecake, about 8 cm tall at the back, standing on a wide shallow ivory porcelain coupe plate with a thin gold rim, its cut side facing the camera to show the clean layers; clean ivory plate around it. No base; a deeply caramelised dark brown, almost black top and edges with rippled parchment folds, and a soft creamy pale centre. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: On top: nothing; the burnt top is the finish. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "03_japanese_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A dessert: a Japanese souffle cheesecake, served as one neat triangular slice of cheesecake, about 8 cm tall at the back, standing on a wide shallow ivory porcelain coupe plate with a thin gold rim, its cut side facing the camera to show the clean layers; clean ivory plate around it. A tall, light, fluffy pale golden sponge-like slice with a smooth light brown top and no base. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: On top: a light even dusting of icing sugar. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "03_japanese_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A dessert: a Japanese souffle cheesecake, served as one neat triangular slice of cheesecake, about 8 cm tall at the back, standing on a wide shallow ivory porcelain coupe plate with a thin gold rim, its cut side facing the camera to show the clean layers; clean ivory plate around it. A tall, light, fluffy pale golden sponge-like slice with a smooth light brown top and no base. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: On top: a light even dusting of icing sugar. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "03_japanese_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A dessert: a Japanese souffle cheesecake, served as one neat triangular slice of cheesecake, about 8 cm tall at the back, standing on a wide shallow ivory porcelain coupe plate with a thin gold rim, its cut side facing the camera to show the clean layers; clean ivory plate around it. A tall, light, fluffy pale golden sponge-like slice with a smooth light brown top and no base. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: On top: a light even dusting of icing sugar. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "04_ricotta_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A dessert: an Italian ricotta cheesecake, served as one neat triangular slice of cheesecake, about 8 cm tall at the back, standing on a wide shallow ivory porcelain coupe plate with a thin gold rim, its cut side facing the camera to show the clean layers; clean ivory plate around it. A slightly grainy pale cream filling with a golden brown top and a thin golden biscuit base. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: On top: a few thin curls of bright orange zest. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "04_ricotta_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A dessert: an Italian ricotta cheesecake, served as one neat triangular slice of cheesecake, about 8 cm tall at the back, standing on a wide shallow ivory porcelain coupe plate with a thin gold rim, its cut side facing the camera to show the clean layers; clean ivory plate around it. A slightly grainy pale cream filling with a golden brown top and a thin golden biscuit base. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: On top: a few thin curls of bright orange zest. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "04_ricotta_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A dessert: an Italian ricotta cheesecake, served as one neat triangular slice of cheesecake, about 8 cm tall at the back, standing on a wide shallow ivory porcelain coupe plate with a thin gold rim, its cut side facing the camera to show the clean layers; clean ivory plate around it. A slightly grainy pale cream filling with a golden brown top and a thin golden biscuit base. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: On top: a few thin curls of bright orange zest. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "05_berry_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A dessert: a no-bake vanilla cheesecake, served as one neat triangular slice of cheesecake, about 8 cm tall at the back, standing on a wide shallow ivory porcelain coupe plate with a thin gold rim, its cut side facing the camera to show the clean layers; clean ivory plate around it. A smooth, bright white creamy filling on a thick golden digestive biscuit base. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: On top: a small cluster of fresh raspberries and blueberries. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "05_berry_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A dessert: a no-bake vanilla cheesecake, served as one neat triangular slice of cheesecake, about 8 cm tall at the back, standing on a wide shallow ivory porcelain coupe plate with a thin gold rim, its cut side facing the camera to show the clean layers; clean ivory plate around it. A smooth, bright white creamy filling on a thick golden digestive biscuit base. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: On top: a small cluster of fresh raspberries and blueberries. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "05_berry_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A dessert: a no-bake vanilla cheesecake, served as one neat triangular slice of cheesecake, about 8 cm tall at the back, standing on a wide shallow ivory porcelain coupe plate with a thin gold rim, its cut side facing the camera to show the clean layers; clean ivory plate around it. A smooth, bright white creamy filling on a thick golden digestive biscuit base. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: On top: a small cluster of fresh raspberries and blueberries. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "06_chocolate_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A dessert: a baked chocolate cheesecake, served as one neat triangular slice of cheesecake, about 8 cm tall at the back, standing on a wide shallow ivory porcelain coupe plate with a thin gold rim, its cut side facing the camera to show the clean layers; clean ivory plate around it. A smooth, dense dark chocolate filling on a dark chocolate biscuit base. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: On top: a small pile of dark chocolate shavings. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "06_chocolate_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A dessert: a baked chocolate cheesecake, served as one neat triangular slice of cheesecake, about 8 cm tall at the back, standing on a wide shallow ivory porcelain coupe plate with a thin gold rim, its cut side facing the camera to show the clean layers; clean ivory plate around it. A smooth, dense dark chocolate filling on a dark chocolate biscuit base. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: On top: a small pile of dark chocolate shavings. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "06_chocolate_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A dessert: a baked chocolate cheesecake, served as one neat triangular slice of cheesecake, about 8 cm tall at the back, standing on a wide shallow ivory porcelain coupe plate with a thin gold rim, its cut side facing the camera to show the clean layers; clean ivory plate around it. A smooth, dense dark chocolate filling on a dark chocolate biscuit base. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: On top: a small pile of dark chocolate shavings. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "07_speculoos_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A dessert: a no-bake speculoos biscuit cheesecake, served as one neat triangular slice of cheesecake, about 8 cm tall at the back, standing on a wide shallow ivory porcelain coupe plate with a thin gold rim, its cut side facing the camera to show the clean layers; clean ivory plate around it. A smooth light caramel-coloured filling on a golden-brown spiced biscuit base, under a thin glossy layer of smooth caramel-brown biscuit spread. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: On top: one whole golden-brown spiced biscuit standing in the topping. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "07_speculoos_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A dessert: a no-bake speculoos biscuit cheesecake, served as one neat triangular slice of cheesecake, about 8 cm tall at the back, standing on a wide shallow ivory porcelain coupe plate with a thin gold rim, its cut side facing the camera to show the clean layers; clean ivory plate around it. A smooth light caramel-coloured filling on a golden-brown spiced biscuit base, under a thin glossy layer of smooth caramel-brown biscuit spread. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: On top: one whole golden-brown spiced biscuit standing in the topping. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "07_speculoos_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A dessert: a no-bake speculoos biscuit cheesecake, served as one neat triangular slice of cheesecake, about 8 cm tall at the back, standing on a wide shallow ivory porcelain coupe plate with a thin gold rim, its cut side facing the camera to show the clean layers; clean ivory plate around it. A smooth light caramel-coloured filling on a golden-brown spiced biscuit base, under a thin glossy layer of smooth caramel-brown biscuit spread. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: On top: one whole golden-brown spiced biscuit standing in the topping. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "08_caramel_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A dessert: a salted caramel baked cheesecake, served as one neat triangular slice of cheesecake, about 8 cm tall at the back, standing on a wide shallow ivory porcelain coupe plate with a thin gold rim, its cut side facing the camera to show the clean layers; clean ivory plate around it. A creamy pale ivory filling on a golden biscuit base, topped with a glossy amber caramel layer that drips down the cut side. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: On top: a few visible white flakes of sea salt. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "08_caramel_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A dessert: a salted caramel baked cheesecake, served as one neat triangular slice of cheesecake, about 8 cm tall at the back, standing on a wide shallow ivory porcelain coupe plate with a thin gold rim, its cut side facing the camera to show the clean layers; clean ivory plate around it. A creamy pale ivory filling on a golden biscuit base, topped with a glossy amber caramel layer that drips down the cut side. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: On top: a few visible white flakes of sea salt. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "08_caramel_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A dessert: a salted caramel baked cheesecake, served as one neat triangular slice of cheesecake, about 8 cm tall at the back, standing on a wide shallow ivory porcelain coupe plate with a thin gold rim, its cut side facing the camera to show the clean layers; clean ivory plate around it. A creamy pale ivory filling on a golden biscuit base, topped with a glossy amber caramel layer that drips down the cut side. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: On top: a few visible white flakes of sea salt. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  },
+  {
+   "name": "09_lemon_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A dessert: a lemon swirl baked cheesecake, served as one neat triangular slice of cheesecake, about 8 cm tall at the back, standing on a wide shallow ivory porcelain coupe plate with a thin gold rim, its cut side facing the camera to show the clean layers; clean ivory plate around it. A pale creamy filling swirled with bright yellow ripples of lemon curd, on a golden biscuit base. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: On top: a small glossy swirl of bright yellow lemon curd. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 7
+  },
+  {
+   "name": "09_lemon_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A dessert: a lemon swirl baked cheesecake, served as one neat triangular slice of cheesecake, about 8 cm tall at the back, standing on a wide shallow ivory porcelain coupe plate with a thin gold rim, its cut side facing the camera to show the clean layers; clean ivory plate around it. A pale creamy filling swirled with bright yellow ripples of lemon curd, on a golden biscuit base. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: On top: a small glossy swirl of bright yellow lemon curd. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 23
+  },
+  {
+   "name": "09_lemon_s51",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A dessert: a lemon swirl baked cheesecake, served as one neat triangular slice of cheesecake, about 8 cm tall at the back, standing on a wide shallow ivory porcelain coupe plate with a thin gold rim, its cut side facing the camera to show the clean layers; clean ivory plate around it. A pale creamy filling swirled with bright yellow ripples of lemon curd, on a golden biscuit base. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: On top: a small glossy swirl of bright yellow lemon curd. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1792,
+   "h": 896,
+   "seed": 51
+  }
+ ],
+ "covers": [
+  {
+   "name": "cover_newyork_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A dessert: a New York baked cheesecake, served as one whole round cheesecake, uncut, about 20 cm across, on a wide shallow ivory porcelain coupe plate with a thin gold rim, its smooth sides and top fully intact. A dense, creamy pale ivory filling with a smooth golden top and a thin golden digestive biscuit base. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: On top: a small pool of glossy bright red strawberry sauce running down the back of the slice. Everything is fresh and untouched, with no spoon, fork, knife or cutlery anywhere in the frame. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1440,
+   "h": 1152,
+   "seed": 7
+  },
+  {
+   "name": "cover_newyork_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A dessert: a New York baked cheesecake, served as one whole round cheesecake, uncut, about 20 cm across, on a wide shallow ivory porcelain coupe plate with a thin gold rim, its smooth sides and top fully intact. A dense, creamy pale ivory filling with a smooth golden top and a thin golden digestive biscuit base. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: On top: a small pool of glossy bright red strawberry sauce running down the back of the slice. Everything is fresh and untouched, with no spoon, fork, knife or cutlery anywhere in the frame. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1440,
+   "h": 1152,
+   "seed": 23
+  },
+  {
+   "name": "cover_caramel_s7",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A dessert: a salted caramel baked cheesecake, served as one whole round cheesecake, uncut, about 20 cm across, on a wide shallow ivory porcelain coupe plate with a thin gold rim, its smooth sides and top fully intact. A creamy pale ivory filling on a golden biscuit base, topped with a glossy amber caramel layer that drips down the cut side. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: On top: a few visible white flakes of sea salt. Everything is fresh and untouched, with no spoon, fork, knife or cutlery anywhere in the frame. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1440,
+   "h": 1152,
+   "seed": 7
+  },
+  {
+   "name": "cover_caramel_s23",
+   "prompt": "Hyper-realistic professional studio food photograph for a luxury cookbook, shallow depth of field with crisp focus on the food, true-to-life colour, real food textures, natural reflections and tiny real imperfections, not CGI, not illustrated, no text, no people, no hands, no camera equipment. A dessert: a salted caramel baked cheesecake, served as one whole round cheesecake, uncut, about 20 cm across, on a wide shallow ivory porcelain coupe plate with a thin gold rim, its smooth sides and top fully intact. A creamy pale ivory filling on a golden biscuit base, topped with a glossy amber caramel layer that drips down the cut side. Garnished on top with Michelin-star restraint, small and precise, yet easy to copy at home: On top: a few visible white flakes of sea salt. Everything is fresh and untouched, with no spoon, fork, knife or cutlery anywhere in the frame. Seamless plain warm ivory-cream background and tabletop of exactly the same soft colour, no props, nothing else in the frame. Camera about 35 degrees above the table looking down at the plate, which appears as a wide oval centred in the frame and filling about 85 percent of the frame width. Soft, even, diffused daylight from the upper left, a soft natural shadow under the plate. Elegant, calm, minimal catalogue style.",
+   "w": 1440,
+   "h": 1152,
+   "seed": 23
+  }
+ ]
+}

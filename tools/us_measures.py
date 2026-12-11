@@ -32,6 +32,21 @@ DENSITY = [
     ('cream of tartar', ('tsp', 3.0)),
     ('cream cheese', ('cup', 227)),
     ('mascarpone', ('cup', 227)),
+    # cheesecake post (10 Dec 2026); specific names first. Sources: King Arthur weight chart (crumbs, brown sugar),
+    # USDA FoodData Central household measures
+    ('chocolate digestives', ('cup', 99)),     # crushed biscuit crumbs, as King Arthur graham cracker crumbs
+    ('digestive biscuits', ('cup', 99)),
+    ('speculoos biscuit spread', ('cup', 258)),# USDA cookie butter / nut spreads: 2 tbsp = 32 g
+    ('speculoos biscuits', ('cup', 99)),
+    ('soured cream', ('cup', 230)),            # USDA sour cream: 1 cup = 230 g
+    ('ricotta', ('cup', 246)),                 # USDA ricotta: 1 cup = 246 g
+    ('strawberries', ('cup', 152)),            # USDA strawberries, halves: 1 cup = 152 g
+    ('raspberries', ('cup', 123)),             # USDA raspberries: 1 cup = 123 g
+    ('blueberries', ('cup', 148)),             # USDA blueberries: 1 cup = 148 g
+    ('lemon curd', ('tbsp', 20)),              # USDA lemon curd: 1 tbsp = 20 g
+    ('caramel sauce', ('tbsp', 20.5)),         # USDA caramel topping: 2 tbsp = 41 g
+    ('light brown sugar', ('cup', 213)),       # King Arthur brown sugar, packed: 1 cup = 213 g
+    ('fine sea salt', ('tsp', 6.0)),           # USDA table salt: 1 tsp = 6 g
     # fried rice post (8 Dec 2026); specific names first. Sources: USDA FoodData Central household measures (label
     # where USDA has none)
     # couscous post (10 Dec 2026)

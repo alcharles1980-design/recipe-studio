@@ -81,6 +81,9 @@ Review images for each step are in `docs/review/`.
 | D74 | 10 Dec 2026 ~04:00 | Each recipe **serves 4** | Albert |
 | D75 | 10 Dec 2026 ~05:00 | Fried chicken: boneless kept (two runs drew drumsticks; the third, worded as 'bites', worked); the 11 photos **approved**; cover **K23** (Korean glazed bites) | Albert |
 | D76 | 10 Dec 2026 ~06:30 | Fried chicken review r1#1: bone ends show at 2x on cards 01, 02, 03, 05, 07, 10, 11 and the cover, so those cards use **bone-in chicken pieces** (thighs and drumsticks) fried at 160 °C to 75 °C at the bone; 06 (popcorn bites), 08 (strips) and 09 (Parmesan) stay boneless; 04 stays wings | Albert |
+| D77 | 10 Dec 2026 ~19:20 | Cheesecake photo look: **one neat slice on the gold-rim plate** showing its layers, small topping; the cover shows a **whole uncut cheesecake** | Albert |
+| D78 | 10 Dec 2026 ~19:20 | **9 cheesecake styles**: New York, Basque Burnt, Japanese Soufflé, Italian Ricotta, No-Bake Vanilla Berry, Chocolate, Speculoos (Biscoff-style) No-Bake, Salted Caramel, Lemon Swirl (11 slides) | Albert |
+| D79 | 10 Dec 2026 ~19:20 | Each recipe: **20 cm (8 in) springform tin, serves 10** | Albert |
 
 ## Defaults chosen by Claude, not yet confirmed by Albert
 

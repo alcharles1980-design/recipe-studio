@@ -72,3 +72,4 @@ what he is aiming for. Add each new request at the end.
 42. ~23:08 ET (8 Dec): "optimize the skill to have handoff instructions and pick up instructions for a new chat" - DONE: skill v0.9 Section S, tools/session.py.
 43. 02:19 ET (10 Dec): "next is 11 couscous recipes" - DONE 10 Dec: loose mound, serves 4, giant couscous (D69), diced lamb card 06 (D70), cover R7; r3 PASS.
 44. 03:55 ET (10 Dec): "let's do 11 fried chicken recipes with accompanying dips" - DONE 10 Dec: pile + dip bowl, serves 4, bone-in on 7 cards after the photos showed bones (D76), cover K23; r2 PASS.
+45. 19:14 ET (10 Dec): "Next lets do 9 different ways to make cheesecake styles" - in progress: one slice on the plate, whole cake on the cover, the 9 proposed, 20 cm tin serves 10 (D77-D79).

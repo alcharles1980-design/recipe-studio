@@ -210,3 +210,17 @@ def fried_chicken_master_prompt(dish, chicken, dip, garnish, extra=''):
     """dish: e.g. 'Southern fried chicken'; chicken: look of the pieces; dip: what fills the bowl; garnish: on top."""
     return (f'{CAMERA_FOOD} A fried chicken dish: {dish}, {FRIED_CHICKEN}. {chicken} The dip bowl holds {dip} {PLATING} '
             f'{garnish} {extra} {FORMAT}').replace('  ', ' ')
+
+
+# --- Serving form 13: cheesecake slice (Albert, D77, 10 Dec 2026). Cards: one slice; cover: the whole uncut cake.
+CHEESECAKE_SLICE = ('served as one neat triangular slice of cheesecake, about 8 cm tall at the back, standing on a wide shallow '
+                    'ivory porcelain coupe plate with a thin gold rim, its cut side facing the camera to show the clean layers; '
+                    'clean ivory plate around it')
+CHEESECAKE_WHOLE = ('served as one whole round cheesecake, uncut, about 20 cm across, on a wide shallow ivory porcelain coupe '
+                    'plate with a thin gold rim, its smooth sides and top fully intact')
+
+
+def cheesecake_master_prompt(dish, look, garnish, extra='', whole=False):
+    """dish: e.g. 'New York baked cheesecake'; look: filling, top and base; garnish: on top of the slice."""
+    form = CHEESECAKE_WHOLE if whole else CHEESECAKE_SLICE
+    return (f'{CAMERA_FOOD} A dessert: {dish}, {form}. {look} {PLATING} {garnish} {extra} {FORMAT}').replace('  ', ' ')

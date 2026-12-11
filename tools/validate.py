@@ -49,6 +49,8 @@ RULES = {  # per dish: dishes/<dish>.md explains each range
     # couscous (D65-D67, dishes/couscous.md): serves 4; 250 g dry couscous (sources 240-320 g for 4) soaked in boiling
     # stock 1.1-1.6 x its weight (Saga 1:1.5, taming twins 1.25, the foodz table 1.2); E196
     # giant (pearl) couscous is simmered: 250 g in 500 ml stock (Pinch of Nom, Asda 300 g / 1 l, Siemens), 1.6-2.4 x (D69)
+    # cheesecake (D77-D79, dishes/cheesecake.md): 20 cm tin serves 10; a slice 80-160 g; sugar 8-30% of the filling
+    'cheesecake': {'portion_g': (70, 170), 'sugar_pct': (6, 30)},
     # fried chicken (D71-D74, dishes/friedchicken.md): serves 4; 700 g boneless thigh (175 g a person; wings 1 kg = 250 g
     # on the bone); frying oil (ml) is not eaten and is not counted
     'fried chicken': {'portion_g': (150, 550)},   # bone-in 1200 g for 4 (D76)
