@@ -100,7 +100,7 @@
   seen: [pannacotta r2#8, pannacotta r3#11, mousse r2#4, mousse r2#8, spaghetti r1#16, spaghetti r1#17,
     spaghetti r1#20, omelette r1#16, omelette r2#2, thaicurry r2#4, dressings r1#10, burgers r2#10, burgers r3#10,
     friedrice r1#13, friedrice r2#5, friedrice r3#2, couscous r1#13, couscous r1#14, couscous r2#3, couscous r2#4,
-    friedchicken r1#18, cheesecake r1#10, cheesecake r1#17]
+    friedchicken r1#18, cheesecake r1#10, cheesecake r1#17, cheesecake r3#3]
   ref: 4_method.md 4.1
 - id: E13
   stage: ingredients
@@ -396,7 +396,7 @@
   seen: [pannacotta r1#12, mousse r1#8, mousse r1#20, mousse r2#1, spaghetti r1#9, spaghetti r1#17, omelette r1#18,
     omelette r2#9, biryani r1#11, biryani r2#1, cookies r1#14, cookies r2#2, burgers r1#13, burgers r3#6,
     burgers r3#5, friedrice r3#5, couscous r2#7, friedchicken r1#16, friedchicken r2#3, friedchicken r2#7,
-    cheesecake r2#3]
+    cheesecake r2#3, cheesecake r3#3]
   ref: 4_method.md 4.2
 - id: E51
   stage: method
@@ -864,7 +864,7 @@
   check: review
   seen: [pannacotta r7#3, mousse r1#15, spaghetti r1#32, omelette r1#28, omelette r2#4, biryani r1#27, cookies r1#17,
     cookies r2#8, dressings r1#18, dressings r2#4, burgers r1#23, burgers r2#14, burgers r3#7, friedrice r1#15,
-    friedrice r3#3, couscous r1#9, friedchicken r2#11, cheesecake r1#21, cheesecake r2#8]
+    friedrice r3#3, couscous r1#9, friedchicken r2#11, cheesecake r1#21, cheesecake r2#8, cheesecake r3#1]
   ref: 8_caption.md
 - id: E109
   stage: caption
@@ -1386,7 +1386,7 @@
   prevent: Add up each card's filling against the brief's range before rendering; state in the brief whether cheese
     counts in it.
   check: review
-  seen: [omelette r1#24]
+  seen: [omelette r1#24, cheesecake r3#4]
   ref: 3_quantities.md
 - id: E163
   stage: method
@@ -1509,7 +1509,7 @@
   prevent: The three tips cover success, ingredient and finish (rule 4.4); no two give the same reason.
   check: review
   seen: [thaicurry r1#21, thaicurry r2#8, thaicurry r2#9, thaicurry r3#5, dressings r3#3, dressings r4#1,
-    burgers r3#6, friedchicken r1#14]
+    burgers r3#6, friedchicken r1#14, cheesecake r3#2]
   ref: 4_method.md 4.4
 - id: E175
   stage: tips

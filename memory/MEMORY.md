@@ -10,3 +10,5 @@ One line per learning, dated. Task status goes in sessions/. scripts/learn.py ad
 - 2026-12-10 · A100 queue can sit 10+ min; H200 ran 37 images in 224 s for $0.31 _(main, claude-opus-5-5)_
 - 2026-12-10 · Z-Image draws bone-in drumsticks for fried chicken; check bones at 2x before approval _(main, claude-opus-5-5)_
 - 2026-12-10 · errors.yaml values with a colon break YAML (again): use a dash _(main, claude-opus-5-5)_
+- 2026-12-11 · Z-Image draws a biscuit base under crustless cheesecakes; Qwen removal edit fixes it _(main, claude-opus-5-5)_
+- 2026-12-11 · us_measures read a tbsp density as per cup (E212) and fill overwrote a hand-set count (E214) _(main, claude-opus-5-5)_

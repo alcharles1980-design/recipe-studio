@@ -6,12 +6,12 @@ Albert to repeat anything.
 
 ## 0. Now (pick up here; rewrite this block at every stage gate and before you stop)
 
-- **Updated:** 10 Dec 2026, ~22:00 ET, cheesecake post in independent review round 1.
-- **Current post:** 9 Cheesecake Styles (`content/cheesecake.json`, D77-D80). Photos approved and edited, precheck PASS.
-- **Next action:** read `reviews/cheesecake_2026-12-10.md`, ingest it (`tools/errors.py ingest`), fix, re-review to PASS, deliver.
-- **Waiting on Albert:** nothing for this post until delivery; post links for delivered posts.
+- **Updated:** 10 Dec 2026, ~23:30 ET, after the cheesecake post was delivered (r3 PASS).
+- **Current post:** none in flight. Thirteen posts delivered (panna cotta to cheesecake); `python tools/session.py start` confirms.
+- **Next action:** ask Albert for the next dish, then skill Section 1.
+- **Waiting on Albert:** post links for delivered posts; the cheesecake r3 minors (backlog) only if he wants them fixed.
 - **Jobs in flight:** none (`jobs/JOBS.tsv`).
-- **Last message to Albert:** photo picks question (answered: edit bases out, picks approved, cover New York s23).
+- **Last message to Albert:** the cheesecake delivery (slides, caption, alt text, posting steps, skill package).
 - **Photo GPU:** use h200 when the A100 queue waits more than a few minutes (37 images in 4 min = $0.31). Jobs now
   upgrade brotli (10 Dec download bug).
 - **Model and effort (recommended, 8 Dec):** Sonnet 5.5 Medium to build a post in a known serving form; Sonnet 5.5 High
@@ -46,6 +46,7 @@ Albert works from an Android phone, often by voice. Keep messages short, show co
 | **Post 10: 11 fried rice dishes** | **DONE 8 Dec 2026: r1 FAIL (0/4/14), r2 FAIL (0/1/9), r3 PASS (0/0/7); delivered to Albert; on Hugging Face `recipe/posts/friedrice/`.** D59-D64: smooth dome on the gold-rim plate, serves 2, 400 g cold cooked rice to steaming hot (FSA), photos friedrice_v1 seed 23 approved, nasi goreng British Lion egg with a runny yolk, cover P23. Photos: friedrice_v1 + retake1, under $1.30 | `content/friedrice.json` (from `jobs/build_friedrice_content.py`), `content/friedrice_caption.json`, `slides/friedrice/`, `assets/friedrice/`, `dishes/friedrice.md`, `jobs/spec_friedrice*.py` |
 | **Post 11: 11 couscous recipes** | **DONE 10 Dec 2026: r1 FAIL (0/6/17), r2 FAIL (0/2/9), r3 PASS (0/0/4); delivered to Albert; on Hugging Face `recipe/posts/couscous/`.** D65-D70: loose mound on the gold-rim plate, serves 4, giant couscous simmered 250 g in 500 ml stock (D69), card 06 diced lamb (D70), cover R7. Photos: couscous_v1h (H200) + retake2c, about $0.75 | `content/couscous.json` (from `jobs/build_couscous_content.py`), `content/couscous_caption.json`, `slides/couscous/`, `assets/couscous/`, `dishes/couscous.md`, `jobs/spec_couscous*.py` |
 | **Post 12: 11 fried chicken recipes with dips** | **DONE 10 Dec 2026: r1 FAIL (0/7/11), r2 PASS (0/0/13); delivered to Albert; on Hugging Face `recipe/posts/friedchicken/`.** D71-D76: pile + dip bowl on the gold-rim plate, serves 4, bone-in on 7 cards (D76; the photos show bones), boneless on 06/08/09, wings on 04, cover K23. Photos: friedchicken_v1, _b, _n (H200), about $0.90 | `content/friedchicken.json` (from `jobs/build_friedchicken_content.py`), `content/friedchicken_caption.json`, `slides/friedchicken/`, `assets/friedchicken/`, `dishes/friedchicken.md`, `jobs/spec_friedchicken*.py` |
+| **Post 13: 9 cheesecake styles** | **DONE 10 Dec 2026: r1 FAIL (2/4/17), r2 FAIL (0/1/8), r3 PASS (0/0/4); delivered to Albert; on Hugging Face `recipe/posts/cheesecake/`.** D77-D80: one slice on the gold-rim plate, whole uncut cake on the cover (New York s23), 20 cm springform serves 10; Basque and Japanese bases edited out (Qwen). Backlog r3 minors: caption tip 1 'baked styles', card 06 knife tip repeats card 01, card 04 step 5 'zest' not 'peel', card 07 base 172 g after 10 whole biscuits. Photos about $1.60 | `content/cheesecake.json` (from `jobs/build_cheesecake_content.py`), `content/cheesecake_caption.json`, `slides/cheesecake/`, `assets/cheesecake/`, `dishes/cheesecake.md`, `jobs/spec_cheesecake*.py` |
 | Skill (dish -> post) | **v0.7 (7 Dec evening): pre-flight + sections 0-9 + reference files 0-8; caption pack, delivery, review stop rule; account copy sent to Albert as a package** | `skill/SKILL.md`, `skill/references/`, `dishes/`, `skill/easy-recipes-post.skill` |
 | Error catalogue (D16) | **Done: 130 errors, all 182 review findings classified (panna cotta + mousse rounds 1-4); every 'auto' / 'tool' entry proven by a test** | `skill/errors.yaml`, `skill/references/0_errors.md`, `tools/errors.py` |
 | Hand-over for any agent (D17) | **Done** | `AGENTS.md`, `docs/WORKFLOW.md`, `docs/PROMPTS.md` (generated), `docs/LEARNINGS.md`, `docs/ALBERT_REQUESTS.md`, `review/prompts/` |

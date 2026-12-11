@@ -180,3 +180,8 @@ been used on a post.
   them; review r1#1). Strips ("tenders") and popcorn bites come out truly boneless.
 - Plan the frying card around two steps: heat (pan size, third full, temperature on a thermometer) and fry (batches,
   turning, golden, no pink, 75 °C at the bone for bone-in, drain on kitchen paper).
+
+## Cheesecake (10 Dec 2026)
+- Z-Image draws a biscuit base under any cheesecake slice, even 'crustless'. Fix with a Qwen removal edit (one per-item `src` photo in the edit spec), then check the plate: the first edit left a cream pool, a second edit cleaned it.
+- A new density unit needs its own branch: ('tbsp', g) was read as per cup (E212). Whole items get ('each', g) so fill writes a count (E214); fill overwrites hand-set US cells.
+- The method box holds about 9 lines at ~57 characters; one-line steps ("Oven off; cool 1 hour, door ajar; chill 4 hours.") save the fit.
