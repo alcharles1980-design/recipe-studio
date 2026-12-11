@@ -6,12 +6,12 @@ Albert to repeat anything.
 
 ## 0. Now (pick up here; rewrite this block at every stage gate and before you stop)
 
-- **Updated:** 10 Dec 2026, ~18:45 ET, after the fried chicken post was delivered (r2 PASS).
-- **Current post:** none in flight. Twelve posts delivered (panna cotta to fried chicken); `python tools/session.py start` confirms.
-- **Next action:** ask Albert for the next dish, then skill Section 1 (one AskUserQuestion: photo look, the list, yield).
-- **Waiting on Albert:** post links for the delivered posts (insights after 48 hours); open questions in 2a.
+- **Updated:** 10 Dec 2026, ~22:00 ET, cheesecake post in independent review round 1.
+- **Current post:** 9 Cheesecake Styles (`content/cheesecake.json`, D77-D80). Photos approved and edited, precheck PASS.
+- **Next action:** read `reviews/cheesecake_2026-12-10.md`, ingest it (`tools/errors.py ingest`), fix, re-review to PASS, deliver.
+- **Waiting on Albert:** nothing for this post until delivery; post links for delivered posts.
 - **Jobs in flight:** none (`jobs/JOBS.tsv`).
-- **Last message to Albert:** the fried chicken delivery (slides, caption, alt text, posting steps, skill package).
+- **Last message to Albert:** photo picks question (answered: edit bases out, picks approved, cover New York s23).
 - **Photo GPU:** use h200 when the A100 queue waits more than a few minutes (37 images in 4 min = $0.31). Jobs now
   upgrade brotli (10 Dec download bug).
 - **Model and effort (recommended, 8 Dec):** Sonnet 5.5 Medium to build a post in a known serving form; Sonnet 5.5 High

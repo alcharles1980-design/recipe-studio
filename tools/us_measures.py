@@ -44,8 +44,9 @@ DENSITY = [
     ('raspberries', ('cup', 123)),             # USDA raspberries: 1 cup = 123 g
     ('blueberries', ('cup', 148)),             # USDA blueberries: 1 cup = 148 g
     ('lemon curd', ('tbsp', 20)),              # USDA lemon curd: 1 tbsp = 20 g
-    ('caramel sauce', ('tbsp', 20.5)),         # USDA caramel topping: 2 tbsp = 41 g
-    ('light brown sugar', ('cup', 213)),       # King Arthur brown sugar, packed: 1 cup = 213 g
+    ('salted caramel sauce', ('tbsp', 20.5)),  # USDA caramel topping: 2 tbsp = 41 g
+    ('caramel sauce', ('tbsp', 20.5)),
+    ('light brown sugar', ('cup', 213, 'packed')),  # King Arthur brown sugar, packed: 1 cup = 213 g (cookie r2#6)
     ('fine sea salt', ('tsp', 6.0)),           # USDA table salt: 1 tsp = 6 g
     # fried rice post (8 Dec 2026); specific names first. Sources: USDA FoodData Central household measures (label
     # where USDA has none)
@@ -353,7 +354,12 @@ def us_measure(name, uk):
             lb, rest = divmod(int(q), 16)
             return (f'{lb} lb' + (f' {rest} oz' if rest else '')), abs(q - oz) / oz
         return f'{num(Fraction(q).limit_denominator(4))} oz', abs(q - oz) / oz
-    tsp = g / rule[1] if rule[0] == 'tsp' else g / rule[1] * TSP_PER_CUP
+    # catalogue E212 (cheesecake r1#1-3): every unit has its own branch; an unknown unit raises instead of being read as
+    # grams per cup (a 'tbsp' row was read as per cup: 150 g lemon curd came out as 7½ cups)
+    per_tsp = {'tsp': 1, 'tbsp': 3, 'cup': TSP_PER_CUP}
+    if rule[0] not in per_tsp:
+        raise ValueError(f'unknown density unit {rule[0]!r} for {name!r}')
+    tsp = g / rule[1] * per_tsp[rule[0]]
     us, err = spoons(tsp)
     if len(rule) > 2 and 'cup' in us:     # brown sugar is measured packed (cookie r2#6)
         tbsp = tsp / 3                    # '½ cup + 1 tbsp packed' overflows the column: a whole tbsp count fits

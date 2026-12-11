@@ -73,7 +73,7 @@
       ],
       "sauce": [
         [
-          "Digestives, crushed",
+          "Digestives or grahams",
           "150 g",
           "1½ cups"
         ],
@@ -95,11 +95,11 @@
       ],
       "sauce_label": "Base & topping",
       "method": [
-        "Heat the oven to 160 °C (140 °C fan, 325 °F); press the digestives and butter into a lined 20 cm (8 in) tin.",
-        "Beat the cream cheese and sugar; add the soured cream, vanilla and flour, then the eggs one by one.",
+        "Heat oven to 160 °C (140 °C fan, 325 °F); press crushed digestives and butter into a 20 cm (8 in) springform.",
+        "Beat the cream cheese and sugar; add the soured cream, vanilla and flour, then the eggs.",
         "Pour onto the base; bake 55 minutes, until set with a slight wobble in the centre.",
-        "Turn off the oven; cool 1 hour inside, door ajar; chill 4 hours or more.",
-        "Blend the strawberries and icing sugar; cut into 10 portions and spoon over the sauce."
+        "Oven off; cool 1 hour, door ajar; chill 4 hours.",
+        "Blend the strawberries and icing sugar; cut into 10 portions; add the sauce."
       ],
       "notes": [
         "Have the cream cheese and eggs at room temperature for a smooth, lump-free filling.",
@@ -133,7 +133,7 @@
           "4"
         ],
         [
-          "Double cream",
+          "Double (heavy) cream",
           "250 g",
           "1 cup"
         ],
@@ -152,7 +152,7 @@
       ],
       "sauce_label": "Seasoning",
       "method": [
-        "Heat the oven to 220 °C (200 °C fan, 425 °F); line a 20 cm (8 in) tin with crumpled baking paper.",
+        "Heat the oven to 220 °C (200 °C fan, 425 °F); line a 20 cm (8 in) springform with crumpled baking paper.",
         "Beat the cream cheese, sugar and salt; beat in the eggs one by one, then the cream.",
         "Sift in the flour and whisk until just smooth; pour into the tin.",
         "Bake 35 minutes, until deep brown on top with a loose wobble in the centre.",
@@ -160,7 +160,7 @@
       ],
       "notes": [
         "Let the paper stand 5 cm (2 in) above the rim: the cake rises, then sinks.",
-        "The centre stays soft and creamy; British Lion eggs are safe this way.",
+        "The centre stays soft: use British Lion eggs, or pasteurised eggs outside the UK.",
         "For a softer middle, serve it at room temperature after chilling."
       ]
     },
@@ -207,7 +207,7 @@
       ],
       "sauce": [
         [
-          "Cornflour",
+          "Cornflour (cornstarch)",
           "20 g",
           "3 tbsp"
         ],
@@ -224,11 +224,11 @@
       ],
       "sauce_label": "Filling & topping",
       "method": [
-        "Heat the oven to 160 °C (140 °C fan, 325 °F); line a deep 20 cm (8 in) tin and wrap it in foil.",
-        "Melt the cream cheese, milk and butter on low; whisk in the yolks, flour, cornflour (cornstarch), lemon juice.",
-        "Whisk the whites to soft peaks, adding the sugar slowly; fold in, in 3 parts; pour into the tin.",
-        "Bake 70 minutes in a tray of just-boiled water, until risen, golden and set.",
-        "Cool 30 minutes in the oven, door ajar; dust with icing sugar and cut into 10 portions."
+        "Heat the oven to 160 °C (140 °C fan, 325 °F); line and foil-wrap a 20 cm (8 in) springform.",
+        "Melt the cream cheese, milk and butter on low until smooth; cool 5 minutes, just warm; add the yolks.",
+        "Whisk in the flour, cornflour (cornstarch) and lemon juice. Whisk the whites and sugar to soft peaks.",
+        "Fold in the whites in 3 parts; pour into the tin. Bake 70 minutes in a tray of just-boiled water.",
+        "When risen and set, cool 30 minutes in the oven, door ajar; dust with icing sugar; cut 10 portions."
       ],
       "notes": [
         "Stop whisking at soft peaks: stiff whites make the cake crack and sink.",
@@ -267,7 +267,7 @@
           "¼ cup"
         ],
         [
-          "Orange",
+          "Orange, zest only",
           "1",
           "1"
         ],
@@ -279,7 +279,7 @@
       ],
       "sauce": [
         [
-          "Digestives, crushed",
+          "Digestives or grahams",
           "150 g",
           "1½ cups"
         ],
@@ -291,11 +291,11 @@
       ],
       "sauce_label": "Base",
       "method": [
-        "Heat the oven to 170 °C (150 °C fan, 340 °F); press the digestives and butter into a lined 20 cm (8 in) tin.",
-        "Beat the ricotta and sugar smooth; add the flour, vanilla and half the orange zest, then the eggs.",
+        "Heat oven to 170 °C (150 °C fan, 340 °F); press crushed digestives and butter into a 20 cm (8 in) springform.",
+        "Beat the ricotta and sugar smooth; add the flour, vanilla and half the zest, grated, then the eggs.",
         "Pour onto the base; bake 60 minutes, until set with a slight wobble in the centre.",
-        "Turn off the oven; cool 1 hour inside, door ajar; chill 4 hours or more.",
-        "Cut into 10 portions; top with curls of the rest of the orange zest."
+        "Oven off; cool 1 hour, door ajar; chill 4 hours.",
+        "Cut into 10 portions; peel the rest of the zest into curls on top."
       ],
       "notes": [
         "Drain the ricotta in a sieve for 30 minutes so the cake sets firmly.",
@@ -324,7 +324,7 @@
           "¾ cup + 2 tbsp"
         ],
         [
-          "Double cream",
+          "Double (heavy) cream",
           "300 g",
           "1¼ cups"
         ],
@@ -332,9 +332,11 @@
           "Vanilla extract",
           "5 g",
           "1¼ tsp"
-        ],
+        ]
+      ],
+      "sauce": [
         [
-          "Digestives, crushed",
+          "Digestives or grahams",
           "200 g",
           "2 cups"
         ],
@@ -342,23 +344,21 @@
           "Butter, melted",
           "90 g",
           "⅓ cup + 1 tbsp"
-        ]
-      ],
-      "sauce": [
+        ],
         [
           "Raspberries",
-          "100 g",
-          "¾ cup + 1 tbsp"
+          "50 g",
+          "⅓ cup + 1 tbsp"
         ],
         [
           "Blueberries",
-          "100 g",
-          "⅔ cup"
+          "30 g",
+          "3 tbsp"
         ]
       ],
-      "sauce_label": "Topping",
+      "sauce_label": "Base & topping",
       "method": [
-        "Press the digestives and butter into a lined 20 cm (8 in) tin; chill 15 minutes.",
+        "Press crushed digestives and butter into a lined 20 cm (8 in) springform; chill 15 minutes.",
         "Beat the cream cheese, icing sugar and vanilla until smooth.",
         "Whip the cream to soft peaks; fold it into the cream cheese mixture.",
         "Spread over the base; chill at least 6 hours, or overnight, until set.",
@@ -413,7 +413,7 @@
       ],
       "sauce": [
         [
-          "Choc digestives, crushed",
+          "Choc digestives/grahams",
           "180 g",
           "1¾ cups"
         ],
@@ -425,14 +425,14 @@
       ],
       "sauce_label": "Base",
       "method": [
-        "Heat the oven to 160 °C (140 °C fan, 325 °F); press the digestives and butter into a lined 20 cm (8 in) tin.",
-        "Melt 150 g (5¼ oz) of the chocolate; cool 10 minutes. Beat the cream cheese and sugar smooth.",
-        "Beat in the soured cream, vanilla and chocolate, then the eggs one by one; pour onto the base.",
+        "Heat oven to 160 °C (140 °C fan, 325 °F); press crushed digestives and butter into a 20 cm (8 in) springform.",
+        "Melt 150 g (5¼ oz) of the chocolate, chopped, over simmering water. Beat the cream cheese and sugar.",
+        "Beat in the soured cream, vanilla and chocolate, then the eggs; pour onto the base.",
         "Bake 55 minutes, until set with a slight wobble; cool 1 hour in the oven, door ajar.",
-        "Chill 4 hours or more; cut into 10 portions and shave the rest of the chocolate on top."
+        "Chill 4 hours; cut into 10 portions; top with shavings."
       ],
       "notes": [
-        "Cool the melted chocolate so it does not cook the eggs or seize.",
+        "Add the melted chocolate just warm, not hot, so the filling stays smooth.",
         "A warm knife gives the cleanest slices through the dense filling.",
         "Use chocolate with 70% cocoa for a rich, not-too-sweet flavour."
       ]
@@ -458,7 +458,7 @@
           "⅔ cup + 2 tsp"
         ],
         [
-          "Double cream",
+          "Double (heavy) cream",
           "250 g",
           "1 cup"
         ],
@@ -482,10 +482,10 @@
       ],
       "sauce_label": "Base & topping",
       "method": [
-        "Set aside 10 biscuits; crush the rest, mix with the butter and press into a lined 20 cm (8 in) tin.",
+        "Set aside 10 biscuits; crush the rest, mix with the butter and press into a lined 20 cm (8 in) springform.",
         "Beat the cream cheese, icing sugar and half the biscuit spread until smooth.",
         "Whip the cream to soft peaks; fold it in. Spread over the base; chill at least 6 hours.",
-        "Warm the rest of the spread 20 seconds; pour it over the top and chill 30 minutes.",
+        "Microwave the rest of the spread 20 seconds; pour it over the top and chill 30 minutes.",
         "Cut into 10 portions; stand a whole biscuit in each."
       ],
       "notes": [
@@ -512,7 +512,7 @@
         [
           "Light brown sugar",
           "150 g",
-          "⅔ cup"
+          "⅔ cup packed"
         ],
         [
           "Large eggs",
@@ -537,7 +537,7 @@
       ],
       "sauce": [
         [
-          "Digestives, crushed",
+          "Digestives or grahams",
           "150 g",
           "1½ cups"
         ],
@@ -547,9 +547,9 @@
           "¼ cup"
         ],
         [
-          "Thick caramel sauce",
+          "Salted caramel sauce",
           "150 g",
-          "7⅓ cups"
+          "⅓ cup + 2 tbsp"
         ],
         [
           "Sea salt flakes",
@@ -559,14 +559,14 @@
       ],
       "sauce_label": "Base & topping",
       "method": [
-        "Heat the oven to 160 °C (140 °C fan, 325 °F); press the digestives and butter into a lined 20 cm (8 in) tin.",
-        "Beat the cream cheese and sugar; add the soured cream, vanilla and flour, then the eggs one by one.",
+        "Heat oven to 160 °C (140 °C fan, 325 °F); press crushed digestives and butter into a 20 cm (8 in) springform.",
+        "Beat the cream cheese and sugar; add the soured cream, vanilla and flour, then the eggs.",
         "Pour onto the base; bake 55 minutes, until set with a slight wobble in the centre.",
-        "Turn off the oven; cool 1 hour inside, door ajar; chill 4 hours or more.",
-        "Spread the caramel over the top, letting it drip; add salt flakes and cut into 10 portions."
+        "Oven off; cool 1 hour, door ajar; chill 4 hours.",
+        "Spread the caramel on top, letting it drip; add salt flakes; cut into 10 portions."
       ],
       "notes": [
-        "Use a thick, shop-bought salted caramel so it sets on the cold cake.",
+        "Use a thick, shop-bought salted caramel sauce so it sets on the cold cake.",
         "Light brown sugar gives the filling a gentle toffee flavour.",
         "Add the salt flakes just before serving so they stay crunchy."
       ]
@@ -614,7 +614,7 @@
       ],
       "sauce": [
         [
-          "Digestives, crushed",
+          "Digestives or grahams",
           "150 g",
           "1½ cups"
         ],
@@ -626,16 +626,16 @@
         [
           "Lemon curd",
           "150 g",
-          "7½ cups"
+          "½ cup"
         ]
       ],
       "sauce_label": "Base & topping",
       "method": [
-        "Heat the oven to 160 °C (140 °C fan, 325 °F); press the digestives and butter into a lined 20 cm (8 in) tin.",
-        "Beat the cream cheese, sugar and zest; add the soured cream, lemon juice and flour, then the eggs.",
-        "Pour onto the base; swirl in most of the curd. Bake 55 minutes, until set with a slight wobble.",
-        "Turn off the oven; cool 1 hour inside, door ajar; chill 4 hours or more.",
-        "Swirl the rest of the lemon curd on top; cut into 10 portions."
+        "Heat oven to 160 °C (140 °C fan, 325 °F); press crushed digestives and butter into a 20 cm (8 in) springform.",
+        "Beat the cream cheese, sugar and zest; add the soured cream, juice and flour, then the eggs.",
+        "Pour onto the base; swirl in 100 g (¼ cup + 1 tbsp) curd. Bake 55 minutes, until set with a slight wobble.",
+        "Oven off; cool 1 hour, door ajar; chill 4 hours.",
+        "Spoon the other 50 g (2½ tbsp) curd on top in a swirl; cut into 10 portions."
       ],
       "notes": [
         "Swirl the curd lightly: a few passes give the prettiest ripples.",

@@ -22,3 +22,11 @@ def test_packed_sugar_with_a_tail_uses_whole_tbsp():   # cookie r2#5/#6: 120 g f
 def test_specific_key_beats_general_key():   # E158, burger r1#1: 'coriander' (fresh) listed before 'ground coriander'
     from us_measures import us_measure
     assert us_measure('Ground coriander', '4 g')[0] == '2 tsp'
+
+
+def test_tbsp_density_rows_E212():
+    """E212 (cheesecake r1#1-3): a ('tbsp', g) density is grams per tablespoon, not per cup."""
+    from us_measures import DENSITY, us_measure
+    assert us_measure('Lemon curd', '150 g')[0] == '½ cup'
+    for _, rule in DENSITY:
+        assert rule is None or rule[0] in ('tsp', 'tbsp', 'cup', 'oz'), rule

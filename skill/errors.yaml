@@ -100,7 +100,7 @@
   seen: [pannacotta r2#8, pannacotta r3#11, mousse r2#4, mousse r2#8, spaghetti r1#16, spaghetti r1#17,
     spaghetti r1#20, omelette r1#16, omelette r2#2, thaicurry r2#4, dressings r1#10, burgers r2#10, burgers r3#10,
     friedrice r1#13, friedrice r2#5, friedrice r3#2, couscous r1#13, couscous r1#14, couscous r2#3, couscous r2#4,
-    friedchicken r1#18]
+    friedchicken r1#18, cheesecake r1#10, cheesecake r1#17]
   ref: 4_method.md 4.1
 - id: E13
   stage: ingredients
@@ -114,7 +114,7 @@
   rule: "but its list line does not say ', sieved'"
   seen: [pannacotta r1#17, pannacotta r2#3, pannacotta r3#12, mousse r1#12, omelette r2#3, biryani r1#14,
     thaicurry r1#24, burgers r1#5, burgers r3#10, friedrice r1#10, friedrice r1#11, friedrice r2#7, couscous r1#12,
-    couscous r1#18, couscous r2#4, couscous r3#3, friedchicken r2#8]
+    couscous r1#18, couscous r2#4, couscous r3#3, friedchicken r2#8, cheesecake r1#7, cheesecake r1#12]
   ref: 2_ingredients.md 2.1
 - id: E14
   stage: ingredients
@@ -131,7 +131,8 @@
   what: Without fat %, cocoa %, bloom strength or "100%" paste the result changes from country to country.
   prevent: Add the bracket whenever it changes the result (2_ingredients 2.1), in the master name.
   check: review
-  seen: [pannacotta r1#16, spaghetti r1#12, omelette r1#15, omelette r2#10, cookies r2#6, friedrice r2#8]
+  seen: [pannacotta r1#16, spaghetti r1#12, omelette r1#15, omelette r2#10, cookies r2#6, friedrice r2#8,
+    cheesecake r1#5, cheesecake r1#18]
   ref: 2_ingredients.md 2.1
 - id: E16
   stage: ingredients
@@ -278,7 +279,8 @@
     6-8).'
   prevent: Every "about N fruit / shots / lemons" is checked against a source and the figure recorded in the dish brief.
   check: review
-  seen: [pannacotta r1#18, pannacotta r2#13, mousse r1#11, spaghetti r1#3, thaicurry r2#10, dressings r2#7]
+  seen: [pannacotta r1#18, pannacotta r2#13, mousse r1#11, spaghetti r1#3, thaicurry r2#10, dressings r2#7,
+    cheesecake r1#6]
   ref: 3_quantities.md 3.2
 - id: E32
   stage: quantities
@@ -309,7 +311,7 @@
   check: auto+review
   rule: heating cue
   seen: [pannacotta r1#13, pannacotta r2#4, pannacotta r3#3, mousse r1#8, mousse r2#9, spaghetti r1#15,
-    spaghetti r2#6]
+    spaghetti r2#6, cheesecake r1#9]
   ref: 4_method.md 4.1
 - id: E42
   stage: method
@@ -408,7 +410,7 @@
   what: White chocolate scorches easily; untempered shards stay bendy without a chill time.
   prevent: '"Spread gently melted white chocolate thin on paper; chill 10 minutes, snap."'
   check: review
-  seen: [pannacotta r2#14, mousse r1#7]
+  seen: [pannacotta r2#14, mousse r1#7, cheesecake r1#7]
   ref: 4_method.md 4.3
 - id: E53
   stage: method
@@ -452,7 +454,7 @@
     omelette r2#8, biryani r1#3, biryani r1#16, biryani r1#17, biryani r1#24, biryani r2#4, biryani r2#8,
     biryani r2#9, thaicurry r4#1, thaicurry r4#2, cookies r1#2, cookies r1#3, cookies r1#8, cookies r1#9,
     cookies r2#3, cookies r3#1, cookies r3#3, dressings r1#5, dressings r1#6, dressings r2#5, burgers r1#7,
-    burgers r1#10, burgers r1#27, burgers r3#1, burgers r3#2]
+    burgers r1#10, burgers r1#27, burgers r3#1, burgers r3#2, cheesecake r1#20]
   ref: 4_method.md 4.4
 - id: E57
   stage: tips
@@ -493,7 +495,7 @@
   check: review
   seen: [pannacotta r1#2, mousse r1#13, spaghetti r1#4, spaghetti r1#24, omelette r1#9, omelette r2#1, biryani r1#4,
     biryani r1#19, biryani r2#1, cookies r1#4, cookies r2#4, dressings r2#5, burgers r1#15, friedrice r1#8,
-    friedrice r1#10, couscous r1#4, couscous r2#2, couscous r3#4]
+    friedrice r1#10, couscous r1#4, couscous r2#2, couscous r3#4, cheesecake r1#13]
   ref: 5_imagery.md 5.6
 - id: E61
   stage: imagery
@@ -547,7 +549,7 @@
   prevent: '"a small scatter, about a teaspoon" / "a few"; compare with the listed amount per portion.'
   check: review
   seen: [pannacotta r1#23, spaghetti r1#13, spaghetti r1#24, spaghetti r2#10, spaghetti r2#11, cookies r1#4,
-    friedrice r1#7, friedrice r1#8]
+    friedrice r1#7, friedrice r1#8, cheesecake r1#13]
   ref: 5_imagery.md 5.3
 - id: E66
   stage: imagery
@@ -860,7 +862,7 @@
   check: review
   seen: [pannacotta r7#3, mousse r1#15, spaghetti r1#32, omelette r1#28, omelette r2#4, biryani r1#27, cookies r1#17,
     cookies r2#8, dressings r1#18, dressings r2#4, burgers r1#23, burgers r2#14, burgers r3#7, friedrice r1#15,
-    friedrice r3#3, couscous r1#9, friedchicken r2#11]
+    friedrice r3#3, couscous r1#9, friedchicken r2#11, cheesecake r1#21]
   ref: 8_caption.md
 - id: E109
   stage: caption
@@ -1063,7 +1065,7 @@
   prevent: 'Describe the mousse as "smooth and creamy against the glass like softly whipped cream, with a perfectly even
     colour"; check the sides of every glass at 2x for dots; strawberry seeds only if the card leaves them in.'
   check: review
-  seen: [build, mousse r1#1, mousse r1#2, mousse r2#3, spaghetti r1#2, spaghetti r2#1]
+  seen: [build, mousse r1#1, mousse r1#2, mousse r2#3, spaghetti r1#2, spaghetti r2#1, cheesecake r1#23]
   ref: 5_imagery.md 5.5
 - id: E133
   stage: imagery
@@ -1095,7 +1097,8 @@
     1 tsp vanilla); validate.py WARNs on any US measure more than 10% off.
   check: auto
   rule: converts within 10%
-  seen: [mousse r1#3, spaghetti r1#30, burgers r1#1, burgers r2#3, friedrice r2#9]
+  seen: [mousse r1#3, spaghetti r1#30, burgers r1#1, burgers r2#3, friedrice r2#9, cheesecake r1#1, cheesecake r1#2,
+    cheesecake r1#3]
   ref: 3_quantities.md 3.2
 - id: E136
   stage: ingredients
@@ -1242,7 +1245,7 @@
   check: review
   seen: [spaghetti r1#26, spaghetti r2#8, omelette r1#15, biryani r1#15, thaicurry r1#23, thaicurry r2#7,
     cookies r1#12, dressings r1#16, burgers r1#11, burgers r2#8, friedrice r1#4, couscous r1#14, couscous r1#15,
-    couscous r2#5, friedchicken r1#6]
+    couscous r2#5, friedchicken r1#6, cheesecake r1#5, cheesecake r1#10]
   ref: 2_ingredients.md
 - id: E150
   stage: ingredients
@@ -1280,7 +1283,7 @@
   prevent: When a step works in batches, say how the fat is split ("half the butter each") and when the batches are
     combined ("return the rest").
   check: review
-  seen: [spaghetti r2#7, biryani r1#18, biryani r2#5, burgers r1#9, friedrice r1#5]
+  seen: [spaghetti r2#7, biryani r1#18, biryani r2#5, burgers r1#9, friedrice r1#5, cheesecake r1#19]
   ref: 4_method.md 4.3
 - id: E154
   stage: process
@@ -1302,7 +1305,7 @@
   check: review
   seen: [spaghetti r3#3, spaghetti r4#3, omelette r1#19, thaicurry r1#11, thaicurry r1#19, thaicurry r2#2,
     thaicurry r2#3, burgers r1#13, friedrice r1#1, couscous r1#6, couscous r1#7, friedchicken r1#3,
-    friedchicken r2#1, friedchicken r2#7]
+    friedchicken r2#1, friedchicken r2#7, cheesecake r1#16]
   ref: 4_method.md 4.3
 - id: E156
   stage: process
@@ -1371,7 +1374,7 @@
   check: review
   seen: [omelette r1#20, biryani r1#7, biryani r1#6, thaicurry r1#11, thaicurry r2#2, cookies r1#13, cookies r2#2,
     burgers r1#6, burgers r2#5, friedrice r1#6, friedrice r2#2, friedrice r2#3, couscous r1#6, friedchicken r1#3,
-    friedchicken r1#8, friedchicken r2#1]
+    friedchicken r1#8, friedchicken r2#1, cheesecake r1#9]
   ref: 4_method.md 4.1
 - id: E162
   stage: quantities
@@ -1512,7 +1515,7 @@
   what: Thai curry r1 - "Mae Ploy is much hotter" named a brand.
   prevent: Describe the product generically ("some Thai brands are much hotter"); a brand only with Albert's OK.
   check: review
-  seen: [thaicurry r1#22]
+  seen: [thaicurry r1#22, cheesecake r1#15]
   ref: 2_ingredients.md 2.1
 - id: E176
   stage: quantities
@@ -1864,7 +1867,7 @@
   what: Fried chicken r2#10 - "make the aioli ahead; the garlic mellows", but raw garlic in mayonnaise gets stronger as it stands.
   prevent: Check any "it mellows / it gets stronger / it thickens" claim against a source before it goes on a card.
   check: review
-  seen: [friedchicken r2#10]
+  seen: [friedchicken r2#10, cheesecake r1#8]
   ref: 4_method.md 4.3
 - id: E211
   stage: ingredients
@@ -1874,3 +1877,53 @@
   check: review
   seen: [friedchicken r2#12]
   ref: 2_ingredients.md 2.1
+- id: E212
+  stage: quantities
+  title: A density row in tablespoons read as grams per cup
+  what: Cheesecake r1#1-3 - lemon curd and caramel sauce rows given as ('tbsp', g) went through the per-cup branch, so 150 g printed as 7½ cups; validate used the same density and passed it.
+  prevent: Every density unit has its own branch and an unknown unit raises; spot-check any new row by hand before filling.
+  check: tool
+  rule: "unknown density unit"
+  test: test_tbsp_density_rows_E212
+  seen: [cheesecake r1#1, cheesecake r1#2, cheesecake r1#3]
+  ref: 3_quantities.md 3.1
+- id: E213
+  stage: method
+  title: The tin or pan type Albert decided is not on the card
+  what: Cheesecake r1#4 - D79 says a springform tin but the cards said only "a lined 20 cm tin"; a crumb-base cake cannot come out of a fixed-base tin.
+  prevent: Put the decided vessel by name in the first step of every card.
+  check: review
+  seen: [cheesecake r1#4]
+  ref: 4_method.md 4.1
+- id: E214
+  stage: quantities
+  title: Whole items measured by a crumb volume
+  what: Cheesecake r1#6 - speculoos biscuits as 2½ cups (crumb density) when 10 must stay whole.
+  prevent: Items used whole get a count in the US column ("about 32"), not a volume.
+  check: review
+  seen: [cheesecake r1#6]
+  ref: 3_quantities.md 3.2
+- id: E215
+  stage: imagery
+  title: An edit that removes a component leaves a trace of it
+  what: Cheesecake r1#11 - the base-removal edit on the Japanese slice left a thin golden crumb-like bottom edge.
+  prevent: After a removal edit, check the edited area at 2x for any leftover texture of the removed part.
+  check: review
+  seen: [cheesecake r1#11]
+  ref: 5_imagery.md 5.6
+- id: E216
+  stage: layout
+  title: One card lists a component under a different heading than the rest
+  what: Cheesecake r1#14 - card 05 put its biscuit base in the filling list while the other cards put it under Base.
+  prevent: The same component goes under the same heading on every card of a post.
+  check: review
+  seen: [cheesecake r1#14]
+  ref: 6_content_file.md 6.2
+- id: E217
+  stage: method
+  title: A UK-only safety cue with no equivalent for other readers
+  what: Cheesecake r1#22 - "British Lion eggs" means nothing to US readers of a card with US measures.
+  prevent: Pair a UK scheme with what readers elsewhere should use ("or pasteurised eggs outside the UK").
+  check: review
+  seen: [cheesecake r1#22]
+  ref: 2_ingredients.md 2.5
